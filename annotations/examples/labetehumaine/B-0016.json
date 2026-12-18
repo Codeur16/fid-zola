@@ -1,0 +1,56 @@
+{
+ "id": "B-0016",
+ "legacy_number": "060",
+ "legacy_header": "CoT- exemple 060 (La bête humaine, p.684)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "684",
+ "source_reference": "p.684",
+ "paragraph_id": "LaBeteHumaine_X75c9441f",
+ "text": "Le juge, cependant, dès le début de son enquête, ayant su la liaison de la victime et de Jacques, s’inquiéta de l’emploi du temps de ce dernier ; mais, outre que l’accusé lui-même reconnaissait avoir accompagné Jacques à Barentin, pour le train de quatre heures quatorze, l’aubergiste de Rouen jurait ses grands dieux que le jeune homme, couché tout de suite après son dîner, était seulement sorti de sa chambre le lendemain, vers sept heures.",
+ "verdict": "NO_FID",
+ "non_fid_type": "MIXED",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 145,
+   "text": "Le juge, cependant, dès le début de son enquête, ayant su la liaison de la victime et de Jacques, s’inquiéta de l’emploi du temps de ce dernier ;",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 146,
+   "char_end": 443,
+   "text": "mais, outre que l’accusé lui-même reconnaissait avoir accompagné Jacques à Barentin, pour le train de quatre heures quatorze, l’aubergiste de Rouen jurait ses grands dieux que le jeune homme, couché tout de suite après son dîner, était seulement sorti de sa chambre le lendemain, vers sept heures.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "Une seule voix : celle du narrateur",
+  "Pas d’effet d’oralité",
+  "Règles négatives",
+  "R1 : Si les propos sont introduits par un verbe de parole suivi d’une subordonnée en « que » ou d’un infinitif, alors il s’agit du discours indirect et non le DIL.",
+  "R2 : Si les temps et les repères sont transposés dans une syntaxe de subordination, sans discordance temporelle, alors il n’y a pas de superposition des voix.",
+  "R3 : Si les personnages sont désignés par leur fonction et décrit de l’extérieur, alors c’est le point de vue du narrateur qui domine.",
+  "R4 : Si une locution familière est intégrée à la phrase du narrateur et à un verbe de parole, sans interjection ni rupture syntaxique, alors elle ne suffit pas à faire entendre la voix d’un personnage.",
+  "R5 : Si le passage rapporte des faits précis dans un compte rendu continu, sans modalités expressives, alors il relève du récit."
+ ],
+ "rules": [],
+ "reasoning": [
+  "« le juge… s’inquiéta de l’emploi du temps de ce dernier » : le narrateur résume la démarche du juge de l’extérieur, au passé simple. Aucune pensée n’est formulée",
+  "« l’accusé … à Barentin » le verbe reconnaissait et la proposition infinitive rapportent la déclaration au DI.",
+  "« était sorti… le lendemain… », le plus-que-parfait et « le lendemain » sont transposés.",
+  "« couché tout de suite après son dîner » : l’apposition décrit la conduite du jeune homme, sans lexique propre au témoin."
+ ],
+ "expert_answer": "pas de DIL : le passage est du récit, avec des paroles rapportées au DI, prises en charge par le narrateur.",
+ "conversion_notes": []
+}

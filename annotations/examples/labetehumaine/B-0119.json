@@ -1,0 +1,98 @@
+{
+ "id": "B-0119",
+ "legacy_number": "445",
+ "legacy_header": "CoT- exemple 445 (La Bête humaine, p.500)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "500",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X86cd4426",
+ "text": "Une heure se passa, et Jacques avait gardé Séverine sur ses genoux, à moitié dévêtue encore. Elle se renversait contre son épaule, un bras à son cou, dans une caresse alanguie, lorsque Roubaud, qui avait une clef, entra. D’un saut brusque, elle fut debout. Mais c’était le flagrant délit, inutile de nier. Le mari s’était arrêté net, ne pouvant passer outre, tandis que l’amant restait assis, stupéfié. Alors, elle ne s’embarrassa même pas dans une explication quelconque, elle s’avança et répéta rageusement :",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Mais c’était le flagrant délit",
+  "end": "inutile de nier"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 92,
+   "text": "Une heure se passa, et Jacques avait gardé Séverine sur ses genoux, à moitié dévêtue encore.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 93,
+   "char_end": 220,
+   "text": "Elle se renversait contre son épaule, un bras à son cou, dans une caresse alanguie, lorsque Roubaud, qui avait une clef, entra.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 221,
+   "char_end": 256,
+   "text": "D’un saut brusque, elle fut debout.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 257,
+   "char_end": 305,
+   "text": "Mais c’était le flagrant délit, inutile de nier.",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 306,
+   "char_end": 402,
+   "text": "Le mari s’était arrêté net, ne pouvant passer outre, tandis que l’amant restait assis, stupéfié.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 403,
+   "char_end": 510,
+   "text": "Alors, elle ne s’embarrassa même pas dans une explication quelconque, elle s’avança et répéta rageusement :",
+   "label": null
+  }
+ ],
+ "speaker": "Séverine",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Séverine)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "ellipse : phrase infinitive sans sujet",
+  "tonalité tragique"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un geste brusque est suivi, sans verbe introducteur ni guillemets, d’un constat à l’imparfait et d’une phrase infinitive elliptique, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un infinitif sans sujet formule une décision, alors il présente la pensée telle qu’elle surgit chez le personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si le récit reprend au plus-que-parfait et au passé simple avec des désignations du narrateur (« Le mari », « l’amant »), alors le DIL s’arrête."
+  }
+ ],
+ "reasoning": [
+  "« fut debout » : le passé simple décrit le sursaut de Séverine ; cette phrase relève du récit.",
+  "« Mais » : le connecteur oppose au geste le constat que fait Séverine ; c’est le début du DIL.",
+  "« c’était » : le présentatif transpose « c’est le flagrant délit », que Séverine reconnaît aussitôt.",
+  "« inutile de nier » : la phrase elliptique, sans sujet ni verbe conjugué, fait entendre sa décision immédiate, que confirme la suite (« elle ne s’embarrassa même pas dans une explication »).",
+  "« Le mari » : les désignations vaudevillesques « le mari », « l’amant » appartiennent au narrateur, qui reprend le récit."
+ ],
+ "expert_answer": "DIL de « Mais c’était le flagrant délit » à « inutile de nier ». On entend Séverine constater qu’elle est prise et renoncer à mentir, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

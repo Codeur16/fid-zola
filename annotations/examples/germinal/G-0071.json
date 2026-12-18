@@ -1,0 +1,132 @@
+{
+ "id": "G-0071",
+ "legacy_number": "311",
+ "legacy_header": "CoT- exemple 311 (Germinal, p.400)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "400",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X28821bf2",
+ "text": "Les dames, dès lors, se mêlèrent à la conversation. Madame Grégoire s’apitoya sur ces pauvres gens qui allaient souffrir de la faim ; et déjà Cécile faisait la partie de distribuer des bons de pain et de viande. Mais madame Hennebeau s’étonnait, en entendant parler de la misère des charbonniers de Montsou. Est-ce qu’ils n’étaient pas très heureux ? Des gens logés, chauffés, soignés aux frais de la Compagnie ! Dans son indifférence pour ce troupeau, elle ne savait de lui que la leçon apprise, dont elle émerveillait les Parisiens en visite ; et elle avait fini par y croire, elle s’indignait de l’ingratitude du peuple.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Est-ce qu’ils n’étaient pas",
+  "end": "aux frais de la Compagnie"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 51,
+   "text": "Les dames, dès lors, se mêlèrent à la conversation.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 52,
+   "char_end": 133,
+   "text": "Madame Grégoire s’apitoya sur ces pauvres gens qui allaient souffrir de la faim ;",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 134,
+   "char_end": 211,
+   "text": "et déjà Cécile faisait la partie de distribuer des bons de pain et de viande.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 212,
+   "char_end": 307,
+   "text": "Mais madame Hennebeau s’étonnait, en entendant parler de la misère des charbonniers de Montsou.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 308,
+   "char_end": 350,
+   "text": "Est-ce qu’ils n’étaient pas très heureux ?",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 351,
+   "char_end": 412,
+   "text": "Des gens logés, chauffés, soignés aux frais de la Compagnie !",
+   "label": "DIL"
+  },
+  {
+   "n": 6,
+   "char_start": 413,
+   "char_end": 545,
+   "text": "Dans son indifférence pour ce troupeau, elle ne savait de lui que la leçon apprise, dont elle émerveillait les Parisiens en visite ;",
+   "label": null
+  },
+  {
+   "n": 7,
+   "char_start": 546,
+   "char_end": 623,
+   "text": "et elle avait fini par y croire, elle s’indignait de l’ingratitude du peuple.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": 3,
+ "marks": [
+  {
+   "unit": 3,
+   "type": "AttitudeVerb",
+   "form": "s’étonnait",
+   "char_start": 234
+  },
+  {
+   "unit": 4,
+   "type": "Question",
+   "form": "Est-ce qu’ils n’étaient pas très heureux ?",
+   "char_start": 308
+  },
+  {
+   "unit": 5,
+   "type": "Exclamation",
+   "form": "aux frais de la Compagnie !",
+   "char_start": 385
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (madame Hennebeau)"
+ ],
+ "effects": [
+  "tonalité ironique et satirique : l’indifférence d’une bourgeoise à la misère ouvrière",
+  "question rhétorique",
+  "accumulation",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe d’attitude décrivant un étonnement est suivi, sans verbe introducteur, d’une question et d’une exclamation aux temps et aux personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une phrase nominale exclamative énumère des avantages sans verbe conjugué, alors elle fait entendre le jugement du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si le narrateur reprend ensuite la parole pour qualifier ce jugement de « leçon apprise », alors le passage produit une tonalité ironique."
+  }
+ ],
+ "reasoning": [
+  "« Madame Grégoire s’apitoya » : le passé simple et les noms propres relèvent du récit, qui résume les réactions des dames.",
+  "« s’étonnait » : le verbe d’attitude annonce la réaction de madame Hennebeau, que la suite formule.",
+  "« Est-ce qu’ils n’étaient pas très heureux ? » : la question, sans « elle se demandait si », est celle du personnage, avec l’imparfait transposé ; c’est le début du DIL.",
+  "« Des gens logés, chauffés, soignés aux frais de la Compagnie ! » : la phrase nominale et l’accumulation de participes font entendre l’argument tout fait de madame Hennebeau.",
+  "« Dans son indifférence pour ce troupeau » : le narrateur reprend la parole et juge le personnage ; le DIL s’arrête à « aux frais de la Compagnie »."
+ ],
+ "expert_answer": "DIL de « Est-ce qu’ils n’étaient pas » à « aux frais de la Compagnie ». On entend l’étonnement indifférent de madame Hennebeau, qui juge les mineurs privilégiés, à travers la voix du narrateur, avec une tonalité ironique.",
+ "conversion_notes": []
+}

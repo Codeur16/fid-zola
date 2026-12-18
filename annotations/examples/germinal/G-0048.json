@@ -1,0 +1,72 @@
+{
+ "id": "G-0048",
+ "legacy_number": "248",
+ "legacy_header": "CoT- exemple 248 (Germinal, p.682)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "682",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X9555492d",
+ "text": "Et, dans cette exaspération de son tourment, des larmes gonflèrent les yeux de monsieur Hennebeau, crevèrent en gouttes brûlantes le long de ses joues. Le crépuscule noyait la route, lorsque des pierres commencèrent à cribler la façade de l’hôtel. Sans colère maintenant contre ces affamés, enragé seulement par la plaie cuisante de son cœur, il continuait à bégayer au milieu de ses larmes :",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 151,
+   "text": "Et, dans cette exaspération de son tourment, des larmes gonflèrent les yeux de monsieur Hennebeau, crevèrent en gouttes brûlantes le long de ses joues.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 152,
+   "char_end": 247,
+   "text": "Le crépuscule noyait la route, lorsque des pierres commencèrent à cribler la façade de l’hôtel.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 248,
+   "char_end": 392,
+   "text": "Sans colère maintenant contre ces affamés, enragé seulement par la plaie cuisante de son cœur, il continuait à bégayer au milieu de ses larmes :",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "tonalité pathétique portée par le narrateur",
+  "annonce d’un discours direct"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans exclamation ni question du personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un déictique comme « maintenant » se trouve dans une apposition descriptive, sans modalité expressive, alors il relève de la chronologie du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe de parole suivi des deux-points clôt le paragraphe, alors il annonce un discours direct."
+  }
+ ],
+ "reasoning": [
+  "« des larmes gonflèrent les yeux de monsieur Hennebeau » : le passé simple et le nom propre décrivent le chagrin de l’extérieur.",
+  "« des pierres commencèrent à cribler la façade » : le récit enchaîne les événements.",
+  "« Sans colère maintenant contre ces affamés » : « maintenant » marque l’évolution du personnage dans la chronologie du narrateur, non une pensée formulée.",
+  "« il continuait à bégayer au milieu de ses larmes » : le verbe de parole et les deux-points annoncent la réplique du paragraphe suivant.",
+  "Le monologue intérieur du paragraphe précédent est clos ; ici, le narrateur décrit seulement les larmes et les pierres."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, qui décrit le chagrin de monsieur Hennebeau et annonce ses paroles au discours direct.",
+ "conversion_notes": []
+}

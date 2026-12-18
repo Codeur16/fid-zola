@@ -1,0 +1,80 @@
+{
+ "id": "A-0020",
+ "legacy_number": "058",
+ "legacy_header": "CoT- exemple 058 (L’Assommoir, p. 408)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "408",
+ "source_reference": "P. 408",
+ "paragraph_id": "LAssommoir_X8abf4cab",
+ "text": "Alors, Gervaise, qui justement allait acheter un sou d’oignons brûlés pour le pot-au-feu, fut prise d’un tremblement et n’osa plus sortir ; d’autant plus que la concierge et la couturière l’effrayaient beaucoup en racontant des histoires terribles, des hommes attendant des femmes avec des couteaux et des pistolets cachés sous leur redingote.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 139,
+   "text": "Alors, Gervaise, qui justement allait acheter un sou d’oignons brûlés pour le pot-au-feu, fut prise d’un tremblement et n’osa plus sortir ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 140,
+   "char_end": 343,
+   "text": "d’autant plus que la concierge et la couturière l’effrayaient beaucoup en racontant des histoires terribles, des hommes attendant des femmes avec des couteaux et des pistolets cachés sous leur redingote.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Connector",
+   "form": "Alors",
+   "char_start": 0
+  },
+  {
+   "unit": 0,
+   "type": "Incise",
+   "form": "Gervaise",
+   "char_start": 7
+  },
+  {
+   "unit": 1,
+   "type": "Connector",
+   "form": "d’autant plus que",
+   "char_start": 140
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "Adverbe « justement qui souligne la coïncidence du point de vue du narrateur"
+ ],
+ "effects": [
+  "Une seule voix : celle du narrateur",
+  "Information narrative : explication de la peur de Gervaise",
+  "Pas d’effet d’oralité",
+  "Règles négatives",
+  "R1 : Si le passage reste aux temps du récit (passé simple, imparfait de narration), sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL",
+  "R2 : Si un verbe de parole « racontant » introduit un contenu résumé par des appositions nominales ou participiales, sans marque d’expressivité, alors il s’agit du récit du narrateur et non le DIL.",
+  "R3 : Si le personnage est désigné par son nom propre et décrit de l’extérieur, alors c’est le point de vue du narrateur qui domine.",
+  "R4 : Si les connecteurs organisent la causalité sans interjection ni exclamation, alors ils relèvent de la voix du narrateur et non de celle du personnage.",
+  "R5 : Si le lexique ne contient ni terme familier, ni juron, ni modalité expressive, alors il n’y a pas de superposition des voix."
+ ],
+ "rules": [],
+ "reasoning": [
+  "« alors, Gervaise, qui … » : le narrateur situe l’action et nomme le personnage.",
+  "« fut prise d’un tremblement et n’osa plus sortir » : le passé simple et la description extérieure de la peur relèvent du récit.",
+  "« d’autant plus que » : le connecteur explique la peur de l’extérieur.",
+  "« en racontant des histoires terribles » : le gérondif et le verbe « raconter » annoncent des paroles, mais ne les rapportent pas. L’adjectif « terrible » reste évaluatif, sans être une exclamation du personnage.",
+  "« des hommes attendant des femmes…sous leur redingote » : le contenu des histoires est résumé par des appositions participiales, sans transposition de phrase ni marques de voix. Il s’agit du récit",
+  "Aucune interrogation, exclamation, interjection ou lexique familier n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}

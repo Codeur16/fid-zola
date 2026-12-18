@@ -1,0 +1,179 @@
+{
+ "id": "B-0001",
+ "legacy_number": "003",
+ "legacy_header": "CoT- exemple 003 (La Bête humaine, p. 28-29)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "28-29",
+ "source_reference": "L.B.H., P.28-29",
+ "paragraph_id": "LaBeteHumaine_X7e614715",
+ "text": "Et elle continua, en petites phrases nerveuses. On le voyait seulement à peine. Il s’était réservé, dans le parc, un pavillon, dont la porte donnait sur une ruelle déserte. Il sortait, il rentrait, sans qu’on le sût. Jamais sa sœur, du reste, ne connaissait au juste le jour de son arrivée. Il prenait une voiture à Barentin, se faisait conduire de nuit à Doinville, vivait des journées dans son pavillon, ignoré de tous. Ah ! ce n’était pas lui qui vous gênait, là-bas. « Je t’en parle, parce que tu m’as raconté vingt fois que, dans ton enfance, il te faisait une peur bleue.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "On le voyait",
+  "end": "là-bas"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 47,
+   "text": "Et elle continua, en petites phrases nerveuses.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 48,
+   "char_end": 79,
+   "text": "On le voyait seulement à peine.",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 80,
+   "char_end": 172,
+   "text": "Il s’était réservé, dans le parc, un pavillon, dont la porte donnait sur une ruelle déserte.",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 173,
+   "char_end": 216,
+   "text": "Il sortait, il rentrait, sans qu’on le sût.",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 217,
+   "char_end": 290,
+   "text": "Jamais sa sœur, du reste, ne connaissait au juste le jour de son arrivée.",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 291,
+   "char_end": 421,
+   "text": "Il prenait une voiture à Barentin, se faisait conduire de nuit à Doinville, vivait des journées dans son pavillon, ignoré de tous.",
+   "label": "DIL"
+  },
+  {
+   "n": 6,
+   "char_start": 422,
+   "char_end": 426,
+   "text": "Ah !",
+   "label": "DIL"
+  },
+  {
+   "n": 7,
+   "char_start": 427,
+   "char_end": 470,
+   "text": "ce n’était pas lui qui vous gênait, là-bas.",
+   "label": "DIL"
+  },
+  {
+   "n": 8,
+   "char_start": 471,
+   "char_end": 577,
+   "text": "« Je t’en parle, parce que tu m’as raconté vingt fois que, dans ton enfance, il te faisait une peur bleue.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "SpeechOrThoughtVerb",
+   "form": "Et elle continua, en petites phrases nerveuses",
+   "char_start": 0
+  },
+  {
+   "unit": 1,
+   "type": "PronounOn",
+   "form": "On",
+   "char_start": 48
+  },
+  {
+   "unit": 1,
+   "type": "Imperfect",
+   "form": "voyait",
+   "char_start": 54
+  },
+  {
+   "unit": 2,
+   "type": "Imperfect",
+   "form": "s’était réservé",
+   "char_start": 83
+  },
+  {
+   "unit": 3,
+   "type": "Imperfect",
+   "form": "sortait",
+   "char_start": 176
+  },
+  {
+   "unit": 5,
+   "type": "Imperfect",
+   "form": "prenait",
+   "char_start": 294
+  },
+  {
+   "unit": 6,
+   "type": "Interjection",
+   "form": "Ah !",
+   "char_start": 422
+  }
+ ],
+ "mark_types_shown": [
+  "Pluperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  },
+  {
+   "type": "Pluperfect",
+   "cue": "temps verbaux: imparfait “voyait, sortait, prenait” et plus-que-parfait “s’était réservé”"
+  }
+ ],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Séverine et Roubaud)",
+  "source énonciative: narrateur hétérodiégétique",
+  "point de vue du narrateur"
+ ],
+ "effects": [
+  "l’accumulation",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le texte est à la 3e personne, les verbes au passé et contient une interjection, sans verbe qui introduit parole ou pensée, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si on rencontre l’emploi d’expressions qui dénotent une activité langagière + temps passé personnes transposées et ni guillemets ni tirets, alors il s’agit du discours indirect libre."
+  },
+  {
+   "id": "R3",
+   "text": "Si le passage contient l’imparfait ou le pronom “on”, “nous”, alors le narrateur présente son point de vue."
+  },
+  {
+   "id": "R4",
+   "text": "Si le passage est constitué d’une succession d’éléments accumulés, alors le DIL renferme comme effet stylistique l’accumulation"
+  }
+ ],
+ "reasoning": [
+  "“elle continua, en petites phrases nerveuses” annonce que la suite rapporte des paroles.",
+  "les phrases courtes qui suivent correspondent aux “petites phrases nerveuses”",
+  "l’imparfait et le plus-que-parfait transposent des paroles rapportées dans le récit.",
+  "la voix du personnage se fait entendre dans le pronom “on”",
+  "l’interjection et le pronom personnel “vous”indique la présence d’un second énonciateur."
+ ],
+ "expert_answer": "dans l’extrait en rouge, on entend les paroles d’une femme, non nommée ainsi que celle d’un homme. puis, leurs propos passent au discours direct.",
+ "conversion_notes": []
+}

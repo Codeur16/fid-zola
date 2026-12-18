@@ -1,0 +1,158 @@
+{
+ "id": "G-0057",
+ "legacy_number": "275",
+ "legacy_header": "CoT- exemple 275 (Germinal, p.868)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "868",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X8d9713a5",
+ "text": "Étienne, fiévreusement, excusa les camarades : un homme peut être brave, une foule qui meurt de faim est sans force. Pas à pas, ils étaient revenus au Voreux ; et, devant la masse noire de la fosse, il continua, il jura de ne jamais redescendre, lui ; mais il pardonnait à ceux qui redescendraient. Ensuite, comme le bruit courait que les charpentiers n’avaient pas eu le temps de réparer le cuvelage, il désira savoir. Était-ce vrai ? la pesée des terrains contre les bois qui faisaient au puits une chemise de charpente les avait-elle tellement renflés à l’intérieur, qu’une des cages d’extraction frottait au passage, sur une longueur de plus de cinq mètres ? Souvarine, redevenu silencieux, répondait brièvement. Il avait encore travaillé la veille, la cage frottait en effet, les machineurs devaient même doubler la vitesse, pour passer à cet endroit. Mais tous les chefs accueillaient les observations de la même phrase irritée : c’était du charbon qu’on voulait, on consoliderait mieux plus tard.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Était-ce vrai ?",
+  "end": "plus de cinq mètres"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 46,
+   "text": "Étienne, fiévreusement, excusa les camarades :",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 47,
+   "char_end": 116,
+   "text": "un homme peut être brave, une foule qui meurt de faim est sans force.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 117,
+   "char_end": 159,
+   "text": "Pas à pas, ils étaient revenus au Voreux ;",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 160,
+   "char_end": 251,
+   "text": "et, devant la masse noire de la fosse, il continua, il jura de ne jamais redescendre, lui ;",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 252,
+   "char_end": 298,
+   "text": "mais il pardonnait à ceux qui redescendraient.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 299,
+   "char_end": 419,
+   "text": "Ensuite, comme le bruit courait que les charpentiers n’avaient pas eu le temps de réparer le cuvelage, il désira savoir.",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 420,
+   "char_end": 435,
+   "text": "Était-ce vrai ?",
+   "label": "DIL"
+  },
+  {
+   "n": 7,
+   "char_start": 436,
+   "char_end": 662,
+   "text": "la pesée des terrains contre les bois qui faisaient au puits une chemise de charpente les avait-elle tellement renflés à l’intérieur, qu’une des cages d’extraction frottait au passage, sur une longueur de plus de cinq mètres ?",
+   "label": "DIL"
+  },
+  {
+   "n": 8,
+   "char_start": 663,
+   "char_end": 716,
+   "text": "Souvarine, redevenu silencieux, répondait brièvement.",
+   "label": null
+  },
+  {
+   "n": 9,
+   "char_start": 717,
+   "char_end": 856,
+   "text": "Il avait encore travaillé la veille, la cage frottait en effet, les machineurs devaient même doubler la vitesse, pour passer à cet endroit.",
+   "label": null
+  },
+  {
+   "n": 10,
+   "char_start": 857,
+   "char_end": 935,
+   "text": "Mais tous les chefs accueillaient les observations de la même phrase irritée :",
+   "label": null
+  },
+  {
+   "n": 11,
+   "char_start": 936,
+   "char_end": 1003,
+   "text": "c’était du charbon qu’on voulait, on consoliderait mieux plus tard.",
+   "label": null
+  }
+ ],
+ "speaker": "Étienne",
+ "introducer_unit": 5,
+ "marks": [
+  {
+   "unit": 5,
+   "type": "AttitudeVerb",
+   "form": "il désira savoir",
+   "char_start": 402
+  },
+  {
+   "unit": 6,
+   "type": "Question",
+   "form": "Était-ce vrai ?",
+   "char_start": 420
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Étienne)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "succession de voix (Étienne, Souvarine, les chefs) en discours rapportés variés",
+  "tonalité tragique : la menace de la catastrophe du Voreux"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe exprimant le désir de savoir est suivi, sans subordination, ni guillemets, ni tirets, de questions aux temps et aux personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un verbe de parole est suivi d’un infinitif, alors il s’agit de discours indirect et non du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si un passé simple ou un nouveau sujet nommé ouvre la phrase suivante, alors le DIL s’arrête."
+  },
+  {
+   "id": "R4",
+   "text": "Si plusieurs îlots de DIL sont séparés par des phrases de récit, alors on délimite le principal et l’on signale les autres."
+  }
+ ],
+ "reasoning": [
+  "« un homme peut être brave » : après les deux-points, le présent gnomique non transposé peut déjà faire entendre l’excuse d’Étienne, mais il est aussi proche d’une maxime du narrateur.",
+  "« il jura de ne jamais redescendre » : le verbe de parole suivi d’un infinitif rapporte le serment au discours indirect.",
+  "« il désira savoir » : le narrateur annonce la curiosité d’Étienne ; cette partie relève du récit.",
+  "« Était-ce vrai ? » : la question sans verbe introducteur, à l’imparfait, est celle d’Étienne ; c’est le début du DIL.",
+  "« les avait-elle tellement renflés » : l’interrogation à inversion et le plus-que-parfait transposent sa question technique (« les a-t-elle tellement renflés ? »).",
+  "« Souvarine, redevenu silencieux, répondait brièvement » : le nom propre et le verbe de parole ramènent le récit ; la réponse qui suit (« la veille », « en effet ») et la phrase des chefs après les deux-points forment d’autres îlots de DIL, signalés ici."
+ ],
+ "expert_answer": "DIL de « Était-ce vrai ? » à « plus de cinq mètres ». On entend les questions inquiètes d’Étienne sur l’état du cuvelage, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

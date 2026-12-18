@@ -1,0 +1,72 @@
+{
+ "id": "B-0105",
+ "legacy_number": "381",
+ "legacy_header": "CoT- exemple 381 (La Bête humaine, p.70)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "70",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X92e8e2ca",
+ "text": "Mais ses yeux, qu’il avait larges et noirs, semés de points d’or, s’étaient comme troublés d’une fumée rousse, qui les pâlissait. Les paupières battirent, les yeux se détournèrent, dans une gêne subite, un malaise allant jusqu’à la souffrance. Et tout le corps lui-même avait eu un instinctif mouvement de recul.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 129,
+   "text": "Mais ses yeux, qu’il avait larges et noirs, semés de points d’or, s’étaient comme troublés d’une fumée rousse, qui les pâlissait.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 130,
+   "char_end": 243,
+   "text": "Les paupières battirent, les yeux se détournèrent, dans une gêne subite, un malaise allant jusqu’à la souffrance.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 244,
+   "char_end": 312,
+   "text": "Et tout le corps lui-même avait eu un instinctif mouvement de recul.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "description physiologique du trouble de Jacques, observé de l’extérieur",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans question, exclamation, interjection ni lexique familier, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si l’état intérieur d’un personnage est décrit par ses signes physiques (yeux, paupières, corps), alors c’est le narrateur qui l’observe et l’interprète."
+  },
+  {
+   "id": "R3",
+   "text": "Si une comparaison (« comme troublés d’une fumée rousse ») module la description, alors l’image est celle du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« ses yeux, qu’il avait larges et noirs » : le portrait est fait de l’extérieur, par le narrateur.",
+  "« s’étaient comme troublés d’une fumée rousse » : la comparaison picturale décrit un symptôme, sans formuler de pensée.",
+  "« battirent », « se détournèrent » : le passé simple enchaîne des gestes observés.",
+  "« un malaise allant jusqu’à la souffrance » : le vocabulaire d’analyse appartient au narrateur, qui nomme ce que Jacques ne dit pas.",
+  "Aucune seconde voix n’est introduite."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit descriptif, pris en charge par le seul narrateur, qui décrit le trouble de Jacques par ses signes physiques.",
+ "conversion_notes": []
+}

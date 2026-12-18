@@ -1,0 +1,79 @@
+{
+ "id": "G-0106",
+ "legacy_number": "416",
+ "legacy_header": "CoT- exemple 416 (Germinal, p.334)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "334",
+ "source_reference": "",
+ "paragraph_id": "Germinal_Xbd6a023c",
+ "text": "Il ajouta des clous à ses souliers et se décida à partir. Le coron des Deux-Cent-Quarante ne devait être payé que vers quatre heures. Aussi les hommes ne se pressaient-il pas, s’attardant, filant un à un, poursuivis par les femmes qui les suppliaient de revenir tout de suite. Beaucoup leur donnaient des commissions, pour les empêcher de s’oublier dans les estaminets.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 57,
+   "text": "Il ajouta des clous à ses souliers et se décida à partir.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 58,
+   "char_end": 133,
+   "text": "Le coron des Deux-Cent-Quarante ne devait être payé que vers quatre heures.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 134,
+   "char_end": 276,
+   "text": "Aussi les hommes ne se pressaient-il pas, s’attardant, filant un à un, poursuivis par les femmes qui les suppliaient de revenir tout de suite.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 277,
+   "char_end": 369,
+   "text": "Beaucoup leur donnaient des commissions, pour les empêcher de s’oublier dans les estaminets.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "tableau collectif du jour de paie",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un verbe de parole est suivi d’un infinitif (« suppliaient de revenir »), sans phrase autonome, alors les propos sont résumés par le narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si un connecteur comme « Aussi » tire une conséquence d’une information factuelle, alors il relève de la voix du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« ajouta », « se décida » : le passé simple raconte les gestes de Maheu de l’extérieur.",
+  "« ne devait être payé » : l’information sur l’horaire de la paie est donnée par le narrateur, sans jugement d’un personnage.",
+  "« Aussi » : le connecteur et l’inversion du sujet appartiennent à la syntaxe écrite du récit.",
+  "« suppliaient » : la supplication des femmes est résumée par un infinitif, sans que leurs mots soient repris.",
+  "« donnaient » : l’imparfait d’habitude et le but « pour les empêcher » expliquent la conduite des femmes de l’extérieur."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur, qui décrit le départ des hommes pour la paie.",
+ "conversion_notes": []
+}

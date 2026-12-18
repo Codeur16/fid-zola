@@ -1,0 +1,69 @@
+{
+ "id": "B-0066",
+ "legacy_number": "296",
+ "legacy_header": "CoT- exemple 296 (La Bête humaine, p.723)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "723",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X685c7d04",
+ "text": "Et il se hâta de payer son verre de vin, et il courut au chemin de fer, voir s’il pourrait encore prendre le train de sept heures dix. Là-bas, dans la petite maison basse, éternellement il chercherait.",
+ "verdict": "DIL_AMBIGUOUS",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Là-bas, dans la petite",
+  "end": "il chercherait"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 134,
+   "text": "Et il se hâta de payer son verre de vin, et il courut au chemin de fer, voir s’il pourrait encore prendre le train de sept heures dix.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 135,
+   "char_end": 201,
+   "text": "Là-bas, dans la petite maison basse, éternellement il chercherait.",
+   "label": "DIL_AMBIGUOUS"
+  }
+ ],
+ "speaker": "Misard",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Misard)"
+ ],
+ "effects": [
+  "ambiguïté entre la voix du narrateur et la pensée obsessionnelle du personnage",
+  "tonalité tragique et ironique : la recherche sans fin"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un déictique spatial comme « là-bas » et un conditionnel de futur dans le passé apparaissent dans une phrase indépendante, sans verbe introducteur, alors ils peuvent faire entendre le projet du personnage."
+  },
+  {
+   "id": "R2",
+   "text": "S’il n’y a ni interrogation, ni exclamation, ni marque d’oralité, alors le passage est ambigu entre le DIL et le récit du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si une question est introduite par « voir si », alors elle relève de l’interrogation indirecte et non du DIL."
+  }
+ ],
+ "reasoning": [
+  "« se hâta », « courut » : le passé simple raconte la précipitation de Misard ; c’est du récit.",
+  "« pourrait » : le conditionnel dépend de « voir s’il », c’est une interrogation indirecte.",
+  "« Là-bas » : le déictique situe la maison depuis l’endroit où se trouve Misard, comme s’il pensait à son retour.",
+  "« chercherait » : le conditionnel peut transposer sa résolution (« là-bas, je chercherai »), mais aussi annoncer, par la voix du narrateur, une recherche vaine et sans fin.",
+  "« éternellement » : l’adverbe hyperbolique peut être celui de l’obsession de Misard ou une prolepse ironique du narrateur ; aucun indice ne permet de trancher."
+ ],
+ "expert_answer": "DIL ambigu de « Là-bas, dans la petite » à « il chercherait ». On peut entendre l’obsession de Misard, résolu à fouiller sa maison, mais la phrase peut aussi être une prolepse du narrateur, sans marque d’oralité pour trancher.",
+ "conversion_notes": []
+}

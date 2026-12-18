@@ -1,0 +1,109 @@
+{
+ "id": "G-0007",
+ "legacy_number": "039",
+ "legacy_header": "CoT- exemple 039 (Germinal P. 42-43)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "42-43",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X4e0786a6",
+ "text": "Déjà des portes se refermaient, des files noires d’ouvriers s’éloignaient dans la nuit. Etait-elle bête, de se refroidir, puisque le chargeur à l’accrochage dormait bien sûr, en attendant d’aller prendre son service, à six heures ! Et elle restait, …",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Etait-elle bête",
+  "end": "à six heures"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 87,
+   "text": "Déjà des portes se refermaient, des files noires d’ouvriers s’éloignaient dans la nuit.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 88,
+   "char_end": 231,
+   "text": "Etait-elle bête, de se refroidir, puisque le chargeur à l’accrochage dormait bien sûr, en attendant d’aller prendre son service, à six heures !",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 232,
+   "char_end": 250,
+   "text": "Et elle restait, …",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "ThirdPerson",
+   "form": "elle",
+   "char_start": 94
+  }
+ ],
+ "mark_types_shown": [
+  "Exclamation",
+  "Imperfect",
+  "Question"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbal : imparfait"
+  },
+  {
+   "type": "Question",
+   "cue": "Modalité interrogative et exclamative"
+  },
+  {
+   "type": "Exclamation",
+   "cue": "Modalité interrogative et exclamative"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (elle)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Intimité",
+  "Ironique"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si, dans un récit au passé, le modalisateur « bien sûr » intervient ironiquement pour exposer la naïvété d’une femme qui parle intérieurement, alors il peut signaler le passage au DIL dans le point de vue du narrateur."
+  },
+  {
+   "id": "R2",
+   "text": "Si ce passage présente des temps transposés, sans verbe introducteur, subordination, guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si le passage contient une exclamation à la fin d’une interrogation, ce que la voix du personnage se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "si le passage contient le style oral ce que c’est un propos rapporté indirectement de manière libre."
+  }
+ ],
+ "reasoning": [
+  "« de se refroidir » : le narrateur présente cette dame dehors dans le froid qui se fait du mal pour rien.",
+  "« était-elle bête » : est une reproche elle se fait à elle-même.",
+  "« était, dormait et dormait » : les temps sont transposés à l’imparfait.",
+  "« dormait bien sûr » : elle se gèle pour quelqu’un qui dort tranquillement, c’est le côté ironique. Le narrateur montre une femme qui se moque de sa naïveté mais incapable de partir."
+ ],
+ "expert_answer": "DIL on attend la pensée de cette femme sans les guillemets dans une phrase qui commence par une interrogation et fini par une exclamation.",
+ "conversion_notes": []
+}

@@ -1,0 +1,114 @@
+{
+ "id": "B-0085",
+ "legacy_number": "339",
+ "legacy_header": "CoT- exemple 339 (La Bête humaine, p.121)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "121",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xcf4d5ba9",
+ "text": "Mais un grondement, derrière son dos, le força à sauter de côté. Un train arrivait, qu’il n’avait pas même entendu, au fond de sa contemplation. Il allait être broyé, l’haleine chaude, le souffle formidable de la machine venait seul de l’avertir. Le train passa, dans son ouragan de bruit, de fumée et de flammes. Il y avait beaucoup de monde encore, le flot des voyageurs continuait vers Le Havre, pour la fête du lendemain. Un enfant s’écrasait le nez contre une vitre, regardant la campagne noire ; des profils d’hommes se dessinèrent, tandis qu’une jeune femme, baissant une glace, jetait un papier taché de beurre et de sucre. Déjà le train joyeux filait au loin, dans l’insouciance de ce cadavre que ses roues avaient frôlé. Et le corps gisait toujours sur la face, éclairé vaguement par la lanterne, au milieu de la mélancolique paix de la nuit.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 64,
+   "text": "Mais un grondement, derrière son dos, le força à sauter de côté.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 65,
+   "char_end": 144,
+   "text": "Un train arrivait, qu’il n’avait pas même entendu, au fond de sa contemplation.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 145,
+   "char_end": 246,
+   "text": "Il allait être broyé, l’haleine chaude, le souffle formidable de la machine venait seul de l’avertir.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 247,
+   "char_end": 313,
+   "text": "Le train passa, dans son ouragan de bruit, de fumée et de flammes.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 4,
+   "char_start": 314,
+   "char_end": 425,
+   "text": "Il y avait beaucoup de monde encore, le flot des voyageurs continuait vers Le Havre, pour la fête du lendemain.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 5,
+   "char_start": 426,
+   "char_end": 501,
+   "text": "Un enfant s’écrasait le nez contre une vitre, regardant la campagne noire ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 6,
+   "char_start": 502,
+   "char_end": 631,
+   "text": "des profils d’hommes se dessinèrent, tandis qu’une jeune femme, baissant une glace, jetait un papier taché de beurre et de sucre.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 7,
+   "char_start": 632,
+   "char_end": 730,
+   "text": "Déjà le train joyeux filait au loin, dans l’insouciance de ce cadavre que ses roues avaient frôlé.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 8,
+   "char_start": 731,
+   "char_end": 852,
+   "text": "Et le corps gisait toujours sur la face, éclairé vaguement par la lanterne, au milieu de la mélancolique paix de la nuit.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "contraste ironique et tragique entre le train joyeux et le cadavre",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une phrase pouvant refléter la prise de conscience d’un personnage est aussitôt expliquée par le narrateur, sans exclamation ni question, alors elle reste du récit."
+  },
+  {
+   "id": "R3",
+   "text": "Si un commentaire ironique oppose l’insouciance des voyageurs à la mort, alors il relève du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« Mais un grondement, derrière son dos, le força à sauter de côté » : le passé simple décrit une action vue de l’extérieur.",
+  "« Il allait être broyé » : la phrase pourrait refléter la frayeur de Jacques, mais elle est expliquée par le narrateur (« venait seul de l’avertir ») et n’a ni exclamation ni question.",
+  "« Un enfant s’écrasait le nez contre une vitre » : la description des voyageurs est un tableau pris en charge par le narrateur.",
+  "« dans l’insouciance de ce cadavre » : le commentaire ironique sur le train joyeux est celui du narrateur.",
+  "« la mélancolique paix de la nuit » : l’image finale est picturale, sans voix de personnage."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit descriptif, pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}

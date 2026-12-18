@@ -1,0 +1,124 @@
+{
+ "id": "B-0011",
+ "legacy_number": "041",
+ "legacy_header": "CoT- exemple 041 (La Bête humaine, p. 549)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "549",
+ "source_reference": "P.549",
+ "paragraph_id": "LaBeteHumaine_Xd0e8dc9c",
+ "text": "Dès qu’il eut vidé la terrine dehors, il rentra, lava avec une éponge le carreau de la chambre, souillé de taches. Aussi pourquoi s’était-elle obstinée ? Elle avait voulu faire la maligne, tant pis ! Lorsque, dans un ménage, on joue à qui enterrera l’autre, sans mettre le monde dans la dispute, on ouvre l’œil.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Aussi pourquoi",
+  "end": "on ouvre l’œil"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 114,
+   "text": "Dès qu’il eut vidé la terrine dehors, il rentra, lava avec une éponge le carreau de la chambre, souillé de taches.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 115,
+   "char_end": 153,
+   "text": "Aussi pourquoi s’était-elle obstinée ?",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 154,
+   "char_end": 199,
+   "text": "Elle avait voulu faire la maligne, tant pis !",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 200,
+   "char_end": 311,
+   "text": "Lorsque, dans un ménage, on joue à qui enterrera l’autre, sans mettre le monde dans la dispute, on ouvre l’œil.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Misard",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 3,
+   "type": "PronounOn",
+   "form": "on",
+   "char_start": 225
+  }
+ ],
+ "mark_types_shown": [
+  "Exclamation",
+  "Pluperfect",
+  "Question",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Pluperfect",
+   "cue": "Temps verbaux : plus-que-parfait et présent de vérité générale"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  },
+  {
+   "type": "Question",
+   "cue": "Modalités interrogative et exclamative"
+  },
+  {
+   "type": "Exclamation",
+   "cue": "Modalités interrogative et exclamative"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Misard)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Tonalité cynique",
+  "Oralité",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un récit d’actions est suivi, sans verbe introducteur, d’une question et d’une exclamation aux temps et aux personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un passage rejette la faute sur la victime, alors il exprime le point de vue du personnage qui se justifie."
+  },
+  {
+   "id": "R3",
+   "text": "Si une maxime au présent prolonge des pensées au DIL, avec le même lexique familier, alors elle peut faire entendre la morale du personnage."
+  },
+  {
+   "id": "R4",
+   "text": "Si un personnage commence une lutte à mort comme une simple dispute de ménage, alors le passage peut produire une tonalité cynique."
+  }
+ ],
+ "reasoning": [
+  "« il rentra, lava… » : le narrateur raconte des gestes. Cette partie relève du récit.",
+  "« Aussi pourquoi s’était-elle obstinée ? » : la question n’est pas d’un narrateur qui s’informe, mais celle du personnage qui se justifie. C’est le début du DIL.",
+  "« s’était obstinée, avait voulu » les temps sont transposés",
+  "« faire la maligne, tant pis ! » le vocabulaire familier et l’exclamation font entendre son mépris et son absence de remords.",
+  "« Lorsque… on ouvre l’œil » le présent n’est pas transposé, il y a une discordance temporelle.",
+  "« à qui enterrera l’autre » la mort est traitée comme l’enjeu d’un jeu, ce qui révèle le cynisme du personnage."
+ ],
+ "expert_answer": "DIL dans ce passage délimité, puisqu’on entend les pensées du personnage, qui rejette la faute sur sa victime, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

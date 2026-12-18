@@ -1,0 +1,92 @@
+{
+ "id": "A-0066",
+ "legacy_number": "287",
+ "legacy_header": "CoT- exemple 287 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_Xaf19d626",
+ "text": "Cette plaisanterie méchante eut un grand succès. Les allusions spirituelles se mirent à pleuvoir : Clémence n’avalait plus une cuillerée de fraises, sans dire qu’elle donnait un coup de fer ; Mme Lerat prétendait que le fromage blanc sentait l’amidon ; tandis que Mme Lorilleux, entre ses dents, répétait que c’était trouvé, bouffer si vite l’argent, sur les planches où l’on avait eu tant de peine à le gagner. Une tempête de rires et de cris montait.",
+ "verdict": "NO_FID",
+ "non_fid_type": "MIXED",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 48,
+   "text": "Cette plaisanterie méchante eut un grand succès.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 49,
+   "char_end": 98,
+   "text": "Les allusions spirituelles se mirent à pleuvoir :",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 99,
+   "char_end": 191,
+   "text": "Clémence n’avalait plus une cuillerée de fraises, sans dire qu’elle donnait un coup de fer ;",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 192,
+   "char_end": 252,
+   "text": "Mme Lerat prétendait que le fromage blanc sentait l’amidon ;",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 253,
+   "char_end": 411,
+   "text": "tandis que Mme Lorilleux, entre ses dents, répétait que c’était trouvé, bouffer si vite l’argent, sur les planches où l’on avait eu tant de peine à le gagner.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 412,
+   "char_end": 452,
+   "text": "Une tempête de rires et de cris montait.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix des personnages rapportées par le narrateur, sans autonomie syntaxique",
+  "tonalité ironique (« allusions spirituelles »)",
+  "accumulation"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si des propos sont introduits par un verbe de parole suivi de « que », alors il s’agit du discours indirect et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un mot familier figure dans une subordonnée dépendant d’un verbe de parole, sans phrase indépendante ni ponctuation expressive, alors il ne suffit pas à faire un DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si l’adjectif « spirituelles » qualifie des moqueries méchantes, alors le narrateur prend une distance ironique."
+  }
+ ],
+ "reasoning": [
+  "« : » : les deux-points annoncent une énumération de propos, mais chacun est rattaché à un verbe de parole.",
+  "« dire qu’elle », « prétendait que », « répétait que » : la subordination en « que » et l’imparfait accordé au verbe introducteur sont ceux du discours indirect.",
+  "« bouffer » : le mot familier de Mme Lorilleux, détaché après « c’était trouvé », fait affleurer sa voix, mais il reste dans la complétive de « répétait que ».",
+  "« montait » : l’imparfait et la « tempête de rires » ramènent au récit."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours indirect (« prétendait que », « répétait que »), avec quelques mots familiers des personnages, pris en charge par le narrateur.",
+ "conversion_notes": []
+}

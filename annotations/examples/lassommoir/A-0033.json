@@ -1,0 +1,118 @@
+{
+ "id": "A-0033",
+ "legacy_number": "106",
+ "legacy_header": "CoT- exemple 106 (L’Assommoir, p.227)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "227",
+ "source_reference": "P. 227",
+ "paragraph_id": "LAssommoir_X8c834fde",
+ "text": "– Eh bien ! voilà, finit-elle par avouer, la boutique du petit mercier, rue de la Goutte-d’Or, est à louer... J’ai vu ça, il y a une heure, en allant acheter du fil. Ça m’a donné un coup.",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 11,
+   "text": "– Eh bien !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 12,
+   "char_end": 109,
+   "text": "voilà, finit-elle par avouer, la boutique du petit mercier, rue de la Goutte-d’Or, est à louer...",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 110,
+   "char_end": 165,
+   "text": "J’ai vu ça, il y a une heure, en allant acheter du fil.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 166,
+   "char_end": 187,
+   "text": "Ça m’a donné un coup.",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Interjection",
+   "form": "Eh bien !",
+   "char_start": 2
+  },
+  {
+   "unit": 1,
+   "type": "FamiliarLexicon",
+   "form": "voilà",
+   "char_start": 12
+  },
+  {
+   "unit": 1,
+   "type": "Incise",
+   "form": "elle",
+   "char_start": 25
+  },
+  {
+   "unit": 2,
+   "type": "Deictic",
+   "form": "ça",
+   "char_start": 118
+  },
+  {
+   "unit": 3,
+   "type": "FamiliarLexicon",
+   "form": "donné un coup",
+   "char_start": 173
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "Voix de la locutrice et voix du narrateur séparées par l’incise",
+  "Oralité forte"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le passage est à la 1ere personne, alors la parole n’est pas transposée à al 3e personne."
+  },
+  {
+   "id": "R3",
+   "text": "Si une incise de verbe de parole est détachée par la ponctuation, alors les deux voix ne se superposent pas."
+  },
+  {
+   "id": "R4",
+   "text": "Si le présent et « il y a une heure » sont les repères de la situation de parole, rattachés à la locutrice par le tiret, alors il n’y a pas de discordance énonciative avec un récit au passé."
+  },
+  {
+   "id": "R5",
+   "text": "Si une interjection et un lexique familier figurent dans une réplique à tiret, alors ils sont attribués à la locutrice par cette marque."
+  }
+ ],
+ "reasoning": [
+  "« - Eh bien ! voilà » : le tiret ouvre la réplique. L’interjection et le présentatif sont oraux.",
+  "« finit-elle par avouer » : seul segment du narrateur, détaché de la parole. Le verbe « avouer » qualifie l’acte de parole de l’extérieur.",
+  "« la boutique…est à louer… » le présent est celui de la parole.",
+  "« j’ai vu ça, il y a une heure » : la 1ere personne et le repère « il y a une heure » appartiennent à la situation de parole.",
+  "« ça m’a donné un coup » : l’expression familière traduit le saisissement.",
+  "Au DIL, on aurait la 3e personne et l’imparfait. Le texte n’a aucune de ces transpositions."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, la 1ere personne, le présent, l’interjection et l’incise.",
+ "conversion_notes": []
+}

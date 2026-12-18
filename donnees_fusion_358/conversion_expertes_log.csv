@@ -1,0 +1,487 @@
+exemple,niveau,message
+ex003,info,personnage collectif ou multiple « Séverine et Roubaud » : aucun personnage créé
+ex005,info,l'expert ne nomme pas le personnage
+ex010,info,l'expert ne nomme pas le personnage
+ex015,exclu,Début « dans un logement » ou Fin « de papier » introuvable dans le texte : exemple non converti
+ex018,info,"personnage collectif ou multiple « Gervaise, Clémence et Mme Putois » : aucun personnage créé"
+exsans-numero,attention,pas de raisonnement dans le document
+ex031,exclu,pas de délimitation Début/Fin du DIL dans le document et la réponse ne dit pas « pas de DIL » : exemple non converti
+ex032,info,"point de vue « ? » : pas un nom de personnage, aucun personnage créé"
+ex033,exclu,Début « il fallait » ou Fin « clarté vive » introuvable dans le texte : exemple non converti
+ex034,attention,l'expert affirme l'absence de ['SpeechOrThoughtVerb'] et cite aussi ce type ; valeur conservée telle quelle
+ex034,info,l'expert ne nomme pas le personnage
+ex036,attention,pas de réponse dans le document : certitude DIL (certain) par défaut
+ex036,attention,pas de raisonnement dans le document
+ex037,attention,pas de réponse dans le document : certitude DIL (certain) par défaut
+ex037,attention,pas de raisonnement dans le document
+ex040,attention,l'expert affirme l'absence de ['SpeechOrThoughtVerb'] et cite aussi ce type ; valeur conservée telle quelle
+ex046,attention,pas de réponse dans le document : certitude DIL (certain) par défaut
+ex046,attention,pas de raisonnement dans le document
+ex047,attention,pas de réponse dans le document : certitude DIL (certain) par défaut
+ex047,info,l'expert ne nomme pas le personnage
+ex047,attention,pas de raisonnement dans le document
+ex048,attention,pas de réponse dans le document : certitude DIL (certain) par défaut
+ex048,attention,pas de raisonnement dans le document
+ex049,attention,pas de réponse dans le document : certitude DIL (certain) par défaut
+ex049,attention,pas de raisonnement dans le document
+ex050,attention,pas de réponse dans le document : certitude DIL (certain) par défaut
+ex050,info,personnage collectif ou multiple « la Levaque et la Pierronne » : aucun personnage créé
+ex050,attention,pas de raisonnement dans le document
+ex051,attention,pas de réponse dans le document : certitude DIL (certain) par défaut
+ex051,attention,pas de raisonnement dans le document
+ex052,attention,pas de réponse dans le document : certitude DIL (certain) par défaut
+ex052,attention,pas de raisonnement dans le document
+ex053,exclu,pas de délimitation Début/Fin du DIL dans le document et la réponse ne dit pas « pas de DIL » : exemple non converti
+ex056,info,l'expert ne nomme pas le personnage
+ex058,info,exemple sans DIL : récit pour tout le passage
+ex058,info,l'expert ne nomme pas le personnage
+ex059,info,exemple sans DIL : récit pour tout le passage
+ex059,info,l'expert ne nomme pas le personnage
+ex060,info,"exemple sans DIL : passage mixte (plusieurs types dans le passage) ; aucune étiquette de proposition, aucune marque placée"
+ex060,info,l'expert ne nomme pas le personnage
+ex061,info,exemple sans DIL : discours indirect pour tout le passage
+ex061,info,l'expert ne nomme pas le personnage
+ex062,info,exemple sans DIL : discours indirect pour tout le passage
+ex062,info,l'expert ne nomme pas le personnage
+ex063,info,exemple sans DIL : discours indirect pour tout le passage
+ex063,info,l'expert ne nomme pas le personnage
+ex064,info,exemple sans DIL : discours direct pour tout le passage
+ex064,info,l'expert ne nomme pas le personnage
+ex065,info,exemple sans DIL : discours direct pour tout le passage
+ex065,info,l'expert ne nomme pas le personnage
+ex066,info,"exemple sans DIL : passage mixte (plusieurs types dans le passage) ; aucune étiquette de proposition, aucune marque placée"
+ex066,info,l'expert ne nomme pas le personnage
+ex067,info,"exemple sans DIL : passage mixte (plusieurs types dans le passage) ; aucune étiquette de proposition, aucune marque placée"
+ex067,info,l'expert ne nomme pas le personnage
+ex068,info,exemple sans DIL : récit pour tout le passage
+ex068,info,l'expert ne nomme pas le personnage
+ex070,attention,pas de raisonnement dans le document
+ex080,info,"point de vue « le médecin » : pas un nom de personnage, aucun personnage créé"
+ex081,info,"le DIL commence dans la proposition 0 (après « Il se rappela des faits, ») : proposition entière retenue"
+ex086,attention,forme « Ah ! oui » (Interjection) introuvable dans le passage ni dans les propositions précédentes
+ex088,info,"le DIL commence dans la proposition 0 (après « Sa nouvelle machine, la machine 608, tou ») : proposition entière retenue"
+ex088,info,"le DIL finit dans la proposition 0 (avant « , n’était (…). ») : proposition entière retenue"
+ex089,info,exemple sans DIL : discours indirect pour tout le passage
+ex089,info,l'expert ne nomme pas le personnage
+ex090,info,exemple sans DIL : discours direct pour tout le passage
+ex090,info,l'expert ne nomme pas le personnage
+ex071,info,exemple sans DIL : récit pour tout le passage
+ex071,info,l'expert ne nomme pas le personnage
+ex072,info,exemple sans DIL : récit pour tout le passage
+ex072,info,l'expert ne nomme pas le personnage
+ex073,info,exemple sans DIL : récit pour tout le passage
+ex073,info,l'expert ne nomme pas le personnage
+ex074,info,exemple sans DIL : discours direct pour tout le passage
+ex074,info,l'expert ne nomme pas le personnage
+ex075,info,exemple sans DIL : discours direct pour tout le passage
+ex075,info,l'expert ne nomme pas le personnage
+ex076,info,exemple sans DIL : discours direct pour tout le passage
+ex076,info,l'expert ne nomme pas le personnage
+ex077,info,exemple sans DIL : discours direct pour tout le passage
+ex077,attention,forme « il » (FamiliarLexicon) introuvable dans le passage ni dans les propositions précédentes
+ex077,attention,forme « ne » (FamiliarLexicon) introuvable dans le passage ni dans les propositions précédentes
+ex077,info,l'expert ne nomme pas le personnage
+ex078,info,exemple sans DIL : discours direct pour tout le passage
+ex078,info,l'expert ne nomme pas le personnage
+ex079,info,exemple sans DIL : discours direct pour tout le passage
+ex079,info,l'expert ne nomme pas le personnage
+ex091,info,"exemple sans DIL : passage mixte (plusieurs types dans le passage) ; aucune étiquette de proposition, aucune marque placée"
+ex091,attention,forme « après avoir demandé si elle le rejoindrait » (Question) introuvable dans le passage ni dans les propositions précédentes
+ex091,attention,forme « demander » (Question) introuvable dans le passage ni dans les propositions précédentes
+ex091,info,l'expert ne nomme pas le personnage
+ex092,info,exemple sans DIL : récit pour tout le passage
+ex092,info,l'expert ne nomme pas le personnage
+ex093,info,"exemple sans DIL : passage mixte (plusieurs types dans le passage) ; aucune étiquette de proposition, aucune marque placée"
+ex093,info,l'expert ne nomme pas le personnage
+ex094,info,exemple sans DIL : récit pour tout le passage
+ex094,info,l'expert ne nomme pas le personnage
+ex095,info,exemple sans DIL : discours direct pour tout le passage
+ex095,info,l'expert ne nomme pas le personnage
+ex096,info,l'expert ne nomme pas le personnage
+ex097,info,le DIL commence dans la proposition 0 (après « Mais le père haussa les épaules – ») : proposition entière retenue
+ex097,attention,forme « Ah ! Ouiche ! ébouler ! » (Interjection) introuvable dans le passage ni dans les propositions précédentes
+ex097,info,l'expert ne nomme pas le personnage
+ex099,info,l'expert ne nomme pas le personnage
+ex100,attention,forme « et comme » (Connector) introuvable dans le passage ni dans les propositions précédentes
+ex100,attention,l'expert affirme l'absence de ['SpeechOrThoughtVerb'] et cite aussi ce type ; valeur conservée telle quelle
+ex100,info,l'expert ne nomme pas le personnage
+ex101,info,l'expert ne nomme pas le personnage
+ex102,info,l'expert ne nomme pas le personnage
+ex102,attention,pas de raisonnement dans le document
+ex103,info,exemple sans DIL : discours direct pour tout le passage
+ex103,info,l'expert ne nomme pas le personnage
+ex104,info,exemple sans DIL : récit pour tout le passage
+ex104,info,l'expert ne nomme pas le personnage
+ex105,info,exemple sans DIL : récit pour tout le passage
+ex105,info,l'expert ne nomme pas le personnage
+ex106,info,exemple sans DIL : discours direct pour tout le passage
+ex106,info,l'expert ne nomme pas le personnage
+ex107,info,exemple sans DIL : récit pour tout le passage
+ex107,info,l'expert ne nomme pas le personnage
+ex108,info,exemple sans DIL : discours direct pour tout le passage
+ex108,info,l'expert ne nomme pas le personnage
+ex109,info,"exemple sans DIL : passage mixte (plusieurs types dans le passage) ; aucune étiquette de proposition, aucune marque placée"
+ex109,attention,forme « si » (Question) introuvable dans le passage ni dans les propositions précédentes
+ex109,info,l'expert ne nomme pas le personnage
+ex110,info,exemple sans DIL : récit pour tout le passage
+ex110,info,l'expert ne nomme pas le personnage
+ex112,attention,forme « fallait » (Imperfect) hors passage (proposition 0) : non retenue
+ex112,attention,forme « rigolade à mort » (FamiliarLexicon) hors passage (proposition 0) : non retenue
+ex112,attention,forme « pas ordinaire » (FamiliarLexicon) hors passage (proposition 0) : non retenue
+ex113,attention,forme « mais » (Connector) introuvable dans le passage ni dans les propositions précédentes
+ex038,info,l'expert ne nomme pas le personnage
+ex039,info,"point de vue « elle » : pas un nom de personnage, aucun personnage créé"
+ex201,attention,forme « l’aimait-il donc » (Question) introuvable dans le passage ni dans les propositions précédentes
+ex202,info,exemple sans DIL : récit pour tout le passage
+ex202,info,l'expert ne nomme pas le personnage
+ex203,info,exemple sans DIL : récit pour tout le passage
+ex203,info,l'expert ne nomme pas le personnage
+ex204,info,exemple sans DIL : récit pour tout le passage
+ex204,info,l'expert ne nomme pas le personnage
+ex205,info,exemple sans DIL : discours direct pour tout le passage
+ex205,info,l'expert ne nomme pas le personnage
+ex206,info,exemple sans DIL : récit pour tout le passage
+ex206,info,l'expert ne nomme pas le personnage
+ex208,info,"exemple sans DIL : passage mixte (plusieurs types dans le passage) ; aucune étiquette de proposition, aucune marque placée"
+ex208,info,l'expert ne nomme pas le personnage
+ex209,info,exemple sans DIL : discours direct pour tout le passage
+ex209,info,l'expert ne nomme pas le personnage
+ex212,info,exemple sans DIL : discours direct pour tout le passage
+ex212,info,l'expert ne nomme pas le personnage
+ex214,info,exemple sans DIL : discours direct pour tout le passage
+ex214,attention,forme « Pan ! pan ! » (Interjection) introuvable dans le passage ni dans les propositions précédentes
+ex214,info,l'expert ne nomme pas le personnage
+ex216,info,exemple sans DIL : discours direct pour tout le passage
+ex216,info,l'expert ne nomme pas le personnage
+ex218,info,exemple sans DIL : discours direct pour tout le passage
+ex218,info,l'expert ne nomme pas le personnage
+ex219,info,exemple sans DIL : discours direct pour tout le passage
+ex219,info,l'expert ne nomme pas le personnage
+ex220,info,exemple sans DIL : discours direct pour tout le passage
+ex220,info,l'expert ne nomme pas le personnage
+ex221,info,exemple sans DIL : discours direct pour tout le passage
+ex221,info,l'expert ne nomme pas le personnage
+ex222,info,exemple sans DIL : récit pour tout le passage
+ex222,info,l'expert ne nomme pas le personnage
+ex223,info,exemple sans DIL : discours direct pour tout le passage
+ex223,info,l'expert ne nomme pas le personnage
+ex224,info,exemple sans DIL : discours direct pour tout le passage
+ex224,info,l'expert ne nomme pas le personnage
+ex226,info,exemple sans DIL : discours direct pour tout le passage
+ex226,info,l'expert ne nomme pas le personnage
+ex228,info,"point de vue « le chauffeur » : pas un nom de personnage, aucun personnage créé"
+ex229,info,"point de vue « ? » : pas un nom de personnage, aucun personnage créé"
+ex230,info,"point de vue « la Maheude » : pas un nom de personnage, aucun personnage créé"
+ex231,attention,forme « Cherche ! cherche ! » (Exclamation) introuvable dans le passage ni dans les propositions précédentes
+ex232,info,exemple sans DIL : récit pour tout le passage
+ex232,info,l'expert ne nomme pas le personnage
+ex237,info,exemple sans DIL : discours direct pour tout le passage
+ex237,info,l'expert ne nomme pas le personnage
+ex238,info,exemple sans DIL : récit pour tout le passage
+ex238,info,l'expert ne nomme pas le personnage
+ex239,info,exemple sans DIL : récit pour tout le passage
+ex239,info,l'expert ne nomme pas le personnage
+ex240,info,exemple sans DIL : discours direct pour tout le passage
+ex240,info,l'expert ne nomme pas le personnage
+ex241,attention,forme « du pain ! du pain ! du pain ! » (Exclamation) introuvable dans le passage ni dans les propositions précédentes
+ex242,info,exemple sans DIL : discours direct pour tout le passage
+ex242,info,l'expert ne nomme pas le personnage
+ex243,info,"point de vue « ? » : pas un nom de personnage, aucun personnage créé"
+ex244,info,"exemple sans DIL : passage mixte (plusieurs types dans le passage) ; aucune étiquette de proposition, aucune marque placée"
+ex244,info,l'expert ne nomme pas le personnage
+ex247,info,exemple sans DIL : récit pour tout le passage
+ex247,info,l'expert ne nomme pas le personnage
+ex248,info,exemple sans DIL : discours direct pour tout le passage
+ex248,info,l'expert ne nomme pas le personnage
+ex249,info,exemple sans DIL : récit pour tout le passage
+ex249,info,l'expert ne nomme pas le personnage
+ex250,info,exemple sans DIL : récit pour tout le passage
+ex250,info,l'expert ne nomme pas le personnage
+ex251,info,exemple sans DIL : récit pour tout le passage
+ex251,info,l'expert ne nomme pas le personnage
+ex252,info,"point de vue « la Pierronne » : pas un nom de personnage, aucun personnage créé"
+ex253,attention,forme « disait-il » (Incise) introuvable dans le passage ni dans les propositions précédentes
+ex254,attention,forme « déclarait-il » (Incise) introuvable dans le passage ni dans les propositions précédentes
+ex254,info,"point de vue « ? » : pas un nom de personnage, aucun personnage créé"
+ex255,info,exemple sans DIL : discours direct pour tout le passage
+ex255,info,l'expert ne nomme pas le personnage
+ex256,info,"point de vue « ? » : pas un nom de personnage, aucun personnage créé"
+ex258,info,"exemple sans DIL : passage mixte (plusieurs types dans le passage) ; aucune étiquette de proposition, aucune marque placée"
+ex258,info,l'expert ne nomme pas le personnage
+ex260,info,"point de vue « le charretier » : pas un nom de personnage, aucun personnage créé"
+ex261,info,exemple sans DIL : récit pour tout le passage
+ex261,info,l'expert ne nomme pas le personnage
+ex263,attention,forme « dit-il à voix basse » (Incise) introuvable dans le passage ni dans les propositions précédentes
+ex264,info,exemple sans DIL : discours direct pour tout le passage
+ex264,info,l'expert ne nomme pas le personnage
+ex265,info,exemple sans DIL : discours direct pour tout le passage
+ex265,info,l'expert ne nomme pas le personnage
+ex267,info,exemple sans DIL : discours direct pour tout le passage
+ex267,info,l'expert ne nomme pas le personnage
+ex269,info,exemple sans DIL : discours direct pour tout le passage
+ex269,info,l'expert ne nomme pas le personnage
+ex270,info,"exemple sans DIL : passage mixte (plusieurs types dans le passage) ; aucune étiquette de proposition, aucune marque placée"
+ex270,info,l'expert ne nomme pas le personnage
+ex271,info,"point de vue « ? » : pas un nom de personnage, aucun personnage créé"
+ex273,info,exemple sans DIL : discours direct pour tout le passage
+ex273,info,l'expert ne nomme pas le personnage
+ex274,info,exemple sans DIL : discours direct pour tout le passage
+ex274,info,l'expert ne nomme pas le personnage
+ex276,info,"le DIL commence dans la proposition 4 (après « et ils filaient si raide, le long de la  ») : proposition entière retenue"
+ex276,info,"le DIL finit dans la proposition 4 (avant « , disaient-ils en plaisantant. ») : proposition entière retenue"
+ex276,info,"point de vue « ? » : pas un nom de personnage, aucun personnage créé"
+ex277,attention,"forme « au fond, peut-être ! » (Exclamation) introuvable dans le passage ni dans les propositions précédentes"
+ex278,info,exemple sans DIL : discours direct pour tout le passage
+ex278,info,l'expert ne nomme pas le personnage
+ex279,info,"point de vue « monsieur Hennebeau » : pas un nom de personnage, aucun personnage créé"
+ex280,info,"point de vue « ? » : pas un nom de personnage, aucun personnage créé"
+ex281,info,"exemple sans DIL : passage mixte (plusieurs types dans le passage) ; aucune étiquette de proposition, aucune marque placée"
+ex281,info,l'expert ne nomme pas le personnage
+ex282,info,exemple sans DIL : discours direct pour tout le passage
+ex282,info,l'expert ne nomme pas le personnage
+ex283,info,"point de vue « ? » : pas un nom de personnage, aucun personnage créé"
+ex284,info,exemple sans DIL : récit pour tout le passage
+ex284,info,l'expert ne nomme pas le personnage
+ex285,info,le DIL commence dans la proposition 2 (après « Déjà sa petite troupe grondait d’impatie ») : proposition entière retenue
+ex285,info,"point de vue « ? » : pas un nom de personnage, aucun personnage créé"
+ex286,info,exemple sans DIL : discours indirect pour tout le passage
+ex286,info,l'expert ne nomme pas le personnage
+ex287,info,"exemple sans DIL : passage mixte (plusieurs types dans le passage) ; aucune étiquette de proposition, aucune marque placée"
+ex287,info,l'expert ne nomme pas le personnage
+ex288,info,"point de vue « la veuve Désir » : pas un nom de personnage, aucun personnage créé"
+ex289,info,exemple sans DIL : discours direct pour tout le passage
+ex289,info,l'expert ne nomme pas le personnage
+ex290,info,exemple sans DIL : discours direct pour tout le passage
+ex290,info,l'expert ne nomme pas le personnage
+ex291,info,exemple sans DIL : discours direct pour tout le passage
+ex291,info,l'expert ne nomme pas le personnage
+ex292,info,exemple sans DIL : discours direct pour tout le passage
+ex292,info,l'expert ne nomme pas le personnage
+ex297,info,exemple sans DIL : récit pour tout le passage
+ex297,info,l'expert ne nomme pas le personnage
+ex298,info,exemple sans DIL : discours direct pour tout le passage
+ex298,info,l'expert ne nomme pas le personnage
+ex299,info,exemple sans DIL : récit pour tout le passage
+ex299,info,l'expert ne nomme pas le personnage
+ex300,info,"point de vue « ? » : pas un nom de personnage, aucun personnage créé"
+ex302,info,exemple sans DIL : discours direct pour tout le passage
+ex302,info,l'expert ne nomme pas le personnage
+ex303,info,"point de vue « le secrétaire général » : pas un nom de personnage, aucun personnage créé"
+ex304,info,exemple sans DIL : récit pour tout le passage
+ex304,info,l'expert ne nomme pas le personnage
+ex305,info,exemple sans DIL : récit pour tout le passage
+ex305,info,l'expert ne nomme pas le personnage
+ex306,info,exemple sans DIL : récit pour tout le passage
+ex306,info,l'expert ne nomme pas le personnage
+ex307,info,exemple sans DIL : discours direct pour tout le passage
+ex307,info,l'expert ne nomme pas le personnage
+ex308,info,exemple sans DIL : récit pour tout le passage
+ex308,info,l'expert ne nomme pas le personnage
+ex309,info,exemple sans DIL : discours direct pour tout le passage
+ex309,info,l'expert ne nomme pas le personnage
+ex310,info,exemple sans DIL : discours direct pour tout le passage
+ex310,info,l'expert ne nomme pas le personnage
+ex311,info,"point de vue « madame Hennebeau » : pas un nom de personnage, aucun personnage créé"
+ex312,info,exemple sans DIL : discours direct pour tout le passage
+ex312,info,l'expert ne nomme pas le personnage
+ex315,info,"exemple sans DIL : passage mixte (plusieurs types dans le passage) ; aucune étiquette de proposition, aucune marque placée"
+ex315,info,l'expert ne nomme pas le personnage
+ex316,info,exemple sans DIL : discours direct pour tout le passage
+ex316,info,l'expert ne nomme pas le personnage
+ex317,info,"point de vue « ? » : pas un nom de personnage, aucun personnage créé"
+ex318,info,"exemple sans DIL : passage mixte (plusieurs types dans le passage) ; aucune étiquette de proposition, aucune marque placée"
+ex318,info,l'expert ne nomme pas le personnage
+ex319,info,exemple sans DIL : récit pour tout le passage
+ex319,info,l'expert ne nomme pas le personnage
+ex320,attention,forme « tous y songeaient » (AttitudeVerb) introuvable dans le passage ni dans les propositions précédentes
+ex321,info,exemple sans DIL : discours direct pour tout le passage
+ex321,info,l'expert ne nomme pas le personnage
+ex322,info,exemple sans DIL : discours direct pour tout le passage
+ex322,info,l'expert ne nomme pas le personnage
+ex323,info,exemple sans DIL : discours direct pour tout le passage
+ex323,info,l'expert ne nomme pas le personnage
+ex325,info,"exemple sans DIL : passage mixte (plusieurs types dans le passage) ; aucune étiquette de proposition, aucune marque placée"
+ex325,info,l'expert ne nomme pas le personnage
+ex326,info,exemple sans DIL : discours direct pour tout le passage
+ex326,info,l'expert ne nomme pas le personnage
+ex327,info,exemple sans DIL : récit pour tout le passage
+ex327,info,l'expert ne nomme pas le personnage
+ex328,info,exemple sans DIL : récit pour tout le passage
+ex328,info,l'expert ne nomme pas le personnage
+ex329,info,exemple sans DIL : discours direct pour tout le passage
+ex329,info,l'expert ne nomme pas le personnage
+ex330,info,exemple sans DIL : récit pour tout le passage
+ex330,info,l'expert ne nomme pas le personnage
+ex331,attention,forme « eut la cruauté de dire la Pierronne » (Incise) hors passage (proposition 0) : non retenue
+ex331,info,"point de vue « la Maheude » : pas un nom de personnage, aucun personnage créé"
+ex332,info,exemple sans DIL : récit pour tout le passage
+ex332,info,l'expert ne nomme pas le personnage
+ex333,info,exemple sans DIL : discours direct pour tout le passage
+ex333,info,l'expert ne nomme pas le personnage
+ex335,info,"point de vue « la Maheude » : pas un nom de personnage, aucun personnage créé"
+ex336,info,exemple sans DIL : discours direct pour tout le passage
+ex336,info,l'expert ne nomme pas le personnage
+ex337,info,"exemple sans DIL : passage mixte (plusieurs types dans le passage) ; aucune étiquette de proposition, aucune marque placée"
+ex337,info,l'expert ne nomme pas le personnage
+ex338,info,"point de vue « le secrétaire général » : pas un nom de personnage, aucun personnage créé"
+ex339,info,exemple sans DIL : récit pour tout le passage
+ex339,info,l'expert ne nomme pas le personnage
+ex340,info,exemple sans DIL : discours direct pour tout le passage
+ex340,info,l'expert ne nomme pas le personnage
+ex341,info,exemple sans DIL : récit pour tout le passage
+ex341,info,l'expert ne nomme pas le personnage
+ex342,info,exemple sans DIL : récit pour tout le passage
+ex342,info,l'expert ne nomme pas le personnage
+ex343,info,exemple sans DIL : récit pour tout le passage
+ex343,info,l'expert ne nomme pas le personnage
+ex344,info,"point de vue « madame Boche » : pas un nom de personnage, aucun personnage créé"
+ex347,info,"point de vue « ? » : pas un nom de personnage, aucun personnage créé"
+ex349,info,"exemple sans DIL : passage mixte (plusieurs types dans le passage) ; aucune étiquette de proposition, aucune marque placée"
+ex349,info,l'expert ne nomme pas le personnage
+ex351,info,exemple sans DIL : discours direct pour tout le passage
+ex351,info,l'expert ne nomme pas le personnage
+ex352,info,exemple sans DIL : récit pour tout le passage
+ex352,info,l'expert ne nomme pas le personnage
+ex353,info,exemple sans DIL : discours direct pour tout le passage
+ex353,info,l'expert ne nomme pas le personnage
+ex354,info,exemple sans DIL : récit pour tout le passage
+ex354,info,l'expert ne nomme pas le personnage
+ex355,info,exemple sans DIL : récit pour tout le passage
+ex355,info,l'expert ne nomme pas le personnage
+ex357,info,exemple sans DIL : récit pour tout le passage
+ex357,info,l'expert ne nomme pas le personnage
+ex358,info,exemple sans DIL : discours direct pour tout le passage
+ex358,info,l'expert ne nomme pas le personnage
+ex360,info,exemple sans DIL : discours direct pour tout le passage
+ex360,info,l'expert ne nomme pas le personnage
+ex361,info,exemple sans DIL : discours direct pour tout le passage
+ex361,info,l'expert ne nomme pas le personnage
+ex362,info,exemple sans DIL : discours direct pour tout le passage
+ex362,info,l'expert ne nomme pas le personnage
+ex364,info,"exemple sans DIL : passage mixte (plusieurs types dans le passage) ; aucune étiquette de proposition, aucune marque placée"
+ex364,info,l'expert ne nomme pas le personnage
+ex365,info,exemple sans DIL : discours direct pour tout le passage
+ex365,info,l'expert ne nomme pas le personnage
+ex366,info,exemple sans DIL : récit pour tout le passage
+ex366,info,l'expert ne nomme pas le personnage
+ex368,info,exemple sans DIL : récit pour tout le passage
+ex368,info,l'expert ne nomme pas le personnage
+ex370,info,exemple sans DIL : récit pour tout le passage
+ex370,info,l'expert ne nomme pas le personnage
+ex371,info,exemple sans DIL : discours direct pour tout le passage
+ex371,info,l'expert ne nomme pas le personnage
+ex372,info,exemple sans DIL : discours direct pour tout le passage
+ex372,info,l'expert ne nomme pas le personnage
+ex374,info,exemple sans DIL : récit pour tout le passage
+ex374,info,l'expert ne nomme pas le personnage
+ex375,info,"point de vue « la Mouquette » : pas un nom de personnage, aucun personnage créé"
+ex376,info,"exemple sans DIL : passage mixte (plusieurs types dans le passage) ; aucune étiquette de proposition, aucune marque placée"
+ex376,info,l'expert ne nomme pas le personnage
+ex377,info,exemple sans DIL : discours direct pour tout le passage
+ex377,info,l'expert ne nomme pas le personnage
+ex378,info,exemple sans DIL : récit pour tout le passage
+ex378,info,l'expert ne nomme pas le personnage
+ex381,info,exemple sans DIL : récit pour tout le passage
+ex381,info,l'expert ne nomme pas le personnage
+ex382,info,exemple sans DIL : discours direct pour tout le passage
+ex382,info,l'expert ne nomme pas le personnage
+ex383,info,exemple sans DIL : récit pour tout le passage
+ex383,info,l'expert ne nomme pas le personnage
+ex384,attention,forme « Qu’est-ce que je disais ? » (Question) introuvable dans le passage ni dans les propositions précédentes
+ex384,attention,forme « cria-t-elle » (Incise) introuvable dans le passage ni dans les propositions précédentes
+ex384,attention,"forme « J’en ai assez, de leur fichue noce ! » (Exclamation) introuvable dans le passage ni dans les propositions précédentes"
+ex384,info,"point de vue « ? » : pas un nom de personnage, aucun personnage créé"
+ex385,info,exemple sans DIL : récit pour tout le passage
+ex385,info,l'expert ne nomme pas le personnage
+ex386,info,exemple sans DIL : discours direct pour tout le passage
+ex386,info,l'expert ne nomme pas le personnage
+ex387,info,"exemple sans DIL : passage mixte (plusieurs types dans le passage) ; aucune étiquette de proposition, aucune marque placée"
+ex387,info,l'expert ne nomme pas le personnage
+ex388,info,exemple sans DIL : discours direct pour tout le passage
+ex388,attention,forme « Ah ! oui » (Interjection) introuvable dans le passage ni dans les propositions précédentes
+ex388,info,l'expert ne nomme pas le personnage
+ex389,info,exemple sans DIL : discours direct pour tout le passage
+ex389,info,l'expert ne nomme pas le personnage
+ex390,info,exemple sans DIL : discours direct pour tout le passage
+ex390,info,l'expert ne nomme pas le personnage
+ex391,info,exemple sans DIL : discours direct pour tout le passage
+ex391,attention,forme « Ah ! sûr ! » (Interjection) introuvable dans le passage ni dans les propositions précédentes
+ex391,info,l'expert ne nomme pas le personnage
+ex392,info,exemple sans DIL : discours direct pour tout le passage
+ex392,info,l'expert ne nomme pas le personnage
+ex393,info,"le DIL commence dans la proposition 0 (après « Séverine refusait, ») : proposition entière retenue"
+ex394,info,exemple sans DIL : récit pour tout le passage
+ex394,info,l'expert ne nomme pas le personnage
+ex395,info,exemple sans DIL : récit pour tout le passage
+ex395,info,l'expert ne nomme pas le personnage
+ex396,info,"exemple sans DIL : passage mixte (plusieurs types dans le passage) ; aucune étiquette de proposition, aucune marque placée"
+ex396,info,l'expert ne nomme pas le personnage
+ex398,info,"exemple sans DIL : passage mixte (plusieurs types dans le passage) ; aucune étiquette de proposition, aucune marque placée"
+ex398,info,l'expert ne nomme pas le personnage
+ex399,info,"exemple sans DIL : passage mixte (plusieurs types dans le passage) ; aucune étiquette de proposition, aucune marque placée"
+ex399,info,l'expert ne nomme pas le personnage
+ex400,info,"point de vue « ? » : pas un nom de personnage, aucun personnage créé"
+ex402,info,exemple sans DIL : récit pour tout le passage
+ex402,info,l'expert ne nomme pas le personnage
+ex403,info,exemple sans DIL : discours direct pour tout le passage
+ex403,info,l'expert ne nomme pas le personnage
+ex404,info,exemple sans DIL : discours indirect pour tout le passage
+ex404,info,l'expert ne nomme pas le personnage
+ex405,info,exemple sans DIL : récit pour tout le passage
+ex405,info,l'expert ne nomme pas le personnage
+ex406,info,"point de vue « ? » : pas un nom de personnage, aucun personnage créé"
+ex407,info,exemple sans DIL : discours direct pour tout le passage
+ex407,info,l'expert ne nomme pas le personnage
+ex408,info,exemple sans DIL : récit pour tout le passage
+ex408,info,l'expert ne nomme pas le personnage
+ex409,info,"exemple sans DIL : passage mixte (plusieurs types dans le passage) ; aucune étiquette de proposition, aucune marque placée"
+ex409,info,l'expert ne nomme pas le personnage
+ex410,info,exemple sans DIL : récit pour tout le passage
+ex410,info,l'expert ne nomme pas le personnage
+ex411,info,exemple sans DIL : discours direct pour tout le passage
+ex411,info,l'expert ne nomme pas le personnage
+ex412,info,"point de vue « maman Coupeau » : pas un nom de personnage, aucun personnage créé"
+ex413,info,exemple sans DIL : discours direct pour tout le passage
+ex413,info,l'expert ne nomme pas le personnage
+ex414,info,"exemple sans DIL : passage mixte (plusieurs types dans le passage) ; aucune étiquette de proposition, aucune marque placée"
+ex414,info,l'expert ne nomme pas le personnage
+ex416,info,exemple sans DIL : récit pour tout le passage
+ex416,info,l'expert ne nomme pas le personnage
+ex417,info,exemple sans DIL : discours direct pour tout le passage
+ex417,info,l'expert ne nomme pas le personnage
+ex418,info,"exemple sans DIL : passage mixte (plusieurs types dans le passage) ; aucune étiquette de proposition, aucune marque placée"
+ex418,info,l'expert ne nomme pas le personnage
+ex421,info,"point de vue « monsieur Hennebeau » : pas un nom de personnage, aucun personnage créé"
+ex422,info,"point de vue « la Maheude » : pas un nom de personnage, aucun personnage créé"
+ex423,info,exemple sans DIL : discours direct pour tout le passage
+ex423,info,l'expert ne nomme pas le personnage
+ex424,info,exemple sans DIL : récit pour tout le passage
+ex424,info,l'expert ne nomme pas le personnage
+ex425,info,exemple sans DIL : discours direct pour tout le passage
+ex425,info,l'expert ne nomme pas le personnage
+ex426,info,exemple sans DIL : discours direct pour tout le passage
+ex426,info,l'expert ne nomme pas le personnage
+ex428,info,"le DIL finit dans la proposition 7 (avant « , ce malaise qui les empêchait d’aller e ») : proposition entière retenue"
+ex428,info,"point de vue « ? » : pas un nom de personnage, aucun personnage créé"
+ex429,info,"le DIL commence dans la proposition 0 (après « À ce moment, dans ce coup d’œil jeté à l ») : proposition entière retenue"
+ex430,info,exemple sans DIL : récit pour tout le passage
+ex430,info,l'expert ne nomme pas le personnage
+ex431,info,exemple sans DIL : récit pour tout le passage
+ex431,info,l'expert ne nomme pas le personnage
+ex432,info,"point de vue « ? » : pas un nom de personnage, aucun personnage créé"
+ex435,info,"point de vue « le père Bru » : pas un nom de personnage, aucun personnage créé"
+ex437,info,exemple sans DIL : récit pour tout le passage
+ex437,info,l'expert ne nomme pas le personnage
+ex438,info,exemple sans DIL : récit pour tout le passage
+ex438,info,l'expert ne nomme pas le personnage
+ex439,info,exemple sans DIL : discours direct pour tout le passage
+ex439,info,l'expert ne nomme pas le personnage
+ex440,info,exemple sans DIL : discours direct pour tout le passage
+ex440,info,l'expert ne nomme pas le personnage
+ex442,info,exemple sans DIL : discours direct pour tout le passage
+ex442,info,l'expert ne nomme pas le personnage
+ex443,attention,forme « Ah ! zut ! » (Interjection) introuvable dans le passage ni dans les propositions précédentes
+ex444,info,"point de vue « ? » : pas un nom de personnage, aucun personnage créé"
+ex446,info,exemple sans DIL : discours direct pour tout le passage
+ex446,info,l'expert ne nomme pas le personnage
+ex449,info,"point de vue « ? » : pas un nom de personnage, aucun personnage créé"

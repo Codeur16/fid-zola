@@ -1,0 +1,56 @@
+{
+ "id": "A-0059",
+ "legacy_number": "269",
+ "legacy_header": "CoT- exemple 269 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_Xd599f7c0",
+ "text": "– Voyez donc si mes enfants ne se coupent pas avec leurs ciseaux.",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 65,
+   "text": "– Voyez donc si mes enfants ne se coupent pas avec leurs ciseaux.",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage seule",
+  "oralité, sans superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si l’impératif et le possessif de 1re personne s’adressent à un interlocuteur, alors la parole n’est pas transposée."
+  },
+  {
+   "id": "R3",
+   "text": "Si le présent est le temps de la parole rattachée au locuteur par le tiret, alors il n’y a pas de discordance énonciative."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique de Mme Bijard, annoncée par « Elle s’interrompit pour dire : » dans le paragraphe précédent.",
+  "« Voyez donc » : l’impératif s’adresse directement à Gervaise.",
+  "« mes enfants » : le possessif de 1re personne montre que la parole n’est pas transposée ; au DIL, on aurait « ses enfants ».",
+  "« ne se coupent pas » : le présent est celui de la situation de parole."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, l’impératif, la 1re personne et le présent.",
+ "conversion_notes": []
+}

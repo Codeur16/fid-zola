@@ -1,0 +1,128 @@
+{
+ "id": "G-0005",
+ "legacy_number": "037",
+ "legacy_header": "CoT- exemple 037 (Germinal, p. 324-325)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "324-325",
+ "source_reference": "P.324-325",
+ "paragraph_id": "Germinal_X2e1c6fd0",
+ "text": "D’abord la Maheude refusait d’entendre, prise d’une sourde épouvante. Non, non, c’était trop beau, on ne devait pas s’embarquer dans ces idées, car elles rendaient la vie abominable ensuite, et l’on aurait tout massacré alors, pour être heureux.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "non, non",
+  "end": "heureux"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 69,
+   "text": "D’abord la Maheude refusait d’entendre, prise d’une sourde épouvante.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 70,
+   "char_end": 245,
+   "text": "Non, non, c’était trop beau, on ne devait pas s’embarquer dans ces idées, car elles rendaient la vie abominable ensuite, et l’on aurait tout massacré alors, pour être heureux.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "La Maheude",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "AttitudeVerb",
+   "form": "refusait d’entendre",
+   "char_start": 19
+  },
+  {
+   "unit": 1,
+   "type": "FamiliarLexicon",
+   "form": "Non, non",
+   "char_start": 70
+  },
+  {
+   "unit": 1,
+   "type": "PronounOn",
+   "form": "on",
+   "char_start": 99
+  },
+  {
+   "unit": 1,
+   "type": "Connector",
+   "form": "car",
+   "char_start": 144
+  },
+  {
+   "unit": 1,
+   "type": "Connector",
+   "form": "alors",
+   "char_start": 220
+  }
+ ],
+ "mark_types_shown": [
+  "Conditional",
+  "Imperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbaux : imparfait et conditionnel présent"
+  },
+  {
+   "type": "Conditional",
+   "cue": "Temps verbaux : imparfait et conditionnel présent"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du personnage (La Maheude)",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Mise en scène de la peur de la Maheude",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une négation ou une interjection propre à l’oral ouvre un passage à la 3e personne et à l’imparfait, sans verbe introducteur direct, ni guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un verbe d’attitude ou de refus, avec un infinitif ou un participe, précède un propos qui en donne le contenu, alors ce propos peut rendre la pensée du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si un pronom « on » désigne le groupe social du personnage, alors le DIL peut exprimer une voix collective en même temps que la sienne."
+  },
+  {
+   "id": "R4",
+   "text": "Si un vocabulaire familier, un démonstratif de proximité ou des appréciation subjectives apparaissent dans un passage au passé, alors ils font entendre la voix du personnage."
+  },
+  {
+   "id": "R5",
+   "text": "Si un connecteur causal introduit la justification d’un refus, alors le passage rend le raisonnement du personnage."
+  }
+ ],
+ "reasoning": [],
+ "expert_answer": null,
+ "conversion_notes": [
+  "pas de réponse dans le document : certitude DIL (certain) par défaut",
+  "pas de raisonnement dans le document"
+ ]
+}

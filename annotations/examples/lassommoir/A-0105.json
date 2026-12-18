@@ -1,0 +1,86 @@
+{
+ "id": "A-0105",
+ "legacy_number": "418",
+ "legacy_header": "CoT- exemple 418 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X44df468e",
+ "text": "Et il lança un dernier coup de fouet qui atteignit Lalie au visage. La lèvre supérieure fut fendue, le sang coula. Gervaise avait pris une chaise, voulait tomber sur le serrurier. Mais la petite tendait vers elle des mains suppliantes, disait que ce n’était rien, que c’était fini. Elle épongeait le sang avec le coin de son tablier, et faisait taire ses enfants qui pleuraient à gros sanglots, comme s’ils avaient reçu la dégelée de coups de fouet.",
+ "verdict": "NO_FID",
+ "non_fid_type": "MIXED",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 67,
+   "text": "Et il lança un dernier coup de fouet qui atteignit Lalie au visage.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 68,
+   "char_end": 114,
+   "text": "La lèvre supérieure fut fendue, le sang coula.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 115,
+   "char_end": 179,
+   "text": "Gervaise avait pris une chaise, voulait tomber sur le serrurier.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 180,
+   "char_end": 281,
+   "text": "Mais la petite tendait vers elle des mains suppliantes, disait que ce n’était rien, que c’était fini.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 282,
+   "char_end": 449,
+   "text": "Elle épongeait le sang avec le coin de son tablier, et faisait taire ses enfants qui pleuraient à gros sanglots, comme s’ils avaient reçu la dégelée de coups de fouet.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "tonalité pathétique de la scène de violence",
+  "pas de superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole introduit les propos par une subordonnée en « que », alors il s’agit du discours indirect et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les actions sont décrites de l’extérieur au passé simple, alors c’est le point de vue du narrateur qui domine."
+  },
+  {
+   "id": "R3",
+   "text": "Si un mot familier est intégré à une comparaison du narrateur, sans rupture de ton ni modalité expressive, alors il ne suffit pas à faire entendre un personnage."
+  }
+ ],
+ "reasoning": [
+  "« lança », « fut fendue » : le passé simple raconte le coup et la blessure de l’extérieur.",
+  "« disait que » : la réponse de Lalie est subordonnée ; au discours direct, on aurait « Ce n’est rien, c’est fini ».",
+  "« que c’était fini » : la reprise de « que » maintient la subordination, et l’imparfait s’accorde avec « disait ».",
+  "« la dégelée » : le mot populaire reste dans la comparaison du narrateur, qui adopte le parler du quartier sans faire entendre un personnage précis.",
+  "Aucune question, exclamation ni interjection n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, avec une parole rapportée au discours indirect (« disait que »), pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}

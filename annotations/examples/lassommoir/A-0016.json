@@ -1,0 +1,99 @@
+{
+ "id": "A-0016",
+ "legacy_number": "021",
+ "legacy_header": "CoT- exemple 021 (L’Assommoir, p.366)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "366",
+ "source_reference": "P.366",
+ "paragraph_id": "LAssommoir_X7182ba11",
+ "text": "Gervaise se promettait de rester sur ses gardes. Pour le quart d’heure, Virginie se montrait trop gentille, il fallait bien être gentille aussi.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "pour le quart",
+  "end": "aussi"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 48,
+   "text": "Gervaise se promettait de rester sur ses gardes.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 49,
+   "char_end": 144,
+   "text": "Pour le quart d’heure, Virginie se montrait trop gentille, il fallait bien être gentille aussi.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Gervaise",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "SpeechOrThoughtVerb",
+   "form": "se promettait de rester sur ses gardes",
+   "char_start": 9
+  }
+ ],
+ "mark_types_shown": [
+  "Imperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbal : imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Gervaise)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Oralité",
+  "Méfiance du personnage",
+  "Ironie",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de pensée ou de résolution est suivi de proposition non subordonnées qui développent la réflexion du personnage, avec des temps et des personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le passage contient une locution familière et une obligation exprimée par « il fallait », alors la voix du personnage se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si un jugement porté sur autrui est suivi d’une conduite à adopter, alors le passage exprime le raisonnement du personnage."
+  },
+  {
+   "id": "R4",
+   "text": "Si la politesse apparente répond à la méfiance, alors le passage produit un effet d’ironie."
+  }
+ ],
+ "reasoning": [
+  "« Gervaise se promettait de rester sur ses gardes » : « se promettait » désigne une pensée, rapporté ici DI. C’est du récit du narrateur, pas du DIL",
+  "« pour le quart d’heure » : la locution fait entendre le parler de Gervaise et ouvre son raisonnement : c’est le début du DIL",
+  "« se montrait, fallait » : les temps sont transposés",
+  "« trop gentille » : Gervaise juge que cette gentillesse est excessive, donc suspecte",
+  "« il fallait bien être gentille aussi » : elle en déduit sa propre conduite"
+ ],
+ "expert_answer": "DIL dans ce passage, car on entend Gervaise raisonner sur l’attitude de Virginie et sur la sienne, à travers la voix narrative.",
+ "conversion_notes": []
+}

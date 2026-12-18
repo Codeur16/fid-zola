@@ -1,0 +1,93 @@
+{
+ "id": "A-0071",
+ "legacy_number": "307",
+ "legacy_header": "CoT- exemple 307 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_Xdff42b35",
+ "text": "On parlait à demi-voix, dans le petit jour qui éclairait la pièce par les fentes des volets. La porte du cabinet restait grande ouverte ; et, de cette ouverture béante, sortait le gros silence de la mort. Des rires d’enfants montaient dans la cour, une ronde de gamines tournait, au pâle soleil d’hiver. Tout à coup, on entendit Nana, qui s’était échappée de chez les Boche, où on l’avait envoyée. Elle commandait de sa voix aiguë, et les talons battaient les pavés, tandis que ces paroles chantées s’envolaient avec un tapage d’oiseaux braillards :",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 92,
+   "text": "On parlait à demi-voix, dans le petit jour qui éclairait la pièce par les fentes des volets.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 93,
+   "char_end": 137,
+   "text": "La porte du cabinet restait grande ouverte ;",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 138,
+   "char_end": 204,
+   "text": "et, de cette ouverture béante, sortait le gros silence de la mort.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 205,
+   "char_end": 303,
+   "text": "Des rires d’enfants montaient dans la cour, une ronde de gamines tournait, au pâle soleil d’hiver.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 4,
+   "char_start": 304,
+   "char_end": 397,
+   "text": "Tout à coup, on entendit Nana, qui s’était échappée de chez les Boche, où on l’avait envoyée.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 5,
+   "char_start": 398,
+   "char_end": 549,
+   "text": "Elle commandait de sa voix aiguë, et les talons battaient les pavés, tandis que ces paroles chantées s’envolaient avec un tapage d’oiseaux braillards :",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "contraste entre le silence de la mort et les rires des enfants",
+  "pas d’effet d’oralité dans le paragraphe lui-même"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni modalité expressive, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un verbe de parole est seulement qualifié (« parlait à demi-voix ») sans contenu rapporté, alors il n’y a ni discours indirect ni DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si des deux-points annoncent des paroles chantées citées à la suite, alors ils introduisent un discours direct et non un DIL."
+  }
+ ],
+ "reasoning": [
+  "« On parlait à demi-voix » : le verbe de parole décrit la manière de parler, sans rapporter aucun propos.",
+  "« sortait le gros silence de la mort » : l’image et l’inversion du sujet sont celles du narrateur, qui décrit l’atmosphère.",
+  "« on entendit Nana » : le passé simple introduit un événement sonore perçu de l’extérieur.",
+  "« : » : les deux-points finaux annoncent la chanson, qui sera citée telle quelle, hors du paragraphe.",
+  "Aucune interrogation, exclamation ni interjection n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur, qui décrit la veillée funèbre et annonce, par les deux-points, une chanson citée au discours direct.",
+ "conversion_notes": []
+}

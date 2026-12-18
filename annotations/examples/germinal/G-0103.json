@@ -1,0 +1,72 @@
+{
+ "id": "G-0103",
+ "legacy_number": "410",
+ "legacy_header": "CoT- exemple 410 (Germinal, p.544)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "544",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X3bee6511",
+ "text": "Un silence profond tomba du ciel étoilé. La foule, qu’on ne voyait pas, se taisait dans la nuit, sous cette parole qui lui étouffait le cœur ; et l’on n’entendait que son souffle désespéré, au travers des arbres.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 40,
+   "text": "Un silence profond tomba du ciel étoilé.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 41,
+   "char_end": 142,
+   "text": "La foule, qu’on ne voyait pas, se taisait dans la nuit, sous cette parole qui lui étouffait le cœur ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 143,
+   "char_end": 212,
+   "text": "et l’on n’entendait que son souffle désespéré, au travers des arbres.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "tableau nocturne de la foule, avec une tonalité pathétique",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un sujet collectif est décrit sans qu’aucune pensée ne soit formulée, alors aucun point de vue de personnage n’est rapporté."
+  },
+  {
+   "id": "R3",
+   "text": "Si le pronom « on » désigne un observateur indéterminé, sans jugement ni lexique propre, alors il relève du récit."
+  }
+ ],
+ "reasoning": [
+  "« tomba » : le passé simple pose le silence qui suit le discours d’Étienne.",
+  "« La foule » : le groupe est décrit de l’extérieur, comme une masse invisible.",
+  "« étouffait » : l’image du cœur étouffé est une interprétation du narrateur, non une parole des mineurs.",
+  "« l’on n’entendait » : le « on » est celui d’un témoin général de la scène ; il ne porte aucune question ni exclamation.",
+  "Aucune seconde voix n’est introduite."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit descriptif, pris en charge par le seul narrateur, qui peint le silence accablé de la foule.",
+ "conversion_notes": []
+}

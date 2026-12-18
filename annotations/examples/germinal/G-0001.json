@@ -1,0 +1,191 @@
+{
+ "id": "G-0001",
+ "legacy_number": "002",
+ "legacy_header": "CoT- exemple 002 (Germinal, p.376)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "376",
+ "source_reference": "G., P.376",
+ "paragraph_id": "Germinal_X7007d01f",
+ "text": "Alzire approuvait de la tête. Lénore et Henri, saisis de cet orage, pleuraient tout bas, tandis que la mère, maintenant, énumérait leurs malheurs : d’abord, Zacharie qu’il avait fallu marier ; puis, le vieux Bonnemort qui était là, sur sa chaise, avec ses pieds tordus ; puis, Jeanlin qui ne pourrait quitter la chambre avant dix jours, les os mal recollés ; et, enfin, le dernier coup, cette garce de Catherine partie avec un homme ! Toute la famille se cassait. Il ne restait que le père dans la fosse. Comment vivre, sept personnes, sans compter Estelle, sur les trois francs du père ? Autant se jeter en chœur dans le canal. - ça n’avance à rien que tu te ronges, dit Maheu d’une voix sourde. Nous ne sommes pas au bout peut-être.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "d’abord,",
+  "end": "dans le canal"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 29,
+   "text": "Alzire approuvait de la tête.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 30,
+   "char_end": 147,
+   "text": "Lénore et Henri, saisis de cet orage, pleuraient tout bas, tandis que la mère, maintenant, énumérait leurs malheurs :",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 148,
+   "char_end": 192,
+   "text": "d’abord, Zacharie qu’il avait fallu marier ;",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 193,
+   "char_end": 270,
+   "text": "puis, le vieux Bonnemort qui était là, sur sa chaise, avec ses pieds tordus ;",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 271,
+   "char_end": 358,
+   "text": "puis, Jeanlin qui ne pourrait quitter la chambre avant dix jours, les os mal recollés ;",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 359,
+   "char_end": 434,
+   "text": "et, enfin, le dernier coup, cette garce de Catherine partie avec un homme !",
+   "label": "DIL"
+  },
+  {
+   "n": 6,
+   "char_start": 435,
+   "char_end": 463,
+   "text": "Toute la famille se cassait.",
+   "label": "DIL"
+  },
+  {
+   "n": 7,
+   "char_start": 464,
+   "char_end": 504,
+   "text": "Il ne restait que le père dans la fosse.",
+   "label": "DIL"
+  },
+  {
+   "n": 8,
+   "char_start": 505,
+   "char_end": 588,
+   "text": "Comment vivre, sept personnes, sans compter Estelle, sur les trois francs du père ?",
+   "label": "DIL"
+  },
+  {
+   "n": 9,
+   "char_start": 589,
+   "char_end": 628,
+   "text": "Autant se jeter en chœur dans le canal.",
+   "label": "DIL"
+  },
+  {
+   "n": 10,
+   "char_start": 629,
+   "char_end": 696,
+   "text": "- ça n’avance à rien que tu te ronges, dit Maheu d’une voix sourde.",
+   "label": null
+  },
+  {
+   "n": 11,
+   "char_start": 697,
+   "char_end": 734,
+   "text": "Nous ne sommes pas au bout peut-être.",
+   "label": null
+  }
+ ],
+ "speaker": "La Maheude",
+ "introducer_unit": 1,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Colon",
+   "form": ":",
+   "char_start": 146
+  }
+ ],
+ "mark_types_shown": [
+  "Conditional",
+  "Exclamation",
+  "Imperfect",
+  "Pluperfect",
+  "Question",
+  "SpeechOrThoughtVerb"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "SpeechOrThoughtVerb",
+   "cue": "l’emploi des deux-points à la fin d’un lexème dénotant une activité langagière (Alzire approuvait de la tête. Lénore et Henri, saisis de cet orage, pleuraient tout bas, tandis que la mère, maintenant, énumérait leurs malheurs : )"
+  },
+  {
+   "type": "Imperfect",
+   "cue": "temps verbal: imparfait, plus-que-parfait, conditionnel"
+  },
+  {
+   "type": "Pluperfect",
+   "cue": "temps verbal: imparfait, plus-que-parfait, conditionnel"
+  },
+  {
+   "type": "Conditional",
+   "cue": "temps verbal: imparfait, plus-que-parfait, conditionnel"
+  },
+  {
+   "type": "Exclamation",
+   "cue": "modalité exclamative"
+  },
+  {
+   "type": "Question",
+   "cue": "modalité interrogative"
+  }
+ ],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (La Maheude)",
+  "source énonciative: narrateur hétérodiégétique",
+  "point de vue du narrateur"
+ ],
+ "effects": [
+  "tonalité tragique",
+  "accumulation",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le texte est à la 3e personne, avec des temps du passé et des modalités exclamatives ou interrogatives, sans subordination « que », « si ») à un verbe de parole ou de pensée, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si on rencontre l’emploi des deux-points à la fin d’un lexème dénotant une activité langagière + temps passé personnes transposées et ni guillemets ni tirets, alors il s’agit du discours indirect libre."
+  },
+  {
+   "id": "R3",
+   "text": "Si, dans un passage où l’on perçoit les paroles ou les pensées d’un personnage, les temps et les personnes sont transposés, alors la voix du narrateur se superpose à celle du personnage."
+  },
+  {
+   "id": "R4",
+   "text": "Si le passage est constitué d’une succession d’éléments accumulés, alors le DIL renferme comme effet stylistique l’accumulation"
+  },
+  {
+   "id": "R5",
+   "text": "Si le passage est chargé d’indices qui convoquent le malheur, alors on a affaire à une tonalité tragique"
+  }
+ ],
+ "reasoning": [
+  "“la mère… énumérait leurs malheurs:”: “énumérait” désigne une activité de parole; avec les deux-points, il annonce les paroles de la mère et marque le début du DIL.",
+  "“d’abord…puis…puis…et, enfin” réalise l’énumération annoncée.",
+  "“avait fallu, était, pourrait”: les temps sont transposés",
+  "“le père”: la mère parle de Maheu son mari à la 3e personne. au discours direct, elle pourrait dire “votre père”",
+  "“cette garce de Catherine” : le vocabulaire et la colère sont ceux de la mère.",
+  "“Comment vivre…? et “ Autant se jeter…”: question et formulation orale de désespoir, sans guillemets ni tiret.",
+  "La fin: après “dans le canal”, le tiret, dit Maheu, le présent et “tu” ouvrent un discours direct. donc le DIL s’arrête à “le canal”."
+ ],
+ "expert_answer": "DIL de “d’abord à dans le canal”. On entend les paroles de la mère (la Maheude), qui énumère les malheurs de la famille à travers la voix du narrateur.",
+ "conversion_notes": []
+}

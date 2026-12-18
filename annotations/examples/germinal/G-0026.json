@@ -1,0 +1,125 @@
+{
+ "id": "G-0026",
+ "legacy_number": "097",
+ "legacy_header": "CoT- exemple 097 (Germinal P. 79)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "79",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X67506a01",
+ "text": "Mais le père haussa les épaules – Ah ! ouiche ! ébouler ! Et puis, ce ne serait pas la première fois, on s’en tirerait tout de même.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Ah !",
+  "end": "tout de même"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 38,
+   "text": "Mais le père haussa les épaules – Ah !",
+   "label": "DIL"
+  },
+  {
+   "n": 1,
+   "char_start": 39,
+   "char_end": 47,
+   "text": "ouiche !",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 48,
+   "char_end": 57,
+   "text": "ébouler !",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 58,
+   "char_end": 132,
+   "text": "Et puis, ce ne serait pas la première fois, on s’en tirerait tout de même.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 3,
+   "type": "FamiliarLexicon",
+   "form": "on s’en tirerait",
+   "char_start": 102
+  }
+ ],
+ "mark_types_shown": [
+  "Conditional",
+  "Exclamation",
+  "Interjection",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Conditional",
+   "cue": "Temps verbaux : conditionnel"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne : on"
+  },
+  {
+   "type": "Interjection",
+   "cue": "Interjection et juron : « Ah ! Ouiche ! ébouler ! »"
+  },
+  {
+   "type": "Exclamation",
+   "cue": "Modalité exclamative"
+  }
+ ],
+ "types_asserted_absent": [
+  "Colon",
+  "QuoteOrDash",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue des personnages",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Tonalité comique",
+  "Superposition des voix",
+  "oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe d’action est suivi de phrases qui développent les propos annoncés, avec des temps et des personnes transposés, sans guillemets mais avec le tiret à la place de deux-points, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un énoncé à la 3e personne et au passé garde des interjections et des exclamations, alors la voix des personnages se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le lexique est familier et propre aux personnages, alors le DIL produit un effet d’oralité."
+  },
+  {
+   "id": "R4",
+   "text": "Si les personnages savent qu’il y a le danger mais décident de ne pas avoir peur, cela peut produire une tonalité comique."
+  }
+ ],
+ "reasoning": [
+  "« Mais le père haussa les épaules … » : « haussa » désigne l’action faite par un personnage.",
+  "« Ah ! ébouler ! » : les interjections marquent le passage du résumé des propos aux voix de plusieurs personnages. C’est le début du DIL.",
+  "« serait et tirerait » : les temps sont transposés au conditionnel. Au DD, on pourrait avoir : « Ah ! ouiche ! ébouler ! ce ne sera pas, on s’en tirera » : le juron exprime directement sa colère.",
+  "« Ah ! Ouiche ! » : sont des expressions orales et familières.",
+  "« ébouler ! Et puis, ce ne serait pas la première fois, on s’en tirerait tout de même » : les personnages parlent d’éboulement mais n’ont pas peur de continuer."
+ ],
+ "expert_answer": "DIL de « Ah ! Ouiche ! Ébouler ! ». On entend les personnages minimiser le danger et font les courageux devant la mort à travers la voix du narrateur.",
+ "conversion_notes": [
+  "forme « Ah ! Ouiche ! ébouler ! » (Interjection) introuvable dans le passage ni dans les propositions précédentes"
+ ]
+}

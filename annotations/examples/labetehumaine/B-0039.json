@@ -1,0 +1,142 @@
+{
+ "id": "B-0039",
+ "legacy_number": "201",
+ "legacy_header": "CoT- exemple 201 (La Bête humaine, p.224)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "224",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X3759301b",
+ "text": "Jacques comprit que la même question allait lui être posée. Que dirait-il ? car, il aurait bien juré, lui, que l’homme portait toute sa barbe. En somme, ces gens ne l’intéressaient point, pourquoi ne pas dire la vérité ? Mais, comme il détournait ses yeux du mari, il rencontra le regard de la femme ; et il lut, dans ce regard, une supplication si ardente, un don si entier de toute la personne, qu’il en fut bouleversé. Son frisson ancien le reprenait : l’aimait-il donc, était-ce donc celle-là qu’il pourrait aimer, comme on aime d’amour, sans un monstrueux désir de destruction ? Et, à ce moment, par un singulier contrecoup de son trouble, il lui sembla que sa mémoire s’obscurcissait, il ne retrouvait plus l’assassin dans Roubaud. La vision redevenait vague, un doute le prenait, à ce point qu’il se serait mortellement repenti d’avoir parlé.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Que dirait-il ?",
+  "end": "dire la vérité"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 59,
+   "text": "Jacques comprit que la même question allait lui être posée.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 60,
+   "char_end": 75,
+   "text": "Que dirait-il ?",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 76,
+   "char_end": 142,
+   "text": "car, il aurait bien juré, lui, que l’homme portait toute sa barbe.",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 143,
+   "char_end": 220,
+   "text": "En somme, ces gens ne l’intéressaient point, pourquoi ne pas dire la vérité ?",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 221,
+   "char_end": 301,
+   "text": "Mais, comme il détournait ses yeux du mari, il rencontra le regard de la femme ;",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 302,
+   "char_end": 421,
+   "text": "et il lut, dans ce regard, une supplication si ardente, un don si entier de toute la personne, qu’il en fut bouleversé.",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 422,
+   "char_end": 455,
+   "text": "Son frisson ancien le reprenait :",
+   "label": null
+  },
+  {
+   "n": 7,
+   "char_start": 456,
+   "char_end": 583,
+   "text": "l’aimait-il donc, était-ce donc celle-là qu’il pourrait aimer, comme on aime d’amour, sans un monstrueux désir de destruction ?",
+   "label": null
+  },
+  {
+   "n": 8,
+   "char_start": 584,
+   "char_end": 737,
+   "text": "Et, à ce moment, par un singulier contrecoup de son trouble, il lui sembla que sa mémoire s’obscurcissait, il ne retrouvait plus l’assassin dans Roubaud.",
+   "label": null
+  },
+  {
+   "n": 9,
+   "char_start": 738,
+   "char_end": 849,
+   "text": "La vision redevenait vague, un doute le prenait, à ce point qu’il se serait mortellement repenti d’avoir parlé.",
+   "label": null
+  }
+ ],
+ "speaker": "Jacques",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Question",
+   "form": "Que dirait-il ?",
+   "char_start": 60
+  },
+  {
+   "unit": 3,
+   "type": "Question",
+   "form": "pourquoi ne pas dire la vérité ?",
+   "char_start": 188
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Jacques)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "délibération intérieure : questions rhétoriques",
+  "tonalité dramatique de l’hésitation"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de pensée subordonnant est suivi de questions indépendantes au conditionnel et à la 3e personne, sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un connecteur argumentatif comme « en somme » introduit une conclusion que le personnage tire pour lui-même, alors sa voix se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le passé simple d’action reprend avec un connecteur d’opposition, alors le DIL s’interrompt."
+  }
+ ],
+ "reasoning": [
+  "« Jacques comprit que la même question allait lui être posée » : le verbe et la subordonnée en « que » relèvent du discours indirect ; ce n’est pas encore du DIL.",
+  "« Que dirait-il ? » : la question sans verbe introducteur, au conditionnel transposé du futur, est celle que Jacques se pose ; c’est le début du DIL.",
+  "« il aurait bien juré, lui » : le pronom tonique en apposition et l’hyperbole font entendre la certitude intime du personnage.",
+  "« En somme » : le connecteur conclut le raisonnement, et « ces gens » marque le détachement de Jacques envers les Roubaud.",
+  "« pourquoi ne pas dire la vérité ? » : la question à l’infinitif délibératif clôt le premier mouvement ; le DIL s’arrête avant « Mais, comme il détournait », qui reprend le récit au passé simple.",
+  "« l’aimait-il donc » : après les deux-points de « Son frisson ancien le reprenait », un second îlot de DIL interroge son désir, séparé du premier par une longue phrase de récit."
+ ],
+ "expert_answer": "DIL de « Que dirait-il ? » à « dire la vérité ». On entend la délibération de Jacques, qui hésite à témoigner contre Roubaud, à travers la voix du narrateur.",
+ "conversion_notes": [
+  "forme « l’aimait-il donc » (Question) introuvable dans le passage ni dans les propositions précédentes"
+ ]
+}

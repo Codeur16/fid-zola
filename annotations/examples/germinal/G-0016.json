@@ -1,0 +1,99 @@
+{
+ "id": "G-0016",
+ "legacy_number": "056",
+ "legacy_header": "CoT- exemple 056 (Germinal, p.650)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "650",
+ "source_reference": "L.A., P.650",
+ "paragraph_id": "Germinal_Xab7c4518",
+ "text": "Les Boche, surtout les Lorilleux, ne tarissaient pas. A les entendre, jamais on n’aurait vu une boutique plus belle.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "A les entendre",
+  "end": "plus belle"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 53,
+   "text": "Les Boche, surtout les Lorilleux, ne tarissaient pas.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 54,
+   "char_end": 116,
+   "text": "A les entendre, jamais on n’aurait vu une boutique plus belle.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "PronounOn",
+   "form": "on",
+   "char_start": 77
+  },
+  {
+   "unit": 1,
+   "type": "Conditional",
+   "form": "n’aurait vu",
+   "char_start": 80
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Hétérogénéité attributive « entendre », qui permet au rapporteur de signaler la source énonciative et de prendre, en même temps, ses distances.",
+  "Point de vue collectif (les Boche et les Lorilleux)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Oralité",
+  "Distance",
+  "Tonalité ironique",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une phrase de récit évoque le discours abondant de personnage, puis si « à les entendre » introduit un jugement sans guillemets, ni tirets, alors il s’agit probablement du DIL"
+  },
+  {
+   "id": "R2",
+   "text": "Si le verbe « entendre » signale une hétérogénéité attributive, alors la source du propos est désignée sans que ses mots soient cités, et la voix des personnages se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le conditionnel passé présente un jugement comme celui d’autrui, alors il marque la distance du narrateur."
+  },
+  {
+   "id": "R4",
+   "text": "Si « jamais » et un comparatif expriment un éloge absolu, alors ils font entendre l’exagération du personnage."
+  },
+  {
+   "id": "R5",
+   "text": "si un éloge est attribué à des personnages dont l’hostilité est connue, alors le passage peut produire une tonalité ironique."
+  }
+ ],
+ "reasoning": [
+  "« les Boche, surtout les Lorilleux, ne tarissaient pas » : le narrateur désigne les locuteurs et annonce un flot de paroles. Cette partie relève du récit.",
+  "« à les entendre, » l’infinitif de perception désigne la source du propos sans le citer. C’est le début du DIL.",
+  "« n’aurait vu » : le conditionnel passé est transposé",
+  "« on », le pronom généralise l’éloge, comme s’il s’agissait d’une évidence partagée.",
+  "« jamais… plus belle » : l’hyperbole fait entendre l’éloge excessif des personnages. le narrateur ne le reprend pas à son compte.",
+  "L’abondance des éloges, jointe à la distance marquée par le conditionnel, laisse deviner leur insincérité."
+ ],
+ "expert_answer": "DIL de « à les entendre » à « plus belle ». On entend l’éloge exagérée des Boche et des Lorilleux, signalé par « entendre » et le conditionnel, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

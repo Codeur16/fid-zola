@@ -1,0 +1,146 @@
+{
+ "id": "B-0029",
+ "legacy_number": "084",
+ "legacy_header": "CoT- exemple 084 (La bête humaine, p 663)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "663",
+ "source_reference": "P. 663",
+ "paragraph_id": "LaBeteHumaine_Xf85cbc47",
+ "text": "Mais Jacques s’étonna. Il entendait un reniflement de bête, grognement de sanglier, rugissement de lion ; et il se tranquillisa, c’était lui qui soufflait. Enfin, enfin ! il s’était donc contenté, il avait tué ! Oui, il s’était fait ça.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "enfin, enfin",
+  "end": "fait ça"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 22,
+   "text": "Mais Jacques s’étonna.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 23,
+   "char_end": 105,
+   "text": "Il entendait un reniflement de bête, grognement de sanglier, rugissement de lion ;",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 106,
+   "char_end": 155,
+   "text": "et il se tranquillisa, c’était lui qui soufflait.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 156,
+   "char_end": 170,
+   "text": "Enfin, enfin !",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 171,
+   "char_end": 211,
+   "text": "il s’était donc contenté, il avait tué !",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 212,
+   "char_end": 236,
+   "text": "Oui, il s’était fait ça.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Jacques",
+ "introducer_unit": 2,
+ "marks": [
+  {
+   "unit": 2,
+   "type": "AttitudeVerb",
+   "form": "soufflait",
+   "char_start": 145
+  },
+  {
+   "unit": 3,
+   "type": "Interjection",
+   "form": "Enfin, enfin !",
+   "char_start": 156
+  },
+  {
+   "unit": 5,
+   "type": "Deictic",
+   "form": "ça",
+   "char_start": 233
+  }
+ ],
+ "mark_types_shown": [
+  "Exclamation",
+  "Pluperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Pluperfect",
+   "cue": "Temps verbal : plus-que-parfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  },
+  {
+   "type": "Exclamation",
+   "cue": "Modalité exclamative"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Jacques)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Parallélisme",
+  "Tonalité tragique",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un récit de perceptions est suivi, sans verbe introducteur, ni guillemets, ni tirets, d’exclamations aux temps et aux personnes transposés, alors il s’agit probablement du DIL"
+  },
+  {
+   "id": "R2",
+   "text": "Si une interjection répétée et une particule comme « donc » ouvrent une conclusion, alors elles font entendre la prise de conscience du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si « oui » et un pronom de reprise « ça » confirment un acte sans le nommer, alors la voix du personnage qui se persuade se superpose à celle du narrateur."
+  },
+  {
+   "id": "R4",
+   "text": "Si un personnage éprouve un soulagement et une satisfaction après un meurtre, alors le passage peut produire une tonalité tragique."
+  }
+ ],
+ "reasoning": [
+  "« Mais Jacques s’étonna… soufflait » : le narrateur raconte les bruits entendus et la réaction du personnage. Cette partie relève du récit.",
+  "« Enfin, enfin ! » : l’interjection répétée marque le passage à la voix du personnage. C’est le début du DIL.",
+  "« s’était contenté, avait tué, s’était fait » : les temps sont transposés.",
+  "« donc » : la particule exprime la prise de conscience, comme une conclusion à laquelle le personnage parvient après l’étonnement.",
+  "« il s’était donc contenté » : le verbe « se contenter » désigne l’assouvissement du désir de tuer, vu comme une satisfaction.",
+  "« il avait tué ! » : la proposition brève énonce le fait avec une assurance stupéfaite.",
+  "« oui, il s’était fait ça » : « ça » désigne le meurtre sans le nommer, et « oui » confirme ce que le personnage a du mal à admettre.",
+  "L’association du soulagement et du crime donne au passage sa tonalité tragique."
+ ],
+ "expert_answer": "DIL de « Enfin, enfin ! » à « il s’était fait ça ». On entend l’exaltation et la prise de conscience de Jacques après le meurtre, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

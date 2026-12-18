@@ -1,0 +1,86 @@
+{
+ "id": "B-0109",
+ "legacy_number": "398",
+ "legacy_header": "CoT- exemple 398 (La Bête humaine, p.289)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "289",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X1947d91e",
+ "text": "Dans la rue du Rocher, Séverine marcha follement. Elle s’aperçut qu’elle remontait la rue, sans raison ; et elle redescendit la pente, traversant la chaussée pour rien, au risque de se faire écraser. C’était un besoin de mouvement, de gestes, de cris. Déjà, elle comprenait pourquoi on leur faisait grâce, et elle se surprit à se dire :",
+ "verdict": "NO_FID",
+ "non_fid_type": "MIXED",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 49,
+   "text": "Dans la rue du Rocher, Séverine marcha follement.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 50,
+   "char_end": 104,
+   "text": "Elle s’aperçut qu’elle remontait la rue, sans raison ;",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 105,
+   "char_end": 199,
+   "text": "et elle redescendit la pente, traversant la chaussée pour rien, au risque de se faire écraser.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 200,
+   "char_end": 251,
+   "text": "C’était un besoin de mouvement, de gestes, de cris.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 252,
+   "char_end": 336,
+   "text": "Déjà, elle comprenait pourquoi on leur faisait grâce, et elle se surprit à se dire :",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur, qui analyse l’agitation de Séverine",
+  "pensées rapportées au discours indirect",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une pensée est introduite par un verbe de perception ou de compréhension suivi de « que » ou de « pourquoi », alors il s’agit du discours indirect et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un présentatif explique de l’extérieur l’état du personnage par un vocabulaire d’analyse, alors il relève du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe de parole suivi de deux-points annonce des propos, alors le discours rapporté commence après le paragraphe et n’est pas du DIL."
+  }
+ ],
+ "reasoning": [
+  "« Séverine marcha follement » : le passé simple et l’adverbe décrivent sa conduite de l’extérieur.",
+  "« s’aperçut qu’elle » : la prise de conscience est subordonnée par « que » ; c’est du discours indirect.",
+  "« C’était un besoin de mouvement, de gestes, de cris » : le présentatif explique l’agitation ; l’énumération est une analyse du narrateur, sans exclamation.",
+  "« comprenait pourquoi » : la compréhension est rapportée par une interrogative indirecte.",
+  "« se dire : » : le verbe de parole et les deux-points annoncent les paroles intérieures, qui suivent hors du paragraphe."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, avec des pensées rapportées au discours indirect (« s’aperçut que », « comprenait pourquoi »), pris en charge par le narrateur.",
+ "conversion_notes": []
+}

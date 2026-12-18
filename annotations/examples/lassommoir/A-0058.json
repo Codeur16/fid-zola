@@ -1,0 +1,110 @@
+{
+ "id": "A-0058",
+ "legacy_number": "266",
+ "legacy_header": "CoT- exemple 266 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X609dbbf1",
+ "text": "Nana gonfla les joues, comme si elle retenait un grand rire. Ah bien ! son père ! il en disait d’autres ! Mais Léonie, tout d’un coup, souffla très bas et très vite :",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Ah bien ! son père !",
+  "end": "il en disait d’autres"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 60,
+   "text": "Nana gonfla les joues, comme si elle retenait un grand rire.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 61,
+   "char_end": 70,
+   "text": "Ah bien !",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 71,
+   "char_end": 81,
+   "text": "son père !",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 82,
+   "char_end": 105,
+   "text": "il en disait d’autres !",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 106,
+   "char_end": 166,
+   "text": "Mais Léonie, tout d’un coup, souffla très bas et très vite :",
+   "label": null
+  }
+ ],
+ "speaker": "Nana",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "AttitudeVerb",
+   "form": "gonfla les joues",
+   "char_start": 5
+  },
+  {
+   "unit": 1,
+   "type": "Interjection",
+   "form": "Ah bien !",
+   "char_start": 61
+  },
+  {
+   "unit": 2,
+   "type": "Exclamation",
+   "form": "son père !",
+   "char_start": 71
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Nana)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "oralité",
+  "tonalité comique et insolente"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un geste qui trahit une réaction est suivi, sans verbe introducteur, ni guillemets, ni tirets, d’une interjection et d’exclamations aux temps et aux personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un personnage reprend en écho les mots de son interlocuteur avec une exclamation, alors sa voix se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si un passé simple d’action avec un nouveau sujet suit le passage, alors le DIL s’arrête."
+  }
+ ],
+ "reasoning": [
+  "« Nana gonfla les joues » : le geste, décrit au passé simple, montre le rire retenu ; cette partie relève du récit.",
+  "« Ah bien ! » : l’interjection fait entendre la réaction moqueuse de Nana ; c’est le début du DIL.",
+  "« son père ! » : Nana reprend avec mépris la menace qu’on vient de lui faire (« Je rapporterai ça à ton père »).",
+  "« il en disait d’autres ! » : la tournure familière et l’imparfait transposent « il en dit bien d’autres ! », allusion aux grossièretés de Coupeau.",
+  "« Mais Léonie, tout d’un coup, souffla » : le connecteur et le passé simple ramènent le récit, avant une réplique."
+ ],
+ "expert_answer": "DIL de « Ah bien ! son père ! » à « il en disait d’autres ». On entend la réaction insolente de Nana, qui se moque de la menace en pensant aux gros mots de son père, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

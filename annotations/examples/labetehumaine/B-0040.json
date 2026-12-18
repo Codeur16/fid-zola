@@ -1,0 +1,72 @@
+{
+ "id": "B-0040",
+ "legacy_number": "206",
+ "legacy_header": "CoT- exemple 206 (La Bête humaine, p.447)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "447",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X09c23ca8",
+ "text": "Elle se tut quelques secondes, revivant la scène. Sans qu’elle en eût conscience, dans l’abandon de ses membres, un tic agitait sa cuisse gauche, la frottait d’un mouvement rythmique contre un genou du jeune homme.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 49,
+   "text": "Elle se tut quelques secondes, revivant la scène.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 50,
+   "char_end": 214,
+   "text": "Sans qu’elle en eût conscience, dans l’abandon de ses membres, un tic agitait sa cuisse gauche, la frottait d’un mouvement rythmique contre un genou du jeune homme.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "AttitudeVerb",
+   "form": "revivant la scène",
+   "char_start": 31
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "description d’un geste involontaire, avec un effet de tension érotique",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un participe présent signale une activité mentale sans en formuler le contenu, alors aucune pensée n’est rapportée."
+  },
+  {
+   "id": "R3",
+   "text": "Si le narrateur décrit ce dont le personnage n’a pas conscience, alors le point de vue est celui du narrateur omniscient."
+  }
+ ],
+ "reasoning": [
+  "« Elle se tut quelques secondes » : le passé simple et le silence de Séverine excluent toute parole rapportée.",
+  "« revivant la scène » : le participe désigne le souvenir sans le formuler ; aucune phrase ne transpose sa pensée.",
+  "« Sans qu’elle en eût conscience » : le narrateur sait ce que le personnage ignore ; ce savoir est incompatible avec la voix de Séverine.",
+  "« un tic agitait sa cuisse gauche » : le geste est décrit de l’extérieur, à l’imparfait de tableau.",
+  "Aucune question, exclamation ni interjection n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le narrateur omniscient, qui décrit le silence et le geste involontaire de Séverine.",
+ "conversion_notes": []
+}

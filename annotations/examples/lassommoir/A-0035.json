@@ -1,0 +1,129 @@
+{
+ "id": "A-0035",
+ "legacy_number": "112",
+ "legacy_header": "CoT- exemple 112 (L’Assommoir, p. 402)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "402",
+ "source_reference": "P.402",
+ "paragraph_id": "LAssommoir_Xe2db05b2",
+ "text": "Il fallait une rigolade à mort, quelque chose de pas ordinaire et de réussi. Mon Dieu ! on ne prenait pas tous les jours du bon temps.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Mon Dieu !",
+  "end": "Temps"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 76,
+   "text": "Il fallait une rigolade à mort, quelque chose de pas ordinaire et de réussi.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 77,
+   "char_end": 87,
+   "text": "Mon Dieu !",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 88,
+   "char_end": 134,
+   "text": "on ne prenait pas tous les jours du bon temps.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Gervaise",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Interjection",
+   "form": "Mon Dieu !",
+   "char_start": 77
+  },
+  {
+   "unit": 2,
+   "type": "PronounOn",
+   "form": "on",
+   "char_start": 88
+  },
+  {
+   "unit": 2,
+   "type": "Imperfect",
+   "form": "prenait",
+   "char_start": 94
+  },
+  {
+   "unit": 2,
+   "type": "FamiliarLexicon",
+   "form": "du bon temps",
+   "char_start": 121
+  }
+ ],
+ "mark_types_shown": [
+  "Exclamation"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Exclamation",
+   "cue": "Modalité exclamative"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Phrase précédente qui exprime un désir : « Il fallait une rigolade à mort… », déjà proche du point de vue du personnage",
+  "Point de vue du personnage (Gervaise)",
+  "Source énonciative : narrateur hétérodiégétique"
+ ],
+ "effects": [
+  "Tonalité ironique, avec une complaisance gourmande",
+  "Superposition des voix",
+  "Oralité",
+  "Autojustification du personnage"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une phrase exprimant un désir ou une nécessité du point de vue personnage est suivie, sans verbe introducteur, guillemets ni tirets, d’une interjection et d’une exclamation aux temps transposées, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une interjection comme « Mon Dieu ! » ouvre un passage à le 3e personne ou à l’impersonnel, alors la voix du personnage se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le lexique est familier et propre au personnage (« rigolade à mort », « du bon temps »), alors le DIL produit un effet d’oralité."
+  },
+  {
+   "id": "R4",
+   "text": "Si un « on » généralisant exprime une justification au passé, alors il fait entendre la voix du personnage qui se persuade."
+  },
+  {
+   "id": "R5",
+   "text": "Si un personnage invoque une règle de vie pour justifier un excès, alors le passage peut produire une tonalité ironique."
+  }
+ ],
+ "reasoning": [
+  "« Il fallait une rigolade à mort, quelque chose de pas ordinaire et de réussi » : le lexique familier est déjà celui du personnage.",
+  "« Mon Dieu ! » : l’interjection marque nettement la voix du personnage. C’est le début du DIL.",
+  "« prenait » : l’imparfait est transposé.",
+  "« on » : le pronom généralise l’expérience de Gervaise, comme une règle que tout le monde partagerait.",
+  "« pas tous les jours » : la formule sert d’excuse.",
+  "La disproportion entre l’excès voulu et la justification prête à sourire."
+ ],
+ "expert_answer": "DIL de « Mon Dieu ! » à « du bon temps ». On entend l’autojustification du personnage, à travers la voix du narrateur.",
+ "conversion_notes": [
+  "forme « fallait » (Imperfect) hors passage (proposition 0) : non retenue",
+  "forme « rigolade à mort » (FamiliarLexicon) hors passage (proposition 0) : non retenue",
+  "forme « pas ordinaire » (FamiliarLexicon) hors passage (proposition 0) : non retenue"
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "id": "G-0003",
+ "legacy_number": "034",
+ "legacy_header": "CoT- exemple 034 (Germinal P.14)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "14",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X3bc31919",
+ "text": "Puis, d’un geste large, il indiqua, au nord, toute une moitié de l’horizon : les ateliers de construction Sonneville n’avaient pas reçu les deux tiers de leurs commandes habituelles ; sur les trois hauts fourneaux des forges de Marchiennes, deux seulement étaient allumés ; enfin, à la verrerie Gagebois, une grève menaçait, car on parlait d’une réduction de salaire.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "les ateliers",
+  "end": "de salaire"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 76,
+   "text": "Puis, d’un geste large, il indiqua, au nord, toute une moitié de l’horizon :",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 77,
+   "char_end": 183,
+   "text": "les ateliers de construction Sonneville n’avaient pas reçu les deux tiers de leurs commandes habituelles ;",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 184,
+   "char_end": 273,
+   "text": "sur les trois hauts fourneaux des forges de Marchiennes, deux seulement étaient allumés ;",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 274,
+   "char_end": 367,
+   "text": "enfin, à la verrerie Gagebois, une grève menaçait, car on parlait d’une réduction de salaire.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 3,
+   "type": "SpeechOrThoughtVerb",
+   "form": "on parlait",
+   "char_start": 329
+  },
+  {
+   "unit": 3,
+   "type": "FamiliarLexicon",
+   "form": "on parlait d’une réduction de salaire",
+   "char_start": 329
+  }
+ ],
+ "mark_types_shown": [
+  "Imperfect",
+  "Pluperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Transposition de temps du passé: plus-que-parfait, imparfait"
+  },
+  {
+   "type": "Pluperfect",
+   "cue": "Transposition de temps du passé: plus-que-parfait, imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne du pluriel et du singulier"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Description réaliste de la situation qui se généralise",
+  "Tonalité tragique et pessimiste"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un texte est écrit à la troisième personnage, sans marques de guillemets, de tirets, et qu’il n’y a pas les verbes de porale ou de pensée, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le style est populaire avec le pronom personnel généralisant, c’est le propos du personnage rapporté."
+  },
+  {
+   "id": "R3",
+   "text": "Si le ton est polémique et réaliste, ce que le narrateur superpose sa voix à celle du personnage."
+  },
+  {
+   "id": "R4",
+   "text": "Si le passage donne les noms des entreprises, des activités aux arrêts avec de chiffres, il produit un effet réaliste et tragique."
+  }
+ ],
+ "reasoning": [
+  "« les ateliers de construction Sonneville n’avaient pas reçu les deux tiers de leurs commandes habituelles» : le narrateur rapporte le changement et le manque de la commande. C’est ce qui enchaîne les malheurs.",
+  "« deux seulement étaient allumés » : les forges sont presque éteintes à cause de la baise de commandes.",
+  "« Sonneville, Marchiennes, Gagebois» : rattachent le DIL aux réalités vécue par le narrateur.",
+  "« n’avaient pas reçu les deux tiers de leurs commandes habituelles, deux seulement étaient allumés, on parlait d’une réduction de salaire» : pas de commande, pas de travail, conséquence : la réduction du salaire. Accumulation de malheurs qui décrit la misère des ouvriers.",
+  "« une grève menaçait …» : « car » justifie la révolte des ouvriers."
+ ],
+ "expert_answer": "DIL décrit les situations réelles que vivent les ouvriers à travers la voix du narrateur.",
+ "conversion_notes": [
+  "l'expert affirme l'absence de ['SpeechOrThoughtVerb'] et cite aussi ce type ; valeur conservée telle quelle"
+ ]
+}

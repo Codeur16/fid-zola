@@ -1,0 +1,92 @@
+{
+ "id": "G-0117",
+ "legacy_number": "446",
+ "legacy_header": "CoT- exemple 446 (Germinal, p.163)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "163",
+ "source_reference": "",
+ "paragraph_id": "Germinal_Xfe44ddd6",
+ "text": "– Sacré bon sort ! bégayait la Maheude, en se frottant les yeux, on est si échiné qu’on dormirait tout le jour... Habille Lénore et Henri, je les emmène ; et tu garderas Estelle, je ne veux pas la traîner, crainte qu’elle ne prenne du mal, par ce temps de chien.",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 18,
+   "text": "– Sacré bon sort !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 19,
+   "char_end": 113,
+   "text": "bégayait la Maheude, en se frottant les yeux, on est si échiné qu’on dormirait tout le jour...",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 114,
+   "char_end": 154,
+   "text": "Habille Lénore et Henri, je les emmène ;",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 155,
+   "char_end": 262,
+   "text": "et tu garderas Estelle, je ne veux pas la traîner, crainte qu’elle ne prenne du mal, par ce temps de chien.",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Interjection",
+   "form": "Sacré bon sort !",
+   "char_start": 2
+  },
+  {
+   "unit": 1,
+   "type": "Incise",
+   "form": "bégayait la Maheude",
+   "char_start": 19
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage et voix du narrateur nettement séparées par l’incise",
+  "oralité forte",
+  "pas de superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les propos sont à la 1re et à la 2e personne, avec un impératif et un futur adressés à un interlocuteur, alors la parole n’est pas transposée."
+  },
+  {
+   "id": "R3",
+   "text": "Si un juron et un lexique familier figurent dans une réplique à tiret, alors ils sont attribués à la locutrice par cette marque."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique ; le juron « Sacré bon sort ! » est celui de la Maheude.",
+  "« bégayait la Maheude » : l’incise est le seul segment du narrateur, détaché par les virgules.",
+  "« on » : le « on » familier et le présent (« on est si échiné ») sont ceux de la parole.",
+  "« tu garderas » : l’impératif « Habille » et le futur à la 2e personne s’adressent à Alzire.",
+  "Au DIL, le contenu serait à la 3e personne et à l’imparfait, sans tiret ; le texte n’a aucune de ces transpositions."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, l’incise, le présent, l’impératif et la 1re et la 2e personne.",
+ "conversion_notes": []
+}

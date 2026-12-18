@@ -1,0 +1,156 @@
+{
+ "id": "B-0041",
+ "legacy_number": "207",
+ "legacy_header": "CoT- exemple 207 (La Bête humaine, p.596)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "596",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xdafaecbd",
+ "text": "Alors, Jacques, ayant compris que la Lison n’était plus, referma les yeux avec le désir de mourir lui aussi, si faible d’ailleurs, qu’il croyait être emporté dans le dernier petit souffle de la machine ; et, de ses paupières closes, des larmes lentes coulaient maintenant, inondant ses joues. C’en fut trop pour Pecqueux, qui était resté là, immobile, la gorge serrée. Leur bonne amie mourait, et voilà que son mécanicien voulait la suivre. C’était donc fini, leur ménage à trois ? Finis, les voyages, où, montés sur son dos, ils faisaient des cent lieues, sans échanger une parole, s’entendant quand même si bien tous les trois, qu’ils n’avaient pas besoin de faire un signe pour se comprendre ! Ah ! la pauvre Lison, si douce dans sa force, si belle quand elle luisait au soleil ! Et Pecqueux, qui pourtant n’avait pas bu, éclata en sanglots violents, dont les hoquets secouaient son grand corps, sans qu’il pût les retenir.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Leur bonne amie mourait",
+  "end": "luisait au soleil"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 203,
+   "text": "Alors, Jacques, ayant compris que la Lison n’était plus, referma les yeux avec le désir de mourir lui aussi, si faible d’ailleurs, qu’il croyait être emporté dans le dernier petit souffle de la machine ;",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 204,
+   "char_end": 292,
+   "text": "et, de ses paupières closes, des larmes lentes coulaient maintenant, inondant ses joues.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 293,
+   "char_end": 368,
+   "text": "C’en fut trop pour Pecqueux, qui était resté là, immobile, la gorge serrée.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 369,
+   "char_end": 440,
+   "text": "Leur bonne amie mourait, et voilà que son mécanicien voulait la suivre.",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 441,
+   "char_end": 481,
+   "text": "C’était donc fini, leur ménage à trois ?",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 482,
+   "char_end": 696,
+   "text": "Finis, les voyages, où, montés sur son dos, ils faisaient des cent lieues, sans échanger une parole, s’entendant quand même si bien tous les trois, qu’ils n’avaient pas besoin de faire un signe pour se comprendre !",
+   "label": "DIL"
+  },
+  {
+   "n": 6,
+   "char_start": 697,
+   "char_end": 701,
+   "text": "Ah !",
+   "label": "DIL"
+  },
+  {
+   "n": 7,
+   "char_start": 702,
+   "char_end": 782,
+   "text": "la pauvre Lison, si douce dans sa force, si belle quand elle luisait au soleil !",
+   "label": "DIL"
+  },
+  {
+   "n": 8,
+   "char_start": 783,
+   "char_end": 926,
+   "text": "Et Pecqueux, qui pourtant n’avait pas bu, éclata en sanglots violents, dont les hoquets secouaient son grand corps, sans qu’il pût les retenir.",
+   "label": null
+  }
+ ],
+ "speaker": "Pecqueux",
+ "introducer_unit": 2,
+ "marks": [
+  {
+   "unit": 2,
+   "type": "AttitudeVerb",
+   "form": "C’en fut trop pour Pecqueux",
+   "char_start": 293
+  },
+  {
+   "unit": 4,
+   "type": "Question",
+   "form": "C’était donc fini, leur ménage à trois ?",
+   "char_start": 441
+  },
+  {
+   "unit": 5,
+   "type": "Exclamation",
+   "form": "pour se comprendre !",
+   "char_start": 676
+  },
+  {
+   "unit": 6,
+   "type": "Interjection",
+   "form": "Ah !",
+   "char_start": 697
+  },
+  {
+   "unit": 7,
+   "type": "Exclamation",
+   "form": "si belle quand elle luisait au soleil !",
+   "char_start": 743
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Pecqueux)"
+ ],
+ "effects": [
+  "tonalité pathétique",
+  "personnification de la machine",
+  "superposition des voix",
+  "oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si la description d’une émotion est suivie, sans verbe introducteur, ni guillemets, ni tirets, de questions et d’exclamations aux temps et aux personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une machine est désignée comme une amie et une compagne de ménage, avec un lexique familier, alors le passage fait entendre l’attachement du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si une interjection et une exclamation nominale apparaissent dans un récit à la 3e personne, alors la voix du personnage se superpose à celle du narrateur."
+  },
+  {
+   "id": "R4",
+   "text": "Si le récit reprend au passé simple avec le nom du personnage, alors le DIL s’arrête."
+  }
+ ],
+ "reasoning": [
+  "« C’en fut trop pour Pecqueux » : le narrateur décrit l’émotion du chauffeur et oriente le lecteur vers sa conscience ; cette partie relève du récit.",
+  "« Leur bonne amie mourait » : la Lison est désignée comme une personne aimée, selon le regard de Pecqueux ; c’est le début du DIL.",
+  "« voilà que » : la tournure orale exprime la surprise indignée du personnage devant le désir de mourir de Jacques.",
+  "« C’était donc fini, leur ménage à trois ? » : la question avec « donc » et la dislocation fait entendre la prise de conscience douloureuse de Pecqueux.",
+  "« Ah ! » : l’interjection et l’exclamation nominale rendent la plainte funèbre du chauffeur.",
+  "« Et Pecqueux, qui pourtant n’avait pas bu, éclata » : le passé simple et le commentaire ironique du narrateur referment le DIL."
+ ],
+ "expert_answer": "DIL de « Leur bonne amie mourait » à « luisait au soleil ». On entend la douleur de Pecqueux, qui pleure la Lison et la fin de leur ménage à trois, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

@@ -1,0 +1,79 @@
+{
+ "id": "G-0079",
+ "legacy_number": "331",
+ "legacy_header": "CoT- exemple 331 (Germinal, p.926)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "926",
+ "source_reference": "",
+ "paragraph_id": "Germinal_Xdbf97fd6",
+ "text": "– Faut pas vous monter la tête, eut la cruauté de dire la Pierronne, venue ce jour-là en promenade, par curiosité. Si Catherine ne s’y trouvait pas, ça vous ferait trop de peine ensuite. C’était vrai, Catherine peut-être se trouvait ailleurs.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "C’était vrai, Catherine",
+  "end": "se trouvait ailleurs"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 114,
+   "text": "– Faut pas vous monter la tête, eut la cruauté de dire la Pierronne, venue ce jour-là en promenade, par curiosité.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 115,
+   "char_end": 186,
+   "text": "Si Catherine ne s’y trouvait pas, ça vous ferait trop de peine ensuite.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 187,
+   "char_end": 242,
+   "text": "C’était vrai, Catherine peut-être se trouvait ailleurs.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (la Maheude)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "tonalité pathétique : l’espoir fragile d’une mère",
+  "ironie tragique : la parole cruelle de la Pierronne devient un espoir"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une réplique au tiret est suivie, sans tiret ni guillemets ni « vous », d’une phrase à l’imparfait et à la 3e personne qui en reprend le contenu, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une formule de concession (« C’était vrai ») et un modalisateur (« peut-être ») expriment un espoir, alors ils font entendre le personnage qui se raccroche à une hypothèse."
+  },
+  {
+   "id": "R3",
+   "text": "Si la parole cruelle d’un tiers est retournée en espoir par une mère, alors le passage peut produire une tonalité pathétique."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret, l’incise et « vous » font de la première partie un discours direct de la Pierronne.",
+  "« Si Catherine ne s’y trouvait pas » : l’imparfait est celui de l’hypothèse dans la parole adressée ; ce n’est pas encore du DIL.",
+  "« C’était vrai » : la concession n’est plus adressée à « vous », elle répond à la Pierronne depuis la conscience de la Maheude ; c’est le début du DIL.",
+  "« peut-être » : un narrateur omniscient saurait où est Catherine ; le modalisateur fait entendre l’espoir incertain de la mère.",
+  "« se trouvait ailleurs » : l’imparfait transpose « elle se trouve peut-être ailleurs »."
+ ],
+ "expert_answer": "DIL de « C’était vrai, Catherine » à « se trouvait ailleurs ». On entend la Maheude se raccrocher à l’espoir que Catherine ne soit pas au fond, à travers la voix du narrateur.",
+ "conversion_notes": [
+  "forme « eut la cruauté de dire la Pierronne » (Incise) hors passage (proposition 0) : non retenue"
+ ]
+}

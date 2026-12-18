@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://w3id.org/fid-zola/annotations/annotation.schema.json",
+  "title": "FID-Zola annotated example",
+  "description": "One annotated paragraph: verdict on free indirect discourse (FID), its delimitation, unit labels, localised marks, speaker, and the annotator's reasoning. Annotator identities are never stored here.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "work", "work_title", "paragraph_id", "text", "verdict", "units", "marks", "mark_types_shown", "reasoning"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[GAB]-[0-9]{4}$", "description": "Stable identifier: G = Germinal, A = L'Assommoir, B = La Bête humaine, then a 4-digit counter."},
+    "legacy_number": {"type": ["string", "null"], "description": "Number the example had in the working documents; null when none could be read."},
+    "legacy_header": {"type": ["string", "null"]},
+    "work": {"enum": ["Germinal", "LAssommoir", "LaBeteHumaine"]},
+    "work_title": {"type": "string"},
+    "page": {"type": ["string", "null"], "description": "Page(s) in the edition used by the annotator."},
+    "source_reference": {"type": ["string", "null"]},
+    "paragraph_id": {"type": "string", "pattern": "^(Germinal|LAssommoir|LaBeteHumaine)_X[0-9a-f]{8}$", "description": "Work name + 'X' + first 8 hex digits of the SHA-256 of the text."},
+    "text": {"type": "string", "minLength": 1},
+    "verdict": {"enum": ["DIL", "DIL_AMBIGUOUS", "NO_FID"], "description": "DIL = free indirect discourse (certain); DIL_AMBIGUOUS = probable but ambiguous; NO_FID = none."},
+    "non_fid_type": {"enum": ["NARRATION", "DIRECT", "INDIRECT", "MIXED", null], "description": "Only when verdict is NO_FID. MIXED = no single type for the whole paragraph."},
+    "delimitation": {
+      "oneOf": [
+        {"type": "null"},
+        {"type": "object", "additionalProperties": false, "required": ["start", "end"],
+         "properties": {"start": {"type": "string", "minLength": 1}, "end": {"type": "string", "minLength": 1}},
+         "description": "First and last words of the FID passage, as written by the annotator (matched ignoring case and apostrophe style)."}
+      ]
+    },
+    "units": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["n", "char_start", "char_end", "text", "label"],
+        "properties": {
+          "n": {"type": "integer", "minimum": 0},
+          "char_start": {"type": "integer", "minimum": 0},
+          "char_end": {"type": "integer", "minimum": 1},
+          "text": {"type": "string"},
+          "label": {"enum": ["NARRATION", "DIRECT", "INDIRECT", "DIL", "DIL_AMBIGUOUS", null], "description": "null = not labelled by the annotator (outside the delimited passage, or a mixed case)."}
+        }
+      }
+    },
+    "speaker": {"type": ["string", "null"], "description": "Character whose voice is heard, as named by the annotator; null when none is named."},
+    "introducer_unit": {"type": ["integer", "null"], "minimum": 0},
+    "marks": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["unit", "type", "form", "char_start"],
+        "properties": {
+          "unit": {"type": "integer", "minimum": 0},
+          "type": {"type": "string", "description": "A mark type id from vocabulary/mark_types.json."},
+          "form": {"type": "string", "minLength": 1},
+          "char_start": {"type": "integer", "minimum": 0, "description": "Offset of the form in the paragraph text."}
+        }
+      }
+    },
+    "mark_types_shown": {"type": "array", "items": {"type": "string"}, "uniqueItems": true, "description": "Mark types the annotator asserts for the passage without pointing at a form."},
+    "types_asserted_without_form": {"type": "array", "items": {"type": "object", "required": ["type"], "properties": {"type": {"type": "string"}, "cue": {"type": ["string", "null"]}}}},
+    "types_asserted_absent": {"type": "array", "items": {"type": "string"}},
+    "point_of_view_cues": {"type": "array", "items": {"type": "string"}},
+    "effects": {"type": "array", "items": {"type": "string"}},
+    "rules": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["id", "text"], "properties": {"id": {"type": "string"}, "text": {"type": "string"}}}},
+    "reasoning": {"type": "array", "items": {"type": "string"}, "description": "Annotator's step-by-step justification, in French, one step per item."},
+    "expert_answer": {"type": ["string", "null"]},
+    "conversion_notes": {"type": "array", "items": {"type": "string"}, "description": "Warnings raised when the working document was converted; to be reviewed."}
+  }
+}

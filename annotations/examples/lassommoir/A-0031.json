@@ -1,0 +1,164 @@
+{
+ "id": "A-0031",
+ "legacy_number": "095",
+ "legacy_header": "CoT- exemple 095 (L’Assommoir, p. 161)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "161",
+ "source_reference": "p. 161",
+ "paragraph_id": "LAssommoir_X3c08ff66",
+ "text": "– Voyez donc ! répétait Boche, ça vaut l’argent. En voilà un qui dégobille. Et celui-là, il arrose les pissenlits. Et celui-là, oh ! celui-là... Ahbien ! ils sont propres, ici !",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 14,
+   "text": "– Voyez donc !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 15,
+   "char_end": 48,
+   "text": "répétait Boche, ça vaut l’argent.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 49,
+   "char_end": 75,
+   "text": "En voilà un qui dégobille.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 76,
+   "char_end": 114,
+   "text": "Et celui-là, il arrose les pissenlits.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 4,
+   "char_start": 115,
+   "char_end": 132,
+   "text": "Et celui-là, oh !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 5,
+   "char_start": 133,
+   "char_end": 144,
+   "text": "celui-là...",
+   "label": "DIRECT"
+  },
+  {
+   "n": 6,
+   "char_start": 145,
+   "char_end": 153,
+   "text": "Ahbien !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 7,
+   "char_start": 154,
+   "char_end": 177,
+   "text": "ils sont propres, ici !",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Incise",
+   "form": "répétait Boche",
+   "char_start": 15
+  },
+  {
+   "unit": 1,
+   "type": "FamiliarLexicon",
+   "form": "ça",
+   "char_start": 31
+  },
+  {
+   "unit": 2,
+   "type": "FamiliarLexicon",
+   "form": "En voilà un qui",
+   "char_start": 49
+  },
+  {
+   "unit": 2,
+   "type": "FamiliarLexicon",
+   "form": "dégobille",
+   "char_start": 65
+  },
+  {
+   "unit": 3,
+   "type": "Deictic",
+   "form": "celui-là",
+   "char_start": 79
+  },
+  {
+   "unit": 3,
+   "type": "Exclamation",
+   "form": "celui-là",
+   "char_start": 79
+  },
+  {
+   "unit": 3,
+   "type": "FamiliarLexicon",
+   "form": "arrose les pissenlits",
+   "char_start": 92
+  },
+  {
+   "unit": 7,
+   "type": "FamiliarLexicon",
+   "form": "propres",
+   "char_start": 163
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "Voix du personnage et voix du narrateur séparées par l’incise",
+  "Oralité très forte"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le passage contient un impératif à la 2e personne et des démonstratifs, alors la parole s’adresse à des interlocuteurs présents et n’est pas transposée."
+  },
+  {
+   "id": "R3",
+   "text": "Si une incise de verbe de parole est détachée par la ponctuation, alors les deux voix ne se superposent pas."
+  },
+  {
+   "id": "R4",
+   "text": "Si le présent et « ici » sont les repères de la situation de parole, rattachés au locuteur par le tiret, alors il n’y a pas de discordance énonciative avec un récit au passé."
+  },
+  {
+   "id": "R5",
+   "text": "Si des interjections, des exclamations et un lexique très familier figurent dans une réplique à tiret, alors ils sont attribués au locuteur par cette marque et ne signalent pas de DIL."
+  }
+ ],
+ "reasoning": [
+  "« - Voyez donc ! » : le tiret ouvre la réplique. L’impératif s’adresse aux visiteurs.",
+  "« répétait Boche » : seul segment du narrateur, détaché de la parole.",
+  "« ça vaut l’argent. En voilà un qui dégobille » : le présent et le présentatif sont ceux d’un guide qui commente.",
+  "« Et celui-là, oh ! celui-là… » : la réplique, l’interjection et les points de suspension notent l’oralité.",
+  "« ils sont propres, ici ! » : « ici » appartient à la situation de parole, et « propres » est ironique.",
+  "Au DIL, le contenu serait à la 3e personne et à l’imparfait. Le texte n’a aucune de ces transpositions."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, l’impératif, le présent, les interjections et l’incise.",
+ "conversion_notes": []
+}

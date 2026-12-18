@@ -1,0 +1,98 @@
+{
+ "id": "B-0032",
+ "legacy_number": "087",
+ "legacy_header": "CoT- exemple 087 (La bête humaine, p. 665-666)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "665-666",
+ "source_reference": "P.665-666",
+ "paragraph_id": "LaBeteHumaine_Xe100571d",
+ "text": "Il voulut détourner les yeux, il eut la sensation brusque qu’une autre figure blanche se dressait au pied du lit. Était-ce donc un dédoublement de la morte ?",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Était-ce",
+  "end": "morte"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 113,
+   "text": "Il voulut détourner les yeux, il eut la sensation brusque qu’une autre figure blanche se dressait au pied du lit.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 114,
+   "char_end": 157,
+   "text": "Était-ce donc un dédoublement de la morte ?",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Jacques",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [
+  "Imperfect",
+  "Question",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbal : imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  },
+  {
+   "type": "Question",
+   "cue": "Modalité interrogative"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Jacques)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Tonalité fantastique",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si la description d’une sensation brusque est suivie, sans verbe introducteur, ni guillemets, ni tirets, d’une question aux temps et aux personnes transposés, alors il s’agit probablement du DIL"
+  },
+  {
+   "id": "R2",
+   "text": "Si une particule comme « donc » accompagne une question, alors le passage fait entendre l’étonnement et la recherche d’une explication du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si une victime est désignée par « la morte », sans nom propre, alors le point de vue du personnage domine et fait entendre l’obsession du crime."
+  },
+  {
+   "id": "R4",
+   "text": "si un personnage s’interroge sur l’apparition d’un double de sa victime, alors le passage peut produire une tonalité fantastique."
+  }
+ ],
+ "reasoning": [
+  "« il voulait détourner les yeux… se dressait au pied du lit » : le narrateur décrit le geste et la sensation du personnage. Cette partie relève du récit.",
+  "« Était-ce donc un dédoublement de la morte ? » : la question n’est pas celle du narrateur, mais celle du personnage qui cherche à comprendre. C’est le début du DIL.",
+  "« était » : l’imparfait est transposé.",
+  "« donc » : la particule exprime l’étonnement, comme une hypothèse qui s’impose à lui.",
+  "« la morte » : la désignation fait entendre la hantise du crime. Le personnage nomme ainsi sa victime, dont il se sent responsable.",
+  "« un dédoublement » : le terme abstrait traduit l’effort du personnage pour rationaliser ce qu’il voit.",
+  "Le trouble du personnage devant une apparition qu’il ne peut expliquer donne au passage sa tonalité fantastique."
+ ],
+ "expert_answer": "DIL de « Était-ce donc » à « de la morte ? ». On entend le doute angoissé de Jacques devant une apparition, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

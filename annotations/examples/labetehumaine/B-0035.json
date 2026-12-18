@@ -1,0 +1,100 @@
+{
+ "id": "B-0035",
+ "legacy_number": "104",
+ "legacy_header": "CoT- exemple 104 (La bête humaine, p. 114)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "114",
+ "source_reference": "p.114",
+ "paragraph_id": "LaBeteHumaine_X4678194f",
+ "text": "Sur la banquette du couloir, les Roubaud attendaient toujours, avec leurs visages fermés, comme ensommeillés de patience, qu’un tic nerveux, parfois, remuait. Et la voix de l’huissier, appelant Jacques, sembla les réveiller, dans un léger tressaillement. Ils le suivirent de leurs yeux élargis, ils le regardèrent disparaître chez le juge. Puis, ils retombèrent à leur attente, pâlis encore, silencieux.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 158,
+   "text": "Sur la banquette du couloir, les Roubaud attendaient toujours, avec leurs visages fermés, comme ensommeillés de patience, qu’un tic nerveux, parfois, remuait.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 159,
+   "char_end": 254,
+   "text": "Et la voix de l’huissier, appelant Jacques, sembla les réveiller, dans un léger tressaillement.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 255,
+   "char_end": 339,
+   "text": "Ils le suivirent de leurs yeux élargis, ils le regardèrent disparaître chez le juge.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 340,
+   "char_end": 403,
+   "text": "Puis, ils retombèrent à leur attente, pâlis encore, silencieux.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Connector",
+   "form": "Et",
+   "char_start": 159
+  },
+  {
+   "unit": 3,
+   "type": "Connector",
+   "form": "Puis",
+   "char_start": 340
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "Une seule voix : celle du narrateur omniscient",
+  "Pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre à un personnage, alors il ne s’agit pas de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les personnages sont désignés de l’extérieur et décrits par leurs signes physiques, alors c’est le narrateur qui observe leur état intérieur."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe d’apparence ou une comparaison module la description, alors l’interprétation est celle du narrateur."
+  },
+  {
+   "id": "R4",
+   "text": "Si un sujet collectif est décrit sans qu’aucune pensée ne soit formulée, alors aucun point de vue du personnage n’est rapporté."
+  },
+  {
+   "id": "R5",
+   "text": "Si le lexique ne contient ni interjection, ni exclamation, ni terme familier, alors il n’y a pas de superposition des voix."
+  }
+ ],
+ "reasoning": [
+  "« les Roubaud attendaient toujours, avec leurs visages fermés » : l’imparfait et la description extérieur relèvent du récit.",
+  "« comme ensommeillés de … » : la comparaison et la relative sont du narrateur.",
+  "« la voix de l’huissier…sembla les réveiller » : « sembla » signale une lecture extérieure de leur réaction.",
+  "« Ils le suivirent de leurs… » : les gestes sont observés de l’extérieur, sans pensée.",
+  "« puis, ils retombèrent à leur… » : le passé simple clôt la séquence.",
+  "Aucune seconde voix n’est introduite"
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit descriptif, pris en charge par le seul narrateur, qui décrit une attente collective par ses signes extérieurs.",
+ "conversion_notes": []
+}

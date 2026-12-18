@@ -1,0 +1,81 @@
+{
+ "id": "G-0096",
+ "legacy_number": "391",
+ "legacy_header": "CoT- exemple 391 (Germinal, p.208)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "208",
+ "source_reference": "",
+ "paragraph_id": "Germinal_Xe9f1a5de",
+ "text": "– Ah ! sûr !... Je ne connais pas l’autre, mais celle d’ici, je n’en donnerais pas quatre sous, si grosse qu’elle soit. On raconte des histoires...",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 6,
+   "text": "– Ah !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 7,
+   "char_end": 15,
+   "text": "sûr !...",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 16,
+   "char_end": 119,
+   "text": "Je ne connais pas l’autre, mais celle d’ici, je n’en donnerais pas quatre sous, si grosse qu’elle soit.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 120,
+   "char_end": 147,
+   "text": "On raconte des histoires...",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage seule",
+  "oralité forte et médisance de commère",
+  "pas de superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les propos sont à la 1re personne, avec le présent et un déictique de la situation (« d’ici »), alors la parole n’est pas transposée."
+  },
+  {
+   "id": "R3",
+   "text": "Si le conditionnel exprime une hypothèse dans la parole citée, alors il ne signale pas un futur dans le passé du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique d’une femme du coron, qui répond à la remarque précédente sur les dames.",
+  "« Ah ! sûr ! » : l’interjection et l’adverbe d’assentiment sont oraux.",
+  "« Je ne connais pas l’autre » : la 1re personne et le présent sont ceux de la parole.",
+  "« je n’en donnerais pas quatre sous » : le conditionnel appartient à la locutrice et l’expression est familière.",
+  "« On raconte des histoires » : le « on » au présent rapporte la rumeur dans la parole, et non une pensée transposée."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, la 1re personne, le présent et l’interjection.",
+ "conversion_notes": [
+  "forme « Ah ! sûr ! » (Interjection) introuvable dans le passage ni dans les propositions précédentes"
+ ]
+}

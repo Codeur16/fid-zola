@@ -1,0 +1,93 @@
+{
+ "id": "G-0115",
+ "legacy_number": "437",
+ "legacy_header": "CoT- exemple 437 (Germinal, p.589)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "589",
+ "source_reference": "",
+ "paragraph_id": "Germinal_Xfe5d7fa8",
+ "text": "Elle était au bas de la taille, appuyée sur sa pelle ; et un malaise l’envahissait, pendant qu’elle les regardait tous d’un air imbécile, sans obéir. Elles les voyait mal, à la lueur rougeâtre des lampes, entièrement nus comme des bêtes, si noirs, si encrassés de sueur et de charbon, que leur nudité ne la gênait pas. C’était une besogne obscure, des échines de singe qui se tendaient, une vision infernale de membres roussis, s’épuisant au milieu de coups sourds et de gémissements. Mais eux la distinguaient mieux sans doute, car les rivelaines s’arrêtèrent de taper, et ils la plaisantèrent d’avoir ôté sa culotte.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 54,
+   "text": "Elle était au bas de la taille, appuyée sur sa pelle ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 55,
+   "char_end": 149,
+   "text": "et un malaise l’envahissait, pendant qu’elle les regardait tous d’un air imbécile, sans obéir.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 150,
+   "char_end": 318,
+   "text": "Elles les voyait mal, à la lueur rougeâtre des lampes, entièrement nus comme des bêtes, si noirs, si encrassés de sueur et de charbon, que leur nudité ne la gênait pas.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 319,
+   "char_end": 484,
+   "text": "C’était une besogne obscure, des échines de singe qui se tendaient, une vision infernale de membres roussis, s’épuisant au milieu de coups sourds et de gémissements.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 4,
+   "char_start": 485,
+   "char_end": 618,
+   "text": "Mais eux la distinguaient mieux sans doute, car les rivelaines s’arrêtèrent de taper, et ils la plaisantèrent d’avoir ôté sa culotte.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "AttitudeVerb",
+   "form": "un malaise l’envahissait",
+   "char_start": 58
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "description au point de vue interne, avec un effet de vision infernale",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une description suit la perception d’un personnage sans question, exclamation ni lexique propre à sa voix, alors c’est un récit au point de vue interne et non un DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les images (« vision infernale », « échines de singe ») relèvent d’un registre littéraire, alors elles appartiennent au narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si un modalisateur comme « sans doute » est justifié par un fait observé, alors il exprime l’hypothèse du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« un malaise l’envahissait » : le narrateur décrit l’état de Catherine de l’extérieur.",
+  "« voyait » : le verbe de perception oriente la description vers son regard, mais ne rapporte aucune pensée formulée.",
+  "« C’était » : le présentatif ouvre une description imagée et soutenue, sans marque de la voix de la herscheuse.",
+  "« Mais » : avec « sans doute » et « car », le narrateur compare ce que voient les uns et les autres.",
+  "« plaisantèrent » : le passé simple et le discours narrativisé (« la plaisantèrent d’avoir ôté sa culotte ») résument les paroles sans les faire entendre."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, une description au point de vue de Catherine mais prise en charge par le narrateur, sans marque de sa voix.",
+ "conversion_notes": []
+}

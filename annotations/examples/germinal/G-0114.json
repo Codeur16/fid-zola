@@ -1,0 +1,60 @@
+{
+ "id": "G-0114",
+ "legacy_number": "431",
+ "legacy_header": "CoT- exemple 431 (Germinal, p.116)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "116",
+ "source_reference": "",
+ "paragraph_id": "Germinal_Xff40d142",
+ "text": "Trompette, délié, ne bougeait toujours pas. Il demeurait sur le flanc, comme s’il eût continué à sentir le filet l’étreindre, garrotté par la peur.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 43,
+   "text": "Trompette, délié, ne bougeait toujours pas.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 44,
+   "char_end": 147,
+   "text": "Il demeurait sur le flanc, comme s’il eût continué à sentir le filet l’étreindre, garrotté par la peur.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "description de l’animal, avec une comparaison du narrateur",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans question, exclamation ni déictique propre à un personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une comparaison introduite par « comme si » interprète l’attitude d’un animal, alors l’interprétation est celle du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« bougeait » : l’imparfait et la négation décrivent l’immobilité du cheval de l’extérieur.",
+  "« comme s’il eût continué » : la comparaison au subjonctif plus-que-parfait est une tournure soutenue du narrateur.",
+  "« garrotté par la peur » : le participe analyse l’état de l’animal, qui ne peut pas avoir de voix.",
+  "La réplique des ouvriers du contexte précédent est close ; aucune parole ni pensée n’est rapportée ici."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit descriptif, pris en charge par le seul narrateur, qui décrit la peur du cheval.",
+ "conversion_notes": []
+}

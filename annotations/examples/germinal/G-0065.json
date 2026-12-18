@@ -1,0 +1,132 @@
+{
+ "id": "G-0065",
+ "legacy_number": "288",
+ "legacy_header": "CoT- exemple 288 (Germinal, p.453)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "453",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X21f070e7",
+ "text": "Pour elle, toutes les autorités, tous les patrons, c’étaient des gendarmes, un terme de mépris général, dans lequel elle enveloppait les ennemis du peuple. Et elle avait accueilli avec transport la demande d’Étienne : sa maison entière appartenait aux mineurs, elle prêterait gratuitement la salle de bal, elle lancerait ellemême les invitations, puisque la loi l’exigeait. D’ailleurs, tant mieux, si la loi n’était pas contente ! on verrait sa gueule. Dès le lendemain, le jeune homme lui apporta à signer une cinquantaine de lettres, qu’il avait fait copier par les voisins du coron sachant écrire ; et l’on envoya ces lettres, dans les fosses, aux délégués et à des hommes dont on était sûr. L’ordre du jour avoué était de discuter la continuation de la grève ; mais, en réalité, on attendait Pluchart, on comptait sur un discours de lui, pour enlever l’adhésion en masse à l’Internationale.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "sa maison entière appartenait",
+  "end": "on verrait sa gueule"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 155,
+   "text": "Pour elle, toutes les autorités, tous les patrons, c’étaient des gendarmes, un terme de mépris général, dans lequel elle enveloppait les ennemis du peuple.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 156,
+   "char_end": 217,
+   "text": "Et elle avait accueilli avec transport la demande d’Étienne :",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 218,
+   "char_end": 373,
+   "text": "sa maison entière appartenait aux mineurs, elle prêterait gratuitement la salle de bal, elle lancerait ellemême les invitations, puisque la loi l’exigeait.",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 374,
+   "char_end": 430,
+   "text": "D’ailleurs, tant mieux, si la loi n’était pas contente !",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 431,
+   "char_end": 452,
+   "text": "on verrait sa gueule.",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 453,
+   "char_end": 601,
+   "text": "Dès le lendemain, le jeune homme lui apporta à signer une cinquantaine de lettres, qu’il avait fait copier par les voisins du coron sachant écrire ;",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 602,
+   "char_end": 694,
+   "text": "et l’on envoya ces lettres, dans les fosses, aux délégués et à des hommes dont on était sûr.",
+   "label": null
+  },
+  {
+   "n": 7,
+   "char_start": 695,
+   "char_end": 764,
+   "text": "L’ordre du jour avoué était de discuter la continuation de la grève ;",
+   "label": null
+  },
+  {
+   "n": 8,
+   "char_start": 765,
+   "char_end": 894,
+   "text": "mais, en réalité, on attendait Pluchart, on comptait sur un discours de lui, pour enlever l’adhésion en masse à l’Internationale.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 3,
+   "type": "Exclamation",
+   "form": "tant mieux, si la loi n’était pas contente !",
+   "char_start": 386
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (la veuve Désir)"
+ ],
+ "effects": [
+  "oralité",
+  "tonalité comique",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe d’attitude est suivi, après deux-points, de propos aux temps et aux personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le conditionnel exprime un futur dans le passé, alors il fait entendre les promesses du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si un passage à la 3e personne et au passé garde une exclamation et un lexique grossier, alors la voix du personnage se superpose à celle du narrateur."
+  },
+  {
+   "id": "R4",
+   "text": "Si une veuve défie la loi avec des mots crus, alors le passage peut produire une tonalité comique."
+  }
+ ],
+ "reasoning": [
+  "« Pour elle » : le narrateur explique l’emploi du mot « gendarmes » par la veuve ; il analyse son langage de l’extérieur.",
+  "« avait accueilli avec transport » : le verbe d’attitude et les deux-points annoncent la réponse de la veuve ; cette partie relève du récit.",
+  "« sa maison entière appartenait » : après les deux-points, la phrase indépendante à l’imparfait formule la réponse elle-même ; c’est le début du DIL.",
+  "« prêterait », « lancerait » : les conditionnels transposent les futurs de ses promesses (« je prêterai la salle »).",
+  "« D’ailleurs, tant mieux » : le connecteur et l’exclamation font entendre son défi, sans tiret ni guillemets.",
+  "« on verrait sa gueule » : le lexique grossier est celui de la veuve Désir, non du narrateur.",
+  "« apporta » : le passé simple et « le lendemain » ramènent au récit ; le DIL s’arrête à « sa gueule »."
+ ],
+ "expert_answer": "DIL de « sa maison entière appartenait » à « on verrait sa gueule ». On entend l’enthousiasme et le défi de la veuve Désir contre la loi, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

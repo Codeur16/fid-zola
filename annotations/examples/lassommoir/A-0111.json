@@ -1,0 +1,139 @@
+{
+ "id": "A-0111",
+ "legacy_number": "434",
+ "legacy_header": "CoT- exemple 434 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_Xd4efd16b",
+ "text": "Alors, quand Boche fut seul avec les Coupeau, il leur donna des claques sur les épaules, très expansif. Hein ? c’était enlevé ! Sans lui, jamais ils n’auraient eu leur papier ni leur plafond. Avaient-ils remarqué comme le propriétaire l’avait consulté du coin de l’œil et s’était brusquement décidé en le voyant sourire ? Puis, en confidence, il avoua être le vrai maître de la maison : il décidait des congés, louait si les gens lui plaisaient, touchait les termes qu’il gardait des quinze jours dans sa commode. Le soir, les Coupeau, pour remercier les Boche, crurent poli de leur envoyer deux litres de vin. Ça méritait un cadeau.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Hein ? c’était enlevé",
+  "end": "en le voyant sourire"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 103,
+   "text": "Alors, quand Boche fut seul avec les Coupeau, il leur donna des claques sur les épaules, très expansif.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 104,
+   "char_end": 110,
+   "text": "Hein ?",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 111,
+   "char_end": 127,
+   "text": "c’était enlevé !",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 128,
+   "char_end": 191,
+   "text": "Sans lui, jamais ils n’auraient eu leur papier ni leur plafond.",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 192,
+   "char_end": 321,
+   "text": "Avaient-ils remarqué comme le propriétaire l’avait consulté du coin de l’œil et s’était brusquement décidé en le voyant sourire ?",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 322,
+   "char_end": 386,
+   "text": "Puis, en confidence, il avoua être le vrai maître de la maison :",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 387,
+   "char_end": 513,
+   "text": "il décidait des congés, louait si les gens lui plaisaient, touchait les termes qu’il gardait des quinze jours dans sa commode.",
+   "label": null
+  },
+  {
+   "n": 7,
+   "char_start": 514,
+   "char_end": 610,
+   "text": "Le soir, les Coupeau, pour remercier les Boche, crurent poli de leur envoyer deux litres de vin.",
+   "label": null
+  },
+  {
+   "n": 8,
+   "char_start": 611,
+   "char_end": 633,
+   "text": "Ça méritait un cadeau.",
+   "label": null
+  }
+ ],
+ "speaker": "Boche",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Interjection",
+   "form": "Hein ?",
+   "char_start": 104
+  },
+  {
+   "unit": 2,
+   "type": "Exclamation",
+   "form": "c’était enlevé !",
+   "char_start": 111
+  },
+  {
+   "unit": 4,
+   "type": "Question",
+   "form": "Avaient-ils remarqué",
+   "char_start": 192
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Boche)"
+ ],
+ "effects": [
+  "oralité",
+  "superposition des voix",
+  "tonalité comique : la vantardise du concierge"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un geste expansif est suivi, sans verbe introducteur ni guillemets, d’une interjection, d’exclamations et de questions aux temps transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une question s’adresse à des interlocuteurs présents à la 3e personne (« Avaient-ils remarqué »), alors elle transpose une parole adressée."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe de parole suivi d’un infinitif (« avoua être ») résume la suite, alors le discours devient narrativisé et le DIL s’arrête."
+  }
+ ],
+ "reasoning": [
+  "« donna » : le passé simple décrit le geste de Boche ; cette phrase relève du récit.",
+  "« Hein ? » : l’interjection interpellatrice fait entendre Boche ; c’est le début du DIL.",
+  "« c’était enlevé ! » : l’exclamation et l’expression familière célèbrent l’affaire comme une victoire personnelle.",
+  "« n’auraient eu » : le conditionnel passé transpose « sans moi, jamais vous n’auriez eu… », avec « lui » pour « moi ».",
+  "« Avaient-ils remarqué » : la question, sans tiret, transpose « Avez-vous remarqué ? » ; elle clôt le DIL.",
+  "« avoua » : « il avoua être » résume la confidence ; on revient au discours indirect. « Ça méritait un cadeau » est un second îlot bref, du point de vue des Coupeau."
+ ],
+ "expert_answer": "DIL de « Hein ? c’était enlevé » à « en le voyant sourire ». On entend Boche se vanter auprès des Coupeau d’avoir obtenu le papier et le plafond, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

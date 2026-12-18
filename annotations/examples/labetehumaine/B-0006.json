@@ -1,0 +1,116 @@
+{
+ "id": "B-0006",
+ "legacy_number": "027",
+ "legacy_header": "CoT- exemple 027 (La bête humaine, p. 25)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "25",
+ "source_reference": "L.B.H., P.25",
+ "paragraph_id": "LaBeteHumaine_Xd24e9ed5",
+ "text": "Sans doute, conclut-il, toutes les femmes ne voudraient pas tenir les cabinets. Mais il n’y a pas de sot métier.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "sans doute",
+  "end": "sot métier"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 79,
+   "text": "Sans doute, conclut-il, toutes les femmes ne voudraient pas tenir les cabinets.",
+   "label": "DIL"
+  },
+  {
+   "n": 1,
+   "char_start": 80,
+   "char_end": 112,
+   "text": "Mais il n’y a pas de sot métier.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Roubaud",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Incise",
+   "form": "conclut-il",
+   "char_start": 12
+  },
+  {
+   "unit": 0,
+   "type": "FamiliarLexicon",
+   "form": "les cabinets",
+   "char_start": 66
+  },
+  {
+   "unit": 1,
+   "type": "FamiliarLexicon",
+   "form": "il n’y a pas de sot métier",
+   "char_start": 85
+  },
+  {
+   "unit": 1,
+   "type": "FamiliarLexicon",
+   "form": "sot métier",
+   "char_start": 101
+  }
+ ],
+ "mark_types_shown": [
+  "Conditional",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Conditional",
+   "cue": "Temps verbaux : conditionnel présent et présent de l’indicatif"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne uniquement dans l’incise"
+  }
+ ],
+ "types_asserted_absent": [
+  "Colon",
+  "QuoteOrDash",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Roubaud)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Mise en scène du raisonnement du personnage",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole en incise apparaît dans un propos sans guillemets ni tirets, alors le propos qui l’encadre peut-être du DIL et l’incise l’introduit."
+  },
+  {
+   "id": "R2",
+   "text": "Si un adverbe d’énonciation « sans doute » ouvre un propos concessif, puis qu’un connecteur « mais » ouvre une conclusion, alors le passage rend un raisonnement que le personnage mène à voix haute ou intérieurement."
+  },
+  {
+   "id": "R3",
+   "text": "Si un propos contient un vocabulaire familier et une formule proverbiale, alors il fait entendre le langage du personnage plutôt que celui du narrateur."
+  },
+  {
+   "id": "R4",
+   "text": "Si les temps du propos ne sont pas transposés « présent, conditionnel » alors que l’incise est au présent, alors le DIL se rapproche du discours direct et se reconnaît surtout à l’absence de marques typographiques."
+  }
+ ],
+ "reasoning": [
+  "« sans doute » : l’expression ouvre une concession. C’est le début du DIL, introduit par l’incise « conclut-il ».",
+  "« conclut-il » : ce verbe de parole attribue le propos à un personnage et en indique la fonction, qui est de tirer une conclusion. Il est placé en incise, c’est pourquoi le DIL ne commence pas après un verbe introducteur.",
+  "« toutes les femmes ne voudraient pas tenir les cabinets » : le conditionnel exprime une hypothèse. Au DD, on aurait la même forme : le temps n’est donc pas transposés.",
+  "« les cabinets » : ce mot familier fait entendre le parler du personnage",
+  "Le passage rend la façon dont le personnage argumente, en reconnaissant une objection avant de la dépasser."
+ ],
+ "expert_answer": "DIL de « sans doute…sot métier », introduit par l’incise. On entend le raisonnement du personnage, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

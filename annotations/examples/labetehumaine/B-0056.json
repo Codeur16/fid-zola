@@ -1,0 +1,128 @@
+{
+ "id": "B-0056",
+ "legacy_number": "253",
+ "legacy_header": "CoT- exemple 253 (La Bête humaine, p.216)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "216",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X87eaa1db",
+ "text": "Toute cette affaire, depuis trois semaines, hantait Jacques d’un malaise, comme si elle avait pu finir par tourner contre lui. Cela était déraisonnable, car il n’avait rien à se reprocher, pas même d’avoir gardé le silence ; et, pourtant, il n’entrait chez le juge qu’avec le petit frisson du coupable, qui craint de voir son crime découvert ; et il se défendait contre les questions, il se surveillait, de peur d’en trop dire. Lui aussi aurait pu tuer : cela ne se lisait-il pas dans ses yeux ? Rien ne lui était plus désagréable que ces citations en justice, il en éprouvait une sorte de colère, ayant hâte, disait-il, qu’on ne le tourmentât plus, avec des histoires qui ne le regardaient pas.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Lui aussi aurait pu tuer",
+  "end": "dans ses yeux"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 126,
+   "text": "Toute cette affaire, depuis trois semaines, hantait Jacques d’un malaise, comme si elle avait pu finir par tourner contre lui.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 127,
+   "char_end": 224,
+   "text": "Cela était déraisonnable, car il n’avait rien à se reprocher, pas même d’avoir gardé le silence ;",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 225,
+   "char_end": 343,
+   "text": "et, pourtant, il n’entrait chez le juge qu’avec le petit frisson du coupable, qui craint de voir son crime découvert ;",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 344,
+   "char_end": 427,
+   "text": "et il se défendait contre les questions, il se surveillait, de peur d’en trop dire.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 428,
+   "char_end": 454,
+   "text": "Lui aussi aurait pu tuer :",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 455,
+   "char_end": 495,
+   "text": "cela ne se lisait-il pas dans ses yeux ?",
+   "label": "DIL"
+  },
+  {
+   "n": 6,
+   "char_start": 496,
+   "char_end": 695,
+   "text": "Rien ne lui était plus désagréable que ces citations en justice, il en éprouvait une sorte de colère, ayant hâte, disait-il, qu’on ne le tourmentât plus, avec des histoires qui ne le regardaient pas.",
+   "label": null
+  }
+ ],
+ "speaker": "Jacques",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "AttitudeVerb",
+   "form": "hantait Jacques d’un malaise",
+   "char_start": 44
+  },
+  {
+   "unit": 5,
+   "type": "Question",
+   "form": "cela ne se lisait-il pas dans ses yeux ?",
+   "char_start": 455
+  }
+ ],
+ "mark_types_shown": [
+  "Incise"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Incise",
+   "cue": "Incise : « disait-il »"
+  }
+ ],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Jacques)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "question rhétorique",
+  "tonalité tragique : l’obsession du meurtre affleure dans la conscience de Jacques"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si la description d’un malaise est suivie, sans verbe introducteur, ni guillemets, ni tirets, d’une question aux temps et aux personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une question n’attend pas de réponse d’un interlocuteur, alors elle exprime la crainte intime du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si un personnage se reconnaît capable de tuer, alors le passage peut produire une tonalité tragique."
+  }
+ ],
+ "reasoning": [
+  "« hantait Jacques d’un malaise » : le narrateur nomme le personnage et décrit son état intérieur ; cette partie relève du récit.",
+  "« Cela était déraisonnable, car il n’avait rien à se reprocher » : le connecteur argumentatif peut déjà suivre le raisonnement de Jacques, mais la phrase reste proche de l’analyse du narrateur.",
+  "« Lui aussi aurait pu tuer » : le pronom tonique et le conditionnel passé formulent brutalement la pensée obsédante ; c’est le début du DIL.",
+  "« cela ne se lisait-il pas dans ses yeux ? » : la question rhétorique est celle de Jacques, qui craint d’être deviné ; au discours direct, on aurait « cela ne se lit-il pas dans mes yeux ? ».",
+  "« Rien ne lui était plus désagréable » : le narrateur reprend l’analyse ; le DIL s’arrête à « dans ses yeux ».",
+  "« disait-il » : l’incise attribue la fin de phrase aux propos de Jacques, mais elle relève d’un autre segment, signalé ici sans être délimité."
+ ],
+ "expert_answer": "DIL de « Lui aussi aurait pu tuer » à « dans ses yeux ». On entend la pensée angoissée de Jacques, qui se sait capable de meurtre et craint qu’on le lise en lui, à travers la voix du narrateur.",
+ "conversion_notes": [
+  "forme « disait-il » (Incise) introuvable dans le passage ni dans les propositions précédentes"
+ ]
+}

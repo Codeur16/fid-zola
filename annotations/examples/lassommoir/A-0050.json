@@ -1,0 +1,93 @@
+{
+ "id": "A-0050",
+ "legacy_number": "239",
+ "legacy_header": "CoT- exemple 239 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X2ed8ad03",
+ "text": "Derrière elle, le lavoir reprenait son bruit énorme d’écluse. Les laveuses avaient mangé leur pain, bu leur vin, et elles tapaient plus dur, les faces allumées, égayées par le coup de torchon de Gervaise et de Virginie. Le long des baquets, de nouveau, s’agitaient une fureur de bras, des profils anguleux de marionnettes aux reins cassés, aux épaules déjetées, se pliant violemment comme sur des charnières. Les conversations continuaient d’un bout à l’autre des allées. Les voix, les rires, les mots gras, se mêlaient dans le grand gargouillement de l’eau. Les robinets crachaient, les seaux jetaient des flaquées, une rivière coulait sous les batteries.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 61,
+   "text": "Derrière elle, le lavoir reprenait son bruit énorme d’écluse.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 62,
+   "char_end": 219,
+   "text": "Les laveuses avaient mangé leur pain, bu leur vin, et elles tapaient plus dur, les faces allumées, égayées par le coup de torchon de Gervaise et de Virginie.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 220,
+   "char_end": 408,
+   "text": "Le long des baquets, de nouveau, s’agitaient une fureur de bras, des profils anguleux de marionnettes aux reins cassés, aux épaules déjetées, se pliant violemment comme sur des charnières.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 409,
+   "char_end": 471,
+   "text": "Les conversations continuaient d’un bout à l’autre des allées.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 4,
+   "char_start": 472,
+   "char_end": 558,
+   "text": "Les voix, les rires, les mots gras, se mêlaient dans le grand gargouillement de l’eau.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 5,
+   "char_start": 559,
+   "char_end": 656,
+   "text": "Les robinets crachaient, les seaux jetaient des flaquées, une rivière coulait sous les batteries.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "tableau animé du lavoir, avec accumulation",
+  "pas d’effet d’oralité : les conversations sont seulement évoquées"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si des noms de parole comme « conversations » ou « voix » ne sont suivis d’aucun contenu rapporté, alors il n’y a ni discours indirect ni DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si une image familière est intégrée à la description, sans exclamation ni rupture de ton, alors elle relève du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« Derrière elle, le lavoir reprenait son bruit énorme d’écluse » : la métaphore et l’imparfait de tableau sont du narrateur.",
+  "« coup de torchon » : l’expression familière désigne la bataille avec humour, mais reste dans la phrase du narrateur.",
+  "« Les conversations continuaient » : les paroles sont évoquées sans être rapportées.",
+  "« des profils anguleux de marionnettes » : la comparaison picturale relève de la description.",
+  "« Les robinets crachaient » : l’accumulation de verbes clôt le tableau sans voix de personnage."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit descriptif, pris en charge par le seul narrateur, qui peint le lavoir après la bataille.",
+ "conversion_notes": []
+}

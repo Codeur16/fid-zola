@@ -1,0 +1,101 @@
+{
+ "id": "G-0020",
+ "legacy_number": "076",
+ "legacy_header": "CoT- exemple 076 (Germinal, p. 20)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "20",
+ "source_reference": "p.20",
+ "paragraph_id": "Germinal_X21c9a28a",
+ "text": "– C’est du charbon... J’en ai dans la carcasse de quoi me chauffer jusqu’à la fin de mes jours. Et voilà cinq ans que je ne remets pas les pieds au fond. J’avais ça en magasin, paraît-il, sans même m’en douter. Bah ! ça conserve !",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 21,
+   "text": "– C’est du charbon...",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 22,
+   "char_end": 95,
+   "text": "J’en ai dans la carcasse de quoi me chauffer jusqu’à la fin de mes jours.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 96,
+   "char_end": 153,
+   "text": "Et voilà cinq ans que je ne remets pas les pieds au fond.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 154,
+   "char_end": 210,
+   "text": "J’avais ça en magasin, paraît-il, sans même m’en douter.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 4,
+   "char_start": 211,
+   "char_end": 216,
+   "text": "Bah !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 5,
+   "char_start": 217,
+   "char_end": 230,
+   "text": "ça conserve !",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "Voix du personnage seule, sans voix du narrateur",
+  "Oralité forte"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le passage est à la 1ere personne, alors la parole n’est pas transposée à la 3e personne."
+  },
+  {
+   "id": "R3",
+   "text": "Si le présent et le présentatif sont les repères du locuteur, rattachés par le tiret, alors il n’y a pas de discordance énonciative avec un récit au passé."
+  },
+  {
+   "id": "R4",
+   "text": "Si « paraît-il » est une incise du locuteur sur son propre propos, et non un verbe de parole du narrateur, alors il ne signale ni le discours indirect, ni l’hétérogénéité attributive."
+  },
+  {
+   "id": "R5",
+   "text": "Si une interjection, des exclamations et un lexique familier figurent dans une réplique introduite par un tiret, alors ils sont attribués au locuteur par cette marque et ne signalent pas un DIL."
+  }
+ ],
+ "reasoning": [
+  "« - C’est du charbon… » : le tiret ouvre la réplique. Le présentatif et les points de suspensions sont ceux d’une parole.",
+  "« J’en ai dans la carcasse de quoi me chauffer » : la 1ere personne et l’image familière appartiennent au locuteur.",
+  "« voilà cinq… au fond » : le présentatif et le présent situent la durée depuis la parole.",
+  "« paraît-il » : l’incise exprime le doute du locuteur lui-même.",
+  "« Bah ! ça conserve ! » l’interjection et l’exclamation concluent sur un ton ironique.",
+  "Au DIL, le même contenu serait à la 3e personne et à l’imparfait et sans tiret."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, la 1ere personne, le présent, l’interjection et les exclamations.",
+ "conversion_notes": []
+}

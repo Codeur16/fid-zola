@@ -1,0 +1,194 @@
+{
+ "id": "A-0090",
+ "legacy_number": "384",
+ "legacy_header": "CoT- exemple 384 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X57b082ca",
+ "text": "Les effilés de Mme Lerat devaient avoir trempé dans le café. La robe écrue de Mme Fauconnier était pleine de sauce. Le châle vert de maman Coupeau, tombé d’une chaise, venait d’être retrouvé dans un coin, roulé et piétiné. Mais c’était surtout Mme Lorilleux qui ne décolérait pas. Elle avait une tache dans le dos, on avait beau lui jurer que non, elle la sentait. Et elle finit, en se tordant devant une glace, par l’apercevoir. – Qu’est-ce que je disais ? cria-t-elle. C’est du jus de poulet. Le garçon payera la robe. Je lui ferai plutôt un procès... Ah ! la journée est complète. J’aurais mieux fait de rester couchée... Je m’en vais, d’abord. J’en ai assez, de leur fichue noce !",
+ "verdict": "DIL_AMBIGUOUS",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Les effilés de Mme Lerat",
+  "end": "roulé et piétiné"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 60,
+   "text": "Les effilés de Mme Lerat devaient avoir trempé dans le café.",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 1,
+   "char_start": 61,
+   "char_end": 115,
+   "text": "La robe écrue de Mme Fauconnier était pleine de sauce.",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 2,
+   "char_start": 116,
+   "char_end": 222,
+   "text": "Le châle vert de maman Coupeau, tombé d’une chaise, venait d’être retrouvé dans un coin, roulé et piétiné.",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 3,
+   "char_start": 223,
+   "char_end": 280,
+   "text": "Mais c’était surtout Mme Lorilleux qui ne décolérait pas.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 281,
+   "char_end": 364,
+   "text": "Elle avait une tache dans le dos, on avait beau lui jurer que non, elle la sentait.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 365,
+   "char_end": 429,
+   "text": "Et elle finit, en se tordant devant une glace, par l’apercevoir.",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 430,
+   "char_end": 457,
+   "text": "– Qu’est-ce que je disais ?",
+   "label": null
+  },
+  {
+   "n": 7,
+   "char_start": 458,
+   "char_end": 470,
+   "text": "cria-t-elle.",
+   "label": null
+  },
+  {
+   "n": 8,
+   "char_start": 471,
+   "char_end": 494,
+   "text": "C’est du jus de poulet.",
+   "label": null
+  },
+  {
+   "n": 9,
+   "char_start": 495,
+   "char_end": 520,
+   "text": "Le garçon payera la robe.",
+   "label": null
+  },
+  {
+   "n": 10,
+   "char_start": 521,
+   "char_end": 553,
+   "text": "Je lui ferai plutôt un procès...",
+   "label": null
+  },
+  {
+   "n": 11,
+   "char_start": 554,
+   "char_end": 558,
+   "text": "Ah !",
+   "label": null
+  },
+  {
+   "n": 12,
+   "char_start": 559,
+   "char_end": 583,
+   "text": "la journée est complète.",
+   "label": null
+  },
+  {
+   "n": 13,
+   "char_start": 584,
+   "char_end": 624,
+   "text": "J’aurais mieux fait de rester couchée...",
+   "label": null
+  },
+  {
+   "n": 14,
+   "char_start": 625,
+   "char_end": 647,
+   "text": "Je m’en vais, d’abord.",
+   "label": null
+  },
+  {
+   "n": 15,
+   "char_start": 648,
+   "char_end": 684,
+   "text": "J’en ai assez, de leur fichue noce !",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [
+  "Exclamation",
+  "Incise",
+  "Question"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Question",
+   "cue": "Question : « Qu’est-ce que je disais ? »"
+  },
+  {
+   "type": "Incise",
+   "cue": "Incise : « cria-t-elle »"
+  },
+  {
+   "type": "Exclamation",
+   "cue": "Exclamation : « J’en ai assez, de leur fichue noce ! »"
+  }
+ ],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (?)"
+ ],
+ "effects": [
+  "ambiguïté entre l’inventaire du narrateur et les constats des dames",
+  "tonalité comique : la noce s’achève en revue des taches",
+  "accumulation"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si l’annonce d’une recherche de taches est suivie de phrases indépendantes qui en donnent les résultats aux temps transposés, sans guillemets ni tirets, alors elles peuvent représenter le point de vue des personnages."
+  },
+  {
+   "id": "R2",
+   "text": "Si un modal de supposition (« devaient avoir trempé ») exprime une conjecture que le narrateur omniscient n’aurait pas à faire, alors il peut faire entendre la voix des personnages."
+  },
+  {
+   "id": "R3",
+   "text": "S’il n’y a ni interrogation, ni exclamation, ni lexique familier dans ces phrases, alors le passage reste ambigu entre le DIL et le récit."
+  },
+  {
+   "id": "R4",
+   "text": "Si un tiret, une incise et la 1re personne apparaissent, alors le discours direct commence."
+  }
+ ],
+ "reasoning": [
+  "« devaient avoir trempé » : la supposition est celle des dames qui cherchent d’où viennent leurs taches, non un fait établi par le narrateur ; c’est le début possible du DIL.",
+  "« était pleine de sauce », « venait d’être retrouvé » : l’inventaire suit les découvertes successives des invitées, comme des constats transposés.",
+  "Toutefois, ces phrases sont neutres, sans exclamation ni lexique familier ; le narrateur pourrait aussi dresser lui-même la liste.",
+  "« Mais c’était surtout Mme Lorilleux qui ne décolérait pas » : le narrateur reprend la parole pour isoler un personnage.",
+  "« on avait beau lui jurer que non, elle la sentait » : cette phrase fait aussi entendre l’obstination de Mme Lorilleux, second îlot possible de DIL.",
+  "« – » : le tiret, l’incise « cria-t-elle » et la 1re personne ouvrent ensuite un discours direct."
+ ],
+ "expert_answer": "DIL ambigu de « Les effilés de Mme Lerat » à « roulé et piétiné ». On peut entendre les constats indignés des dames à travers l’inventaire du narrateur, mais aucune marque d’oralité ne permet de trancher.",
+ "conversion_notes": [
+  "forme « Qu’est-ce que je disais ? » (Question) introuvable dans le passage ni dans les propositions précédentes",
+  "forme « cria-t-elle » (Incise) introuvable dans le passage ni dans les propositions précédentes",
+  "forme « J’en ai assez, de leur fichue noce ! » (Exclamation) introuvable dans le passage ni dans les propositions précédentes"
+ ]
+}

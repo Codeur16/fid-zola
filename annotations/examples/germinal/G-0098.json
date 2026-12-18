@@ -1,0 +1,113 @@
+{
+ "id": "G-0098",
+ "legacy_number": "397",
+ "legacy_header": "CoT- exemple 397 (Germinal, p.138)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "138",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X7f8f0145",
+ "text": "Les regards d’Étienne remontaient du canal au coron, bâti sur le plateau, et dont il distinguait seulement les tuiles rouges. Puis, ils revenaient vers le Voreux, s’arrêtaient, en bas de la pente argileuse, à deux énormes tas de briques, fabriquées et cuites sur place. Un embranchement du chemin de fer de la Compagnie passait derrière une palissade, desservant la fosse. On devait descendre les derniers mineurs de la coupe à terre. Seul, un wagon que poussaient des hommes, jetait un cri aigu. Ce n’était plus l’inconnu des ténèbres, les tonnerres inexplicables, les flamboiements d’astres ignorés. Au loin, les hauts fourneaux et les fours à coke avaient pâli avec l’aube. Il ne restait là, sans un arrêt, que l’échappement de la pompe, soufflant toujours de la même haleine grosse et longue, l’haleine d’un ogre dont il distinguait la buée grise maintenant, et que rien ne pouvait repaître.",
+ "verdict": "DIL_AMBIGUOUS",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Ce n’était plus l’inconnu",
+  "end": "flamboiements d’astres ignorés"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 125,
+   "text": "Les regards d’Étienne remontaient du canal au coron, bâti sur le plateau, et dont il distinguait seulement les tuiles rouges.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 126,
+   "char_end": 269,
+   "text": "Puis, ils revenaient vers le Voreux, s’arrêtaient, en bas de la pente argileuse, à deux énormes tas de briques, fabriquées et cuites sur place.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 270,
+   "char_end": 372,
+   "text": "Un embranchement du chemin de fer de la Compagnie passait derrière une palissade, desservant la fosse.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 373,
+   "char_end": 434,
+   "text": "On devait descendre les derniers mineurs de la coupe à terre.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 435,
+   "char_end": 496,
+   "text": "Seul, un wagon que poussaient des hommes, jetait un cri aigu.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 497,
+   "char_end": 601,
+   "text": "Ce n’était plus l’inconnu des ténèbres, les tonnerres inexplicables, les flamboiements d’astres ignorés.",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 6,
+   "char_start": 602,
+   "char_end": 676,
+   "text": "Au loin, les hauts fourneaux et les fours à coke avaient pâli avec l’aube.",
+   "label": null
+  },
+  {
+   "n": 7,
+   "char_start": 677,
+   "char_end": 895,
+   "text": "Il ne restait là, sans un arrêt, que l’échappement de la pompe, soufflant toujours de la même haleine grosse et longue, l’haleine d’un ogre dont il distinguait la buée grise maintenant, et que rien ne pouvait repaître.",
+   "label": null
+  }
+ ],
+ "speaker": "Étienne",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Étienne)"
+ ],
+ "effects": [
+  "ambiguïté entre la description du narrateur et la prise de conscience d’Étienne",
+  "contraste entre la nuit fantastique et le jour démystifiant",
+  "métaphore de l’ogre"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une description est rapportée au regard d’un personnage (« Les regards d’Étienne »), puis qu’une phrase au présentatif (« Ce n’était plus ») oppose ce qu’il voit à ce qu’il imaginait, alors elle peut représenter sa pensée."
+  },
+  {
+   "id": "R2",
+   "text": "Si le déictique « maintenant » accompagne un imparfait, alors le repère temporel du personnage se superpose à la narration."
+  },
+  {
+   "id": "R3",
+   "text": "S’il n’y a ni interrogation, ni exclamation, ni lexique familier, alors le passage reste ambigu entre le DIL et le récit focalisé."
+  }
+ ],
+ "reasoning": [
+  "« Les regards d’Étienne remontaient » : le narrateur annonce que la description suit le regard du personnage ; c’est du récit focalisé.",
+  "« On devait descendre les derniers mineurs » : le modal à l’imparfait peut traduire une supposition d’Étienne, mais il reste neutre.",
+  "« Ce n’était plus l’inconnu des ténèbres » : la négation « ne… plus » oppose la vision du jour aux terreurs de la nuit vécues par Étienne ; c’est le début possible du DIL.",
+  "« les tonnerres inexplicables, les flamboiements d’astres ignorés » : l’accumulation reprend les impressions du personnage à son arrivée nocturne.",
+  "« maintenant » : le déictique associé à l’imparfait « distinguait » fait coïncider le moment du récit avec celui du personnage.",
+  "Toutefois, la syntaxe soutenue et l’absence d’exclamation permettent aussi de lire un commentaire du narrateur."
+ ],
+ "expert_answer": "DIL ambigu de « Ce n’était plus l’inconnu » à « flamboiements d’astres ignorés ». On peut percevoir la prise de conscience d’Étienne, qui voit au jour ce qui l’effrayait la nuit, mais aucune marque d’oralité ne permet de trancher.",
+ "conversion_notes": []
+}

@@ -1,0 +1,86 @@
+{
+ "id": "B-0025",
+ "legacy_number": "080",
+ "legacy_header": "CoT- exemple 080 (La bête humaine, p. 614)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "614",
+ "source_reference": "P.614",
+ "paragraph_id": "LaBeteHumaine_X6120e55c",
+ "text": "Et, dès le lendemain, le médecin avait cru pouvoir répondre de Jacques, même en huit jours il comptait le remettre sur pied : un véritable miracle, à peine de légers désordres intérieurs.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "un véritable",
+  "end": "désordres intérieurs"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 125,
+   "text": "Et, dès le lendemain, le médecin avait cru pouvoir répondre de Jacques, même en huit jours il comptait le remettre sur pied :",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 126,
+   "char_end": 187,
+   "text": "un véritable miracle, à peine de légers désordres intérieurs.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Colon",
+   "form": ":",
+   "char_start": 124
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (le médecin)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Superposition des voix",
+  "Admiration"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si des propos rapportés au discours indirect sont suivis, après deux points, d’un bilan sans verbe introducteur, ni guillemets, ni tirets, alors il peut s’agir du DIL"
+  },
+  {
+   "id": "R2",
+   "text": "Si une phrase nominale formule un constat évaluatif, alors elle fait entendre le jugement du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si une exagération et une minimisation se suivent pour qualifier un état de santé, alors elles expriment l’appréciation du personnage."
+  },
+  {
+   "id": "R4",
+   "text": "Si un personnage juge qu’une guérison relève du miracle et que les troubles restants sont légers, alors le passage peut produire un effet d’admiration."
+  }
+ ],
+ "reasoning": [
+  "« le médecin avait cru pouvoir répondre de … pied » : le narrateur rapporte l’opinion du médecin au discours indirect, avec des verbes d’opinion et de projet.",
+  "« : un véritable miracle » : les deux points font passer du projet au jugement qui le motive. C’est le début du DIL.",
+  "« un véritable…intérieurs » : les phrases nominales ne portent ni temps ni personne. Au DD, on pourrait avoir : « c’est un véritable miracle, il n’a presque que de légers désordres intérieurs ».",
+  "« véritable » : l’adjectif renforce l’enthousiasme. Le narrateur ne reprend pas cette évaluation à son compte.",
+  "« à peine de légers désordres » : la minimisation donne à la guérison l’allure d’une formalité. Elle fait entendre le point de vue du médecin et sa conviction professionnelle.",
+  "« intérieur » : l’adjectif précise la nature des troubles. Il renvoie à des lésions que seul le médecin peut observer."
+ ],
+ "expert_answer": "DIL de « un véritable miracle » à « légers désordres intérieur ». On entend le diagnostic enthousiaste du médecin à travers la voix du narrateur, avec une tonalité admirative.",
+ "conversion_notes": []
+}

@@ -1,0 +1,115 @@
+{
+ "id": "B-0030",
+ "legacy_number": "085",
+ "legacy_header": "CoT- exemple 085 (La bête humaine, p.663)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "663",
+ "source_reference": "P.663",
+ "paragraph_id": "LaBeteHumaine_Xa32eed54",
+ "text": "Il en éprouvait une surprise d’orgueil, un grandissement de sa souveraineté de mâle. La femme, il l’avait tuée, il la possédait, comme il désirait depuis si longtemps la posséder, tout entière, jusqu’à l’anéantir. Elle n’était plus, elle ne serait jamais plus à personne.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "la femme",
+  "end": "à personne"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 84,
+   "text": "Il en éprouvait une surprise d’orgueil, un grandissement de sa souveraineté de mâle.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 85,
+   "char_end": 213,
+   "text": "La femme, il l’avait tuée, il la possédait, comme il désirait depuis si longtemps la posséder, tout entière, jusqu’à l’anéantir.",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 214,
+   "char_end": 271,
+   "text": "Elle n’était plus, elle ne serait jamais plus à personne.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Jacques",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [
+  "Conditional",
+  "Imperfect",
+  "Pluperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbaux : plus-que-parfait, imparfait et conditionnel"
+  },
+  {
+   "type": "Pluperfect",
+   "cue": "Temps verbaux : plus-que-parfait, imparfait et conditionnel"
+  },
+  {
+   "type": "Conditional",
+   "cue": "Temps verbaux : plus-que-parfait, imparfait et conditionnel"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Jacques)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Tonalité tragique",
+  "Oralité",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si la description d’un sentiment est suivie, sans verbe introducteur, ni guillemets, ni tirets, de propositions aux temps et aux personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une dislocation avec reprise pronominale ouvre le passage, alors elle imite la formulation spontanée de la pensée du personnage"
+  },
+  {
+   "id": "R3",
+   "text": "Si le conditionnel exprime un futur dans le passé, alors il fait entendre la conviction du personnage sur l’avenir"
+  },
+  {
+   "id": "R4",
+   "text": "Si des propositions courtes sont juxtaposées et si un même verbe est répété, alors elles suivent le mouvement obsessionnel de la pensée du personnage."
+  },
+  {
+   "id": "R5",
+   "text": "Si un personnage lie la possession d’un être à sa destruction, avec des négations absolues, alors le passage peut produire une tonalité tragique."
+  }
+ ],
+ "reasoning": [
+  "« Il en éprouvait une surprise d’orgueil… » : le narrateur décrit l’état intérieur du personnage. Cette partie relève du récit et prépare l’expression de sa pensée.",
+  "« la femme, il l’avait tuée » : la dislocation met en relief l’objet de sa pensée. Le personnage énonce son acte comme un fait accompli. C’est le début du DIL.",
+  "« avait tuée, possédait, désirait, n’était plus, ne serait » : les temps et la personne sont transposés.",
+  "« il la possédait, comme il désirait depuis si longtemps la posséder » : la reprise du verbe « posséder » insiste sur un désir ancien, enfin satisfait. L’adverbe « si longtemps » exprime l’impatience de Jacques.",
+  "« tout entière, jusqu’à l’anéantir » : la gradation lie la possession à l’anéantissement.",
+  "« Elle n’était plus, elle ne serait jamais plus à personne » : le conditionnel et la négation absolue expriment la certitude que plus aucun homme ne la possédera.",
+  "L’association de l’orgueil, de la possession et de la mort donne au passage sa tonalité tragique."
+ ],
+ "expert_answer": "DIL de « La femme » à « à personne ». On entend la jouissance et la certitude possessive de Jacques après le meurtre, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

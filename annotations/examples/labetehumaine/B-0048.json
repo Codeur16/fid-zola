@@ -1,0 +1,105 @@
+{
+ "id": "B-0048",
+ "legacy_number": "229",
+ "legacy_header": "CoT- exemple 229 (La Bête humaine, p.338)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "338",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X1d85bceb",
+ "text": "Il se mit à rire, car il ne se cachait pas, il avait dû lui confier sa liaison avec Philomène Sauvagnat, pour qu’il ne s’étonnât point de le voir découcher si souvent, les nuits où il allait la retrouver. Comme elle occupait, chez son frère, une pièce du rez-de-chaussée, près de la cuisine, il n’avait qu’à taper au volet : elle ouvrait, il entrait d’une enjambée, simplement. C’était par là, disait-on, que toutes les équipes de la gare avaient sauté. Mais, maintenant, elle s’en tenait au chauffeur, qui suffisait, semblait-il.",
+ "verdict": "DIL_AMBIGUOUS",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "C’était par là",
+  "end": "qui suffisait, semblait-il"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 204,
+   "text": "Il se mit à rire, car il ne se cachait pas, il avait dû lui confier sa liaison avec Philomène Sauvagnat, pour qu’il ne s’étonnât point de le voir découcher si souvent, les nuits où il allait la retrouver.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 205,
+   "char_end": 324,
+   "text": "Comme elle occupait, chez son frère, une pièce du rez-de-chaussée, près de la cuisine, il n’avait qu’à taper au volet :",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 325,
+   "char_end": 377,
+   "text": "elle ouvrait, il entrait d’une enjambée, simplement.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 378,
+   "char_end": 453,
+   "text": "C’était par là, disait-on, que toutes les équipes de la gare avaient sauté.",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 4,
+   "char_start": 454,
+   "char_end": 530,
+   "text": "Mais, maintenant, elle s’en tenait au chauffeur, qui suffisait, semblait-il.",
+   "label": "DIL_AMBIGUOUS"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 3,
+   "type": "Incise",
+   "form": "disait-on",
+   "char_start": 394
+  },
+  {
+   "unit": 4,
+   "type": "Incise",
+   "form": "semblait-il",
+   "char_start": 518
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (?)"
+ ],
+ "effects": [
+  "tonalité ironique et grivoise",
+  "oralité du ragot",
+  "ambiguïté entre la rumeur rapportée et la voix du narrateur"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une incise comme « disait-on » attribue un propos à une rumeur, sans guillemets ni subordination, alors le passage peut faire entendre une voix collective à travers celle du narrateur."
+  },
+  {
+   "id": "R2",
+   "text": "Si un déictique comme « maintenant » accompagne un imparfait, alors le repère d’un autre énonciateur peut se superposer au récit."
+  },
+  {
+   "id": "R3",
+   "text": "Si les marques se réduisent à des incises de modalisation, sans exclamation ni question, alors le passage est ambigu entre le DIL et le commentaire ironique du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« Il se mit à rire » : le passé simple et l’explication qui suit relèvent du récit, à propos des confidences du chauffeur à Jacques.",
+  "« il n’avait qu’à taper au volet » : la familiarité du geste reste dans un récit itératif à l’imparfait.",
+  "« disait-on » : l’incise attribue l’anecdote au bruit public de la gare, sans la citer.",
+  "« avaient sauté » : le verbe grivois appartient au parler des employés plus qu’à celui du narrateur.",
+  "« Mais, maintenant » : le déictique avec l’imparfait et l’incise « semblait-il » prolongent la rumeur.",
+  "Toutefois, le narrateur peut aussi reprendre lui-même ce ragot avec ironie ; aucune exclamation ni question ne permet de trancher."
+ ],
+ "expert_answer": "DIL ambigu de « C’était par là » à « qui suffisait, semblait-il ». On peut entendre la rumeur des employés de la gare sur Philomène, mais les incises peuvent aussi relever du commentaire ironique du narrateur.",
+ "conversion_notes": []
+}

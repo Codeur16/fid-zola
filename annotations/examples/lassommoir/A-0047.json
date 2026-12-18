@@ -1,0 +1,79 @@
+{
+ "id": "A-0047",
+ "legacy_number": "224",
+ "legacy_header": "CoT- exemple 224 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X4fe37721",
+ "text": "– Clémence, remettez votre camisole, dit Gervaise. Mme Putois a raison, ce n’est pas convenable... On prendrait ma maison pour ce qu’elle n’est pas.",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 50,
+   "text": "– Clémence, remettez votre camisole, dit Gervaise.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 51,
+   "char_end": 98,
+   "text": "Mme Putois a raison, ce n’est pas convenable...",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 99,
+   "char_end": 148,
+   "text": "On prendrait ma maison pour ce qu’elle n’est pas.",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Incise",
+   "form": "dit Gervaise",
+   "char_start": 37
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage et voix du narrateur séparées par l’incise",
+  "oralité, avec un ton de réprimande",
+  "pas de superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un vocatif et un impératif s’adressent à un interlocuteur, alors la parole n’est pas transposée."
+  },
+  {
+   "id": "R3",
+   "text": "Si le conditionnel exprime une hypothèse dans une réplique au présent, alors il ne signale pas un futur dans le passé transposé."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique de Gervaise.",
+  "« Clémence, remettez votre camisole » : le vocatif et l’impératif s’adressent à l’ouvrière.",
+  "« dit Gervaise » : l’incise au passé simple est le seul segment du narrateur.",
+  "« On prendrait ma maison » : le conditionnel est hypothétique, et « ma » est à la 1re personne.",
+  "Au DIL, le contenu serait à la 3e personne et à l’imparfait ; le texte n’a aucune de ces transpositions."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, le vocatif, l’impératif, la 1re personne et l’incise.",
+ "conversion_notes": []
+}

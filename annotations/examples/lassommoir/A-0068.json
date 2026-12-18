@@ -1,0 +1,64 @@
+{
+ "id": "A-0068",
+ "legacy_number": "292",
+ "legacy_header": "CoT- exemple 292 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X3f6a44b9",
+ "text": "La bouche ouverte, il exhalait cette odeur d’alcool des vieux tonneaux d’eau-de-vie, dont on a enlevé la bonde. Et, comme cette rencontre d’une femme dans ce coin d’ombre commençait à le rendre goguenard, Gervaise recula, en murmurant :",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 111,
+   "text": "La bouche ouverte, il exhalait cette odeur d’alcool des vieux tonneaux d’eau-de-vie, dont on a enlevé la bonde.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 112,
+   "char_end": 236,
+   "text": "Et, comme cette rencontre d’une femme dans ce coin d’ombre commençait à le rendre goguenard, Gervaise recula, en murmurant :",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "description réaliste et sensorielle",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans question, exclamation ni interjection, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un présent de vérité générale apparaît dans une relative de comparaison du narrateur, alors il ne crée pas de discordance qui ferait entendre un personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si un gérondif de parole suivi des deux-points clôt le paragraphe, alors il annonce un discours direct."
+  }
+ ],
+ "reasoning": [
+  "« exhalait » : l’imparfait décrit l’ivrogne de l’extérieur.",
+  "« dont on a enlevé la bonde » : le présent et « on » appartiennent à la comparaison générale du narrateur, sans marque de la voix de Gervaise.",
+  "« commençait » : le narrateur interprète l’attitude de l’homme (« goguenard »).",
+  "« recula », « en murmurant » : le passé simple et le gérondif annoncent la réplique de Gervaise, qui suit au discours direct."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, terminé par un verbe de parole qui introduit un discours direct.",
+ "conversion_notes": []
+}

@@ -1,0 +1,74 @@
+{
+ "id": "A-0038",
+ "legacy_number": "213",
+ "legacy_header": "CoT- exemple 213 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X8fcbe07b",
+ "text": "Le vrai était que Gervaise aurait mieux aimé qu’on ne parlât pas de batteries de femmes. Ça l’ennuyait, à cause de la fessée du lavoir, quand on causait devant elle et Virginie de coups de sabot dans les quilles et de giroflées à cinq feuilles. Justement, Virginie la regardait en souriant.",
+ "verdict": "DIL_AMBIGUOUS",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Ça l’ennuyait",
+  "end": "giroflées à cinq feuilles"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 88,
+   "text": "Le vrai était que Gervaise aurait mieux aimé qu’on ne parlât pas de batteries de femmes.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 89,
+   "char_end": 244,
+   "text": "Ça l’ennuyait, à cause de la fessée du lavoir, quand on causait devant elle et Virginie de coups de sabot dans les quilles et de giroflées à cinq feuilles.",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 2,
+   "char_start": 245,
+   "char_end": 290,
+   "text": "Justement, Virginie la regardait en souriant.",
+   "label": null
+  }
+ ],
+ "speaker": "Gervaise",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Gervaise)"
+ ],
+ "effects": [
+  "ambiguïté entre la voix du narrateur et la pensée du personnage",
+  "oralité du lexique populaire",
+  "tonalité comique"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un lexique familier propre au milieu du personnage apparaît dans un passage à la 3e personne et à l’imparfait, sans verbe introducteur, alors il peut faire entendre sa voix."
+  },
+  {
+   "id": "R2",
+   "text": "S’il n’y a ni interrogation, ni exclamation, ni interjection, et que le narrateur de L’Assommoir emprunte lui-même ce lexique, alors le passage est ambigu entre le DIL et le récit."
+  }
+ ],
+ "reasoning": [
+  "« Le vrai était que » : la formule d’explication et la subordonnée relèvent du narrateur, qui analyse l’embarras de Gervaise.",
+  "« Ça l’ennuyait » : le pronom familier et l’imparfait peuvent transposer « ça m’ennuie », pensé par Gervaise.",
+  "« la fessée du lavoir » : le rappel allusif de la bataille avec Virginie est formulé comme un souvenir du personnage.",
+  "« coups de sabot dans les quilles », « giroflées à cinq feuilles » : les expressions argotiques sont celles du milieu, mais le narrateur de L’Assommoir les emploie aussi.",
+  "« Justement, Virginie la regardait en souriant » : le récit reprend avec une observation extérieure.",
+  "Toutefois, aucune question ni exclamation ne permet de trancher."
+ ],
+ "expert_answer": "DIL ambigu de « Ça l’ennuyait » à « giroflées à cinq feuilles ». Le lexique populaire peut faire entendre la gêne de Gervaise, mais il appartient aussi au style du narrateur, et aucune modalité expressive ne permet de trancher.",
+ "conversion_notes": []
+}

@@ -1,0 +1,86 @@
+{
+ "id": "G-0097",
+ "legacy_number": "395",
+ "legacy_header": "CoT- exemple 395 (Germinal, p.162)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "162",
+ "source_reference": "",
+ "paragraph_id": "Germinal_Xa0196d90",
+ "text": "Dans la chambre, restée close, les persiennes avaient laissé glisser peu à peu des barres grises de jour, dont l’éventail se déployait au plafond ; et l’air enfermé s’alourdissait, tous continuaient leur somme de la nuit : Lénore et Henri aux bras l’un de l’autre, Alzire la tête renversée, appuyée sur sa bosse ; tandis que le père Bonnemort, tenant à lui seul le lit de Zacharie et de Jeanlin, ronflait la bouche ouverte. Pas un souffle ne venait du cabinet, où la Maheude s’était rendormie en faisant téter Estelle, la gorge coulée de côté, sa fille en travers du ventre, gorgée de lait, assommée elle aussi, et s’étouffant dans la chair molle des seins.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 147,
+   "text": "Dans la chambre, restée close, les persiennes avaient laissé glisser peu à peu des barres grises de jour, dont l’éventail se déployait au plafond ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 148,
+   "char_end": 222,
+   "text": "et l’air enfermé s’alourdissait, tous continuaient leur somme de la nuit :",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 223,
+   "char_end": 313,
+   "text": "Lénore et Henri aux bras l’un de l’autre, Alzire la tête renversée, appuyée sur sa bosse ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 314,
+   "char_end": 423,
+   "text": "tandis que le père Bonnemort, tenant à lui seul le lit de Zacharie et de Jeanlin, ronflait la bouche ouverte.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 4,
+   "char_start": 424,
+   "char_end": 657,
+   "text": "Pas un souffle ne venait du cabinet, où la Maheude s’était rendormie en faisant téter Estelle, la gorge coulée de côté, sa fille en travers du ventre, gorgée de lait, assommée elle aussi, et s’étouffant dans la chair molle des seins.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "tableau de la famille endormie, avec accumulation de détails physiques",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans question, exclamation, interjection ni lexique familier, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les deux-points introduisent une énumération descriptive de personnages endormis, et non des paroles ou des pensées, alors ils relèvent du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si les personnages dorment et sont décrits de l’extérieur, alors aucun point de vue de personnage ne peut être rapporté."
+  }
+ ],
+ "reasoning": [
+  "« les persiennes avaient laissé glisser peu à peu des barres grises de jour » : la description de la lumière est faite par le narrateur, au plus-que-parfait.",
+  "« : » : les deux-points ouvrent l’énumération des dormeurs, non un discours.",
+  "« ronflait la bouche ouverte » : le détail physique est observé de l’extérieur.",
+  "« s’était rendormie », « assommée elle aussi » : la Maheude est endormie ; aucune pensée ne lui est prêtée.",
+  "Aucune seconde voix n’est introduite."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit descriptif, pris en charge par le seul narrateur, qui peint la famille Maheu endormie.",
+ "conversion_notes": []
+}

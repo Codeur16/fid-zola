@@ -1,0 +1,84 @@
+{
+ "id": "G-0051",
+ "legacy_number": "256",
+ "legacy_header": "CoT- exemple 256 (Germinal, p.292)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "292",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X81f68768",
+ "text": "En chemin, sur le pavé, il fallut entrer au débit Casimir, puis à l’estaminet du Progrès. Des camarades les appelaient par les portes ouvertes : pas moyen de dire non. Chaque fois, c’était une chope, deux s’ils faisaient la politesse de rendre.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "pas moyen de dire non",
+  "end": "la politesse de rendre"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 89,
+   "text": "En chemin, sur le pavé, il fallut entrer au débit Casimir, puis à l’estaminet du Progrès.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 90,
+   "char_end": 144,
+   "text": "Des camarades les appelaient par les portes ouvertes :",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 145,
+   "char_end": 167,
+   "text": "pas moyen de dire non.",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 168,
+   "char_end": 244,
+   "text": "Chaque fois, c’était une chope, deux s’ils faisaient la politesse de rendre.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (?)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "oralité",
+  "tonalité comique : l’excuse collective de la tournée des cabarets"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une phrase de récit est suivie, après deux-points, d’une formule orale elliptique sans verbe introducteur, ni guillemets, ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une formule toute faite exprime une justification que les personnages se donnent, alors leur voix se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si les propos sont attribués à un groupe, alors le DIL peut exprimer une voix collective."
+  }
+ ],
+ "reasoning": [
+  "« il fallut entrer au débit Casimir » : le passé simple et l’impersonnel résument le trajet ; cette partie relève du récit.",
+  "« pas moyen de dire non » : la phrase nominale elliptique, typique de l’oral, donne l’excuse de Maheu et de ses compagnons ; c’est le début du DIL.",
+  "« c’était une chope, deux s’ils faisaient la politesse de rendre » : le calcul familier des tournées prolonge cette justification, à l’imparfait transposé.",
+  "« s’ils » : le pronom désigne le petit groupe (Maheu, Étienne, Levaque), dont la voix collective se fait entendre.",
+  "Aucun verbe de parole ou de pensée suivi d’une subordonnée n’introduit ces propos."
+ ],
+ "expert_answer": "DIL de « pas moyen de dire non » à « la politesse de rendre ». On entend l’excuse collective de Maheu et de ses camarades, qui ne peuvent refuser une chope, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

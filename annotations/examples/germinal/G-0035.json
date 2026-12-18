@@ -1,0 +1,72 @@
+{
+ "id": "G-0035",
+ "legacy_number": "203",
+ "legacy_header": "CoT- exemple 203 (Germinal, p.295)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "295",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X8a10bf57",
+ "text": "Mais, comme ils arrivaient tous trois à l’estaminet Piquette, un bruit de bataille, sur la porte, les arrêta. Zacharie menaçait du poing un cloutier wallon, trapu et flegmatique ; tandis que Chaval, les mains dans les poches, regardait.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 109,
+   "text": "Mais, comme ils arrivaient tous trois à l’estaminet Piquette, un bruit de bataille, sur la porte, les arrêta.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 110,
+   "char_end": 179,
+   "text": "Zacharie menaçait du poing un cloutier wallon, trapu et flegmatique ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 180,
+   "char_end": 236,
+   "text": "tandis que Chaval, les mains dans les poches, regardait.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "récit d’action et tableau de la scène",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les personnages sont désignés par leur nom et décrits de l’extérieur, alors c’est le point de vue du narrateur qui domine."
+  },
+  {
+   "id": "R3",
+   "text": "Si le lexique ne contient ni interjection, ni exclamation, ni terme familier, alors il n’y a pas de superposition des voix."
+  }
+ ],
+ "reasoning": [
+  "« comme ils arrivaient tous trois » : la subordonnée temporelle situe l’action de l’extérieur.",
+  "« arrêta » : le passé simple marque l’événement du récit.",
+  "« Zacharie menaçait du poing » : les gestes sont décrits à l’imparfait de tableau, sans pensée rapportée.",
+  "« Chaval, les mains dans les poches, regardait » : l’attitude est observée de l’extérieur.",
+  "Aucune question, exclamation ni interjection n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur, qui décrit une scène de bagarre.",
+ "conversion_notes": []
+}

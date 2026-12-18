@@ -1,0 +1,105 @@
+{
+ "id": "G-0061",
+ "legacy_number": "280",
+ "legacy_header": "CoT- exemple 280 (Germinal, p.303)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "303",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X48f47bea",
+ "text": "Enfin, il était huit heures, lorsque la Maheude parut, ayant au sein Estelle et suivie de sa marmaille, Alzire, Henri et Lénore. Elle venait tout droit retrouver là son homme, sans craindre de se tromper. On souperait plus tard, personne n’avait faim, l’estomac noyé de café, épaissi de bière. D’autres femmes arrivaient, on chuchota en voyant, derrière la Maheude, entrer la Levaque, accompagnée de Bouteloup, qui amenait par la main Achille et Désirée, les petits de Philomène. Et les deux voisines semblaient très d’accord, l’une se retournait, causait avec l’autre. En chemin, il y avait eu une grosse explication, la Maheude s’était résignée au mariage de Zacharie, désolée de perdre le gain de son aîné, mais vaincue par cette raison qu’elle ne pouvait le garder davantage sans injustice. Elle tâchait donc de faire bon visage, le cœur anxieux, en ménagère qui se demandait comment elle joindrait les deux bouts, maintenant que commençait à partir le plus clair de sa bourse.",
+ "verdict": "DIL_AMBIGUOUS",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "On souperait plus tard",
+  "end": "épaissi de bière"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 128,
+   "text": "Enfin, il était huit heures, lorsque la Maheude parut, ayant au sein Estelle et suivie de sa marmaille, Alzire, Henri et Lénore.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 129,
+   "char_end": 204,
+   "text": "Elle venait tout droit retrouver là son homme, sans craindre de se tromper.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 205,
+   "char_end": 293,
+   "text": "On souperait plus tard, personne n’avait faim, l’estomac noyé de café, épaissi de bière.",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 3,
+   "char_start": 294,
+   "char_end": 479,
+   "text": "D’autres femmes arrivaient, on chuchota en voyant, derrière la Maheude, entrer la Levaque, accompagnée de Bouteloup, qui amenait par la main Achille et Désirée, les petits de Philomène.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 480,
+   "char_end": 569,
+   "text": "Et les deux voisines semblaient très d’accord, l’une se retournait, causait avec l’autre.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 570,
+   "char_end": 794,
+   "text": "En chemin, il y avait eu une grosse explication, la Maheude s’était résignée au mariage de Zacharie, désolée de perdre le gain de son aîné, mais vaincue par cette raison qu’elle ne pouvait le garder davantage sans injustice.",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 795,
+   "char_end": 981,
+   "text": "Elle tâchait donc de faire bon visage, le cœur anxieux, en ménagère qui se demandait comment elle joindrait les deux bouts, maintenant que commençait à partir le plus clair de sa bourse.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (?)"
+ ],
+ "effects": [
+  "ambiguïté entre la voix du narrateur et la décision collective de la famille",
+  "oralité légère",
+  "tonalité réaliste"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un conditionnel exprime un futur dans le passé, avec « on », sans verbe introducteur, alors il peut faire entendre la décision des personnages."
+  },
+  {
+   "id": "R2",
+   "text": "S’il n’y a ni interrogation, ni exclamation, ni interjection, alors le passage est ambigu entre le DIL et le récit du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si une pensée est introduite par « se demandait comment », alors elle relève du discours indirect et non du DIL."
+  }
+ ],
+ "reasoning": [
+  "« parut », « Elle venait tout droit » : le narrateur raconte l’arrivée de la Maheude ; cette partie relève du récit.",
+  "« On souperait plus tard » : le conditionnel transpose un futur (« On soupera plus tard ») ; la phrase peut faire entendre la décision de la famille.",
+  "« personne n’avait faim » : la justification, avec l’image familière de l’estomac « noyé de café », prolonge ce raisonnement.",
+  "« se demandait comment » : la question de la ménagère est subordonnée ; c’est du discours indirect, malgré « maintenant » dans la subordonnée.",
+  "Toutefois, le narrateur pourrait aussi résumer lui-même l’organisation de la soirée ; aucune exclamation ni question ne permet de trancher."
+ ],
+ "expert_answer": "DIL ambigu de « On souperait plus tard » à « épaissi de bière ». On peut y entendre la décision collective de la famille Maheu, mais aucune marque d’oralité forte ne la distingue sûrement du récit.",
+ "conversion_notes": []
+}

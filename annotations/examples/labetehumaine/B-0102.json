@@ -1,0 +1,72 @@
+{
+ "id": "B-0102",
+ "legacy_number": "376",
+ "legacy_header": "CoT- exemple 376 (La Bête humaine, p.205)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "205",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X1421ba02",
+ "text": "L’interrogatoire des Lachesnaye était terminé, mais il ne les congédiait pas : son cabinet si morne, si froid, tournait au salon mondain. Le greffier, flegmatique, se prépara de nouveau à écrire.",
+ "verdict": "NO_FID",
+ "non_fid_type": "MIXED",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 78,
+   "text": "L’interrogatoire des Lachesnaye était terminé, mais il ne les congédiait pas :",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 79,
+   "char_end": 137,
+   "text": "son cabinet si morne, si froid, tournait au salon mondain.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 138,
+   "char_end": 195,
+   "text": "Le greffier, flegmatique, se prépara de nouveau à écrire.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "légère ironie du narrateur, qui montre le cabinet du juge transformé en salon mondain",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit (imparfait, passé simple), sans question, exclamation ni lexique familier, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les deux-points introduisent une explication descriptive et non des paroles ou des pensées transposées, alors ils relèvent de la voix du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si un personnage est décrit de l’extérieur par un adjectif de caractère (« flegmatique ») et un geste au passé simple, alors c’est le point de vue du narrateur qui domine."
+  }
+ ],
+ "reasoning": [
+  "« était terminé » : le narrateur situe l’étape de l’enquête, de l’extérieur.",
+  "« : » : les deux-points n’annoncent pas des propos de M. Denizet ; ils introduisent la conséquence que le narrateur observe.",
+  "« si morne, si froid » : l’évaluation et le contraste avec « salon mondain » sont un commentaire ironique du narrateur, sans marque de la voix d’un personnage.",
+  "« se prépara » : le passé simple et le geste du greffier ramènent au récit d’action.",
+  "Aucune question, exclamation ni interjection n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur, qui commente la scène avec une légère ironie.",
+ "conversion_notes": []
+}

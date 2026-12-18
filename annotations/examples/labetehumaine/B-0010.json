@@ -1,0 +1,120 @@
+{
+ "id": "B-0010",
+ "legacy_number": "040",
+ "legacy_header": "CoT- exemple 040 (La Bête humaine, p.541)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "541",
+ "source_reference": "P.541",
+ "paragraph_id": "LaBeteHumaine_X2e965ed6",
+ "text": "Et, tout de suite, Mme Lebleu, exaspérée de sa défaite, parla de déménager : puisqu’on voulait sa mort, autant valait-il en finir sans attendre.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "puisqu’on",
+  "end": "attendre"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 76,
+   "text": "Et, tout de suite, Mme Lebleu, exaspérée de sa défaite, parla de déménager :",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 77,
+   "char_end": 144,
+   "text": "puisqu’on voulait sa mort, autant valait-il en finir sans attendre.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Mme Lebleu",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "SpeechOrThoughtVerb",
+   "form": "parla de",
+   "char_start": 56
+  },
+  {
+   "unit": 0,
+   "type": "Colon",
+   "form": ":",
+   "char_start": 75
+  },
+  {
+   "unit": 1,
+   "type": "Connector",
+   "form": "puisqu’on",
+   "char_start": 77
+  },
+  {
+   "unit": 1,
+   "type": "PronounOn",
+   "form": "on",
+   "char_start": 84
+  }
+ ],
+ "mark_types_shown": [
+  "Imperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbal : imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Mme Lebleu)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Tonalité tragique",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole est suivi, après deux points, de propos aux temps et aux personnes transposées, sans guillemets ni tirets, alors il s’agit probablement du DIL"
+  },
+  {
+   "id": "R2",
+   "text": "Si « puisque » introduit une justification que le personnage tient pour évidence, alors c’est son argumentation que l’on entend."
+  },
+  {
+   "id": "R3",
+   "text": "Si une formule excessive exprime le ressenti d’un personnage, alors sa voix se superpose à celle du narrateur."
+  },
+  {
+   "id": "R4",
+   "text": "Si un personnage vit une défaite comme une atteinte à son existence et envisage une issue sans recours, avec le lexique de la mort et de la fin, alors le passage peut produire une tonalité tragique."
+  }
+ ],
+ "reasoning": [
+  "« exaspérée de sa défaite » : le narrateur indique l’état d’esprit de Mme Lebleu et prépare l’expression de sa protestation.",
+  "« parla de déménager » : ce verbe annonce un acte de parole et résume le contenu des propos. Cette relève encore du récit.",
+  "« puisqu’on… » : après les deux points, on passe du résumé à l’argumentation du personnage. C’est le début du DIL.",
+  "« voulait, valait » : les temps sont transposés",
+  "« on voulait sa mort » : Mme Lebleu ressent sa défaite comme une condamnation infligée par un groupe hostile",
+  "« autant valait-il en finir sans attendre » : l’expression en finir traduit la résignation d’un personnage qui ne voit plus d’issue.",
+  "L’association de mort et en finir donne à sa protestation une tonalité tragique."
+ ],
+ "expert_answer": "DIL de « puisqu’on » à « sans attendre ». On entend la protestation désespérée du personnage, à travers la voix du narrateur, avec une tonalité tragique.",
+ "conversion_notes": [
+  "l'expert affirme l'absence de ['SpeechOrThoughtVerb'] et cite aussi ce type ; valeur conservée telle quelle"
+ ]
+}

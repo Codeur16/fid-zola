@@ -1,0 +1,76 @@
+{
+ "id": "B-0070",
+ "legacy_number": "302",
+ "legacy_header": "CoT- exemple 302 (La Bête humaine, p.240)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "240",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xb72a4707",
+ "text": "– Nous vous attendions, nous retournerons à la gare ensemble... Eh bien ?",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 63,
+   "text": "– Nous vous attendions, nous retournerons à la gare ensemble...",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 64,
+   "char_end": 73,
+   "text": "Eh bien ?",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Interjection",
+   "form": "Eh bien",
+   "char_start": 64
+  },
+  {
+   "unit": 1,
+   "type": "Question",
+   "form": "Eh bien ?",
+   "char_start": 64
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage seule, sans incise du narrateur",
+  "oralité de la parole adressée au mécanicien"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les propos sont à la 1re et à la 2e personne et s’adressent à un interlocuteur présent, alors la parole n’est pas transposée à la 3e personne."
+  },
+  {
+   "id": "R3",
+   "text": "Si une interjection et une question figurent dans une réplique introduite par un tiret, alors elles sont attribuées au locuteur et ne signalent pas un DIL."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique de Roubaud, qui se lève à l’arrivée du mécanicien.",
+  "« Nous vous attendions » : la 1re et la 2e personne désignent le locuteur et son interlocuteur.",
+  "« retournerons » : le futur est celui de la parole ; au DIL, on aurait le conditionnel « ils retourneraient ».",
+  "« Eh bien ? » : l’interjection interrogative presse l’interlocuteur de répondre, dans la situation même de l’échange."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, la 1re et la 2e personne, le futur et la question adressée.",
+ "conversion_notes": []
+}

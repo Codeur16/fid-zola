@@ -1,0 +1,70 @@
+{
+ "id": "A-0064",
+ "legacy_number": "274",
+ "legacy_header": "CoT- exemple 274 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X309d645e",
+ "text": "– Qu’elle se couche dans mon lit, murmura-til. Elle aura de la place.",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 46,
+   "text": "– Qu’elle se couche dans mon lit, murmura-til.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 47,
+   "char_end": 69,
+   "text": "Elle aura de la place.",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Incise",
+   "form": "murmura-til",
+   "char_start": 34
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage et voix du narrateur nettement séparées par l’incise",
+  "pas de superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le possessif de 1re personne et le futur apparaissent dans la parole, alors elle n’est pas transposée."
+  },
+  {
+   "id": "R3",
+   "text": "Si une incise de verbe de parole est détachée par la ponctuation, alors les deux voix ne se superposent pas."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique de Lantier.",
+  "« mon lit » : le possessif de 1re personne est celui du locuteur ; au DIL, on aurait « son lit ».",
+  "« murmura-til » : l’incise au passé simple est le seul segment du narrateur.",
+  "« Elle aura de la place » : le futur n’est pas transposé en conditionnel ; « Elle » désigne maman Coupeau, tiers dont parle Lantier."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, la 1re personne, le futur et l’incise.",
+ "conversion_notes": []
+}

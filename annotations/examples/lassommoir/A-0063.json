@@ -1,0 +1,97 @@
+{
+ "id": "A-0063",
+ "legacy_number": "273",
+ "legacy_header": "CoT- exemple 273 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X242952b8",
+ "text": "– C’est ça, oh ! c’est ça !... Ah ! cette Sophie, est-elle sale !",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 16,
+   "text": "– C’est ça, oh !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 17,
+   "char_end": 30,
+   "text": "c’est ça !...",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 31,
+   "char_end": 35,
+   "text": "Ah !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 36,
+   "char_end": 65,
+   "text": "cette Sophie, est-elle sale !",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Interjection",
+   "form": "oh !",
+   "char_start": 12
+  },
+  {
+   "unit": 2,
+   "type": "Interjection",
+   "form": "Ah !",
+   "char_start": 31
+  },
+  {
+   "unit": 3,
+   "type": "Exclamation",
+   "form": "est-elle sale !",
+   "char_start": 50
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage seule",
+  "oralité forte, sans superposition des voix",
+  "tonalité comique"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si des interjections, des exclamations et un lexique familier figurent dans une réplique introduite par un tiret, alors ils sont attribués au locuteur et ne signalent pas un DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si le présent est le temps de la parole rattachée au locuteur par le tiret, alors il n’y a pas de discordance énonciative."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique de Léonie, annoncée par « Elle bégayait : » dans le paragraphe précédent.",
+  "« C’est ça, oh ! c’est ça !... » : la répétition, l’interjection et les points de suspension notent le fou rire.",
+  "« cette Sophie, est-elle sale ! » : le présent et l’exclamation à inversion sont ceux d’une parole prononcée.",
+  "Au DIL, le même contenu serait transposé à l’imparfait et dépourvu de tiret ; ce n’est pas le cas ici."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, le présent, les interjections et les exclamations.",
+ "conversion_notes": []
+}

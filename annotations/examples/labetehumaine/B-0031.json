@@ -1,0 +1,132 @@
+{
+ "id": "B-0031",
+ "legacy_number": "086",
+ "legacy_header": "CoT- exemple 086 (La bête humaine, p. 664)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "664",
+ "source_reference": "P.664",
+ "paragraph_id": "LaBeteHumaine_X4f31e6bd",
+ "text": "Il regarda, ne retrouva autour de lui que la solitude sourde et muette. Ah ! oui, un train encore ! Et cet homme qui allait frapper en bas, cet homme qu’il voulait tuer ! il l’avait oublié complètement.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Ah ! oui,",
+  "end": "complètement"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 71,
+   "text": "Il regarda, ne retrouva autour de lui que la solitude sourde et muette.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 72,
+   "char_end": 76,
+   "text": "Ah !",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 77,
+   "char_end": 99,
+   "text": "oui, un train encore !",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 100,
+   "char_end": 170,
+   "text": "Et cet homme qui allait frapper en bas, cet homme qu’il voulait tuer !",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 171,
+   "char_end": 202,
+   "text": "il l’avait oublié complètement.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Jacques",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "AttitudeVerb",
+   "form": "regarda",
+   "char_start": 3
+  }
+ ],
+ "mark_types_shown": [
+  "Exclamation",
+  "Imperfect",
+  "Interjection",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbaux : imparfait et plus-que- parfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  },
+  {
+   "type": "Interjection",
+   "cue": "Interjection « Ah ! oui »"
+  },
+  {
+   "type": "Exclamation",
+   "cue": "Modalités exclamatives"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Jacques)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du personnage"
+ ],
+ "effects": [
+  "Tonalité tragique",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un récit de perception est suivi, sans verbe introducteur, ni guillemets, ni tirets, d’une interjection et d’exclamations aux temps et aux personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une interjection comme « Ah ! oui » ouvre le passage, alors elle fait entendre le moment où le personnage se rappelle de quelque chose."
+  },
+  {
+   "id": "R3",
+   "text": "Si une modalité exclamative formule un constat, alors elle fait entendre la réaction immédiate du personnage."
+  },
+  {
+   "id": "R4",
+   "text": "Si un personnage prend conscience qu’il a oublié son projet de meurtre, alors le passage peut produire une tonalité tragique."
+  }
+ ],
+ "reasoning": [
+  "« il regard, ne retrouva autour de lui que la solitude » : le narrateur décrit le regard et la perception. Cette partie relève du récit.",
+  "« Ah ! oui, » : l’interjection fait entendre le souvenir qui revient. C’est le début du DIL.",
+  "« un train encore ! » : la phrase nominale exclamative ne porte ni temps ni personne. Elle rend une pensée brusque, sans médiation.",
+  "« allait frapper, voulait, avait oublié » : les temps sont transposés.",
+  "« cet homme…cet homme » : la reprise démonstrative marque l’insistance de la pensée.",
+  "« il l’avait oublié complètement » : le plus-que-parfait marque l’antériorité de l’oubli. L’adverbe « complètement » exprime la stupeur du personnage devant lui-même.",
+  "Le contraste entre la résolution de tuer et l’oubli de sa cible donne au passage sa tonalité tragique."
+ ],
+ "expert_answer": "DIL de « Ah ! oui, » à « complètement ». On entend le sursaut de Jacques, qui se rappelle son projet de meurtre, à travers la voix du narrateur.",
+ "conversion_notes": [
+  "forme « Ah ! oui » (Interjection) introuvable dans le passage ni dans les propositions précédentes"
+ ]
+}

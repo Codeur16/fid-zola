@@ -1,0 +1,115 @@
+{
+ "id": "A-0076",
+ "legacy_number": "328",
+ "legacy_header": "CoT- exemple 328 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X47aef2e2",
+ "text": "Elle se tut, cachant Nana dans sa jupe, craignant un cri de la petite. Malgré elle, toute pâle, elle regardait. Justement, Coupeau soudait le bord extrême de la feuille, près de la gouttière ; il se coulait le plus possible, ne pouvait atteindre le bout. Alors, il se risqua, avec ces mouvements ralentis des ouvriers, pleins d’aisance et de lourdeur. Un moment, il fut au-dessus du pavé, ne se tenant plus, tranquille, à son affaire ; et, d’en bas, sous le fer promené d’une main soigneuse, on voyait grésiller la petite flamme blanche de la soudure. Gervaise, muette, la gorge étranglée par l’angoisse, avait serré les mains, les élevait d’un geste machinal de supplication. Mais elle respira bruyamment, Coupeau venait de remonter sur le toit, sans se presser, en prenant le temps de cracher une dernière fois dans la rue.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 70,
+   "text": "Elle se tut, cachant Nana dans sa jupe, craignant un cri de la petite.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 71,
+   "char_end": 111,
+   "text": "Malgré elle, toute pâle, elle regardait.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 112,
+   "char_end": 192,
+   "text": "Justement, Coupeau soudait le bord extrême de la feuille, près de la gouttière ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 193,
+   "char_end": 254,
+   "text": "il se coulait le plus possible, ne pouvait atteindre le bout.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 4,
+   "char_start": 255,
+   "char_end": 351,
+   "text": "Alors, il se risqua, avec ces mouvements ralentis des ouvriers, pleins d’aisance et de lourdeur.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 5,
+   "char_start": 352,
+   "char_end": 435,
+   "text": "Un moment, il fut au-dessus du pavé, ne se tenant plus, tranquille, à son affaire ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 6,
+   "char_start": 436,
+   "char_end": 551,
+   "text": "et, d’en bas, sous le fer promené d’une main soigneuse, on voyait grésiller la petite flamme blanche de la soudure.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 7,
+   "char_start": 552,
+   "char_end": 676,
+   "text": "Gervaise, muette, la gorge étranglée par l’angoisse, avait serré les mains, les élevait d’un geste machinal de supplication.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 8,
+   "char_start": 677,
+   "char_end": 825,
+   "text": "Mais elle respira bruyamment, Coupeau venait de remonter sur le toit, sans se presser, en prenant le temps de cracher une dernière fois dans la rue.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "focalisation sur le regard angoissé de Gervaise, sans paroles ni pensées formulées",
+  "suspense dramatique"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si l’angoisse d’un personnage est décrite par ses signes physiques, alors c’est le narrateur qui l’observe."
+  },
+  {
+   "id": "R3",
+   "text": "Si un récit descriptif est focalisé sur un personnage sans question, exclamation ni lexique familier, alors il ne fait pas entendre sa voix."
+  }
+ ],
+ "reasoning": [
+  "« Elle se tut » : le passé simple clôt la réplique précédente et relance le récit.",
+  "« Malgré elle, toute pâle, elle regardait » : le regard de Gervaise oriente la scène, mais aucune pensée n’est formulée.",
+  "« Justement » : l’adverbe souligne une coïncidence du point de vue du narrateur.",
+  "« on voyait grésiller » : le « on » désigne les spectateurs d’en bas ; il ne fait pas entendre une voix.",
+  "« la gorge étranglée par l’angoisse » : l’émotion est décrite de l’extérieur, par ses signes physiques.",
+  "Aucune question, exclamation ou lexique familier n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, focalisé sur le regard de Gervaise mais pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}

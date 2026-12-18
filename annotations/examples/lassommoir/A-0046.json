@@ -1,0 +1,113 @@
+{
+ "id": "A-0046",
+ "legacy_number": "223",
+ "legacy_header": "CoT- exemple 223 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X62548020",
+ "text": "– En v’là des punaises !... Rappliquez un peu par ici, que je vous désosse !... Ah ! ils veulent m’escoffier, ah ! les punaises !... Je suis plus rupin que vous tous ! Décarrez, nom de Dieu !",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 27,
+   "text": "– En v’là des punaises !...",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 28,
+   "char_end": 79,
+   "text": "Rappliquez un peu par ici, que je vous désosse !...",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 80,
+   "char_end": 84,
+   "text": "Ah !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 85,
+   "char_end": 114,
+   "text": "ils veulent m’escoffier, ah !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 4,
+   "char_start": 115,
+   "char_end": 132,
+   "text": "les punaises !...",
+   "label": "DIRECT"
+  },
+  {
+   "n": 5,
+   "char_start": 133,
+   "char_end": 167,
+   "text": "Je suis plus rupin que vous tous !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 6,
+   "char_start": 168,
+   "char_end": 191,
+   "text": "Décarrez, nom de Dieu !",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Exclamation",
+   "form": "En v’là des punaises !",
+   "char_start": 2
+  },
+  {
+   "unit": 2,
+   "type": "Interjection",
+   "form": "Ah !",
+   "char_start": 80
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage seule",
+  "oralité très forte, argot et jurons",
+  "tonalité tragique du délire alcoolique"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les propos sont à la 1re et à la 2e personne, avec des impératifs, alors la parole n’est pas transposée."
+  },
+  {
+   "id": "R3",
+   "text": "Si l’argot, les jurons et les exclamations figurent dans une réplique à tiret, alors ils sont attribués au locuteur et ne signalent pas un DIL."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique de Coupeau, annoncée par « l’entendit hurler » dans le contexte.",
+  "« Rappliquez un peu par ici » : l’impératif et le déictique « par ici » s’adressent à des interlocuteurs hallucinés.",
+  "« je vous désosse » : la 1re et la 2e personne et le présent sont ceux de la parole.",
+  "« Je suis plus rupin que vous tous ! » : l’argot et l’exclamation viennent du locuteur.",
+  "Au DIL, le contenu serait à la 3e personne et à l’imparfait ; le texte n’a aucune de ces transpositions."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, la 1re et la 2e personne, les impératifs, les interjections et les jurons.",
+ "conversion_notes": []
+}

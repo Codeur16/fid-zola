@@ -1,0 +1,86 @@
+{
+ "id": "B-0073",
+ "legacy_number": "306",
+ "legacy_header": "CoT- exemple 306 (La Bête humaine, p.154)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "154",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X7a504b5d",
+ "text": "Toutes deux, debout dans le couloir, restèrent cinq grandes minutes debout, sans un geste, en retenant leur souffle. Elles penchaient la tête, tendaient l’oreille vers la salle à manger des Roubaud. Mais pas un bruit n’en sortait, il régnait là un silence de mort. Et, de peur d’être surprises, elles se séparèrent enfin, en se saluant une dernière fois de la tête, sans une parole. L’une s’en alla sur la pointe des pieds, l’autre referma sa porte si doucement, qu’on n’entendit pas le pêne glisser dans la gâche.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 116,
+   "text": "Toutes deux, debout dans le couloir, restèrent cinq grandes minutes debout, sans un geste, en retenant leur souffle.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 117,
+   "char_end": 198,
+   "text": "Elles penchaient la tête, tendaient l’oreille vers la salle à manger des Roubaud.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 199,
+   "char_end": 264,
+   "text": "Mais pas un bruit n’en sortait, il régnait là un silence de mort.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 265,
+   "char_end": 382,
+   "text": "Et, de peur d’être surprises, elles se séparèrent enfin, en se saluant une dernière fois de la tête, sans une parole.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 4,
+   "char_start": 383,
+   "char_end": 514,
+   "text": "L’une s’en alla sur la pointe des pieds, l’autre referma sa porte si doucement, qu’on n’entendit pas le pêne glisser dans la gâche.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "tension dramatique créée par le silence et l’attente",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit (passé simple, imparfait), sans discordance temporelle ni modalité expressive, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les gestes et les attitudes sont décrits de l’extérieur, alors c’est le point de vue du narrateur qui domine."
+  },
+  {
+   "id": "R3",
+   "text": "Si un adverbe comme « là » renvoie au lieu de la scène décrite par le narrateur, sans temps discordant ni exclamation, alors il ne fait pas entendre une voix de personnage."
+  }
+ ],
+ "reasoning": [
+  "« restèrent cinq grandes minutes debout » : le passé simple et la durée mesurée relèvent du récit.",
+  "« Elles penchaient la tête, tendaient l’oreille » : l’écoute est décrite par ses signes extérieurs, sans formuler ce que pensent les deux femmes.",
+  "« il régnait là un silence de mort » : l’image est forte, mais elle reste dans une phrase du narrateur, sans exclamation ni question.",
+  "« sans une parole » : le narrateur signale l’absence de tout propos.",
+  "« qu’on n’entendit pas » : le pronom désigne un témoin indéterminé et clôt la scène au passé simple."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur, qui décrit une écoute silencieuse de l’extérieur.",
+ "conversion_notes": []
+}

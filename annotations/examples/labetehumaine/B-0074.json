@@ -1,0 +1,93 @@
+{
+ "id": "B-0074",
+ "legacy_number": "308",
+ "legacy_header": "CoT- exemple 308 (La Bête humaine, p.333)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "333",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xb84106ff",
+ "text": "Et Jacques, après avoir refoulé le train, siffla et se rendit au dépôt. Les vantaux de l’immense porte étaient ouverts, la Lison s’engouffra sous le hangar fermé, une sorte de galerie à deux voies, longue environ de soixante-dix mètres, et qui pouvait contenir six machines. Il y faisait très sombre, quatre becs de gaz éclairaient à peine les ténèbres, qu’ils semblaient accroître de grandes ombres mouvantes ; et seuls, par moments, les larges éclairs enflammaient le vitrage du toit et les hautes fenêtres, à droite et à gauche : on distinguait alors, comme dans une flambée d’incendie, les murs lézardés, les charpentes noires de charbon, toute la misère caduque de cette bâtisse, devenue insuffisante. Deux machines étaient déjà là, froides, endormies.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 71,
+   "text": "Et Jacques, après avoir refoulé le train, siffla et se rendit au dépôt.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 72,
+   "char_end": 274,
+   "text": "Les vantaux de l’immense porte étaient ouverts, la Lison s’engouffra sous le hangar fermé, une sorte de galerie à deux voies, longue environ de soixante-dix mètres, et qui pouvait contenir six machines.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 275,
+   "char_end": 411,
+   "text": "Il y faisait très sombre, quatre becs de gaz éclairaient à peine les ténèbres, qu’ils semblaient accroître de grandes ombres mouvantes ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 412,
+   "char_end": 532,
+   "text": "et seuls, par moments, les larges éclairs enflammaient le vitrage du toit et les hautes fenêtres, à droite et à gauche :",
+   "label": "NARRATION"
+  },
+  {
+   "n": 4,
+   "char_start": 533,
+   "char_end": 706,
+   "text": "on distinguait alors, comme dans une flambée d’incendie, les murs lézardés, les charpentes noires de charbon, toute la misère caduque de cette bâtisse, devenue insuffisante.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 5,
+   "char_start": 707,
+   "char_end": 757,
+   "text": "Deux machines étaient déjà là, froides, endormies.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "description technique et picturale, avec un effet de tableau",
+  "personnification de la machine"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni modalité expressive, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si des deux-points introduisent la suite d’une description et non des propos ou des pensées, alors ils ne signalent pas un DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si le lexique est technique et pictural (mesures, becs de gaz, vitrage), sans interjection ni terme familier, alors il n’y a pas de superposition des voix."
+  }
+ ],
+ "reasoning": [
+  "« siffla et se rendit au dépôt » : le passé simple et le nom propre relèvent du récit d’actions.",
+  "« longue environ de soixante-dix mètres » : la précision technique est donnée par le narrateur.",
+  "« : » : les deux-points enchaînent ce que l’éclair laisse voir ; ils ne rapportent ni parole ni pensée.",
+  "« toute la misère caduque de cette bâtisse » : le jugement est évaluatif, mais il reste dans une phrase descriptive du narrateur, sans exclamation.",
+  "« froides, endormies » : la personnification des machines est une image du narrateur."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit descriptif, pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}

@@ -1,0 +1,113 @@
+{
+ "id": "A-0081",
+ "legacy_number": "344",
+ "legacy_header": "CoT- exemple 344 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X047aa4e7",
+ "text": "La conversation continua, très haut. La concierge, parfois, était obligée de se pencher, n’entendant pas. Tout le linge blanc fut battu, et ferme ! Gervaise le replongea dans le baquet, le reprit pièce par pièce pour le frotter de savon une seconde fois et le brosser. D’une main, elle fixait la pièce sur la batterie ; de l’autre main, qui tenait la courte brosse de chiendent, elle tirait du linge une mousse salie, qui, par longues bavures, tombait. Alors, dans le petit bruit de la brosse, elles se rapprochèrent, elles causèrent d’une façon plus intime.",
+ "verdict": "DIL_AMBIGUOUS",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Tout le linge blanc fut battu",
+  "end": "et ferme"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 36,
+   "text": "La conversation continua, très haut.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 37,
+   "char_end": 105,
+   "text": "La concierge, parfois, était obligée de se pencher, n’entendant pas.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 106,
+   "char_end": 147,
+   "text": "Tout le linge blanc fut battu, et ferme !",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 3,
+   "char_start": 148,
+   "char_end": 268,
+   "text": "Gervaise le replongea dans le baquet, le reprit pièce par pièce pour le frotter de savon une seconde fois et le brosser.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 269,
+   "char_end": 319,
+   "text": "D’une main, elle fixait la pièce sur la batterie ;",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 320,
+   "char_end": 452,
+   "text": "de l’autre main, qui tenait la courte brosse de chiendent, elle tirait du linge une mousse salie, qui, par longues bavures, tombait.",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 453,
+   "char_end": 558,
+   "text": "Alors, dans le petit bruit de la brosse, elles se rapprochèrent, elles causèrent d’une façon plus intime.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 2,
+   "type": "Exclamation",
+   "form": "et ferme !",
+   "char_start": 137
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (madame Boche)"
+ ],
+ "effects": [
+  "ambiguïté entre la voix du narrateur et l’admiration du personnage",
+  "oralité ponctuelle",
+  "rythme du travail du lavoir"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une exclamation brève et familière s’insère dans un récit au passé simple, sans tiret ni guillemets, alors elle peut faire entendre la voix d’un personnage."
+  },
+  {
+   "id": "R2",
+   "text": "Si cette exclamation peut aussi relever du ton familier du narrateur, sans verbe introducteur ni question, alors le passage est ambigu entre le DIL et le récit."
+  },
+  {
+   "id": "R3",
+   "text": "Si le paragraphe précédent contient l’admiration d’un personnage pour le même geste, alors l’exclamation peut en être l’écho."
+  }
+ ],
+ "reasoning": [
+  "« La conversation continua, très haut » : le narrateur résume l’échange sans le rapporter.",
+  "« Tout le linge blanc fut battu » : le passé simple passif relève du récit.",
+  "« et ferme ! » : l’exclamation familière ajoutée après coup a l’allure d’un commentaire oral ; elle peut faire écho à l’admiration de madame Boche pour les coups de battoir.",
+  "Mais le narrateur de L’Assommoir adopte souvent lui-même ce ton populaire, et aucun autre indice ne rattache l’exclamation à un personnage.",
+  "« Gervaise le replongea dans le baquet » : la description du travail reprend au passé simple et à l’imparfait.",
+  "« elles causèrent d’une façon plus intime » : la conversation est narrativisée, sans propos rapportés."
+ ],
+ "expert_answer": "DIL ambigu de « Tout le linge blanc fut battu » à « et ferme ». L’exclamation familière peut faire entendre l’admiration de madame Boche, mais elle peut aussi relever du ton populaire du narrateur.",
+ "conversion_notes": []
+}

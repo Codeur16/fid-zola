@@ -1,0 +1,172 @@
+{
+ "id": "B-0084",
+ "legacy_number": "334",
+ "legacy_header": "CoT- exemple 334 (La Bête humaine, p.555)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "555",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X8234a218",
+ "text": "Chaque semaine, depuis des mois, cette attente l’obsédait. Elle savait que, le vendredi matin, l’express, conduit par Jacques, emmenait aussi Séverine à Paris ; et elle ne vivait plus, dans une torture jalouse, que pour les guetter, les voir, se dire qu’ils allaient se posséder librement, là-bas. Oh ! ce train qui fuyait, cette abominable sensation de ne pouvoir s’accrocher au dernier wagon, afin d’être emportée elle aussi ! Il lui semblait que toutes ces roues lui coupaient le cœur. Elle avait tant souffert, qu’un soir elle s’était cachée, voulant écrire à la justice ; car ce serait fini, si elle pouvait faire arrêter cette femme ; et elle qui avait surpris autrefois ses saletés avec le président Grandmorin, se doutait qu’en apprenant ça aux juges, elle la livrait. Mais, la plume à la main, jamais elle ne put tourner la chose. Et puis, est-ce que la justice l’écouterait ? Tout ce beau monde devait s’entendre.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Oh ! ce train qui fuyait",
+  "end": "devait s’entendre"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 58,
+   "text": "Chaque semaine, depuis des mois, cette attente l’obsédait.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 59,
+   "char_end": 160,
+   "text": "Elle savait que, le vendredi matin, l’express, conduit par Jacques, emmenait aussi Séverine à Paris ;",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 161,
+   "char_end": 297,
+   "text": "et elle ne vivait plus, dans une torture jalouse, que pour les guetter, les voir, se dire qu’ils allaient se posséder librement, là-bas.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 298,
+   "char_end": 302,
+   "text": "Oh !",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 303,
+   "char_end": 428,
+   "text": "ce train qui fuyait, cette abominable sensation de ne pouvoir s’accrocher au dernier wagon, afin d’être emportée elle aussi !",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 429,
+   "char_end": 488,
+   "text": "Il lui semblait que toutes ces roues lui coupaient le cœur.",
+   "label": "DIL"
+  },
+  {
+   "n": 6,
+   "char_start": 489,
+   "char_end": 576,
+   "text": "Elle avait tant souffert, qu’un soir elle s’était cachée, voulant écrire à la justice ;",
+   "label": "DIL"
+  },
+  {
+   "n": 7,
+   "char_start": 577,
+   "char_end": 640,
+   "text": "car ce serait fini, si elle pouvait faire arrêter cette femme ;",
+   "label": "DIL"
+  },
+  {
+   "n": 8,
+   "char_start": 641,
+   "char_end": 776,
+   "text": "et elle qui avait surpris autrefois ses saletés avec le président Grandmorin, se doutait qu’en apprenant ça aux juges, elle la livrait.",
+   "label": "DIL"
+  },
+  {
+   "n": 9,
+   "char_start": 777,
+   "char_end": 839,
+   "text": "Mais, la plume à la main, jamais elle ne put tourner la chose.",
+   "label": "DIL"
+  },
+  {
+   "n": 10,
+   "char_start": 840,
+   "char_end": 885,
+   "text": "Et puis, est-ce que la justice l’écouterait ?",
+   "label": "DIL"
+  },
+  {
+   "n": 11,
+   "char_start": 886,
+   "char_end": 923,
+   "text": "Tout ce beau monde devait s’entendre.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Flore",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "AttitudeVerb",
+   "form": "cette attente l’obsédait",
+   "char_start": 33
+  },
+  {
+   "unit": 3,
+   "type": "Interjection",
+   "form": "Oh !",
+   "char_start": 298
+  },
+  {
+   "unit": 4,
+   "type": "Exclamation",
+   "form": "afin d’être emportée elle aussi !",
+   "char_start": 395
+  },
+  {
+   "unit": 10,
+   "type": "Question",
+   "form": "est-ce que la justice l’écouterait ?",
+   "char_start": 849
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Flore)"
+ ],
+ "effects": [
+  "tonalité tragique",
+  "obsession jalouse",
+  "oralité",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un récit d’état intérieur est suivi, sans verbe introducteur, d’une interjection et d’une exclamation aux temps transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une question en « est-ce que » et un lexique familier apparaissent à la 3e personne et au conditionnel, alors la voix du personnage se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si de courtes phrases de récit s’intercalent dans un passage saturé de la voix du personnage, alors on peut englober le DIL en signalant ces reprises du narrateur."
+  },
+  {
+   "id": "R4",
+   "text": "Si un personnage envisage de livrer sa rivale par jalousie, alors le passage peut produire une tonalité tragique."
+  }
+ ],
+ "reasoning": [
+  "« Chaque semaine, depuis des mois, cette attente l’obsédait » : le narrateur décrit l’obsession de Flore ; la phrase suivante résume encore ses pensées au discours indirect (« Elle savait que »).",
+  "« Oh ! » : l’interjection et l’exclamation font entendre directement la souffrance de Flore ; c’est le début du DIL.",
+  "« ce serait fini » : le conditionnel transpose le futur de sa pensée (« ce sera fini, si je peux »).",
+  "« ses saletés » : le mot et le « ça » qui suit sont ceux de Flore, qui juge Séverine.",
+  "« jamais elle ne put tourner la chose » : le passé simple marque une brève reprise du récit, mais la locution reste proche du parler de Flore.",
+  "« est-ce que la justice l’écouterait ? » : la question orale, sans verbe introducteur, exprime sa méfiance.",
+  "« Tout ce beau monde devait s’entendre » : le jugement familier et amer sur les gens en place est celui de Flore ; c’est la fin du DIL."
+ ],
+ "expert_answer": "DIL de « Oh ! ce train qui fuyait » à « devait s’entendre ». On entend la jalousie obsédante de Flore et sa tentation de dénoncer Séverine, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

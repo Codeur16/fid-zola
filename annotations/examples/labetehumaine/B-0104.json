@@ -1,0 +1,98 @@
+{
+ "id": "B-0104",
+ "legacy_number": "380",
+ "legacy_header": "CoT- exemple 380 (La Bête humaine, p.269)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "269",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X2100f638",
+ "text": "M. Denizet eut un mouvement. Quoi donc ? s’il rendait le service demandé, on n’allait pas combler sa grande ambition, son rêve d’un siège à Paris. Mais, déjà, M. Camy-Lamotte ajoutait, ayant compris :",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Quoi donc ? s’il rendait",
+  "end": "d’un siège à Paris"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 28,
+   "text": "M. Denizet eut un mouvement.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 29,
+   "char_end": 40,
+   "text": "Quoi donc ?",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 41,
+   "char_end": 146,
+   "text": "s’il rendait le service demandé, on n’allait pas combler sa grande ambition, son rêve d’un siège à Paris.",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 147,
+   "char_end": 200,
+   "text": "Mais, déjà, M. Camy-Lamotte ajoutait, ayant compris :",
+   "label": null
+  }
+ ],
+ "speaker": "M. Denizet",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "AttitudeVerb",
+   "form": "eut un mouvement",
+   "char_start": 11
+  },
+  {
+   "unit": 1,
+   "type": "Question",
+   "form": "Quoi donc ?",
+   "char_start": 29
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (M. Denizet)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "tonalité ironique : l’ambition du juge se révèle au moment où on la flatte",
+  "question rhétorique"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une réaction physique d’un personnage est suivie, sans verbe introducteur, d’une question et de propos aux temps et aux personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un « on » désigne les supérieurs tels que le personnage les imagine, alors il fait entendre son point de vue."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe de parole au récit suivi de deux-points annonce la réplique d’un autre personnage, alors le DIL s’arrête avant lui."
+  }
+ ],
+ "reasoning": [
+  "« eut un mouvement » : le narrateur décrit de l’extérieur la réaction du juge à la promesse ; c’est du récit.",
+  "« Quoi donc ? » : la question n’est posée à personne ; elle fait entendre la surprise intéressée de M. Denizet ; c’est le début du DIL.",
+  "« s’il rendait le service demandé » : l’hypothèse à l’imparfait transpose la pensée « si je rends le service ».",
+  "« on n’allait pas combler » : le futur proche transposé et le « on » des supérieurs font entendre le calcul du personnage.",
+  "« son rêve d’un siège à Paris » : l’ambition est formulée telle que le juge la ressent.",
+  "« Mais, déjà, M. Camy-Lamotte ajoutait » : le nom propre et le verbe de parole ramènent au récit ; le DIL s’arrête à « siège à Paris »."
+ ],
+ "expert_answer": "DIL de « Quoi donc ? s’il rendait » à « d’un siège à Paris ». On entend la pensée intéressée de M. Denizet, qui entrevoit la récompense de sa complaisance, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

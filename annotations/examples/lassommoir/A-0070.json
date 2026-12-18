@@ -1,0 +1,71 @@
+{
+ "id": "A-0070",
+ "legacy_number": "298",
+ "legacy_header": "CoT- exemple 298 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X17bee779",
+ "text": "Et les quatre témoins donnèrent des tapes sur les épaules du zingueur qui faisait le gros dos. Pendant ce temps, Gervaise embrassait maman Coupeau, souriante, les yeux humides pourtant. Elle répondait aux paroles entrecoupées de la vieille femme :",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 94,
+   "text": "Et les quatre témoins donnèrent des tapes sur les épaules du zingueur qui faisait le gros dos.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 95,
+   "char_end": 185,
+   "text": "Pendant ce temps, Gervaise embrassait maman Coupeau, souriante, les yeux humides pourtant.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 186,
+   "char_end": 247,
+   "text": "Elle répondait aux paroles entrecoupées de la vieille femme :",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "émotion retenue de la scène de noce",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans question, exclamation ni interjection, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un verbe de parole suivi des deux-points clôt le paragraphe, alors il annonce un discours direct et non un DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si une locution familière est intégrée à la phrase du narrateur, sans rupture de ton, alors elle ne suffit pas à faire entendre un personnage."
+  }
+ ],
+ "reasoning": [
+  "« donnèrent » : le passé simple décrit le geste des témoins de l’extérieur.",
+  "« faisait le gros dos » : la locution est familière, mais elle décrit l’attitude de Coupeau dans la phrase du narrateur.",
+  "« pourtant » : le connecteur nuance la description de Gervaise ; il relève du narrateur qui observe.",
+  "« Elle répondait », « : » : le verbe de parole et les deux-points annoncent les répliques qui suivent, au discours direct."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, terminé par un verbe de parole qui introduit un discours direct.",
+ "conversion_notes": []
+}

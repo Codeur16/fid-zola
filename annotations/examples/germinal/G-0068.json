@@ -1,0 +1,65 @@
+{
+ "id": "G-0068",
+ "legacy_number": "297",
+ "legacy_header": "CoT- exemple 297 (Germinal, p.797)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "797",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X8afa9ba7",
+ "text": "Et, comme Jeanlin se décidait, il roula son mouchoir, en banda fortement le cou du soldat, sans retirer le couteau, qui empêchait le sang de couler. La neige fondait, il n’y avait, sur le sol, ni flaque rouge, ni piétinement de lutte.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 148,
+   "text": "Et, comme Jeanlin se décidait, il roula son mouchoir, en banda fortement le cou du soldat, sans retirer le couteau, qui empêchait le sang de couler.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 149,
+   "char_end": 234,
+   "text": "La neige fondait, il n’y avait, sur le sol, ni flaque rouge, ni piétinement de lutte.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "description froide et précise du geste",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit (passé simple, imparfait), sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les gestes sont décrits de l’extérieur au passé simple, alors c’est le point de vue du narrateur qui domine."
+  },
+  {
+   "id": "R3",
+   "text": "Si une constatation descriptive à l’imparfait n’a ni exclamation, ni question, ni lexique familier, alors elle relève du récit, même si elle peut correspondre à ce que voit le personnage."
+  }
+ ],
+ "reasoning": [
+  "« se décidait » : la subordonnée situe l’action de Jeanlin de l’extérieur.",
+  "« roula », « banda » : le passé simple enchaîne les gestes d’Étienne.",
+  "« empêchait » : la relative explique le geste, avec la précision du narrateur.",
+  "« fondait » : l’imparfait de description constate l’absence de traces ; Étienne peut s’en rassurer, mais aucune marque ne fait entendre sa voix.",
+  "Aucune interrogation, exclamation ou interjection n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}

@@ -1,0 +1,92 @@
+{
+ "id": "B-0054",
+ "legacy_number": "245",
+ "legacy_header": "CoT- exemple 245 (La Bête humaine, p.586)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "586",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X8f7fa54e",
+ "text": "D’un mouvement brusque, il avait arrêté Séverine, au moment où elle allait marcher sur un bras, coupé à l’épaule, encore vêtu d’une manche de drap bleu. Elle eut un recul d’horreur. Pourtant, elle ne reconnaissait pas la manche : c’était un bras inconnu, roulé là, d’un corps qu’on retrouverait autre part sans doute. Et elle en resta si tremblante, qu’elle en fut comme paralysée, pleurante et debout, à regarder travailler les autres, incapable seulement d’enlever les éclats de vitre, où les mains se coupaient.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "c’était un bras inconnu",
+  "end": "autre part sans doute"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 152,
+   "text": "D’un mouvement brusque, il avait arrêté Séverine, au moment où elle allait marcher sur un bras, coupé à l’épaule, encore vêtu d’une manche de drap bleu.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 153,
+   "char_end": 181,
+   "text": "Elle eut un recul d’horreur.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 182,
+   "char_end": 229,
+   "text": "Pourtant, elle ne reconnaissait pas la manche :",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 230,
+   "char_end": 317,
+   "text": "c’était un bras inconnu, roulé là, d’un corps qu’on retrouverait autre part sans doute.",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 318,
+   "char_end": 514,
+   "text": "Et elle en resta si tremblante, qu’elle en fut comme paralysée, pleurante et debout, à regarder travailler les autres, incapable seulement d’enlever les éclats de vitre, où les mains se coupaient.",
+   "label": null
+  }
+ ],
+ "speaker": "Séverine",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Séverine)"
+ ],
+ "effects": [
+  "tonalité tragique",
+  "soulagement mêlé d’horreur",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de reconnaissance est suivi, après deux-points, de son résultat aux temps transposés, sans guillemets ni tirets, alors il peut s’agir du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le conditionnel et « sans doute » expriment une supposition, alors ils font entendre le raisonnement du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si le passé simple reprend la description de l’effroi, alors le DIL s’arrête."
+  }
+ ],
+ "reasoning": [
+  "« Elle eut un recul d’horreur » : le narrateur décrit la réaction de Séverine ; cette partie relève du récit.",
+  "« Pourtant, elle ne reconnaissait pas la manche » : le connecteur et le verbe de reconnaissance orientent vers la conscience du personnage, qui craint de reconnaître Jacques.",
+  "« c’était un bras inconnu » : après les deux-points, le présentatif formule la conclusion de Séverine ; c’est le début du DIL.",
+  "« roulé là » : le déictique ancre le constat dans la perception du personnage.",
+  "« qu’on retrouverait autre part sans doute » : le conditionnel de futur dans le passé et la modalisation font entendre sa supposition.",
+  "« Et elle en resta si tremblante » : le passé simple ramène au récit."
+ ],
+ "expert_answer": "DIL de « c’était un bras inconnu » à « autre part sans doute ». On entend le constat de Séverine, rassurée de ne pas reconnaître le bras de Jacques, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

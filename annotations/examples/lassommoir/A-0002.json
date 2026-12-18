@@ -1,0 +1,109 @@
+{
+ "id": "A-0002",
+ "legacy_number": "004",
+ "legacy_header": "CoT- exemple 004 (L’Assommoir, p.9)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "9",
+ "source_reference": "P. 9",
+ "paragraph_id": "LAssommoir_Xccb030dc",
+ "text": "Quand Gervaise s’éveilla, vers cinq heures, raidie, les reins brisés, elle éclata en sanglots. Lantier n’était pas rentré. Pour la première fois, il découchait.",
+ "verdict": "DIL_AMBIGUOUS",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Lantier",
+  "end": "il découchait"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 94,
+   "text": "Quand Gervaise s’éveilla, vers cinq heures, raidie, les reins brisés, elle éclata en sanglots.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 95,
+   "char_end": 122,
+   "text": "Lantier n’était pas rentré.",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 2,
+   "char_start": 123,
+   "char_end": 160,
+   "text": "Pour la première fois, il découchait.",
+   "label": "DIL_AMBIGUOUS"
+  }
+ ],
+ "speaker": "Gervaise",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "AttitudeVerb",
+   "form": "elle éclata en sanglot",
+   "char_start": 70
+  }
+ ],
+ "mark_types_shown": [
+  "Imperfect",
+  "Pluperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  },
+  {
+   "type": "Imperfect",
+   "cue": "temps verbaux: imparfait, plus-que-parfait"
+  },
+  {
+   "type": "Pluperfect",
+   "cue": "temps verbaux: imparfait, plus-que-parfait"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb"
+ ],
+ "point_of_view_cues": [
+  "point de vue du personnage (Gervaise)",
+  "source énonciative: narrateur hétérodiégétique",
+  "point de vue du narrateur"
+ ],
+ "effects": [
+  "tonalité pathétique",
+  "ambiguïté entre la voix du narrateur et la pensée du personnage"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si des phrases sans verbes introducteur suivent une réaction émotive d’un personnage et en donnent la cause, alors elles peuvent représenter son point de vue."
+  },
+  {
+   "id": "R2",
+   "text": "Si ce point de vue est rendu à la 3e personne, avec des temps du passé et sans guillemets ni tirets, alors le DIL est possible."
+  },
+  {
+   "id": "R3",
+   "text": "Si le passage contient une expression évaluative qui peut être attribuée au personnage, alors l’hypothèse du DIL est évidente."
+  },
+  {
+   "id": "R4",
+   "text": "s’il y a ni interrogation, ni exclamation, ni marque d’oralité, alors le passage est ambigu entre le DIL et le récit du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« elle éclata en sanglot » : Gervaise réagit avec émotion. Ce n’est pas un verbe de parole, mais il oriente le lecteur vers sa conscience.",
+  "« Lantier n’était pas rentré » : la phrase donne la cause des sanglots, c’est-à-dire ce que Gervaise constate au réveil.",
+  "« n’était pas rentré, découchait » : les temps sont compatible avec une transposition de « Lantier n’est pas rentré. Il découche »",
+  "« pour la première fois » : l’expression souligne la gravité de l’événement tel que Gervaise peut le ressentir",
+  "Toutefois, le narrateur pourrait aussi donner lui-même cette information. Aucun indice ne permet de trancher avec certitude."
+ ],
+ "expert_answer": "DIL probable, mais ambigu. On peut y percevoir la pensée de Gervaise à travers la voix du narrateur.",
+ "conversion_notes": []
+}

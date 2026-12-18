@@ -1,0 +1,99 @@
+{
+ "id": "A-0104",
+ "legacy_number": "415",
+ "legacy_header": "CoT- exemple 415 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X79668518",
+ "text": "L’enterrement était pour dix heures et demie. Une jolie matinée, à mettre avec la nuit et avec la journée de la veille ! C’est-à-dire que Gervaise, tout en n’ayant pas un sou, aurait donné cent francs à celui qui serait venu prendre maman Coupeau trois heures plus tôt. Non, on a beau aimer les gens, ils sont trop lourds, quand ils sont morts ; et même plus on les aime, plus on voudrait se vite débarrasser d’eux.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Une jolie matinée",
+  "end": "débarrasser d’eux"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 45,
+   "text": "L’enterrement était pour dix heures et demie.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 46,
+   "char_end": 120,
+   "text": "Une jolie matinée, à mettre avec la nuit et avec la journée de la veille !",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 121,
+   "char_end": 269,
+   "text": "C’est-à-dire que Gervaise, tout en n’ayant pas un sou, aurait donné cent francs à celui qui serait venu prendre maman Coupeau trois heures plus tôt.",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 270,
+   "char_end": 345,
+   "text": "Non, on a beau aimer les gens, ils sont trop lourds, quand ils sont morts ;",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 346,
+   "char_end": 415,
+   "text": "et même plus on les aime, plus on voudrait se vite débarrasser d’eux.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Gervaise",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Exclamation",
+   "form": "Une jolie matinée, à mettre avec la nuit et avec la journée de la veille !",
+   "char_start": 46
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Gervaise)"
+ ],
+ "effects": [
+  "tonalité ironique et amère (antiphrase « jolie matinée »)",
+  "oralité",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une phrase de récit est suivie, sans verbe introducteur, ni guillemets, ni tirets, d’une exclamation nominale ironique, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une expression positive désigne une situation pénible, alors elle produit une antiphrase ironique."
+  },
+  {
+   "id": "R3",
+   "text": "Si une maxime au présent, avec « on » et un mot-phrase, prolonge des pensées au DIL, alors elle fait entendre la morale désabusée du personnage."
+  }
+ ],
+ "reasoning": [
+  "« L’enterrement était » : la phrase informative situe l’événement ; elle relève du récit.",
+  "« Une jolie matinée » : l’exclamation nominale est une antiphrase, celle de Gervaise épuisée par la veillée ; c’est le début du DIL.",
+  "« C’est-à-dire que » : la locution explicative, au présent, reformule l’ironie sur un ton oral, puis la 3e personne et le conditionnel « aurait donné » transposent son aveu.",
+  "« Non » : le mot-phrase répond à une objection morale et relance la voix du personnage.",
+  "« on a beau aimer les gens » : le présent non transposé et le « on » généralisant font entendre une maxime populaire que Gervaise prend à son compte.",
+  "« se vite débarrasser d’eux » : l’aveu brutal ferme le passage et le paragraphe."
+ ],
+ "expert_answer": "DIL de « Une jolie matinée » à « débarrasser d’eux ». On entend la lassitude amère de Gervaise, qui avoue vouloir se débarrasser de la morte, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

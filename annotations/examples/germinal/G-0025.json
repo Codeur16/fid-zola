@@ -1,0 +1,117 @@
+{
+ "id": "G-0025",
+ "legacy_number": "096",
+ "legacy_header": "CoT- exemple 096 (Germinal P. 56)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "56",
+ "source_reference": "",
+ "paragraph_id": "Germinal_Xe3242ad1",
+ "text": "Et Maheu se désespérait : encore de la malchance, voilà qu’il perdait une de ses herscheuses, sans pouvoir la remplacer immédiatement ! Il travaillait au marchandage, ils étaient quatre haveurs associés dans sa taille, lui, Zacharie, Levaque et Chaval. S’ils n’avaient plus que Catherine pour rouler, la besogne allait souffrir.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "encore de la malchance",
+  "end": "la besogne allait souffrir"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 25,
+   "text": "Et Maheu se désespérait :",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 26,
+   "char_end": 135,
+   "text": "encore de la malchance, voilà qu’il perdait une de ses herscheuses, sans pouvoir la remplacer immédiatement !",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 136,
+   "char_end": 252,
+   "text": "Il travaillait au marchandage, ils étaient quatre haveurs associés dans sa taille, lui, Zacharie, Levaque et Chaval.",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 253,
+   "char_end": 328,
+   "text": "S’ils n’avaient plus que Catherine pour rouler, la besogne allait souffrir.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "FamiliarLexicon",
+   "form": "encore de la malchance",
+   "char_start": 26
+  }
+ ],
+ "mark_types_shown": [
+  "Exclamation",
+  "Imperfect",
+  "Pluperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Transposition de temps verbaux : imparfait et plus-que-parfait"
+  },
+  {
+   "type": "Pluperfect",
+   "cue": "Transposition de temps verbaux : imparfait et plus-que-parfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne : il, ses, lui, sa et ils"
+  },
+  {
+   "type": "Exclamation",
+   "cue": "Modalité : exclamative"
+  }
+ ],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "réaliste",
+  "tonalité pathétique"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de sentiment ou d’émotion est suivi des deux-points, puis de propos sans subordination, ni guillemets ni tirets, avec des temps et des personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un passage à la 3e personne, à l’imparfait et au plus-que-parfait conserve un vocabulaire familier propre à un personnage, alors sa voix se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si une expression présente une situation qui fait pitié, alors elle produit une tonalité pathétique."
+  },
+  {
+   "id": "R4",
+   "text": "Si le propos décrit le chômage d’un personnage, il est beaucoup plus réaliste."
+  }
+ ],
+ "reasoning": [
+  "« Maheu se désespérait : » : le verbe exprime un sentiment, et les deux-points annoncent son contenu. C’est le début du DIL.",
+  "« perdait, travaillait, étaient associés, avaient » : les temps sont transposés. Au discours direct, on pourrait avoir : « il perd, travaille, ils sont et ont ! »",
+  "« encore de la malchance, voilà qu’il perdait et la besogne allait souffrir » : ces expressions font partie de style relâché. Ce qui signifie que c’est un personnage qui parle",
+  "« encore de la malchance, voilà qu’il perdait une de ses herscheuses » : ce personnage au chômage enchaîne les malheurs.",
+  "« encore, voilà et sans pouvoir » : le narrateur veut qu’on ait pitié de ce personnage."
+ ],
+ "expert_answer": "DIL de « encore de la malchance … besogne allait souffrir ». On attend la voix du personnage parler intérieurement de ce qu’il va endurer à travers la voix du narrateur.",
+ "conversion_notes": []
+}

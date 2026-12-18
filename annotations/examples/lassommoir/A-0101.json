@@ -1,0 +1,112 @@
+{
+ "id": "A-0101",
+ "legacy_number": "407",
+ "legacy_header": "CoT- exemple 407 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_Xc676d306",
+ "text": "– Comment ! tu vas chez ce roussin de Bourguignon ! cria Mes-Bottes, quand le zingueur lui eut parlé. Plus souvent qu’on me pince dans cette boîte ! Non, j’aimerais mieux tirer la langue jusqu’à l’année prochaine... Mais, mon vieux, tu ne resteras pas là trois jours, c’est moi qui te le dis !",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 11,
+   "text": "– Comment !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 12,
+   "char_end": 51,
+   "text": "tu vas chez ce roussin de Bourguignon !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 52,
+   "char_end": 101,
+   "text": "cria Mes-Bottes, quand le zingueur lui eut parlé.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 102,
+   "char_end": 148,
+   "text": "Plus souvent qu’on me pince dans cette boîte !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 4,
+   "char_start": 149,
+   "char_end": 215,
+   "text": "Non, j’aimerais mieux tirer la langue jusqu’à l’année prochaine...",
+   "label": "DIRECT"
+  },
+  {
+   "n": 5,
+   "char_start": 216,
+   "char_end": 293,
+   "text": "Mais, mon vieux, tu ne resteras pas là trois jours, c’est moi qui te le dis !",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Interjection",
+   "form": "Comment !",
+   "char_start": 2
+  },
+  {
+   "unit": 2,
+   "type": "Incise",
+   "form": "cria Mes-Bottes",
+   "char_start": 52
+  },
+  {
+   "unit": 5,
+   "type": "Exclamation",
+   "form": "c’est moi qui te le dis !",
+   "char_start": 268
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage et voix du narrateur nettement séparées par l’incise",
+  "oralité forte, mais sans superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les propos sont à la 1re et à la 2e personne et s’adressent à un interlocuteur, alors la parole n’est pas transposée à la 3e personne."
+  },
+  {
+   "id": "R3",
+   "text": "Si des interjections, des exclamations et un lexique familier figurent dans une réplique introduite par un tiret, alors ils sont attribués au locuteur par cette marque et ne signalent pas un DIL."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique de Mes-Bottes.",
+  "« Comment ! » : l’interjection et l’exclamation sont celles d’une parole prononcée, adressée à Coupeau.",
+  "« cria Mes-Bottes » : l’incise au passé simple est le seul segment du narrateur, avec la subordonnée « quand le zingueur lui eut parlé ».",
+  "« tu vas », « j’aimerais », « mon vieux » : la 2e et la 1re personne, le présent et le futur sont ceux de la parole.",
+  "« roussin », « cette boîte », « tirer la langue » : l’argot appartient au locuteur et lui est attribué par le tiret.",
+  "Au DIL, le même contenu serait à la 3e personne et à l’imparfait, sans tiret ; le texte n’a aucune de ces transpositions."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, l’incise, la 1re et la 2e personne, le présent et les exclamations.",
+ "conversion_notes": []
+}

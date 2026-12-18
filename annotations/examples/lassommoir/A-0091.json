@@ -1,0 +1,72 @@
+{
+ "id": "A-0091",
+ "legacy_number": "385",
+ "legacy_header": "CoT- exemple 385 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X7ff44739",
+ "text": "Nana ne répondait pas, restait toute blanche, regardait le poêle froid, la table sans assiettes, la pièce lugubre où cette paire de soûlards mettaient l’horreur blême de leur hébétement. Elle n’ôta pas son chapeau, fit le tour de la chambre ; puis, les dents serrées, elle rouvrit la porte, elle s’en alla.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 186,
+   "text": "Nana ne répondait pas, restait toute blanche, regardait le poêle froid, la table sans assiettes, la pièce lugubre où cette paire de soûlards mettaient l’horreur blême de leur hébétement.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 187,
+   "char_end": 242,
+   "text": "Elle n’ôta pas son chapeau, fit le tour de la chambre ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 243,
+   "char_end": 306,
+   "text": "puis, les dents serrées, elle rouvrit la porte, elle s’en alla.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "tonalité pathétique : misère du logis vue par l’enfant",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans question, exclamation ni interjection, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un lexique familier est intégré à une phrase descriptive du narrateur, sans rupture de ton ni modalité expressive, alors il ne suffit pas à faire entendre la voix d’un personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si le silence d’un personnage est souligné (« ne répondait pas ») et ses gestes décrits au passé simple, alors aucune parole ni pensée n’est rapportée."
+  }
+ ],
+ "reasoning": [
+  "« Nana ne répondait pas » : le narrateur note l’absence de réponse ; aucune parole n’est rapportée.",
+  "« regardait le poêle froid, la table sans assiettes » : l’énumération décrit ce que voit Nana, mais sans question ni exclamation qui feraient entendre sa voix.",
+  "« cette paire de soûlards » : le terme familier pourrait refléter le regard de Nana, mais il reste pris dans une relative descriptive, avec « l’horreur blême », vocabulaire du narrateur.",
+  "« n’ôta pas », « rouvrit », « s’en alla » : le passé simple enchaîne des gestes muets et clôt la scène.",
+  "Aucune seconde voix n’est nettement introduite."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le narrateur, qui décrit le regard et le départ muet de Nana.",
+ "conversion_notes": []
+}

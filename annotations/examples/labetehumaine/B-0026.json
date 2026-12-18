@@ -1,0 +1,92 @@
+{
+ "id": "B-0026",
+ "legacy_number": "081",
+ "legacy_header": "CoT- exemple 081 (La bête humaine, p. 629)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "629",
+ "source_reference": "P.629",
+ "paragraph_id": "LaBeteHumaine_X6e0c93c9",
+ "text": "Il se rappela des faits, l’empressement du carrier à l’aider, les regards de servitude dont il s’offrait à elle. Oui, certainement, Cabuche l’aimait, la désirait.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "l’empressement",
+  "end": "désirait"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 112,
+   "text": "Il se rappela des faits, l’empressement du carrier à l’aider, les regards de servitude dont il s’offrait à elle.",
+   "label": "DIL"
+  },
+  {
+   "n": 1,
+   "char_start": 113,
+   "char_end": 162,
+   "text": "Oui, certainement, Cabuche l’aimait, la désirait.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Jacques",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [
+  "Imperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbal : imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Jacques)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Inquiétude",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de mémoire est suivi d’une énumération de faits, puis d’une conclusion, sans guillemets, ni tirets, avec des temps et des personnes transposés, alors il s’agit probablement du DIL"
+  },
+  {
+   "id": "R2",
+   "text": "Si une modalité assertive ouvre une phrase de conclusion à la 3e personne, alors la voix du personnage qui se persuade se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si des faits sont interprétés par un lexique évaluatif, alors le jugement est celui du personnage et non une description neutre."
+  },
+  {
+   "id": "R4",
+   "text": "Si un personnage tire d’indices épars la conviction d’une rivalité amoureuse, alors le passage peut produire une inquiétude."
+  }
+ ],
+ "reasoning": [
+  "« il se rappela des faits » : le narrateur annonce un acte de mémoire. Cette partie relève du récit.",
+  "« l’empressement du carrier à l’aider, les regards de servitude… » : l’énumération nominale égrène les souvenirs, sans verbe. C’est le début du DIL.",
+  "« regards de servitude, s’offrait » : le lexique interprète les faits comme des signes d’amour. Cette lecture est celle du personnage.",
+  "« Oui, certainement » : l’adverbe fait entendre le personnage qui se rend à l’évidence. Il marque le passage de la liste des indices à la conclusion.",
+  "« aimait, désirait » : l’imparfait est transposé.",
+  "« l’aimait, la désirait » : l’asyndète et les deux verbes de sentiment confirment la conviction, sans nuance.",
+  "Le passage va de souvenirs épars à une certitude. Il donne au passage un ton d’inquiétude."
+ ],
+ "expert_answer": "DIL de « l’empressement » à « la désirait ». On entend le raisonnement du personnage de Jacques, qui rassemble des souvenirs et en conclut que Cabuche aime et désire la femme, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

@@ -1,0 +1,60 @@
+{
+ "id": "A-0043",
+ "legacy_number": "218",
+ "legacy_header": "CoT- exemple 218 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X670c9ec0",
+ "text": "Léonie essuyait les larmes de ses yeux, sans répondre. Quand elle fut un peu calmée, elle se remit à gaufrer, en déclarant :",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 54,
+   "text": "Léonie essuyait les larmes de ses yeux, sans répondre.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 55,
+   "char_end": 124,
+   "text": "Quand elle fut un peu calmée, elle se remit à gaufrer, en déclarant :",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "annonce d’une réplique, sans contenu rapporté",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans question, exclamation ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un verbe de parole au gérondif est suivi des deux-points sans contenu dans le paragraphe, alors il annonce un discours direct."
+  }
+ ],
+ "reasoning": [
+  "« Léonie essuyait les larmes de ses yeux, sans répondre » : le geste est décrit de l’extérieur et l’absence de réponse exclut toute parole.",
+  "« Quand elle fut un peu calmée » : la subordonnée et le passé simple organisent la chronologie du récit.",
+  "« en déclarant » : le gérondif et les deux-points annoncent une réplique qui suit, hors du paragraphe.",
+  "Aucune seconde voix n’est introduite."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, qui décrit les gestes de Léonie et introduit une réplique au discours direct.",
+ "conversion_notes": []
+}

@@ -1,0 +1,111 @@
+{
+ "id": "A-0007",
+ "legacy_number": "010",
+ "legacy_header": "CoT- exemple 010 (L’Assommoir, p. 209)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "209",
+ "source_reference": "P.209",
+ "paragraph_id": "LAssommoir_Xf90f47e6",
+ "text": "Les Lorilleux, devant la prospérité du ménage, étaient devenus très aimables, faisaient un éloge outré de Gervaise, en laissant échapper de petits gestes restrictifs, des hochements de menton, des battements de paupières, comme pour ajourner leur vrai jugement. Enfin, ils savaient ce qu’ils savaient ; seulement, ils ne voulaient pas aller contre l’opinion de tout le quartier.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "enfin",
+  "end": "tout le quartier"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 261,
+   "text": "Les Lorilleux, devant la prospérité du ménage, étaient devenus très aimables, faisaient un éloge outré de Gervaise, en laissant échapper de petits gestes restrictifs, des hochements de menton, des battements de paupières, comme pour ajourner leur vrai jugement.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 262,
+   "char_end": 302,
+   "text": "Enfin, ils savaient ce qu’ils savaient ;",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 303,
+   "char_end": 378,
+   "text": "seulement, ils ne voulaient pas aller contre l’opinion de tout le quartier.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Connector",
+   "form": "Enfin",
+   "char_start": 262
+  },
+  {
+   "unit": 2,
+   "type": "Connector",
+   "form": "seulement",
+   "char_start": 303
+  }
+ ],
+ "mark_types_shown": [
+  "Imperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbal : imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue collectif (les Lorilleux)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Sous-entendu",
+  "hypocrisie",
+  "Voix collective superposée à celle du narrateur"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si, après la description d’un comportement qui laisse deviner un jugement caché, le connecteur « enfin » introduit ce jugement selon le point de vue des personnages, alors il peut signaler le DIL"
+  },
+  {
+   "id": "R2",
+   "text": "Si ce passage présente des temps et des personnes transposés, sans verbe introducteur, subordination, guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si une formule affirme un savoir sans révéler le contenu, alors elle produit un effet de sous-entendu."
+  },
+  {
+   "id": "R4",
+   "text": "Si l’amabilité affichée contredit la pensée réelle, alors le passage met en évidence l’hypocrisie des personnages."
+  }
+ ],
+ "reasoning": [
+  "« comme pour ajourner leur vrai jugement » : le narrateur annonce qu’une opinion reste cachée.",
+  "« enfin » : le connecteur fait passer de la description des gestes à ce qu’ils signifient pour les Lorilleux. C’est le début du DIL",
+  "« savaient, voulaient » : les temps et les personnes sont transposés.",
+  "« ils savaient ce qu’ils savaient » : les Lorilleux laissent entendre des reproches sans les formuler."
+ ],
+ "expert_answer": "DIL de « enfin » à « tout le quartier ». On perçoit la pensée non avouée des Lorilleux, qui réservent leur jugement sur Gervaise, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

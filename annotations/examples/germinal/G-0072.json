@@ -1,0 +1,78 @@
+{
+ "id": "G-0072",
+ "legacy_number": "312",
+ "legacy_header": "CoT- exemple 312 (Germinal, p.470)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "470",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X1202c731",
+ "text": "Un nouveau quart d’heure s’écoula. On s’impatientait dans la salle. Alors, Étienne, désespéré, eut un geste de résolution. Et il se décidait à entrer, quand la veuve Désir, qui allongeait la tête au-dehors, s’écria :",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 34,
+   "text": "Un nouveau quart d’heure s’écoula.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 35,
+   "char_end": 67,
+   "text": "On s’impatientait dans la salle.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 68,
+   "char_end": 122,
+   "text": "Alors, Étienne, désespéré, eut un geste de résolution.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 123,
+   "char_end": 216,
+   "text": "Et il se décidait à entrer, quand la veuve Désir, qui allongeait la tête au-dehors, s’écria :",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "tension dramatique de l’attente",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni modalité expressive, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un « on » collectif est sujet d’un verbe d’état décrit de l’extérieur, sans propos rapporté, alors il ne fait pas entendre une voix collective."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe de parole suivi des deux-points annonce une réplique citée ensuite, alors il introduit un discours direct et non un DIL."
+  }
+ ],
+ "reasoning": [
+  "« Un nouveau quart d’heure s’écoula » : le passé simple et la durée relèvent du récit.",
+  "« On s’impatientait dans la salle » : le pronom désigne la foule des mineurs, mais leur impatience est décrite, non formulée.",
+  "« Étienne, désespéré, eut un geste de résolution » : le nom propre et l’adjectif décrivent l’état du personnage de l’extérieur.",
+  "« s’écria : » : le verbe de parole et les deux-points annoncent la réplique de la veuve Désir, citée hors du paragraphe."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur, qui annonce par les deux-points une réplique au discours direct.",
+ "conversion_notes": []
+}

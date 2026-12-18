@@ -1,0 +1,114 @@
+{
+ "id": "B-0028",
+ "legacy_number": "083",
+ "legacy_header": "CoT- exemple 083 (La bête humaine, p. 654)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "654",
+ "source_reference": "P.654",
+ "paragraph_id": "LaBeteHumaine_X948ac2da",
+ "text": "Un instant, il venait de trembler devant la tentation trop forte, elle qui s’offrait, et ce couteau ouvert, qui était là. Mais, maintenant, il restait solide, bandé vers l’effort. Il pourrait.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "mais, maintenant",
+  "end": "il pourrait"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 121,
+   "text": "Un instant, il venait de trembler devant la tentation trop forte, elle qui s’offrait, et ce couteau ouvert, qui était là.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 122,
+   "char_end": 179,
+   "text": "Mais, maintenant, il restait solide, bandé vers l’effort.",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 180,
+   "char_end": 192,
+   "text": "Il pourrait.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Jacques",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Connector",
+   "form": "Mais",
+   "char_start": 122
+  },
+  {
+   "unit": 1,
+   "type": "Imperfect",
+   "form": "maintenant",
+   "char_start": 128
+  }
+ ],
+ "mark_types_shown": [
+  "Conditional",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Conditional",
+   "cue": "Temps verbaux : imparfait et conditionnel"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Jacques)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Tonalité tragique",
+  "Ellipse",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si la description d’un trouble est suivie, sans verbe introducteur, ni guillemets, ni tirets, d’une opposition marquée par « mais » et de propos aux temps et aux personnes transposés, alors il s’agit probablement du DIL"
+  },
+  {
+   "id": "R2",
+   "text": "Si le déictique « maintenant » accompagne un temps du passé, alors le repère temporel du personnage se superpose à la narration."
+  },
+  {
+   "id": "R3",
+   "text": "Si le conditionnel exprime un futur dans le passé, alors il fait entendre le projet du personnage."
+  },
+  {
+   "id": "R4",
+   "text": "Si un personnage se persuade de pouvoir accomplir un meurtre après avoir tremblé, alors le passage peut produire une tonalité tragique."
+  }
+ ],
+ "reasoning": [
+  "« il venait de trembler…, qui était là » : le narrateur décrit la tentation et la peur du personnage. Cette partie relève du récit.",
+  "« Mais, maintenant » : le connecteur et le déictique marquent le passage de la peur à la résolution. C’est le début du DIL.",
+  "« restait » : l’imparfait est transposé.",
+  "« maintenant » : cet adverbe renvoie au moment du personnage, alors que le verbe est au passé. L’écart entre les deux fait entendre sa voix à travers celle du narrateur.",
+  "« bandé vers l’effort » : l’image rend la tension de tout le corps vers l’acte.",
+  "« il pourrait. » : la phrase est brève et sans complément. Le conditionnel traduit une conviction qui se formule à peine, comme un ordre que le personnage se donne.",
+  "L’enchaînement de la peur, du sursaut et de la certitude donne au passage sa tonalité tragique."
+ ],
+ "expert_answer": "DIL de « Mais, maintenant, » à « il pourrait ». On entend la résolution de Jacques, qui se persuade d’agir après avoir tremblé, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

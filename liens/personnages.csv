@@ -1,0 +1,24 @@
+oeuvre,nom_expert,nom_retenu,wikidata,statut,remarque
+Germinal,Coupeau,,,non_retenu,"Dans le paragraphe G-0027 (Germinal, p. 80), l'annotation donne « Coupeau », personnage de L'Assommoir : aucun personnage n'est créé pour ce locuteur et le passage reste sans fid:speaker."
+Germinal,Dansaert,Dansaert,,retenu_sans_lien,Non lié à Wikidata.
+Germinal,La Maheude,La Maheude,,retenu_sans_lien,Non lié à Wikidata.
+Germinal,La Pierronne,La Pierronne,,retenu_sans_lien,Non lié à Wikidata.
+Germinal,Levaque,Levaque,,retenu_sans_lien,Non lié à Wikidata.
+Germinal,M. Grégoire,M. Grégoire,,retenu_sans_lien,Non lié à Wikidata.
+Germinal,Maheu,Maheu,,retenu_sans_lien,Aucun élément Wikidata trouvé pour le personnage (les résultats étaient des homonymes ou une page d'homonymie).
+Germinal,Étienne,Étienne,Q3592235,lie,"Étienne Lantier : personnage fictif présent dans Germinal, créé par Émile Zola (page Wikidata consultée le 2026-12-16)."
+L'Assommoir,Bec-Salé,Bec-Salé,,retenu_sans_lien,Non lié à Wikidata.
+L'Assommoir,Clémence,Clémence,,retenu_sans_lien,Non lié à Wikidata.
+L'Assommoir,Coupeau,Coupeau,,retenu_sans_lien,"Seule une page d'homonymie a été trouvée (Q3000841), qui n'est pas le personnage : non liée."
+L'Assommoir,Gervaise,Gervaise,,retenu_sans_lien,"Les éléments trouvés sont un opéra (Q5553458) et un film (Q225553), pas le personnage : non liée."
+L'Assommoir,Goujet,Goujet,,retenu_sans_lien,Non lié à Wikidata.
+L'Assommoir,Mme Bijard,Mme Bijard,,retenu_sans_lien,Non lié à Wikidata.
+L'Assommoir,Mme Boche,Mme Boche,,retenu_sans_lien,Non lié à Wikidata.
+L'Assommoir,Mme Lorilleux,Mme Lorilleux,,retenu_sans_lien,Non lié à Wikidata.
+La Bête humaine,Flore,Flore,,retenu_sans_lien,Aucun élément Wikidata trouvé pour le personnage de Zola (le résultat était un personnage de Balzac).
+La Bête humaine,Jacques,Jacques,Q3159259,lie,"Jacques Lantier : personnage fictif présent dans La Bête humaine, créé par Émile Zola (page Wikidata consultée le 2026-12-16)."
+La Bête humaine,M. Camy-Lamotte,M. Camy-Lamotte,,retenu_sans_lien,Non lié à Wikidata.
+La Bête humaine,M. Denizet,M. Denizet,,retenu_sans_lien,Non lié à Wikidata.
+La Bête humaine,Misard,Misard,,retenu_sans_lien,Non lié à Wikidata.
+La Bête humaine,Mme Lebleu,Mme Lebleu,,retenu_sans_lien,Non lié à Wikidata.
+La Bête humaine,Roubaud,Roubaud,,retenu_sans_lien,Non lié à Wikidata.

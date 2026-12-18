@@ -1,0 +1,85 @@
+{
+ "id": "G-0064",
+ "legacy_number": "285",
+ "legacy_header": "CoT- exemple 285 (Germinal, p.825)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "825",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X5a0d9fa6",
+ "text": "D’en haut, Négrel et Dansaert criaient au capitaine de rentrer, de s’enfermer avec eux. Il refusa, il sentait que ces bâtiments, aux portes sans serrure, allaient être emportés d’assaut, et qu’il y subirait la honte d’être désarmé. Déjà sa petite troupe grondait d’impatience, on ne pouvait fuir devant ces misérables en sabots. Les soixante, acculés au mur, le fusil chargé, firent de nouveau face à la bande.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "on ne pouvait fuir",
+  "end": "misérables en sabots"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 87,
+   "text": "D’en haut, Négrel et Dansaert criaient au capitaine de rentrer, de s’enfermer avec eux.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 88,
+   "char_end": 231,
+   "text": "Il refusa, il sentait que ces bâtiments, aux portes sans serrure, allaient être emportés d’assaut, et qu’il y subirait la honte d’être désarmé.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 232,
+   "char_end": 328,
+   "text": "Déjà sa petite troupe grondait d’impatience, on ne pouvait fuir devant ces misérables en sabots.",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 329,
+   "char_end": 410,
+   "text": "Les soixante, acculés au mur, le fusil chargé, firent de nouveau face à la bande.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (?)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "voix collective des soldats",
+  "tonalité tragique : le mépris annonce la fusillade"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe exprimant une rumeur collective (« grondait ») est suivi, sans subordination, ni guillemets, ni tirets, de propos aux temps transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un démonstratif méprisant désigne des adversaires, alors il fait entendre le jugement du groupe et non celui du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si une pensée est introduite par « sentait que », alors elle relève du discours indirect et non du DIL."
+  }
+ ],
+ "reasoning": [
+  "« criaient au capitaine de rentrer » : la demande est rapportée par un infinitif ; c’est du discours indirect.",
+  "« il sentait que » : la crainte du capitaine est subordonnée, avec le conditionnel « subirait » accordé au récit ; c’est encore du discours indirect.",
+  "« grondait d’impatience » : le verbe annonce une rumeur de la troupe, que la suite formule.",
+  "« on ne pouvait fuir » : sans subordination, l’imparfait et « on » transposent la protestation des soldats (« On ne peut pas fuir devant ces misérables ! ») ; c’est le DIL.",
+  "« ces misérables en sabots » : le démonstratif et le terme méprisant appartiennent aux soldats, non au narrateur.",
+  "« firent » : le passé simple ramène au récit ; le DIL s’arrête à « en sabots »."
+ ],
+ "expert_answer": "DIL de « on ne pouvait fuir » à « misérables en sabots ». On entend l’impatience méprisante de la petite troupe à l’égard des grévistes, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

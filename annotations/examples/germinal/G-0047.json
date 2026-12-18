@@ -1,0 +1,71 @@
+{
+ "id": "G-0047",
+ "legacy_number": "247",
+ "legacy_header": "CoT- exemple 247 (Germinal, p.867)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "867",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X7b19cc05",
+ "text": "Il y eut un nouveau silence. L’allée blanche du canal se déroulait à l’infini, tous deux marchaient du même pas étouffé, comme retombés chacun dans son isolement. Au fond de l’horizon, l’eau pâle semblait ouvrir le ciel d’une mince trouée de lumière.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 28,
+   "text": "Il y eut un nouveau silence.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 29,
+   "char_end": 162,
+   "text": "L’allée blanche du canal se déroulait à l’infini, tous deux marchaient du même pas étouffé, comme retombés chacun dans son isolement.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 163,
+   "char_end": 250,
+   "text": "Au fond de l’horizon, l’eau pâle semblait ouvrir le ciel d’une mince trouée de lumière.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "atmosphère de silence et d’isolement",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un silence suit un récit au discours direct et que le narrateur décrit le paysage, alors aucune pensée n’est rapportée."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe d’apparence ou une comparaison module la description, alors l’interprétation est celle du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« Il y eut un nouveau silence » : le passé simple clôt le récit de Souvarine, rapporté au discours direct dans le contexte.",
+  "« comme retombés chacun dans son isolement » : la comparaison est une interprétation du narrateur.",
+  "« l’eau pâle semblait ouvrir le ciel » : le verbe d’apparence et l’image relèvent de la description.",
+  "Aucune question, exclamation ni lexique familier n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit descriptif, pris en charge par le seul narrateur, après le récit de Souvarine.",
+ "conversion_notes": []
+}

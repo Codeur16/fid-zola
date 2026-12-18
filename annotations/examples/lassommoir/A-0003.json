@@ -1,0 +1,127 @@
+{
+ "id": "A-0003",
+ "legacy_number": "005",
+ "legacy_header": "CoT-exemple 005 (L’Assommoir, p.148)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "148",
+ "source_reference": "P.148",
+ "paragraph_id": "LAssommoir_X4c70bba4",
+ "text": "Mlle Remanjou ayant parlé d’aller à la campagne tout de même, quand on devrait s’arrêter dans le fossé des fortifications, la noce se récria : les chemins devaient être jolis, on ne pourrait seulement pas s’asseoir sur l’herbe ; puis, ça ne paraissait pas fini, il reviendrait peut-être une saucée.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "les chemins devaient",
+  "end": "une saucée"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 142,
+   "text": "Mlle Remanjou ayant parlé d’aller à la campagne tout de même, quand on devrait s’arrêter dans le fossé des fortifications, la noce se récria :",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 143,
+   "char_end": 228,
+   "text": "les chemins devaient être jolis, on ne pourrait seulement pas s’asseoir sur l’herbe ;",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 229,
+   "char_end": 298,
+   "text": "puis, ça ne paraissait pas fini, il reviendrait peut-être une saucée.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "SpeechOrThoughtVerb",
+   "form": "la noce se récria :",
+   "char_start": 123
+  },
+  {
+   "unit": 0,
+   "type": "Colon",
+   "form": ":",
+   "char_start": 141
+  },
+  {
+   "unit": 2,
+   "type": "FamiliarLexicon",
+   "form": "ça",
+   "char_start": 235
+  },
+  {
+   "unit": 2,
+   "type": "FamiliarLexicon",
+   "form": "saucée",
+   "char_start": 291
+  }
+ ],
+ "mark_types_shown": [
+  "Conditional",
+  "Imperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbaux : imparfait et conditionnel"
+  },
+  {
+   "type": "Conditional",
+   "cue": "Temps verbaux : imparfait et conditionnel"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue collectif",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Antiphrase",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole est suivi des deux-points, puis de propos sans subordination, ni guillemets ni tirets, avec des temps et des personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un passage à la 3e personne et au passé conserve un vocabulaire familier propre aux personnages, alors leurs voix se superposent à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si une expression positive désigne une situation manifestement défavorable, alors elle produit une ironie."
+  },
+  {
+   "id": "R4",
+   "text": "Si les propos sont attribués à un groupe, alors le DIL peut exprimer une voix collective."
+  }
+ ],
+ "reasoning": [
+  "« la noce se récria : » : le verbe exprime une protestation, et les deux-points annoncent son contenu. C’est le début du DIL.",
+  "« devaient, pourrait, paraissait, reviendrait » : les temps sont transposés. Au discours direct, on pourrait avoir : « Les chemins doivent être jolis, on ne pourra seulement pas s’asseoir sur l’herbe ! »",
+  "« ça, saucée » : ces mots font entendre le parler des invités",
+  "« les chemins devaient être jolis » : les invités veulent dire le contraire, car les chemins sont sans doute en mauvais état à cause de la pluie.",
+  "« la noce » : ce nom désigne l’ensemble des invités, sans attribuer chaque objection à une personne précise."
+ ],
+ "expert_answer": "DIL de « les chemins… une saucée ». On entend les protestations collectives de la noce contre la proposition de Mlle Remanjou, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

@@ -1,0 +1,92 @@
+{
+ "id": "B-0095",
+ "legacy_number": "363",
+ "legacy_header": "CoT- exemple 363 (La Bête humaine, p.703)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "703",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xdd18a515",
+ "text": "Ensuite, souriant, très aimable, il combla le juge d’éloges. À peine un pli léger des lèvres indiquait-il une invincible ironie. Jamais une instruction n’avait été menée avec tant de pénétration ; et, c’était chose décidée en haut lieu, on l’appellerait comme conseiller à Paris, après les vacances. Il le reconduisit ainsi jusque sur le palier.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Jamais une instruction",
+  "end": "après les vacances"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 60,
+   "text": "Ensuite, souriant, très aimable, il combla le juge d’éloges.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 61,
+   "char_end": 128,
+   "text": "À peine un pli léger des lèvres indiquait-il une invincible ironie.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 129,
+   "char_end": 196,
+   "text": "Jamais une instruction n’avait été menée avec tant de pénétration ;",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 197,
+   "char_end": 299,
+   "text": "et, c’était chose décidée en haut lieu, on l’appellerait comme conseiller à Paris, après les vacances.",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 300,
+   "char_end": 345,
+   "text": "Il le reconduisit ainsi jusque sur le palier.",
+   "label": null
+  }
+ ],
+ "speaker": "M. Camy-Lamotte",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (M. Camy-Lamotte)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "tonalité ironique",
+  "hyperbole de la flatterie"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe qui résume un acte de parole (« combla d’éloges ») est suivi de phrases indépendantes aux temps transposés qui en donnent le contenu, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le narrateur signale une ironie cachée juste avant des éloges hyperboliques, alors le passage produit une tonalité ironique."
+  },
+  {
+   "id": "R3",
+   "text": "Si un passé simple d’action suit ces propos, alors le narrateur reprend la parole et le DIL s’arrête."
+  }
+ ],
+ "reasoning": [
+  "« il combla le juge d’éloges » : le narrateur résume un acte de parole dont la suite donne le contenu ; cette partie relève du récit.",
+  "« À peine un pli léger des lèvres » : le narrateur signale l’ironie du personnage, ce qui colore les éloges qui suivent.",
+  "« Jamais une instruction n’avait été menée » : la négation absolue et l’hyperbole reprennent les mots flatteurs du personnage ; c’est le début du DIL.",
+  "« c’était chose décidée en haut lieu » : l’incise fait entendre le jargon administratif du haut fonctionnaire.",
+  "« on l’appellerait » : le conditionnel transpose le futur d’une promesse, qui serait au discours direct « on vous appellera ».",
+  "« Il le reconduisit » : le passé simple d’action ramène le récit ; le DIL s’arrête à « après les vacances »."
+ ],
+ "expert_answer": "DIL de « Jamais une instruction » à « après les vacances ». On entend les éloges ironiques que M. Camy-Lamotte adresse au juge, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

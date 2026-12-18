@@ -1,0 +1,107 @@
+{
+ "id": "A-0107",
+ "legacy_number": "426",
+ "legacy_header": "CoT- exemple 426 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X98691c0d",
+ "text": "Quatre hommes finirent par transporter Coupeau chez un pharmacien, au coin de la rue des Poissonniers ; et il demeura là près d’une heure, au milieu de la boutique, sur une couverture, pendant qu’on était allé chercher un brancard à l’hôpital Lariboisière. Il respirait encore, mais le pharmacien avait de petits hochements de tête. Maintenant, Gervaise, à genoux par terre, sanglotait d’une façon continue, barbouillée de ses larmes, aveuglée, hébétée. D’un mouvement machinal, elle avançait les mains, tâtait les membres de son mari, très doucement. Puis, elle les retirait, en regardant le pharmacien qui lui avait défendu de toucher ; et elle recommençait quelques secondes plus tard, ne pouvant s’empêcher de s’assurer s’il restait chaud, croyant lui faire du bien. Quand le brancard arriva enfin, et qu’on parla de partir pour l’hôpital, elle se releva, en disant violemment :",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 103,
+   "text": "Quatre hommes finirent par transporter Coupeau chez un pharmacien, au coin de la rue des Poissonniers ;",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 104,
+   "char_end": 256,
+   "text": "et il demeura là près d’une heure, au milieu de la boutique, sur une couverture, pendant qu’on était allé chercher un brancard à l’hôpital Lariboisière.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 257,
+   "char_end": 332,
+   "text": "Il respirait encore, mais le pharmacien avait de petits hochements de tête.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 333,
+   "char_end": 453,
+   "text": "Maintenant, Gervaise, à genoux par terre, sanglotait d’une façon continue, barbouillée de ses larmes, aveuglée, hébétée.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 4,
+   "char_start": 454,
+   "char_end": 551,
+   "text": "D’un mouvement machinal, elle avançait les mains, tâtait les membres de son mari, très doucement.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 5,
+   "char_start": 552,
+   "char_end": 638,
+   "text": "Puis, elle les retirait, en regardant le pharmacien qui lui avait défendu de toucher ;",
+   "label": "DIRECT"
+  },
+  {
+   "n": 6,
+   "char_start": 639,
+   "char_end": 770,
+   "text": "et elle recommençait quelques secondes plus tard, ne pouvant s’empêcher de s’assurer s’il restait chaud, croyant lui faire du bien.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 7,
+   "char_start": 771,
+   "char_end": 882,
+   "text": "Quand le brancard arriva enfin, et qu’on parla de partir pour l’hôpital, elle se releva, en disant violemment :",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "tonalité pathétique portée par la description des gestes",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit et décrit des gestes de l’extérieur, sans question, exclamation ni lexique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si « maintenant » ouvre une phrase de description au point de vue du narrateur, sans marque de la voix du personnage, alors il ne suffit pas à signaler un DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe de parole suivi des deux-points clôt le paragraphe, alors il annonce un discours direct qui commence après le passage."
+  }
+ ],
+ "reasoning": [
+  "« finirent » : le passé simple et les précisions de lieu (« rue des Poissonniers », « hôpital Lariboisière ») relèvent du récit.",
+  "« Maintenant » : le déictique est ici un repère de la scène narrée ; il n’est accompagné d’aucune question ni exclamation de Gervaise.",
+  "« sanglotait » : l’imparfait et les participes (« barbouillée », « aveuglée », « hébétée ») décrivent la douleur de l’extérieur.",
+  "« croyant lui faire du bien » : le participe résume l’intention de Gervaise, mais c’est le narrateur qui l’analyse.",
+  "« en disant violemment » : le gérondif et les deux-points annoncent une réplique qui n’est pas dans le paragraphe."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, qui décrit la douleur de Gervaise de l’extérieur et s’achève sur l’annonce d’un discours direct.",
+ "conversion_notes": []
+}

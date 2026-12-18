@@ -1,0 +1,110 @@
+{
+ "id": "A-0026",
+ "legacy_number": "075",
+ "legacy_header": "CoT- exemple 075 (L’Assommoir, p. 22)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "22",
+ "source_reference": "P. 22",
+ "paragraph_id": "LAssommoir_Xc3ef3b46",
+ "text": "– Dis donc ! cria-t-il, tu as croqué le magot avec moi ; ça ne te va pas, aujourd’hui, de cracher sur les bons morceaux !",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 12,
+   "text": "– Dis donc !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 13,
+   "char_end": 56,
+   "text": "cria-t-il, tu as croqué le magot avec moi ;",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 57,
+   "char_end": 121,
+   "text": "ça ne te va pas, aujourd’hui, de cracher sur les bons morceaux !",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Incise",
+   "form": "cria-t-il",
+   "char_start": 13
+  },
+  {
+   "unit": 1,
+   "type": "FamiliarLexicon",
+   "form": "croqué le magot",
+   "char_start": 30
+  },
+  {
+   "unit": 2,
+   "type": "FamiliarLexicon",
+   "form": "ça ne te va pas",
+   "char_start": 57
+  },
+  {
+   "unit": 2,
+   "type": "Deictic",
+   "form": "ça",
+   "char_start": 57
+  },
+  {
+   "unit": 2,
+   "type": "FamiliarLexicon",
+   "form": "cracher sur les bons morceaux",
+   "char_start": 90
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "Voix du personnage et voix du narrateur nettement séparées par l’incise",
+  "Oralité forte, mais sans superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non le DIL"
+  },
+  {
+   "id": "R2",
+   "text": "Si les propos sont à la 1ere et 2e personne, avec un impératif qui s’adresse à un interlocuteur, alors la parole n’est pas transposée à la 3e personne."
+  },
+  {
+   "id": "R3",
+   "text": "Si une incise de verbe de parole est séparée de la parole par la ponctuation, alors les deux voix ne se superposent pas."
+  },
+  {
+   "id": "R4",
+   "text": "Si le présent et le passé composé sont les temps de la parole, rattachés au locuteur par le tiret, alors il n’y a pas de discordance énonciative avec le récit."
+  },
+  {
+   "id": "R5",
+   "text": "Si des interjections, des exclamations et un lexique familier figurent dans une réplique introduite par un tiret, alors ils sont attribués au locuteur par cette marque et ne signalent pas un DIL"
+  }
+ ],
+ "reasoning": [
+  "« - Dis donc ! » : le tiret ouvre la réplique. L’impératif et l’interjection s’adressent à l’interlocuteur.",
+  "« cria-t-il » : l’incise est le seul segment du narrateur. Elle est au passé simple, entre virgules.",
+  "« tu as croqué le magot avec moi » : la 2e personne, la 1ere personne et le passé composé sont ceux de la parole.",
+  "« ça ne te va pas, aujourd’hui… » : « ça », « aujourd’hui » et l’image familière viennent du locuteur.",
+  "Au DIL, le même contenu serait à la 3e personne et à l’imparfait. Le texte n’au aucune de ces transpositions."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, la 1ere et la 2e personne, le présent, les interjections et l’incise.",
+ "conversion_notes": []
+}

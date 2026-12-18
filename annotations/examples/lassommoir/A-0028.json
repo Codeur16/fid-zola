@@ -1,0 +1,77 @@
+{
+ "id": "A-0028",
+ "legacy_number": "089",
+ "legacy_header": "CoT- exemple 089 (L’assommoir, p.229)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "229",
+ "source_reference": "P. 229",
+ "paragraph_id": "LAssommoir_Xcd5f998b",
+ "text": "Le soir, Gervaise avouait franchement en riant qu’elle en serait tombée malade, si on l’avait empêchée d’avoir la boutique.",
+ "verdict": "NO_FID",
+ "non_fid_type": "INDIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 123,
+   "text": "Le soir, Gervaise avouait franchement en riant qu’elle en serait tombée malade, si on l’avait empêchée d’avoir la boutique.",
+   "label": "INDIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "SubordinatingSpeechVerb",
+   "form": "avouait",
+   "char_start": 18
+  },
+  {
+   "unit": 0,
+   "type": "Imperfect",
+   "form": "avouait",
+   "char_start": 18
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "Voix du narrateur qui rapporte",
+  "Résumé d’un aveu"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole introduit les propos par une subordonnée en « que », alors il s’agit de discours indirect et non de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les temps et les personnes sont transposés dans une syntaxe de subordination, sans rupture avec le verbe introducteur, alors il n’y a pas de superposition des voix."
+  },
+  {
+   "id": "R3",
+   "text": "Si la locutrice est nommée et si un adverbe et un gérondif qualifient sa manière de parler, alors le narrateur décrit l’acte de parole de l’extérieur."
+  },
+  {
+   "id": "R4",
+   "text": "Si le conditionnel passé et la conditionnelle en « si » dépendent d’une complétive, alors ils appartiennent discours indirect et ne forment pas une phrase autonome comme dans le DIL."
+  },
+  {
+   "id": "R5",
+   "text": "Si le passage tient dans une seule phrase, sans phrase indépendante ni ponctuation expressive après le verbe introducteur, alors il n’y a pas de DIL."
+  }
+ ],
+ "reasoning": [
+  "« Le soir, Gervaise avouait franchement en riant » : le narrateur situe la scène, nomme la locutrice et qualifie sa façon de parler. « avouait » est le verbe introducteur",
+  "« qu’elle en serait tombée malade » : la conjonction « que » subordonne les propos. Le conditionnel passé est transposé, et « elle » désigne Gervaise de l’extérieur.",
+  "« si on l’avait empêcher d’avoir la boutique » : la conditionnelle reste dans la subordination.",
+  "Au DD, on aurait : « J’en serais tombée malade, si on m’avait empêchée d’avoir la boutique ! »."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours indirect « avouait…que… », pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}

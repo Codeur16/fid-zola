@@ -1,0 +1,86 @@
+{
+ "id": "G-0092",
+ "legacy_number": "374",
+ "legacy_header": "CoT- exemple 374 (Germinal, p.938)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "938",
+ "source_reference": "",
+ "paragraph_id": "Germinal_Xb86fc49c",
+ "text": "Bonnemort était là, seul, les yeux larges et fixes, cloué sur une chaise, devant la cheminée froide. Autour de lui, la salle paraissait plus grande, sans le coucou, sans les meubles de sapin verni, qui l’animaient autrefois ; et il ne restait, dans la crudité verdâtre des murs, que les portraits de l’empereur et de l’impératrice, dont les lèvres roses souriaient avec une bienveillance officielle. Le vieux ne bougeait pas, ne clignait pas les paupières sous le coup de lumière de la porte, l’air imbécile, comme s’il n’avait pas même vu entrer tout ce monde. À ses pieds, se trouvait son plat garni de cendre, ainsi qu’on en met aux chats, pour leurs ordures.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 100,
+   "text": "Bonnemort était là, seul, les yeux larges et fixes, cloué sur une chaise, devant la cheminée froide.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 101,
+   "char_end": 225,
+   "text": "Autour de lui, la salle paraissait plus grande, sans le coucou, sans les meubles de sapin verni, qui l’animaient autrefois ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 226,
+   "char_end": 399,
+   "text": "et il ne restait, dans la crudité verdâtre des murs, que les portraits de l’empereur et de l’impératrice, dont les lèvres roses souriaient avec une bienveillance officielle.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 400,
+   "char_end": 561,
+   "text": "Le vieux ne bougeait pas, ne clignait pas les paupières sous le coup de lumière de la porte, l’air imbécile, comme s’il n’avait pas même vu entrer tout ce monde.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 4,
+   "char_start": 562,
+   "char_end": 662,
+   "text": "À ses pieds, se trouvait son plat garni de cendre, ainsi qu’on en met aux chats, pour leurs ordures.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "description pathétique de la misère",
+  "ironie du narrateur (« bienveillance officielle »)"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux imparfaits de description, sans question, exclamation ni lexique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un verbe d’apparence ou une comparaison module la description (« paraissait », « comme si »), alors l’interprétation est celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si un présent gnomique au « on » sert de comparaison dans la description, alors il relève du commentaire du narrateur et non d’une voix de personnage."
+  }
+ ],
+ "reasoning": [
+  "« Bonnemort était là » : le « là » reprend l’étonnement des visiteurs exprimé dans le contexte, mais ici la phrase ouvre un portrait au passé.",
+  "« la salle paraissait plus grande » : le verbe d’apparence et l’énumération des meubles absents relèvent de la description du narrateur.",
+  "« avec une bienveillance officielle » : l’ironie sur les portraits impériaux est celle du narrateur.",
+  "« l’air imbécile, comme s’il n’avait pas même vu » : le jugement et la comparaison sont portés de l’extérieur.",
+  "« ainsi qu’on en met aux chats » : le présent et le « on » forment une comparaison générale du narrateur, sans exclamation ni marque d’un locuteur."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit descriptif, pris en charge par le seul narrateur, qui peint la déchéance de Bonnemort.",
+ "conversion_notes": []
+}

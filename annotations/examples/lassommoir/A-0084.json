@@ -1,0 +1,142 @@
+{
+ "id": "A-0084",
+ "legacy_number": "356",
+ "legacy_header": "CoT- exemple 356 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X3d2a1447",
+ "text": "Elle raconta d’autres tueries, elle ne tarissait pas sur le ménage, savait des choses à faire dresser les cheveux sur la tête. Gervaise écoutait toute cette histoire, sans un mot, la face pâle, avec un pli nerveux aux coins des lèvres qui ressemblait à un petit sourire. Depuis bientôt sept ans, elle n’avait plus entendu parler de Lantier. Jamais elle n’aurait cru que le nom de Lantier, ainsi murmuré à son oreille, lui causerait une pareille chaleur au creux de l’estomac. Non, elle ne se savait pas une telle curiosité de ce que devenait ce malheureux, qui s’était si mal conduit avec elle. Elle ne pouvait plus être jalouse d’Adèle, maintenant ; mais elle riait tout de même en dedans des raclées du ménage, elle voyait le corps de cette fille plein de bleus, et ça la vengeait, ça l’amusait. Aussi serait-elle restée là jusqu’au lendemain matin, à écouter les rapports de Virginie. Elle ne posait pas de questions, parce qu’elle ne voulait pas paraître intéressée tant que ça. C’était comme si, brusquement, on comblait un trou pour elle ; son passé, à cette heure, allait droit à son présent.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Jamais elle n’aurait cru",
+  "end": "ça l’amusait"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 126,
+   "text": "Elle raconta d’autres tueries, elle ne tarissait pas sur le ménage, savait des choses à faire dresser les cheveux sur la tête.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 127,
+   "char_end": 270,
+   "text": "Gervaise écoutait toute cette histoire, sans un mot, la face pâle, avec un pli nerveux aux coins des lèvres qui ressemblait à un petit sourire.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 271,
+   "char_end": 340,
+   "text": "Depuis bientôt sept ans, elle n’avait plus entendu parler de Lantier.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 341,
+   "char_end": 475,
+   "text": "Jamais elle n’aurait cru que le nom de Lantier, ainsi murmuré à son oreille, lui causerait une pareille chaleur au creux de l’estomac.",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 476,
+   "char_end": 594,
+   "text": "Non, elle ne se savait pas une telle curiosité de ce que devenait ce malheureux, qui s’était si mal conduit avec elle.",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 595,
+   "char_end": 650,
+   "text": "Elle ne pouvait plus être jalouse d’Adèle, maintenant ;",
+   "label": "DIL"
+  },
+  {
+   "n": 6,
+   "char_start": 651,
+   "char_end": 797,
+   "text": "mais elle riait tout de même en dedans des raclées du ménage, elle voyait le corps de cette fille plein de bleus, et ça la vengeait, ça l’amusait.",
+   "label": "DIL"
+  },
+  {
+   "n": 7,
+   "char_start": 798,
+   "char_end": 887,
+   "text": "Aussi serait-elle restée là jusqu’au lendemain matin, à écouter les rapports de Virginie.",
+   "label": null
+  },
+  {
+   "n": 8,
+   "char_start": 888,
+   "char_end": 982,
+   "text": "Elle ne posait pas de questions, parce qu’elle ne voulait pas paraître intéressée tant que ça.",
+   "label": null
+  },
+  {
+   "n": 9,
+   "char_start": 983,
+   "char_end": 1045,
+   "text": "C’était comme si, brusquement, on comblait un trou pour elle ;",
+   "label": null
+  },
+  {
+   "n": 10,
+   "char_start": 1046,
+   "char_end": 1099,
+   "text": "son passé, à cette heure, allait droit à son présent.",
+   "label": null
+  }
+ ],
+ "speaker": "Gervaise",
+ "introducer_unit": 1,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "AttitudeVerb",
+   "form": "Gervaise écoutait toute cette histoire, sans un mot",
+   "char_start": 127
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Gervaise)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "oralité",
+  "tonalité ironique : la rancune satisfaite de Gervaise"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si après la description d’un personnage qui écoute sans parler des phrases à la 3e personne et aux temps du passé contiennent un mot-phrase, un déictique et un lexique familier, sans verbe introducteur, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le déictique « maintenant » accompagne un imparfait, alors le repère temporel du personnage se superpose à la narration."
+  },
+  {
+   "id": "R3",
+   "text": "Si un commentaire analytique (« C’était comme si… ») suit le passage, alors le narrateur reprend la parole et le DIL s’arrête."
+  }
+ ],
+ "reasoning": [
+  "« Gervaise écoutait toute cette histoire, sans un mot » : le narrateur décrit de l’extérieur l’attitude de Gervaise ; cette partie relève du récit.",
+  "« Jamais elle n’aurait cru » : la négation absolue et le conditionnel passé font entendre la surprise de Gervaise devant sa propre émotion ; c’est le début du DIL.",
+  "« Non » : le mot-phrase est une dénégation orale, comme si Gervaise se répondait à elle-même.",
+  "« ce malheureux » : la désignation à la fois apitoyée et méprisante de Lantier est celle de Gervaise.",
+  "« maintenant » : le déictique, associé à l’imparfait « pouvait », renvoie au moment vécu par le personnage.",
+  "« ça la vengeait, ça l’amusait » : le pronom familier et la juxtaposition font entendre sa rancune satisfaite ; le DIL s’arrête là.",
+  "« C’était comme si, brusquement, on comblait un trou pour elle » : après une phrase explicative, le narrateur analyse l’effet de ces nouvelles sur Gervaise."
+ ],
+ "expert_answer": "DIL de « Jamais elle n’aurait cru » à « ça l’amusait ». On entend les pensées de Gervaise, troublée par le nom de Lantier et secrètement vengée par les raclées du ménage, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

@@ -1,0 +1,135 @@
+{
+ "id": "A-0004",
+ "legacy_number": "006",
+ "legacy_header": "CoT- exemple 006 (L’Assommoir, p.171)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "171",
+ "source_reference": "P.171",
+ "paragraph_id": "LAssommoir_X6cec3ccf",
+ "text": "Depuis la promenade pourtant, elle devenait par moments toute triste, elle regardait son mari et les Lorilleux de son air pensif et raisonnable. Elle trouvait Coupeau lâche devant sa sœur. La veille encore, il criait fort, il jurait de les remettre à leur place, ces langues de vipères, s’ils lui manquaient. Mais en face d’eux, elle le voyait bien, il faisait le chien couchant, guettait sortir leurs paroles, était aux cent coups quand il les croyait fâchés.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Elle trouvait Coupeau",
+  "end": "fâchés"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 144,
+   "text": "Depuis la promenade pourtant, elle devenait par moments toute triste, elle regardait son mari et les Lorilleux de son air pensif et raisonnable.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 145,
+   "char_end": 188,
+   "text": "Elle trouvait Coupeau lâche devant sa sœur.",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 189,
+   "char_end": 308,
+   "text": "La veille encore, il criait fort, il jurait de les remettre à leur place, ces langues de vipères, s’ils lui manquaient.",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 309,
+   "char_end": 460,
+   "text": "Mais en face d’eux, elle le voyait bien, il faisait le chien couchant, guettait sortir leurs paroles, était aux cent coups quand il les croyait fâchés.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Gervaise",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "AttitudeVerb",
+   "form": "elle regardait son mari et les Lorilleux de son air pensif et raisonnable",
+   "char_start": 70
+  },
+  {
+   "unit": 2,
+   "type": "FamiliarLexicon",
+   "form": "langues de vipères",
+   "char_start": 267
+  },
+  {
+   "unit": 3,
+   "type": "FamiliarLexicon",
+   "form": "chien couchant",
+   "char_start": 364
+  },
+  {
+   "unit": 3,
+   "type": "FamiliarLexicon",
+   "form": "aux cent coups",
+   "char_start": 417
+  }
+ ],
+ "mark_types_shown": [
+  "Imperfect",
+  "Incise",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbal : imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  },
+  {
+   "type": "Incise",
+   "cue": "Incise de perception : elle le voyait bien"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Gervaise)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Jugement critique sur Coupeau",
+  "Superposition des voix du narrateur et personnage"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un passage au passé et à la 3e personne, sans subordination, suit l’annonce d’une réflexion ou d’un jugement du personnage et le développe, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une incise de perception ou de pensée renvoie au personnage, alors le point de vue exprimé est le sien."
+  },
+  {
+   "id": "R3",
+   "text": "Si un lexique évaluatif et familier traduit le jugement d’un personnage, alors sa voix se superpose à celle du narrateur."
+  },
+  {
+   "id": "R4",
+   "text": "Si des paroles sont opposées à des comportements contraires, alors le passage produit un effet de contraste critique."
+  }
+ ],
+ "reasoning": [
+  "« elle regardait son mari et les Lorilleux de son air pensif et raisonnable » : le narrateur annonce la réflexion et le jugement de Gervaise. La phrase suivante les justifie.",
+  "« Elle trouvait… La veille encore, il criait… » : les temps sont compatibles avec une transposition de « Elle trouve…Hier encore, … »",
+  "« elle le voyait bien » : cette incise rattache le constat à Gervaise.",
+  "« chien couchant, aux cent coups » : ces expressions traduisent son jugement sévère.",
+  "« il criait fort…Mais…il faisait le chien couchant » : « mais » oppose sa bravoure en paroles à sa soumission."
+ ],
+ "expert_answer": "DIL de « Elle trouvait » à « fâchés ». On entend les pensées de Gervaise, qui juge la lâcheté de Coupeau, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

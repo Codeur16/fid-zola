@@ -1,0 +1,87 @@
+{
+ "id": "B-0022",
+ "legacy_number": "071",
+ "legacy_header": "CoT-exemple 071 (La bête humaine, p. 16)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "16",
+ "source_reference": "p.16",
+ "paragraph_id": "LaBeteHumaine_X7f6296cc",
+ "text": "Elle se tut, les paupières closes ; et, sur son visage chaud et gonflé, semblait passer le frisson de ces choses d’autrefois, les choses qu’elle ne disait point. Un instant elle demeura ainsi, avec un petit battement des lèvres, comme un tic involontaire qui lui tirait douloureusement un coin de la bouche.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 35,
+   "text": "Elle se tut, les paupières closes ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 36,
+   "char_end": 161,
+   "text": "et, sur son visage chaud et gonflé, semblait passer le frisson de ces choses d’autrefois, les choses qu’elle ne disait point.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 162,
+   "char_end": 307,
+   "text": "Un instant elle demeura ainsi, avec un petit battement des lèvres, comme un tic involontaire qui lui tirait douloureusement un coin de la bouche.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 2,
+   "type": "AttitudeVerb",
+   "form": "douloureusement",
+   "char_start": 270
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "Une seule voix : celle du narrateur",
+  "Narrateur omniscient",
+  "Pas d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si l’état intérieur du personnage est décrit par ses signes extérieurs (paupières, visage, lèvres), alors c’est le narrateur qui l’observe et l’interprète."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe d’apparence ou une comparaison module la description, alors l’interprétation est celle du narrateur, qui garde ses distances."
+  },
+  {
+   "id": "R4",
+   "text": "Si une relative rappelle le silence du personnage sans reprendre ses mots, alors il n’y a ni parole ni pensée rapportée."
+  },
+  {
+   "id": "R5",
+   "text": "Si le lexique est neutre et littéraire, sans interjection ni terme familier, alors il n’y a pas de superposition de voix."
+  }
+ ],
+ "reasoning": [
+  "« Elle se tut, les paupières closes », le passé simple et le geste décrit de l’extérieur relèvent du récit ;",
+  "« semblait passer … d’autrefois » : le verbe « semblait » montre que le narrateur interprète le visage. Le démonstratif « ces » rappelle un passé connu, mais il renvoie à un contexte antérieur et ne fait entendre aucune voix.",
+  "« les choses qu’elle ne disait point » : la relative signale justement que le personnage ne parle pas. Aucun contenu n’est rapporté.",
+  "« comme un tic involontaire …bouche » : la comparaison et l’adverbe sont ceux du narrateur, qui décrit le geste.",
+  "Aucune interrogation, exclamation, ni interjection n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit descriptif, pris en charge par le seul narrateur omniscient.",
+ "conversion_notes": []
+}

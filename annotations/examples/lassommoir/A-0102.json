@@ -1,0 +1,65 @@
+{
+ "id": "A-0102",
+ "legacy_number": "411",
+ "legacy_header": "CoT- exemple 411 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_Xb82d29d4",
+ "text": "– Ça ne peut rien vous faire, bien sûr... Seulement, vous devriez lui conseiller de lâcher cette fille avec laquelle il aura du désagrément.",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 41,
+   "text": "– Ça ne peut rien vous faire, bien sûr...",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 42,
+   "char_end": 140,
+   "text": "Seulement, vous devriez lui conseiller de lâcher cette fille avec laquelle il aura du désagrément.",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage seule",
+  "oralité, insinuation perfide",
+  "pas de superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les propos sont à la 2e personne et s’adressent à un interlocuteur, alors la parole n’est pas transposée à la 3e personne."
+  },
+  {
+   "id": "R3",
+   "text": "Si des connecteurs argumentatifs et un lexique familier figurent dans une réplique introduite par un tiret, alors ils sont attribués au locuteur par cette marque et ne signalent pas un DIL."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique de Virginie, annoncée dans le contexte par « en répondant : ».",
+  "« vous faire », « vous devriez » : la 2e personne de politesse s’adresse à Gervaise.",
+  "« bien sûr », « Seulement » : la concession suivie d’une restriction est le mouvement d’une parole prononcée, et non transposée.",
+  "« lâcher cette fille » : le lexique familier appartient à la locutrice, et le futur « aura » n’est pas ramené au conditionnel.",
+  "Au DIL, on aurait la 3e personne et l’imparfait, sans tiret : « elle devait lui conseiller… »."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, la 2e personne, le présent et le futur.",
+ "conversion_notes": []
+}

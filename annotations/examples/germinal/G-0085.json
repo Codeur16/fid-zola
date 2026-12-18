@@ -1,0 +1,122 @@
+{
+ "id": "G-0085",
+ "legacy_number": "346",
+ "legacy_header": "CoT- exemple 346 (Germinal, p.35)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "35",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X76528af9",
+ "text": "Du coup, Maheu se réveilla. Qu’avait-il donc dans les os ? voilà qu’il se rendormait comme un propre à rien ! Et il jurait si fort, que les enfants, à côté, ne soufflaient plus. Zacharie et Jeanlin achevèrent de se laver, avec une lenteur déjà lasse. Alzire, les yeux grands ouverts, regardait toujours. Les deux mioches, Lénore et Henri, aux bras l’un de l’autre, n’avaient pas remué, respirant du même petit souffle, malgré le vacarme.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Qu’avait-il donc dans les os",
+  "end": "un propre à rien"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 27,
+   "text": "Du coup, Maheu se réveilla.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 28,
+   "char_end": 58,
+   "text": "Qu’avait-il donc dans les os ?",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 59,
+   "char_end": 109,
+   "text": "voilà qu’il se rendormait comme un propre à rien !",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 110,
+   "char_end": 177,
+   "text": "Et il jurait si fort, que les enfants, à côté, ne soufflaient plus.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 178,
+   "char_end": 250,
+   "text": "Zacharie et Jeanlin achevèrent de se laver, avec une lenteur déjà lasse.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 251,
+   "char_end": 303,
+   "text": "Alzire, les yeux grands ouverts, regardait toujours.",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 304,
+   "char_end": 437,
+   "text": "Les deux mioches, Lénore et Henri, aux bras l’un de l’autre, n’avaient pas remué, respirant du même petit souffle, malgré le vacarme.",
+   "label": null
+  }
+ ],
+ "speaker": "Maheu",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Question",
+   "form": "Qu’avait-il donc dans les os ?",
+   "char_start": 28
+  },
+  {
+   "unit": 2,
+   "type": "Exclamation",
+   "form": "comme un propre à rien !",
+   "char_start": 85
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Maheu)"
+ ],
+ "effects": [
+  "oralité",
+  "tonalité comique",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un récit d’action est suivi, sans verbe introducteur, d’une question et d’une exclamation aux temps et aux personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un lexique familier (« un propre à rien », « voilà que ») apparaît à la 3e personne, alors la voix du personnage se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe de parole (« il jurait ») suit le passage et le qualifie, alors il confirme que l’on vient d’entendre le personnage."
+  },
+  {
+   "id": "R4",
+   "text": "Si un personnage s’injurie lui-même pour une faiblesse banale, alors le passage peut produire une tonalité comique."
+  }
+ ],
+ "reasoning": [
+  "« Du coup, Maheu se réveilla » : la locution et le passé simple relèvent du récit.",
+  "« Qu’avait-il donc dans les os ? » : la question, avec « donc », est celle que Maheu se pose à lui-même ; c’est le début du DIL.",
+  "« voilà qu’il se rendormait » : le présentatif oral et l’imparfait transposent « voilà que je me rendors ».",
+  "« comme un propre à rien ! » : l’injure familière qu’il s’adresse fait entendre son parler.",
+  "« Et il jurait si fort » : le narrateur reprend la parole et qualifie ce qui précède de jurons ; le DIL s’arrête à « un propre à rien »."
+ ],
+ "expert_answer": "DIL de « Qu’avait-il donc dans les os » à « un propre à rien ». On entend Maheu s’en prendre à lui-même pour s’être rendormi, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

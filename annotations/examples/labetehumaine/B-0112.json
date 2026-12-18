@@ -1,0 +1,107 @@
+{
+ "id": "B-0112",
+ "legacy_number": "408",
+ "legacy_header": "CoT- exemple 408 (La Bête humaine, p.580)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "580",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X8491fb17",
+ "text": "Alors, à vingt mètres d’eux, du bord de la voie où l’épouvante les clouait ; Misard et Cabuche les bras en l’air, Flore les yeux béants, virent cette chose effrayante : le train se dresser debout, sept wagons monter les uns sur les autres, puis retomber avec un abominable craquement, en une débâcle informe de débris. Les trois premiers étaient réduits en miettes, les quatre autres ne faisaient plus qu’une montagne, un enchevêtrement de toitures défoncées, de roues brisées, de portières, de chaînes, de tampons, au milieu de morceaux de vitre. Et, surtout, l’on avait entendu le broiement de la machine contre les pierres, un écrasement sourd terminé en un cri d’agonie. La Lison, éventrée, culbutait à gauche, par-dessus le fardier ; tandis que les pierres, fendues, volaient en éclats, comme sous un coup de mine, et que, des cinq chevaux, quatre, roulés, traînés, étaient tués net. La queue du train, six wagons encore, intacts, s’étaient arrêtés, sans même sortir des rails.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 76,
+   "text": "Alors, à vingt mètres d’eux, du bord de la voie où l’épouvante les clouait ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 77,
+   "char_end": 168,
+   "text": "Misard et Cabuche les bras en l’air, Flore les yeux béants, virent cette chose effrayante :",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 169,
+   "char_end": 318,
+   "text": "le train se dresser debout, sept wagons monter les uns sur les autres, puis retomber avec un abominable craquement, en une débâcle informe de débris.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 319,
+   "char_end": 547,
+   "text": "Les trois premiers étaient réduits en miettes, les quatre autres ne faisaient plus qu’une montagne, un enchevêtrement de toitures défoncées, de roues brisées, de portières, de chaînes, de tampons, au milieu de morceaux de vitre.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 4,
+   "char_start": 548,
+   "char_end": 674,
+   "text": "Et, surtout, l’on avait entendu le broiement de la machine contre les pierres, un écrasement sourd terminé en un cri d’agonie.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 5,
+   "char_start": 675,
+   "char_end": 738,
+   "text": "La Lison, éventrée, culbutait à gauche, par-dessus le fardier ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 6,
+   "char_start": 739,
+   "char_end": 888,
+   "text": "tandis que les pierres, fendues, volaient en éclats, comme sous un coup de mine, et que, des cinq chevaux, quatre, roulés, traînés, étaient tués net.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 7,
+   "char_start": 889,
+   "char_end": 982,
+   "text": "La queue du train, six wagons encore, intacts, s’étaient arrêtés, sans même sortir des rails.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "hypotypose et accumulation qui donnent à la catastrophe une tonalité épique et tragique",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de perception suivi des deux-points introduit des infinitifs compléments (« virent … le train se dresser »), alors la perception est décrite par le narrateur et non formulée par les personnages."
+  },
+  {
+   "id": "R2",
+   "text": "Si le passage reste aux temps du récit, sans question, exclamation ni lexique familier, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si des adjectifs évaluatifs (« effrayante », « abominable ») sont intégrés à une description continue, alors ils relèvent de la voix du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« virent » : le passé simple désigne la perception des témoins, nommés de l’extérieur.",
+  "« : » : les deux-points n’ouvrent pas une pensée autonome, mais des propositions infinitives qui dépendent de « virent ».",
+  "« l’on avait entendu » : le « on » englobe les témoins sans faire entendre leurs mots ; le plus-que-parfait est celui du récit.",
+  "« culbutait » : l’imparfait de description détaille le désastre avec une précision que seul le narrateur organise.",
+  "La force de l’image (« un cri d’agonie ») personnifie la Lison, mais sans exclamation ni interjection d’un personnage."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit descriptif, pris en charge par le seul narrateur, qui peint la catastrophe vue par les témoins.",
+ "conversion_notes": []
+}

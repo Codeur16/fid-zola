@@ -1,0 +1,115 @@
+{
+ "id": "A-0097",
+ "legacy_number": "396",
+ "legacy_header": "CoT- exemple 396 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X26172b3f",
+ "text": "Il s’enfonçait de grands coups de poing dans l’estomac, l’air si ému, qu’ils durent le calmer. Tous trois, en silence, trinquèrent et burent leur goutte. Gervaise put alors regarder Lantier à son aise ; car, le soir de la fête, elle l’avait vu dans un brouillard. Il s’était épaissi, gras et rond, les jambes et les bras lourds, à cause de sa petite taille. Mais sa figure gardait de jolis traits sous la bouffissure de sa vie de fainéantise ; et comme il soignait toujours beaucoup ses minces moustaches, on lui aurait donné juste son âge, trente-cinq ans. Ce jour-là, il portait un pantalon gris et un paletot gros bleu comme un monsieur, avec un chapeau rond ; même il avait une montre et une chaîne d’argent, à laquelle pendait une bague, un souvenir.",
+ "verdict": "NO_FID",
+ "non_fid_type": "MIXED",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 94,
+   "text": "Il s’enfonçait de grands coups de poing dans l’estomac, l’air si ému, qu’ils durent le calmer.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 95,
+   "char_end": 153,
+   "text": "Tous trois, en silence, trinquèrent et burent leur goutte.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 154,
+   "char_end": 202,
+   "text": "Gervaise put alors regarder Lantier à son aise ;",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 203,
+   "char_end": 263,
+   "text": "car, le soir de la fête, elle l’avait vu dans un brouillard.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 264,
+   "char_end": 357,
+   "text": "Il s’était épaissi, gras et rond, les jambes et les bras lourds, à cause de sa petite taille.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 358,
+   "char_end": 443,
+   "text": "Mais sa figure gardait de jolis traits sous la bouffissure de sa vie de fainéantise ;",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 444,
+   "char_end": 557,
+   "text": "et comme il soignait toujours beaucoup ses minces moustaches, on lui aurait donné juste son âge, trente-cinq ans.",
+   "label": null
+  },
+  {
+   "n": 7,
+   "char_start": 558,
+   "char_end": 663,
+   "text": "Ce jour-là, il portait un pantalon gris et un paletot gros bleu comme un monsieur, avec un chapeau rond ;",
+   "label": null
+  },
+  {
+   "n": 8,
+   "char_start": 664,
+   "char_end": 755,
+   "text": "même il avait une montre et une chaîne d’argent, à laquelle pendait une bague, un souvenir.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur, qui adopte le regard de Gervaise",
+  "portrait réaliste de Lantier, avec une pointe d’ironie (« comme un monsieur »)",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans question, exclamation ni interjection, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un portrait est annoncé par un verbe de perception (« put alors regarder »), sans formulation des pensées du personnage, alors il s’agit d’une focalisation interne et non du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si un lexique évaluatif (« fainéantise », « comme un monsieur ») est intégré à une description continue, sans rupture de ton, alors il ne suffit pas à faire entendre la voix d’un personnage."
+  }
+ ],
+ "reasoning": [
+  "« Il s’enfonçait de grands coups de poing dans l’estomac » : le narrateur décrit le geste de Coupeau qui suit sa réplique ; c’est du récit.",
+  "« trinquèrent et burent » : le passé simple enchaîne des actions collectives.",
+  "« Gervaise put alors regarder Lantier » : le verbe de perception ouvre un portrait vu par Gervaise, mais il n’introduit ni parole ni pensée formulée.",
+  "« Il s’était épaissi » : le plus-que-parfait compare l’état présent au passé, comme le ferait Gervaise, mais sans exclamation ni question.",
+  "« on lui aurait donné juste son âge » : le « on » et le conditionnel restent une appréciation générale du narrateur, qui donne ensuite l’âge exact.",
+  "« comme un monsieur », « un souvenir » : ces détails peuvent refléter le regard de Gervaise, mais aucune marque d’oralité ne les détache du récit."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, avec un portrait de Lantier en focalisation interne, pris en charge par le narrateur.",
+ "conversion_notes": []
+}

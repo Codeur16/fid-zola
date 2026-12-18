@@ -1,0 +1,147 @@
+@prefix fid: <https://w3id.org/fid-zola/ontology#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/fid-zola/data/rule/G01> a fid:GuideRule ;
+    rdfs:label "G01 — speech/thought verb + colon, no quotes"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:excludesMarkType fid:QuoteOrDash,
+        fid:SubordinatingSpeechVerb ;
+    fid:requiresMarkType fid:Colon,
+        fid:SpeechOrThoughtVerb,
+        fid:ThirdPerson ;
+    fid:ruleText "Si un verbe de parole ou de pensée est suivi de deux-points, puis d'un propos à la 3e personne, sans subordination ni guillemets ni tirets, alors il s'agit du DIL."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/G02> a fid:GuideRule ;
+    rdfs:label "G02 — speech verb summarising, followed by unsubordinated sentences"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:excludesMarkType fid:QuoteOrDash,
+        fid:SubordinatingSpeechVerb ;
+    fid:requiresMarkType fid:SpeechOrThoughtVerb,
+        fid:ThirdPerson ;
+    fid:ruleText "Si un verbe de parole ou une activité langagière résume des propos que développent des phrases non subordonnées à la 3e personne, sans guillemets ni tirets, alors il s'agit du DIL."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/G03> a fid:GuideRule ;
+    rdfs:label "G03 — colon without quotes or dashes"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:excludesMarkType fid:QuoteOrDash,
+        fid:SubordinatingSpeechVerb ;
+    fid:requiresMarkType fid:Colon,
+        fid:ThirdPerson ;
+    fid:ruleText "Si des deux-points ouvrent un propos à la 3e personne, sans guillemets ni tirets ni subordination, alors il s'agit du DIL."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/G04> a fid:GuideRule ;
+    rdfs:label "G04 — attitude or affective verb introducing a thought"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:concludesCertainty fid:Ambiguous ;
+    fid:excludesMarkType fid:QuoteOrDash,
+        fid:SubordinatingSpeechVerb ;
+    fid:requiresMarkType fid:AttitudeVerb,
+        fid:ThirdPerson ;
+    fid:ruleText "Si un verbe d'attitude, de refus ou d'état affectif précède un propos à la 3e personne, sans guillemets ni tirets ni subordination, alors le passage peut être du DIL."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/G05> a fid:GuideRule ;
+    rdfs:label "G05 — interjection, no introducer"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:excludesMarkType fid:QuoteOrDash,
+        fid:SpeechOrThoughtVerb ;
+    fid:requiresMarkType fid:Interjection,
+        fid:ThirdPerson ;
+    fid:ruleText "Si une interjection apparaît à la 3e personne, sans verbe de parole ou de pensée, guillemets ni tirets, alors il s'agit probablement du DIL."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/G06> a fid:GuideRule ;
+    rdfs:label "G06 — exclamation, no introducer"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:excludesMarkType fid:QuoteOrDash,
+        fid:SpeechOrThoughtVerb ;
+    fid:requiresMarkType fid:Exclamation,
+        fid:ThirdPerson ;
+    fid:ruleText "Si une phrase exclamative apparaît à la 3e personne, sans verbe de parole ou de pensée, guillemets ni tirets, alors il s'agit probablement du DIL."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/G07> a fid:GuideRule ;
+    rdfs:label "G07 — question, no introducer"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:excludesMarkType fid:QuoteOrDash,
+        fid:SpeechOrThoughtVerb ;
+    fid:requiresMarkType fid:Question,
+        fid:ThirdPerson ;
+    fid:ruleText "Si une phrase interrogative directe apparaît à la 3e personne, sans verbe de parole ou de pensée, guillemets ni tirets, alors il s'agit probablement du DIL."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/G08> a fid:GuideRule ;
+    rdfs:label "G08 — conditional reasoning, no introducer"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:excludesMarkType fid:QuoteOrDash,
+        fid:SpeechOrThoughtVerb ;
+    fid:requiresMarkType fid:Conditional,
+        fid:ThirdPerson ;
+    fid:ruleText "Si un raisonnement au conditionnel apparaît à la 3e personne, sans verbe de parole ou de pensée, guillemets ni tirets, alors il s'agit probablement du DIL."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/G09> a fid:GuideRule ;
+    rdfs:label "G09 — transposed tenses and persons, nothing else"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:excludesMarkType fid:QuoteOrDash,
+        fid:SpeechOrThoughtVerb,
+        fid:SubordinatingSpeechVerb ;
+    fid:requiresMarkType fid:Imperfect,
+        fid:ThirdPerson ;
+    fid:ruleText "Si un passage à la 3e personne à l'imparfait n'a ni verbe introducteur, ni subordination, ni guillemets ni tirets, alors il s'agit probablement du DIL."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/G11> a fid:GuideRule ;
+    rdfs:label "G11 — speech verb in an incise, no quotes"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:concludesCertainty fid:Ambiguous ;
+    fid:excludesMarkType fid:QuoteOrDash ;
+    fid:requiresMarkType fid:Incise ;
+    fid:ruleText "Si un verbe de parole en incise encadre un propos sans guillemets ni tirets, alors le propos peut être du DIL et l'incise l'introduit."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/G12> a fid:GuideRule ;
+    rdfs:label "G12 — familiar or oral lexicon of the character"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:concludesCertainty fid:Ambiguous ;
+    fid:excludesMarkType fid:QuoteOrDash ;
+    fid:requiresMarkType fid:FamiliarLexicon,
+        fid:ThirdPerson ;
+    fid:ruleText "Si un passage à la 3e personne et au passé garde un vocabulaire familier ou oral propre au personnage, sans guillemets ni tirets, alors la voix du personnage se superpose à celle du narrateur : DIL possible."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/G13> a fid:GuideRule ;
+    rdfs:label "G13 — argumentative connector of the character's reasoning"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:concludesCertainty fid:Ambiguous ;
+    fid:excludesMarkType fid:QuoteOrDash ;
+    fid:requiresMarkType fid:Connector,
+        fid:ThirdPerson ;
+    fid:ruleText "Si un connecteur argumentatif articule le raisonnement d'un passage à la 3e personne, sans guillemets ni tirets, alors le passage rend l'argumentation du personnage : DIL possible."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/G14> a fid:GuideRule ;
+    rdfs:label "G14 — pronoun “on” speaking for the character or group"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:concludesCertainty fid:Ambiguous ;
+    fid:excludesMarkType fid:QuoteOrDash ;
+    fid:requiresMarkType fid:PronounOn,
+        fid:ThirdPerson ;
+    fid:ruleText "Si le pronom « on » parle au nom du personnage ou de son groupe dans un passage à la 3e personne, sans guillemets ni tirets, alors la voix du personnage se superpose à celle du narrateur : DIL possible."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/G15> a fid:GuideRule ;
+    rdfs:label "G15 — deictic seen from the character"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:concludesCertainty fid:Ambiguous ;
+    fid:excludesMarkType fid:QuoteOrDash ;
+    fid:requiresMarkType fid:Deictic,
+        fid:ThirdPerson ;
+    fid:ruleText "Si un déictique ou un démonstratif situe la scène depuis le personnage dans un passage à la 3e personne, sans guillemets ni tirets, alors le point de vue est celui du personnage : DIL possible."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/G16> a fid:GuideRule ;
+    rdfs:label "G16 — no oral, interrogative or exclamative mark"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:concludesCertainty fid:Ambiguous ;
+    fid:excludesMarkType fid:Exclamation,
+        fid:FamiliarLexicon,
+        fid:Interjection,
+        fid:Question,
+        fid:QuoteOrDash,
+        fid:SpeechOrThoughtVerb,
+        fid:WordSentence ;
+    fid:requiresMarkType fid:Imperfect,
+        fid:ThirdPerson ;
+    fid:ruleText "Si un passage à la 3e personne à l'imparfait n'a ni interrogation, ni exclamation, ni marque d'oralité, ni verbe introducteur, ni guillemets ni tirets, alors il est ambigu entre le DIL et le récit."^^xsd:string .
+

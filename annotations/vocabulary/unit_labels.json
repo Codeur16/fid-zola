@@ -1,0 +1,29 @@
+{
+ "unit_labels": [
+  {
+   "id": "NARRATION",
+   "label_fr": "récit du narrateur",
+   "definition": "On n'entend que le narrateur."
+  },
+  {
+   "id": "DIRECT",
+   "label_fr": "discours direct",
+   "definition": "Paroles citées avec tiret, guillemets ou incise, à la personne et au temps du personnage."
+  },
+  {
+   "id": "INDIRECT",
+   "label_fr": "discours indirect",
+   "definition": "Paroles ou pensées dans une subordonnée dépendant d'un verbe de parole ou de pensée (que, si, ce que…)."
+  },
+  {
+   "id": "DIL",
+   "label_fr": "discours indirect libre (sûr)",
+   "definition": "Voix du personnage sans marque de citation ni subordination, à la 3e personne et aux temps du récit, avec au moins une marque de sa voix."
+  },
+  {
+   "id": "DIL_AMBIGUOUS",
+   "label_fr": "discours indirect libre (ambigu)",
+   "definition": "Introducteur et transposition présents mais AUCUNE marque de la voix du personnage (R7). Compte comme DIL pour T1, avec un degré de certitude moindre."
+  }
+ ]
+}

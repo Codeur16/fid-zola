@@ -1,0 +1,138 @@
+{
+ "id": "B-0043",
+ "legacy_number": "210",
+ "legacy_header": "CoT- exemple 210 (La Bête humaine, p.378)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "378",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X057831d0",
+ "text": "Cependant, les voyageurs s’étonnaient déjà de cet arrêt prolongé, au milieu du grand silence de la station ensevelie, sans un cri d’employé, sans un battement de portière. Quelques glaces furent baissées, des têtes apparurent : une dame très forte, avec deux jeunes filles blondes, charmantes, ses filles sans doute, toutes trois Anglaises à coup sûr ; et, plus loin, une jeune femme brune, très jolie, qu’un monsieur âgé forçait à rentrer ; tandis que deux hommes, un jeune, un vieux, causaient d’une voiture à une autre, le buste à moitié sorti des portières. Mais, comme Jacques jetait un coup d’œil en arrière, il n’aperçut que Séverine, penchée elle aussi, regardant de son côté, d’un air anxieux. Ah ! la chère créature, qu’elle devait être inquiète, et quel crève-cœur il éprouvait, à la savoir là, si près et loin de lui, dans ce danger ! Il aurait donné tout son sang pour être à Paris déjà, et l’y déposer saine et sauve.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Ah ! la chère créature",
+  "end": "saine et sauve"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 171,
+   "text": "Cependant, les voyageurs s’étonnaient déjà de cet arrêt prolongé, au milieu du grand silence de la station ensevelie, sans un cri d’employé, sans un battement de portière.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 172,
+   "char_end": 227,
+   "text": "Quelques glaces furent baissées, des têtes apparurent :",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 228,
+   "char_end": 352,
+   "text": "une dame très forte, avec deux jeunes filles blondes, charmantes, ses filles sans doute, toutes trois Anglaises à coup sûr ;",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 353,
+   "char_end": 441,
+   "text": "et, plus loin, une jeune femme brune, très jolie, qu’un monsieur âgé forçait à rentrer ;",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 442,
+   "char_end": 561,
+   "text": "tandis que deux hommes, un jeune, un vieux, causaient d’une voiture à une autre, le buste à moitié sorti des portières.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 562,
+   "char_end": 702,
+   "text": "Mais, comme Jacques jetait un coup d’œil en arrière, il n’aperçut que Séverine, penchée elle aussi, regardant de son côté, d’un air anxieux.",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 703,
+   "char_end": 707,
+   "text": "Ah !",
+   "label": "DIL"
+  },
+  {
+   "n": 7,
+   "char_start": 708,
+   "char_end": 846,
+   "text": "la chère créature, qu’elle devait être inquiète, et quel crève-cœur il éprouvait, à la savoir là, si près et loin de lui, dans ce danger !",
+   "label": "DIL"
+  },
+  {
+   "n": 8,
+   "char_start": 847,
+   "char_end": 931,
+   "text": "Il aurait donné tout son sang pour être à Paris déjà, et l’y déposer saine et sauve.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Jacques",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 6,
+   "type": "Interjection",
+   "form": "Ah !",
+   "char_start": 703
+  },
+  {
+   "unit": 7,
+   "type": "Exclamation",
+   "form": "qu’elle devait être inquiète",
+   "char_start": 727
+  },
+  {
+   "unit": 7,
+   "type": "Exclamation",
+   "form": "dans ce danger !",
+   "char_start": 830
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Jacques)"
+ ],
+ "effects": [
+  "tonalité pathétique",
+  "superposition des voix",
+  "hyperbole"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un récit de perception est suivi, sans verbe introducteur, ni guillemets, ni tirets, d’une interjection et d’exclamations aux temps et aux personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une désignation affective (« la chère créature ») remplace le nom d’un personnage, alors elle fait entendre la tendresse de celui qui la regarde."
+  },
+  {
+   "id": "R3",
+   "text": "Si le conditionnel passé exprime un vœu irréalisable, avec une hyperbole, alors il traduit le désir du personnage."
+  }
+ ],
+ "reasoning": [
+  "« il n’aperçut que Séverine » : le passé simple de perception relève du récit et oriente le regard vers Jacques.",
+  "« Ah ! la chère créature » : l’interjection et la désignation affective font entendre la voix de Jacques ; c’est le début du DIL.",
+  "« qu’elle devait être inquiète » : l’exclamation et la modalité « devait » expriment la supposition du personnage, non le savoir du narrateur.",
+  "« si près et loin de lui » : l’antithèse rend la frustration de Jacques, qui ne peut la rejoindre.",
+  "« Il aurait donné tout son sang » : l’hyperbole au conditionnel passé prolonge son vœu, avec « déjà » qui marque son impatience ; le DIL va jusqu’à « saine et sauve »."
+ ],
+ "expert_answer": "DIL de « Ah ! la chère créature » à « saine et sauve ». On entend l’inquiétude et la tendresse de Jacques pour Séverine, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

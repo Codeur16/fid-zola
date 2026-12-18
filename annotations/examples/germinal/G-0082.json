@@ -1,0 +1,121 @@
+{
+ "id": "G-0082",
+ "legacy_number": "338",
+ "legacy_header": "CoT- exemple 338 (Germinal, p.348)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "348",
+ "source_reference": "",
+ "paragraph_id": "Germinal_Xa10d57eb",
+ "text": "Étourdi, l’ouvrier se trouva dans un cabinet, meublé de vieil acajou, tendu de reps vert déteint. Et il écouta pendant cinq minutes le secrétaire général, un grand monsieur blême, qui lui parlait par-dessus les papiers de son bureau, sans se lever. Mais le bourdonnement de ses oreilles l’empêchait d’entendre. Il comprit vaguement qu’il était question de son père, dont la retraite allait être mise à l’étude, pour la pension de cent cinquante francs, cinquante ans d’âge et quarante années de service. Puis, il lui sembla que la voix du secrétaire devenait plus dure. C’était une réprimande, on l’accusait de s’occuper de politique, une allusion fut faite à son logeur et à la caisse de prévoyance ; enfin, on lui conseillait de ne pas se compromettre dans ces folies, lui qui était un des meilleurs ouvriers de la fosse. Il voulut protester, ne put prononcer que des mots sans suite, tordit sa casquette entre ses doigts fébriles, et se retira, en bégayant :",
+ "verdict": "DIL_AMBIGUOUS",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "C’était une réprimande",
+  "end": "meilleurs ouvriers de la fosse"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 97,
+   "text": "Étourdi, l’ouvrier se trouva dans un cabinet, meublé de vieil acajou, tendu de reps vert déteint.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 98,
+   "char_end": 248,
+   "text": "Et il écouta pendant cinq minutes le secrétaire général, un grand monsieur blême, qui lui parlait par-dessus les papiers de son bureau, sans se lever.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 249,
+   "char_end": 310,
+   "text": "Mais le bourdonnement de ses oreilles l’empêchait d’entendre.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 311,
+   "char_end": 503,
+   "text": "Il comprit vaguement qu’il était question de son père, dont la retraite allait être mise à l’étude, pour la pension de cent cinquante francs, cinquante ans d’âge et quarante années de service.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 504,
+   "char_end": 569,
+   "text": "Puis, il lui sembla que la voix du secrétaire devenait plus dure.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 570,
+   "char_end": 701,
+   "text": "C’était une réprimande, on l’accusait de s’occuper de politique, une allusion fut faite à son logeur et à la caisse de prévoyance ;",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 6,
+   "char_start": 702,
+   "char_end": 823,
+   "text": "enfin, on lui conseillait de ne pas se compromettre dans ces folies, lui qui était un des meilleurs ouvriers de la fosse.",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 7,
+   "char_start": 824,
+   "char_end": 961,
+   "text": "Il voulut protester, ne put prononcer que des mots sans suite, tordit sa casquette entre ses doigts fébriles, et se retira, en bégayant :",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": 4,
+ "marks": [
+  {
+   "unit": 4,
+   "type": "AttitudeVerb",
+   "form": "il lui sembla",
+   "char_start": 510
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (le secrétaire général)"
+ ],
+ "effects": [
+  "ambiguïté entre la voix du narrateur et celle du secrétaire, filtrée par la perception de Maheu",
+  "ironie envers le discours paternaliste de la Compagnie",
+  "superposition partielle des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si des propos sont rapportés par un verbe et un infinitif (« accusait de », « conseillait de »), alors ils relèvent du discours narrativisé ou indirect."
+  },
+  {
+   "id": "R2",
+   "text": "Si des fragments évaluatifs (« ces folies », « lui qui était ») reprennent les mots d’un locuteur sans guillemets, alors sa voix peut affleurer dans celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "S’il n’y a ni question ni exclamation, alors le passage reste ambigu entre le DIL et le récit."
+  }
+ ],
+ "reasoning": [
+  "« Il comprit vaguement qu’il était question de son père » : le verbe et « que » subordonnent le contenu ; c’est du discours indirect filtré par Maheu.",
+  "« C’était une réprimande » : le présentatif formule ce que Maheu comprend, sans verbe introducteur ; c’est le début possible du DIL.",
+  "« une allusion fut faite » : le passé simple passif résume un propos, ce qui ramène vers le récit.",
+  "« ces folies » : le démonstratif péjoratif est le mot du secrétaire sur la politique ouvrière.",
+  "« lui qui était un des meilleurs ouvriers de la fosse » : la flatterie paternaliste fait entendre le secrétaire, mais reste rattachée à « on lui conseillait de ».",
+  "Les verbes « accusait de » et « conseillait de » gardent la forme du discours indirect, d’où l’hésitation.",
+  "« Il voulut protester » : le passé simple ramène au récit ; les deux-points finaux annoncent un discours direct au paragraphe suivant."
+ ],
+ "expert_answer": "DIL ambigu de « C’était une réprimande » à « meilleurs ouvriers de la fosse ». Les mots du secrétaire affleurent à travers la perception de Maheu, mais les tours « accusait de » et « conseillait de » relèvent aussi du discours indirect.",
+ "conversion_notes": []
+}

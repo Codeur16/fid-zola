@@ -1,0 +1,142 @@
+{
+ "id": "A-0012",
+ "legacy_number": "016",
+ "legacy_header": "CoT- exemple 016 (L’Assommoir, p. 286)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "286",
+ "source_reference": "P.286",
+ "paragraph_id": "LAssommoir_Xfcb379e2",
+ "text": "La grande Clémence la traita de vieille bête, entre ses dents. Elle suffoquait, elle pouvait bien se mettre à l’aise ; tout le monde n’avait pas une peau d’amadou. D’ailleurs, est-ce qu’on voyait quelque chose ?",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Elle suffoquait",
+  "end": "quelque chose"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 62,
+   "text": "La grande Clémence la traita de vieille bête, entre ses dents.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 63,
+   "char_end": 118,
+   "text": "Elle suffoquait, elle pouvait bien se mettre à l’aise ;",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 119,
+   "char_end": 163,
+   "text": "tout le monde n’avait pas une peau d’amadou.",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 164,
+   "char_end": 211,
+   "text": "D’ailleurs, est-ce qu’on voyait quelque chose ?",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Clémence",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "SpeechOrThoughtVerb",
+   "form": "traita de vieille",
+   "char_start": 22
+  },
+  {
+   "unit": 2,
+   "type": "FamiliarLexicon",
+   "form": "peau d’amadou",
+   "char_start": 149
+  },
+  {
+   "unit": 3,
+   "type": "Connector",
+   "form": "D’ailleurs",
+   "char_start": 164
+  },
+  {
+   "unit": 3,
+   "type": "FamiliarLexicon",
+   "form": "est-ce qu",
+   "char_start": 176
+  },
+  {
+   "unit": 3,
+   "type": "PronounOn",
+   "form": "on",
+   "char_start": 186
+  }
+ ],
+ "mark_types_shown": [
+  "Imperfect",
+  "Question",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbaux : imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  },
+  {
+   "type": "Question",
+   "cue": "Modalité interrogative"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Clémence)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Oralité",
+  "justification",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole résume une injure et si des propositions non subordonnées la prolonge, avec des temps et des personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le passage contient une modalité interrogative et des marques d’oralité, alors la voix du personnage se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si une expression traduit la manière de parler du personnage, alors le DIL produit un effet d’oralité."
+  },
+  {
+   "id": "R4",
+   "text": "Si le connecteur « d’ailleurs » ajoute un argument de défense, alors le passage produit un effet de justification."
+  }
+ ],
+ "reasoning": [
+  "« La grande Clémence la traita de vieille bête, entre ses dents » : « traita » désigne un acte de parole. La phrase résume l’injure et relève du récit du narrateur, pas du DIL.",
+  "« Elle suffoquait » : on passe au point de vue de Clémence, qui explique sa conduite. C’est le début du DIL.",
+  "« suffoquait, pouvait, n’avait, voyait » : les temps sont transposés.",
+  "« est-ce qu’on voyait quelque chose ? » : la question est rhétorique et exprime sa défiance.",
+  "« peau d’amadou » : l’image fait entendre son parler",
+  "« D’ailleurs » : introduit un dernier argument pour justifier qu’elle se mette à l’aise."
+ ],
+ "expert_answer": "DIL de « Elle suffoquait » à « quelque chose ? ». On entend Clémence se justifier d’avoir chaud et de se mettre à l’aise, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

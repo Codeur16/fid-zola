@@ -1,0 +1,167 @@
+{
+ "id": "A-0005",
+ "legacy_number": "007",
+ "legacy_header": "CoT- exemple 007 (L’Assommoir, p.179)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "179",
+ "source_reference": "P.179",
+ "paragraph_id": "LAssommoir_Xbe3074aa",
+ "text": "Mme Boche, à voix basse, accusa Boche de pincer les genoux de Mme Lerat. Oh ! c’était un sournois, il godaillait. Elle avait bien vu sa main disparaître. S’il recommençait, jour de Dieu ! elle était femme à lui flanquer une carafe à la tête.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Oh !",
+  "end": "à la tête"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 72,
+   "text": "Mme Boche, à voix basse, accusa Boche de pincer les genoux de Mme Lerat.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 73,
+   "char_end": 77,
+   "text": "Oh !",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 78,
+   "char_end": 113,
+   "text": "c’était un sournois, il godaillait.",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 114,
+   "char_end": 153,
+   "text": "Elle avait bien vu sa main disparaître.",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 154,
+   "char_end": 187,
+   "text": "S’il recommençait, jour de Dieu !",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 188,
+   "char_end": 241,
+   "text": "elle était femme à lui flanquer une carafe à la tête.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Mme Boche",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "SpeechOrThoughtVerb",
+   "form": "accusa",
+   "char_start": 25
+  },
+  {
+   "unit": 1,
+   "type": "Interjection",
+   "form": "Oh !",
+   "char_start": 73
+  },
+  {
+   "unit": 2,
+   "type": "FamiliarLexicon",
+   "form": "sournois",
+   "char_start": 89
+  },
+  {
+   "unit": 2,
+   "type": "FamiliarLexicon",
+   "form": "godaillait",
+   "char_start": 102
+  },
+  {
+   "unit": 4,
+   "type": "Interjection",
+   "form": "jour de Dieu",
+   "char_start": 173
+  },
+  {
+   "unit": 5,
+   "type": "FamiliarLexicon",
+   "form": "flanquer",
+   "char_start": 211
+  }
+ ],
+ "mark_types_shown": [
+  "Exclamation",
+  "Imperfect",
+  "Pluperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbaux : imparfait et plus-que-parfait"
+  },
+  {
+   "type": "Pluperfect",
+   "cue": "Temps verbaux : imparfait et plus-que-parfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  },
+  {
+   "type": "Exclamation",
+   "cue": "Modalité exclamative"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Mme Boche)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Tonalité comique",
+  "Superposition des voix",
+  "oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole est suivi de phrases qui développent les propos annoncés, avec des temps et des personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un passage à la 3e personne et au passé conserve des interjections, des jurons et des exclamations, alors la voix du personnage se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le lexique est familier et propre au personnage, alors le DIL produit un effet d’oralité."
+  },
+  {
+   "id": "R4",
+   "text": "Si une menace exagérée porte sur une situation de la vie quotidienne, alors elle peut produire une tonalité comique."
+  }
+ ],
+ "reasoning": [
+  "« Mme Boche, à voix basse, accusa Boche… » : « accusa » désigne un acte de parole. La phrase résume l’accusation, que la suite développe",
+  "« Oh ! » : l’interjection marque le passage du résumé des propos à la voix du personnage. C’est le début du DIL.",
+  "« c’était, godaillait, avait bien vu, recommençait, était » : les temps sont transposés. Au DD, on pourrait avoir : « Oh ! tu es un sournois… J’ai bien vu ta main disparaître. Si tu recommences… »",
+  "« jour de Dieu ! » : le juron exprime directement sa colère.",
+  "« sournois, godaillait, flanquer » : ces mots font entendre son parler.",
+  "« lui flanquer une carafe à la tête » : la violence imagée de la menace prête à rire"
+ ],
+ "expert_answer": "DIL de « Oh ! » à « à la tête ». On entend l’accusation et la menace de Mme Boche contre son mari, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

@@ -1,0 +1,105 @@
+{
+ "id": "A-0117",
+ "legacy_number": "448",
+ "legacy_header": "CoT- exemple 448 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X58e7439e",
+ "text": "Oh ! elle n’eut pas besoin de demander des nouvelles. Dès le bas de l’escalier, elle entendit la chanson de Coupeau. Juste le même air, juste la même danse. Elle pouvait croire qu’elle venait de descendre à la minute, et qu’elle remontait. Le gardien de la veille, qui portait des pots de tisane dans le corridor, cligna de l’œil en la rencontrant, pour se montrer aimable.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Oh ! elle n’eut pas",
+  "end": "juste la même danse"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 4,
+   "text": "Oh !",
+   "label": "DIL"
+  },
+  {
+   "n": 1,
+   "char_start": 5,
+   "char_end": 53,
+   "text": "elle n’eut pas besoin de demander des nouvelles.",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 54,
+   "char_end": 116,
+   "text": "Dès le bas de l’escalier, elle entendit la chanson de Coupeau.",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 117,
+   "char_end": 156,
+   "text": "Juste le même air, juste la même danse.",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 157,
+   "char_end": 239,
+   "text": "Elle pouvait croire qu’elle venait de descendre à la minute, et qu’elle remontait.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 240,
+   "char_end": 373,
+   "text": "Le gardien de la veille, qui portait des pots de tisane dans le corridor, cligna de l’œil en la rencontrant, pour se montrer aimable.",
+   "label": null
+  }
+ ],
+ "speaker": "Gervaise",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Interjection",
+   "form": "Oh !",
+   "char_start": 0
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Gervaise)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "oralité",
+  "tonalité tragique : la répétition de la crise de Coupeau"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une interjection ouvre une phrase à la 3e personne dans un récit au passé, sans guillemets ni tirets, alors elle fait entendre la voix du personnage."
+  },
+  {
+   "id": "R2",
+   "text": "Si une phrase nominale répétée (« juste le même… ») suit une perception, alors elle formule le constat du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "S’il y a deux îlots de DIL séparés par une courte phrase de récit, alors on peut les englober dans une même délimitation."
+  }
+ ],
+ "reasoning": [
+  "« Oh ! » : l’interjection en tête de paragraphe fait entendre la réaction de Gervaise ; c’est le début du DIL, malgré le passé simple « n’eut ».",
+  "« entendit » : la phrase de perception, au passé simple, est un bref retour au récit entre les deux îlots.",
+  "« Juste le même air, juste la même danse » : la phrase nominale et la répétition de « juste » font entendre la constatation accablée de Gervaise.",
+  "« pouvait » : « Elle pouvait croire » prolonge son impression, mais la subordination (« qu’elle venait de descendre ») la ramène au discours indirect.",
+  "« cligna » : le passé simple et la description du gardien reviennent au récit."
+ ],
+ "expert_answer": "DIL de « Oh ! elle n’eut pas » à « juste la même danse ». On entend la réaction de Gervaise, qui comprend en arrivant que Coupeau est toujours dans le même délire, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

@@ -1,0 +1,71 @@
+{
+ "id": "B-0061",
+ "legacy_number": "282",
+ "legacy_header": "CoT- exemple 282 (La Bête humaine, p.590)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "590",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xe9e50e3b",
+ "text": "– Non, dit Flore, ce n’est pas lui. C’est plus au fond, il est là-dessous.",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 35,
+   "text": "– Non, dit Flore, ce n’est pas lui.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 36,
+   "char_end": 74,
+   "text": "C’est plus au fond, il est là-dessous.",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Incise",
+   "form": "dit Flore",
+   "char_start": 7
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage et voix du narrateur nettement séparées par l’incise",
+  "oralité brève, sans superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le présent et un déictique comme « là-dessous » renvoient à la situation de parole, rattachés au locuteur par le tiret, alors il n’y a pas de discordance énonciative."
+  },
+  {
+   "id": "R3",
+   "text": "Si une incise de verbe de parole sépare la parole du récit par la ponctuation, alors les deux voix ne se superposent pas."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique de Flore.",
+  "« dit Flore » : l’incise au passé simple est le seul segment du narrateur.",
+  "« ce n’est pas lui » : le présent est celui de la parole ; « lui » désigne l’homme dont on parle, non un personnage dont on transposerait la pensée.",
+  "« là-dessous » : le déictique désigne l’endroit montré par Flore dans la situation de parole.",
+  "Au DIL, on aurait l’imparfait et aucune incise : « ce n’était pas lui, il était là-dessous »."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, l’incise, le présent et le déictique de la situation de parole.",
+ "conversion_notes": []
+}

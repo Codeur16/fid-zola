@@ -1,0 +1,93 @@
+{
+ "id": "G-0112",
+ "legacy_number": "424",
+ "legacy_header": "CoT- exemple 424 (Germinal, p.323)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "323",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X1f15664b",
+ "text": "Tous se regardaient. Le père Bonnemort crachait dans son mouchoir, tandis que Maheu, sa pipe éteinte, l’oubliait à sa bouche. Alzire écoutait, entre Lénore et Henri, endormis au bord de la table. Mais Catherine surtout, le menton dans la main, ne quittait pas Étienne de ses grands yeux clairs, lorsqu’il se récriait, disant sa foi, ouvrant l’avenir enchanté de son rêve social. Autour d’eux, le coron se couchait, on n’entendait plus que les pleurs perdus d’un enfant ou la querelle d’un ivrogne attardé. Dans la salle, le coucou battait lentement, une fraîcheur d’humidité montait des dalles sablées, malgré l’étouffement de l’air.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 20,
+   "text": "Tous se regardaient.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 21,
+   "char_end": 125,
+   "text": "Le père Bonnemort crachait dans son mouchoir, tandis que Maheu, sa pipe éteinte, l’oubliait à sa bouche.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 126,
+   "char_end": 195,
+   "text": "Alzire écoutait, entre Lénore et Henri, endormis au bord de la table.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 196,
+   "char_end": 378,
+   "text": "Mais Catherine surtout, le menton dans la main, ne quittait pas Étienne de ses grands yeux clairs, lorsqu’il se récriait, disant sa foi, ouvrant l’avenir enchanté de son rêve social.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 4,
+   "char_start": 379,
+   "char_end": 505,
+   "text": "Autour d’eux, le coron se couchait, on n’entendait plus que les pleurs perdus d’un enfant ou la querelle d’un ivrogne attardé.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 5,
+   "char_start": 506,
+   "char_end": 633,
+   "text": "Dans la salle, le coucou battait lentement, une fraîcheur d’humidité montait des dalles sablées, malgré l’étouffement de l’air.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "tableau de la veillée familiale, avec un effet d’intimité",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un verbe de parole n’est suivi que d’appositions qui résument le discours (« disant sa foi »), sans reprise des phrases, alors il s’agit d’un discours narrativisé et non du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si les personnages sont désignés de l’extérieur et décrits par leurs attitudes, alors c’est le point de vue du narrateur qui domine."
+  }
+ ],
+ "reasoning": [
+  "« se regardaient » : l’imparfait de tableau ouvre une revue des auditeurs.",
+  "« crachait », « ne quittait pas » : chaque membre de la famille est montré par un geste, sans accès formulé à ses pensées.",
+  "« se récriait », « disant sa foi » : la parole d’Étienne est résumée par des participes, sans que ses mots soient repris.",
+  "« on n’entendait » : le « on » est celui d’un témoin général de la scène, sans jugement propre.",
+  "« battait » : la description sonore et thermique de la salle clôt le tableau du narrateur."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit descriptif, pris en charge par le seul narrateur, qui peint la famille écoutant Étienne.",
+ "conversion_notes": []
+}

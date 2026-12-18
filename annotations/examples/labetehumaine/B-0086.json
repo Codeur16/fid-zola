@@ -1,0 +1,53 @@
+{
+ "id": "B-0086",
+ "legacy_number": "342",
+ "legacy_header": "CoT- exemple 342 (La Bête humaine, p.620)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "620",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X38f424da",
+ "text": "Un matin pourtant, comme Cabuche était là, aidant Séverine, il finit par se décider.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 84,
+   "text": "Un matin pourtant, comme Cabuche était là, aidant Séverine, il finit par se décider.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "transition narrative",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un verbe de décision au passé simple résume une résolution sans en formuler le contenu, alors il relève du récit."
+  }
+ ],
+ "reasoning": [
+  "« Un matin pourtant » : le repère temporel et le connecteur relancent le récit après les hésitations du paragraphe précédent.",
+  "« comme Cabuche était là » : « là » situe la scène depuis le narrateur, avec un imparfait d’arrière-plan.",
+  "« il finit par se décider » : le passé simple résume la décision sans en formuler le contenu.",
+  "Le DIL du paragraphe précédent ne se prolonge pas : aucune question ni exclamation n’apparaît ici."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use FID-Zola, please cite it as below."
+title: "FID-Zola: a knowledge graph of free indirect discourse in Zola"
+version: 1.1.0
+date-released: "2026-12-17"
+doi: 10.5281/zenodo.25328296
+license: CC-BY-4.0
+url: "https://doi.org/10.5281/zenodo.25328296"
+authors:
+  - family-names: Njiosseu
+    given-names: Charles Loic
+    orcid: "https://orcid.org/0009-0005-6455-607X"
+  - family-names: Njoya
+    given-names: Laura
+  - family-names: Chudasama
+    given-names: Yashrajsinh
+  - family-names: Purohit
+    given-names: Disha
+  - family-names: Vidal
+    given-names: Maria-Esther
+keywords: [free indirect discourse, knowledge graph, ontology, SHACL, French literature, Zola]

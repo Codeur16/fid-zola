@@ -1,0 +1,86 @@
+{
+ "id": "G-0099",
+ "legacy_number": "399",
+ "legacy_header": "CoT- exemple 399 (Germinal, p.407)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "407",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X08db26e5",
+ "text": "Autour de la table, les convives s’étaient regardés, avec un vacillement d’inquiétude. Un silence régna. Puis, ils voulurent reprendre leurs plaisanteries : on feignit de mettre le reste du sucre dans sa poche, on parla de cacher les couverts. Mais le directeur restait grave, et les rires tombèrent, les voix devinrent des chuchotements, pendant que les pas lourds des délégués, qu’on introduisait, écrasaient à côté le tapis du salon.",
+ "verdict": "NO_FID",
+ "non_fid_type": "MIXED",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 86,
+   "text": "Autour de la table, les convives s’étaient regardés, avec un vacillement d’inquiétude.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 87,
+   "char_end": 104,
+   "text": "Un silence régna.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 105,
+   "char_end": 156,
+   "text": "Puis, ils voulurent reprendre leurs plaisanteries :",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 157,
+   "char_end": 243,
+   "text": "on feignit de mettre le reste du sucre dans sa poche, on parla de cacher les couverts.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 244,
+   "char_end": 436,
+   "text": "Mais le directeur restait grave, et les rires tombèrent, les voix devinrent des chuchotements, pendant que les pas lourds des délégués, qu’on introduisait, écrasaient à côté le tapis du salon.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "ironie du narrateur envers les bourgeois qui plaisantent sur la peur des pillards",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans question, exclamation ni interjection, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si des plaisanteries sont résumées par un verbe et un infinitif (« parla de cacher »), sans reprise des mots prononcés, alors il s’agit d’un discours narrativisé et non du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si les deux-points introduisent des gestes au passé simple et non des propos transposés, alors ils relèvent du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« les convives s’étaient regardés » : le plus-que-parfait et la description de l’inquiétude sont du narrateur.",
+  "« : » : les deux-points développent les plaisanteries, mais au passé simple et sous forme de gestes.",
+  "« on feignit », « on parla de cacher les couverts » : le « on » au passé simple résume des actes et des propos sans les citer ; c’est du discours narrativisé.",
+  "« les rires tombèrent, les voix devinrent des chuchotements » : le passé simple décrit l’évolution de l’atmosphère de l’extérieur.",
+  "Aucune question, exclamation ni interjection n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, avec des plaisanteries résumées au discours narrativisé, pris en charge par le narrateur.",
+ "conversion_notes": []
+}

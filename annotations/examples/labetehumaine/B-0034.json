@@ -1,0 +1,127 @@
+{
+ "id": "B-0034",
+ "legacy_number": "103",
+ "legacy_header": "CoT- exemple 103 (La bête humaine, p. 113)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "113",
+ "source_reference": "p. 113",
+ "paragraph_id": "LaBeteHumaine_Xc3f3c6e3",
+ "text": "« Il a dit cela, des témoins pourront-ils l’affirmer ? – Oh ! cher monsieur, vous en trouverez tant que vous voudrez… Enfin, une bien triste affaire, nous avons eu beaucoup d’ennuis. Heureusement que la situation de mon frère le mettait au-dessus de tout soupçon. »",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 54,
+   "text": "« Il a dit cela, des témoins pourront-ils l’affirmer ?",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 55,
+   "char_end": 61,
+   "text": "– Oh !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 62,
+   "char_end": 117,
+   "text": "cher monsieur, vous en trouverez tant que vous voudrez…",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 118,
+   "char_end": 182,
+   "text": "Enfin, une bien triste affaire, nous avons eu beaucoup d’ennuis.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 4,
+   "char_start": 183,
+   "char_end": 263,
+   "text": "Heureusement que la situation de mon frère le mettait au-dessus de tout soupçon.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 5,
+   "char_start": 264,
+   "char_end": 265,
+   "text": "»",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 2,
+   "type": "FirstSecondPerson",
+   "form": "vous en trouverez",
+   "char_start": 77
+  },
+  {
+   "unit": 2,
+   "type": "FirstSecondPerson",
+   "form": "vous voudrez",
+   "char_start": 104
+  },
+  {
+   "unit": 4,
+   "type": "FamiliarLexicon",
+   "form": "Heureusement que",
+   "char_start": 183
+  },
+  {
+   "unit": 4,
+   "type": "Imperfect",
+   "form": "le mettait au-dessus de tout soupçon",
+   "char_start": 226
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [
+  "SpeechOrThoughtVerb"
+ ],
+ "point_of_view_cues": [],
+ "effects": [
+  "Voix des personnages seules, sans voix du narrateur en incise",
+  "Oralité de la conversation polie, mêlée d’embarras"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si des guillemets encadrent l’échange et si un tiret marque le changement de locuteur, alors il s’agit de discours direct et non de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le passage est à la 2e personne, avec un vocatif, alors la parole s’adresse à un interlocuteur et n’est pas transposée à la 3e personne."
+  },
+  {
+   "id": "R3",
+   "text": "Si le passé composé, le futur et le présent sont les temps de la parole, rattachés aux locuteurs par les marques typographiques, alors il n’y a pas de discordance énonciative avec un récit au passé."
+  },
+  {
+   "id": "R4",
+   "text": "Si l’imparfait appartient à une justification dans une réplique entre guillemets, alors il ne signale pas un imparfait de narration transposé."
+  },
+  {
+   "id": "R5",
+   "text": "Si une interjection, une question et une phrase nominale exclamative figurent dans une parole marquée, alors elles sont attribuées au locuteur par ces marques et ne signalent pas un DIL."
+  }
+ ],
+ "reasoning": [
+  "« Il a dit cela, des témoins pourront-ils l’affirmer ? » : les guillemets ouvrent la première réplique. Le passé composé, le futur et l’inversion sont ceux d’une question adressée.",
+  "« - Oh ! cher… » : le tiret ouvre la seconde réplique. L’interjection, le vocatif et la 2e personne s’adressent à l’interlocuteur.",
+  "« Enfin, une bien… d’ennuis » : « Enfin » et la phrase nominale sont des marques orales. La 1ere personne du pluriel est celle du locuteur.",
+  "« Heureusement que la situation de mon frère le mettait… » : l’imparfait est celui de la justification, avec « mon frère » à la 1ere personne.",
+  "Au DIL, le contenu serait à la 3e personne et transposé : « Des témoins pourraient-ils l’affirmer ? Il en trouverait tant qu’il voudrait… ». Le texte n’a aucune de ces transpositions."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par les guillemets, le tiret, les 1ere et 2e personnes, le vocatif et l’interjection.",
+ "conversion_notes": []
+}

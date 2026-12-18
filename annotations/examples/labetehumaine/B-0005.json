@@ -1,0 +1,117 @@
+{
+ "id": "B-0005",
+ "legacy_number": "026",
+ "legacy_header": "CoT- exemple 026 (La bête humaine, p.406)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "406",
+ "source_reference": "L.B.H., P.406",
+ "paragraph_id": "LaBeteHumaine_X6ecdad80",
+ "text": "Flore était restée plantée entre Jacques et Séverine. Un instant, elle parut hésiter, se demandant si elle n’allait pas s’entêter là, malgré sa mère. Mais elle ne verrait rien, la présence de celle-ci empêcherait les deux autres de se trahir ; et elle sortit, sans une parole, en les enveloppant d’un long regard.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Mais elle ne",
+  "end": "se trahir"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 53,
+   "text": "Flore était restée plantée entre Jacques et Séverine.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 54,
+   "char_end": 149,
+   "text": "Un instant, elle parut hésiter, se demandant si elle n’allait pas s’entêter là, malgré sa mère.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 150,
+   "char_end": 243,
+   "text": "Mais elle ne verrait rien, la présence de celle-ci empêcherait les deux autres de se trahir ;",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 244,
+   "char_end": 313,
+   "text": "et elle sortit, sans une parole, en les enveloppant d’un long regard.",
+   "label": null
+  }
+ ],
+ "speaker": "Flore",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 2,
+   "type": "Connector",
+   "form": "Mais",
+   "char_start": 150
+  },
+  {
+   "unit": 2,
+   "type": "Deictic",
+   "form": "celle-ci",
+   "char_start": 192
+  }
+ ],
+ "mark_types_shown": [
+  "Conditional",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Conditional",
+   "cue": "Temps verbaux : conditionnel présent"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Flore)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Mise en scène du raisonnement intérieur de Flore",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un passage à la 3e personne, sans verbe introducteur direct, ni guillemets, ni tirets, exprime un raisonnement au conditionnel, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un connecteur argumentatif ouvre une phrase qui énonce les motifs d’une décision, alors le passage rend la délibération intérieure du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si des termes de désignation reflètent la perception du personnage et non la connaissance du narrateur, alors ils signalent son point de vue."
+  },
+  {
+   "id": "R4",
+   "text": "Si un passage au conditionnel est refermé par un connecteur de liaison « et » par exemple, suivi d’un verbe au passé simple, alors le retour au récit marque la fin du DIL."
+  }
+ ],
+ "reasoning": [
+  "« Flore était… se demandant si …là » : la phrase est au discours indirect",
+  "« Mais elle ne … » : le « mais » oppose cette phrase à l’hésitation précédente et ouvre le raisonnement de Flore. C’est le début du DIL",
+  "« celle-ci », « les deux autres » sont des désignations de Flore, qui raisonne à partir de sa position.",
+  "« ; et elle sortit » : le point-virgule et connecteur « et » ferment le raisonnement.",
+  "La délibération de Flore fait comprendre pourquoi elle sort : elle estime que rester ne lui apprendrait rien. Le narrateur n’explique pas lui-même cette décision, il rapporte l’argument de Flore sans l’introduire."
+ ],
+ "expert_answer": "Oui DIL dans ce passage, car on entend le raisonnement de Flore, qui renonce à rester, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

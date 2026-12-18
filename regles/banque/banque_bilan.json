@@ -1,0 +1,61 @@
+{
+ "parametres": {
+  "maxk": 3,
+  "mins": 5,
+  "minc": 0.85,
+  "non_redondant": false
+ },
+ "passages": 267,
+ "regles": 912,
+ "par_classe": {
+  "DIL": 878,
+  "DIRECT": 34
+ },
+ "taille_du_corps": {
+  "1": 5,
+  "2": 96,
+  "3": 811
+ },
+ "dans_l_echantillon": {
+  "passages": 267,
+  "couverts": 137,
+  "couverture": 0.513,
+  "tirs": 13134,
+  "precision_par_tir": 0.938,
+  "exactitude_du_vote_sur_couverts": 0.883,
+  "classe_majoritaire": 0.655
+ },
+ "hors_echantillon": {
+  "regles_apprises_sur_train": 805,
+  "passages_train": 184,
+  "passages_dev": 29,
+  "passages_test": 54,
+  "train": {
+   "passages": 184,
+   "couverts": 104,
+   "couverture": 0.565,
+   "tirs": 9158,
+   "precision_par_tir": 0.948,
+   "exactitude_du_vote_sur_couverts": 0.904,
+   "classe_majoritaire": 0.701
+  },
+  "dev": {
+   "passages": 29,
+   "couverts": 15,
+   "couverture": 0.517,
+   "tirs": 1233,
+   "precision_par_tir": 0.824,
+   "exactitude_du_vote_sur_couverts": 0.867,
+   "classe_majoritaire": 0.517
+  },
+  "test": {
+   "passages": 54,
+   "couverts": 31,
+   "couverture": 0.574,
+   "tirs": 3472,
+   "precision_par_tir": 0.796,
+   "exactitude_du_vote_sur_couverts": 0.677,
+   "classe_majoritaire": 0.574
+  }
+ }
+}

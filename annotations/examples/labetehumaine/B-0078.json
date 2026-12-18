@@ -1,0 +1,138 @@
+{
+ "id": "B-0078",
+ "legacy_number": "317",
+ "legacy_header": "CoT- exemple 317 (La Bête humaine, p.734)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "734",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X4090f7b1",
+ "text": "À Rouen, on devait prendre de l’eau ; et l’épouvante glaça la gare, lorsqu’elle vit passer, dans un vertige de fumée et de flamme, ce train fou, cette machine sans mécanicien ni chauffeur, ces wagons à bestiaux emplis de troupiers qui hurlaient des refrains patriotiques. Ils allaient à la guerre, c’était pour être plus vite là-bas, sur les bords du Rhin. Les employés étaient restés béants, agitant les bras. Tout de suite, le cri fut général : jamais ce train débridé, abandonné à luimême, ne traverserait sans encombre la gare de Sotteville, toujours barrée par des manœuvres, obstruée de voitures et de machines, comme tous les grands dépôts. Et l’on se précipita au télégraphe, on prévint. Justement, là-bas, un train de marchandises qui occupait la voie, put être refoulé sous une remise. Déjà, au loin, le roulement du monstre échappé s’entendait. Il s’était rué dans les deux tunnels qui avoisinent Rouen, il arrivait de son galop furieux, comme une force prodigieuse et irrésistible que rien ne pouvait plus arrêter. Et la gare de Sotteville fut brûlée, il fila au milieu des obstacles sans rien accrocher, il se replongea dans les ténèbres, où son grondement peu à peu s’éteignit.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "jamais ce train débridé",
+  "end": "tous les grands dépôts"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 37,
+   "text": "À Rouen, on devait prendre de l’eau ;",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 38,
+   "char_end": 271,
+   "text": "et l’épouvante glaça la gare, lorsqu’elle vit passer, dans un vertige de fumée et de flamme, ce train fou, cette machine sans mécanicien ni chauffeur, ces wagons à bestiaux emplis de troupiers qui hurlaient des refrains patriotiques.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 272,
+   "char_end": 356,
+   "text": "Ils allaient à la guerre, c’était pour être plus vite là-bas, sur les bords du Rhin.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 357,
+   "char_end": 410,
+   "text": "Les employés étaient restés béants, agitant les bras.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 411,
+   "char_end": 446,
+   "text": "Tout de suite, le cri fut général :",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 447,
+   "char_end": 647,
+   "text": "jamais ce train débridé, abandonné à luimême, ne traverserait sans encombre la gare de Sotteville, toujours barrée par des manœuvres, obstruée de voitures et de machines, comme tous les grands dépôts.",
+   "label": "DIL"
+  },
+  {
+   "n": 6,
+   "char_start": 648,
+   "char_end": 695,
+   "text": "Et l’on se précipita au télégraphe, on prévint.",
+   "label": null
+  },
+  {
+   "n": 7,
+   "char_start": 696,
+   "char_end": 795,
+   "text": "Justement, là-bas, un train de marchandises qui occupait la voie, put être refoulé sous une remise.",
+   "label": null
+  },
+  {
+   "n": 8,
+   "char_start": 796,
+   "char_end": 855,
+   "text": "Déjà, au loin, le roulement du monstre échappé s’entendait.",
+   "label": null
+  },
+  {
+   "n": 9,
+   "char_start": 856,
+   "char_end": 1026,
+   "text": "Il s’était rué dans les deux tunnels qui avoisinent Rouen, il arrivait de son galop furieux, comme une force prodigieuse et irrésistible que rien ne pouvait plus arrêter.",
+   "label": null
+  },
+  {
+   "n": 10,
+   "char_start": 1027,
+   "char_end": 1191,
+   "text": "Et la gare de Sotteville fut brûlée, il fila au milieu des obstacles sans rien accrocher, il se replongea dans les ténèbres, où son grondement peu à peu s’éteignit.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (?)"
+ ],
+ "effects": [
+  "voix collective superposée à celle du narrateur",
+  "tonalité tragique et épique : la course du « monstre échappé »",
+  "hyperbole"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un nom désignant un acte de parole collectif est suivi, après deux-points, de propos sans guillemets ni tirets, aux temps et aux personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le conditionnel exprime un futur dans le passé, alors il fait entendre la prévision des personnages."
+  },
+  {
+   "id": "R3",
+   "text": "Si les propos sont attribués à un groupe, alors le DIL exprime une voix collective."
+  },
+  {
+   "id": "R4",
+   "text": "Si le récit reprend au passé simple avec des actions (« se précipita »), alors le DIL s’arrête."
+  }
+ ],
+ "reasoning": [
+  "« l’épouvante glaça la gare » : le narrateur décrit la réaction collective au passé simple ; cette partie relève du récit.",
+  "« Ils allaient à la guerre, c’était pour être plus vite là-bas » : cette explication peut faire entendre la logique ironique des troupiers, mais elle reste brève et proche d’un commentaire du narrateur ; elle n’est pas retenue dans la délimitation.",
+  "« le cri fut général : » : le nom « cri » désigne une parole collective et les deux-points en annoncent le contenu ; c’est le début du DIL.",
+  "« jamais ce train débridé » : la négation absolue et l’adjectif évaluatif font entendre l’affolement des employés.",
+  "« traverserait » : le conditionnel transpose le futur de la parole « jamais ce train ne traversera Sotteville ».",
+  "« Et l’on se précipita au télégraphe » : le passé simple d’action ramène au récit ; le DIL s’arrête à « tous les grands dépôts »."
+ ],
+ "expert_answer": "DIL de « jamais ce train débridé » à « tous les grands dépôts ». On entend le cri d’alarme collectif des employés de la gare de Rouen, qui prévoient la catastrophe, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

@@ -1,0 +1,129 @@
+{
+ "id": "G-0056",
+ "legacy_number": "268",
+ "legacy_header": "CoT- exemple 268 (Germinal, p.945)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "945",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X9cdacdc0",
+ "text": "Madame Hennebeau défaillait. Quelle abomination ! cette pauvre Cécile, si gaie ce jourlà, si vivante une heure plus tôt ! Il fallut que Hennebeau fît entrer un instant sa femme dans la masure du vieux Mouque. De ses mains maladroites, il la dégrafait, troublé par l’odeur de musc qu’exhalait le corsage ouvert. Et, comme, ruisselante de larmes, elle étreignait Négrel, effaré de cette mort qui coupait court au mariage, le mari les regarda se lamenter ensemble, délivré d’une inquiétude. Ce malheur arrangeait tout, il préférait garder son neveu, dans la crainte de son cocher.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Quelle abomination !",
+  "end": "une heure plus tôt"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 28,
+   "text": "Madame Hennebeau défaillait.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 29,
+   "char_end": 49,
+   "text": "Quelle abomination !",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 50,
+   "char_end": 121,
+   "text": "cette pauvre Cécile, si gaie ce jourlà, si vivante une heure plus tôt !",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 122,
+   "char_end": 208,
+   "text": "Il fallut que Hennebeau fît entrer un instant sa femme dans la masure du vieux Mouque.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 209,
+   "char_end": 310,
+   "text": "De ses mains maladroites, il la dégrafait, troublé par l’odeur de musc qu’exhalait le corsage ouvert.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 311,
+   "char_end": 487,
+   "text": "Et, comme, ruisselante de larmes, elle étreignait Négrel, effaré de cette mort qui coupait court au mariage, le mari les regarda se lamenter ensemble, délivré d’une inquiétude.",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 488,
+   "char_end": 577,
+   "text": "Ce malheur arrangeait tout, il préférait garder son neveu, dans la crainte de son cocher.",
+   "label": null
+  }
+ ],
+ "speaker": "Madame Hennebeau",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "AttitudeVerb",
+   "form": "défaillait",
+   "char_start": 17
+  },
+  {
+   "unit": 1,
+   "type": "Exclamation",
+   "form": "Quelle abomination !",
+   "char_start": 29
+  },
+  {
+   "unit": 2,
+   "type": "Exclamation",
+   "form": "si vivante une heure plus tôt !",
+   "char_start": 90
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Madame Hennebeau)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "tonalité pathétique",
+  "contraste ironique avec le soulagement du mari"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si la description d’une défaillance est suivie, sans verbe introducteur, ni guillemets, ni tirets, d’exclamations nominales, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un adjectif affectif comme « pauvre » qualifie une personne dans une exclamation, alors il fait entendre la compassion du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si le passé simple d’action revient avec un autre sujet, alors le DIL s’arrête."
+  },
+  {
+   "id": "R4",
+   "text": "Si une phrase sans exclamation expose un calcul intérieur, alors elle reste ambiguë entre l’analyse du narrateur et le DIL."
+  }
+ ],
+ "reasoning": [
+  "« Madame Hennebeau défaillait » : le narrateur décrit la réaction physique du personnage ; cette partie relève du récit.",
+  "« Quelle abomination ! » : l’exclamation sans verbe introducteur fait entendre l’horreur de Madame Hennebeau ; c’est le début du DIL.",
+  "« cette pauvre Cécile » : le démonstratif et l’adjectif affectif sont ceux de la compassion du personnage.",
+  "« si gaie ce jourlà, si vivante une heure plus tôt ! » : la reprise de « si » et les repères temporels rendent le saisissement devant la mort soudaine.",
+  "« Il fallut que Hennebeau fît entrer » : le passé simple et le nom propre ramènent le récit ; le DIL s’arrête à « une heure plus tôt ».",
+  "« Ce malheur arrangeait tout » : la phrase finale peut faire entendre le calcul cynique de Hennebeau, mais sans marque d’oralité elle reste proche de l’analyse du narrateur."
+ ],
+ "expert_answer": "DIL de « Quelle abomination ! » à « une heure plus tôt ». On entend l’horreur et la pitié de Madame Hennebeau devant la mort de Cécile, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

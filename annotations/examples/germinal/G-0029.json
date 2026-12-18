@@ -1,0 +1,136 @@
+{
+ "id": "G-0029",
+ "legacy_number": "100",
+ "legacy_header": "CoT- exemple 100 (Germinal P.92)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "92",
+ "source_reference": "P.92",
+ "paragraph_id": "Germinal_X4c3486bb",
+ "text": "Quand il revint sur la Mouquette, pour l’embarrasser, elle conta des histoires épouvantables, la voix paisible, très égayée. Ah ! celle-là en faisait de belles ! Et comme il désirait…",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Ah !",
+  "end": "de belles"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 124,
+   "text": "Quand il revint sur la Mouquette, pour l’embarrasser, elle conta des histoires épouvantables, la voix paisible, très égayée.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 125,
+   "char_end": 129,
+   "text": "Ah !",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 130,
+   "char_end": 161,
+   "text": "celle-là en faisait de belles !",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 162,
+   "char_end": 183,
+   "text": "Et comme il désirait…",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "SpeechOrThoughtVerb",
+   "form": "conta",
+   "char_start": 59
+  },
+  {
+   "unit": 0,
+   "type": "SpeechOrThoughtVerb",
+   "form": "la voix paisible",
+   "char_start": 94
+  },
+  {
+   "unit": 1,
+   "type": "FamiliarLexicon",
+   "form": "Ah !",
+   "char_start": 125
+  },
+  {
+   "unit": 2,
+   "type": "FamiliarLexicon",
+   "form": "celle-là",
+   "char_start": 130
+  }
+ ],
+ "mark_types_shown": [
+  "Connector",
+  "Imperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbaux : imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne ; il elle et la"
+  },
+  {
+   "type": "Connector",
+   "cue": "Connecteur argumentatif : « et comme »"
+  }
+ ],
+ "types_asserted_absent": [
+  "Colon",
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Oralité",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe annonçant une prise de position orale est suivi de propositions non subordonnées qui la développent, avec des temps et des personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si ces propositions conservent un lexique familier et des désignations orales, alors la voix du personnage se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si dans un propos on observe la modalité exclamative avec la description de la pensée du personnage de l’intérieure, alors il renforce l’hypothèse du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si on attend le désir du personnage de l’extérieur sans qu’il parle et le propos est un français populaire, c’eest probablement le DIL."
+  }
+ ],
+ "reasoning": [
+  "« elle conta des histoires épouvantables, la voix paisible » : le narrateur annonce que ce personnage féminin raconte des bonnes histoires, et la suite développe ses paroles. Cette première proposition relève du récit.",
+  "« celle-là en faisait de belles » : l’énoncé du personnage. Au DD, on pourrait avoir : celle-là en fait de belles ».",
+  "« faisait » : le temps est transposé"
+ ],
+ "expert_answer": "DIL de « Ah ! » à « de belles ». On entend le narrateur décrit de l’extérieure la pensée du personnage en s’exclamant.",
+ "conversion_notes": [
+  "forme « et comme » (Connector) introuvable dans le passage ni dans les propositions précédentes",
+  "l'expert affirme l'absence de ['SpeechOrThoughtVerb'] et cite aussi ce type ; valeur conservée telle quelle"
+ ]
+}

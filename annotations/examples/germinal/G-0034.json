@@ -1,0 +1,101 @@
+{
+ "id": "G-0034",
+ "legacy_number": "202",
+ "legacy_header": "CoT- exemple 202 (Germinal, p.329)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "329",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X47b469be",
+ "text": "Dès lors, il s’opéra chez Étienne une transformation lente. Des instincts de coquetterie et de bien-être, endormis dans sa pauvreté, se révélèrent, lui firent acheter des vêtements de drap. Il se paya une paire de bottes fines, et du coup il passa chef, tout le coron se groupa autour de lui. Ce furent des satisfactions d’amour-propre délicieuses, il se grisa de ces premières jouissances de la popularité : être à la tête des autres, commander, lui si jeune et qui la veille encore était un manœuvre, l’emplissait d’orgueil, agrandissait son rêve d’une révolution prochaine, où il jouerait un rôle. Son visage changea, il devint grave, il s’écouta parler ; tandis que son ambition naissante enfiévrait ses théories et le poussait aux idées de bataille.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 59,
+   "text": "Dès lors, il s’opéra chez Étienne une transformation lente.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 60,
+   "char_end": 189,
+   "text": "Des instincts de coquetterie et de bien-être, endormis dans sa pauvreté, se révélèrent, lui firent acheter des vêtements de drap.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 190,
+   "char_end": 292,
+   "text": "Il se paya une paire de bottes fines, et du coup il passa chef, tout le coron se groupa autour de lui.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 293,
+   "char_end": 408,
+   "text": "Ce furent des satisfactions d’amour-propre délicieuses, il se grisa de ces premières jouissances de la popularité :",
+   "label": "NARRATION"
+  },
+  {
+   "n": 4,
+   "char_start": 409,
+   "char_end": 600,
+   "text": "être à la tête des autres, commander, lui si jeune et qui la veille encore était un manœuvre, l’emplissait d’orgueil, agrandissait son rêve d’une révolution prochaine, où il jouerait un rôle.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 5,
+   "char_start": 601,
+   "char_end": 658,
+   "text": "Son visage changea, il devint grave, il s’écouta parler ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 6,
+   "char_start": 659,
+   "char_end": 754,
+   "text": "tandis que son ambition naissante enfiévrait ses théories et le poussait aux idées de bataille.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "récit analytique d’une évolution psychologique, avec une distance ironique",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit (passé simple, imparfait), sans question, exclamation ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si l’état intérieur du personnage est décrit par un vocabulaire d’analyse (« instincts », « ambition naissante »), alors c’est le narrateur qui l’interprète."
+  },
+  {
+   "id": "R3",
+   "text": "Si les deux-points introduisent des infinitifs sujets d’un verbe du récit, et non des phrases autonomes, alors le contenu reste intégré à la phrase du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« Dès lors, il s’opéra chez Étienne une transformation lente » : le narrateur résume une évolution de l’extérieur et nomme le personnage.",
+  "« se révélèrent », « se paya », « devint » : le passé simple enchaîne les étapes du récit.",
+  "« du coup » : la locution familière reste dans la phrase narrative, sans rupture de ton.",
+  "« être à la tête des autres, commander » : les infinitifs après les deux-points sont les sujets de « l’emplissait d’orgueil » ; ils ne forment pas une pensée autonome.",
+  "« jouerait » : le conditionnel dépend de la relative « où », intégrée au récit, et non d’une pensée transposée.",
+  "Aucune question, exclamation ni interjection n’introduit une seconde voix ; l’ironie (« il s’écouta parler ») est celle du narrateur."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le narrateur qui analyse de l’extérieur la griserie d’Étienne.",
+ "conversion_notes": []
+}

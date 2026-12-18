@@ -1,0 +1,93 @@
+{
+ "id": "B-0037",
+ "legacy_number": "108",
+ "legacy_header": "CoT- exemple 108 (La bête humaine, p. 192)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "192",
+ "source_reference": "p.192",
+ "paragraph_id": "LaBeteHumaine_Xf7ca707f",
+ "text": "Le mécanicien murmura : « Le diable m’emporte si l’on voit un signal ! – Encore si l’on peut passer ! » dit le chauffeur.",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 23,
+   "text": "Le mécanicien murmura :",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 24,
+   "char_end": 70,
+   "text": "« Le diable m’emporte si l’on voit un signal !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 71,
+   "char_end": 101,
+   "text": "– Encore si l’on peut passer !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 102,
+   "char_end": 121,
+   "text": "» dit le chauffeur.",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "SpeechOrThoughtVerb",
+   "form": "murmura",
+   "char_start": 14
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "Voix des personnages et voix du narrateur nettement séparées",
+  "Oralité forte"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole suivi de deux points introduit des guillemets, et si un tiret marque le changement le locuteur, alors il s’agit de discours direct et non de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le passage est au présent et à la 1ere personne, alors la parole n’est pas transposée à la 3e personne ni à l’imparfait."
+  },
+  {
+   "id": "R3",
+   "text": "Si une incise de verbe de parole est détachée par la ponctuation, alors les deux voix ne se superposent pas."
+  },
+  {
+   "id": "R4",
+   "text": "Si une imprécation familière figure entre guillemets, alors elle est attribuée au locuteur par cette marque, alors qu’un juron isolé dans le récit signalerait un DIL."
+  },
+  {
+   "id": "R5",
+   "text": "Si les exclamations et les formules elliptiques figurent dans une parole marquée par des guillemets et un tiret, alors elles ne signalent pas une superposition des voix."
+  }
+ ],
+ "reasoning": [
+  "« Le mécanicien murmura » : le narrateur désigne le locuteur et qualifie sa voix. Les deux points introduisent la citation",
+  "« le diable m’emporte si l’on voit un signal ! » : le présent, la 1ere personne et l’imprécation sont ceux de la parole.",
+  "« - Encore si l’on peut passer ! » : le tiret marque l’autre locuteur. La tournure elliptique est orale.",
+  "« dit le chauffeur » : seul segment du narrateur en fin d’échange.",
+  "Au DIL, on aurait la 3e personne et l’imparfait."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par les guillemets, le tiret, le présent, la 1ere personne et les incises.",
+ "conversion_notes": []
+}

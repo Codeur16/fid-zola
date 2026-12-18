@@ -1,0 +1,143 @@
+{
+ "id": "A-0011",
+ "legacy_number": "014",
+ "legacy_header": "CoT- exemple 014 (L’Assommoir, p. 242)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "242",
+ "source_reference": "P.242",
+ "paragraph_id": "LAssommoir_X26f2881d",
+ "text": "Elle accusait aussi la jeune femme de la bousculer, de l’écarter du lit de son frère. Bien sûr, la Banban avait raison de vouloir quand même guérir Coupeau ; car enfin, si elle n’était pas allée le déranger rue de la Nation, il ne serait pas tombé. Seulement, de la manière dont elle l’accommodait, elle était certaine de l’achever.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Bien sûr",
+  "end": "de l’achever"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 85,
+   "text": "Elle accusait aussi la jeune femme de la bousculer, de l’écarter du lit de son frère.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 86,
+   "char_end": 157,
+   "text": "Bien sûr, la Banban avait raison de vouloir quand même guérir Coupeau ;",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 158,
+   "char_end": 248,
+   "text": "car enfin, si elle n’était pas allée le déranger rue de la Nation, il ne serait pas tombé.",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 249,
+   "char_end": 332,
+   "text": "Seulement, de la manière dont elle l’accommodait, elle était certaine de l’achever.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Mme Lorilleux",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "SpeechOrThoughtVerb",
+   "form": "Elle accusait",
+   "char_start": 0
+  },
+  {
+   "unit": 0,
+   "type": "SpeechOrThoughtVerb",
+   "form": "de la bousculer",
+   "char_start": 35
+  },
+  {
+   "unit": 1,
+   "type": "FamiliarLexicon",
+   "form": "la Banban",
+   "char_start": 96
+  },
+  {
+   "unit": 2,
+   "type": "Connector",
+   "form": "car enfin",
+   "char_start": 158
+  },
+  {
+   "unit": 3,
+   "type": "Connector",
+   "form": "Seulement",
+   "char_start": 249
+  }
+ ],
+ "mark_types_shown": [
+  "Conditional",
+  "Imperfect",
+  "Pluperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbaux : imparfait, plus-que-parfait et conditionnel passé"
+  },
+  {
+   "type": "Pluperfect",
+   "cue": "Temps verbaux : imparfait, plus-que-parfait et conditionnel passé"
+  },
+  {
+   "type": "Conditional",
+   "cue": "Temps verbaux : imparfait, plus-que-parfait et conditionnel passé"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Mme Lorilleux)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Concession",
+  "Oralité",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole résume une accusation et si des propositions non subordonnées la développent, avec des temps et des personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si « bien sûr » introduit une concession que « seulement » vient limiter, alors le passage reproduit le raisonnement argumentatif du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si un surnom familier désigne une autre personne, alors la voix du personnage se superpose à celle du narrateur"
+  }
+ ],
+ "reasoning": [
+  "« Elle accusait aussi la jeune femme de la bousculer, de … » : « accusait » désigne un acte de parole, suivi ici d’un DI. Cette phrase résume le reproche ; elle n’est pas du DIL.",
+  "« Bien sûr » : la concession annonce le raisonnement du personnage. C’est le début du DIL",
+  "« avait, était allée, serait tombé, était » : les temps sont transposés.",
+  "« la Banban » : ce surnom fait entendre le parler de l’accusatrice",
+  "« car enfin, si … » : l’hypothèse fait de la jeune femme la responsable de l’accident",
+  "« seulement, … elle était certaine de l’achever » : « seulement » retourne la concession en critique."
+ ],
+ "expert_answer": "DIL de « Bien sûr » à « de l’achever ». On entend le reproche de la sœur de Coupeau contre la jeune femme, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

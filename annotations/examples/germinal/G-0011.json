@@ -1,0 +1,126 @@
+{
+ "id": "G-0011",
+ "legacy_number": "049",
+ "legacy_header": "CoT- exemple 049 (Germinal, p. 194)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "194",
+ "source_reference": "P.194",
+ "paragraph_id": "Germinal_Xf579daf1",
+ "text": "La Pierronne prit un air profondément dégouté. Ces chanteuses, ça donnait toutes les maladies. Il y en avait une, à Joiselle, qui avait empoisonné une fosse.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Ces chanteuses",
+  "end": "une fosse"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 46,
+   "text": "La Pierronne prit un air profondément dégouté.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 47,
+   "char_end": 94,
+   "text": "Ces chanteuses, ça donnait toutes les maladies.",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 95,
+   "char_end": 157,
+   "text": "Il y en avait une, à Joiselle, qui avait empoisonné une fosse.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "La Pierronne",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Deictic",
+   "form": "Ces",
+   "char_start": 47
+  },
+  {
+   "unit": 1,
+   "type": "FamiliarLexicon",
+   "form": "Ces chanteuses, ça",
+   "char_start": 47
+  },
+  {
+   "unit": 2,
+   "type": "FamiliarLexicon",
+   "form": "Il y en avait une, à Joiselle, qui",
+   "char_start": 95
+  }
+ ],
+ "mark_types_shown": [
+  "AttitudeVerb",
+  "Imperfect",
+  "Pluperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "AttitudeVerb",
+   "cue": "gestes qui dénotent une activité langagière"
+  },
+  {
+   "type": "Imperfect",
+   "cue": "temps verbaux: imparfait et plus-que-parfait"
+  },
+  {
+   "type": "Pluperfect",
+   "cue": "temps verbaux: imparfait et plus-que-parfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "point de vue du personnage ( La Pierronne)",
+  "source énonciative : narrateur hétérodiégétique",
+  "point de vue du narrateur"
+ ],
+ "effects": [
+  "tonalité satirique",
+  "oralité",
+  "hyperbole",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une phrase décrivant l’attitude d’un personnage est suivie, sans verbe introducteur, guillemets ni tirets, de propos aux temps et aux personnes transposés, alors il s’agit probablement du DIL"
+  },
+  {
+   "id": "R2",
+   "text": "Si une construction disloquée et pronom «ça» désignent des personnes avec mépris, alors le passage fait entendre le parler du personnage et produit un effet d’oralité."
+  },
+  {
+   "id": "R3",
+   "text": "Si une généralisation hyperbolique est appuyée par un exemple anecdotique, alors elle exprime l’opinion du personnage et non un fait établi."
+  },
+  {
+   "id": "R4",
+   "text": "Si une critique est exprimé avec assurance par un personnage, alors le passage peut produire une tonalité satirique."
+  }
+ ],
+ "reasoning": [],
+ "expert_answer": null,
+ "conversion_notes": [
+  "pas de réponse dans le document : certitude DIL (certain) par défaut",
+  "pas de raisonnement dans le document"
+ ]
+}

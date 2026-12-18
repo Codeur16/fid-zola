@@ -1,0 +1,98 @@
+{
+ "id": "A-0062",
+ "legacy_number": "272",
+ "legacy_header": "CoT- exemple 272 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X72036309",
+ "text": "Toute la société éclata de rire. Bibi-laGrillade, se tournant, dit que le gosse avait bien envoyé ça. La cardeuse riait le plus fort, s’étalait ; ça n’était pas déshonorant, au contraire ; il y avait plus d’une dame qui louchait en passant et qui aurait voulu être comme elle.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "ça n’était pas déshonorant",
+  "end": "être comme elle"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 32,
+   "text": "Toute la société éclata de rire.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 33,
+   "char_end": 101,
+   "text": "Bibi-laGrillade, se tournant, dit que le gosse avait bien envoyé ça.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 102,
+   "char_end": 145,
+   "text": "La cardeuse riait le plus fort, s’étalait ;",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 146,
+   "char_end": 188,
+   "text": "ça n’était pas déshonorant, au contraire ;",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 189,
+   "char_end": 276,
+   "text": "il y avait plus d’une dame qui louchait en passant et qui aurait voulu être comme elle.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Mme Gaudron",
+ "introducer_unit": 2,
+ "marks": [
+  {
+   "unit": 2,
+   "type": "AttitudeVerb",
+   "form": "riait le plus fort",
+   "char_start": 114
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Mme Gaudron)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "oralité",
+  "tonalité comique : la femme enceinte tire fierté de la moquerie"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole est suivi de « que », alors il s’agit de discours indirect et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une attitude du personnage est suivie, sans verbe introducteur, ni guillemets, ni tirets, de propos argumentatifs aux temps et aux personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si un connecteur comme « au contraire » renverse un jugement, alors il reproduit l’argumentation du personnage."
+  }
+ ],
+ "reasoning": [
+  "« Toute la société éclata de rire » : le passé simple et le sujet collectif relèvent du récit.",
+  "« dit que le gosse avait bien envoyé ça » : la réplique de Bibi-la-Grillade est subordonnée par « que » ; c’est du discours indirect, malgré le lexique familier.",
+  "« La cardeuse riait le plus fort, s’étalait » : le narrateur décrit l’attitude de Mme Gaudron ; cette partie relève du récit.",
+  "« ça n’était pas déshonorant, au contraire » : le pronom familier et le connecteur font entendre la justification de la cardeuse ; c’est le début du DIL.",
+  "« qui aurait voulu être comme elle » : le conditionnel passé transpose la vantardise du personnage, qui se croit enviée."
+ ],
+ "expert_answer": "DIL de « ça n’était pas déshonorant » à « être comme elle ». On entend la fierté comique de Mme Gaudron, qui juge sa grossesse enviable, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

@@ -1,0 +1,115 @@
+{
+ "id": "G-0055",
+ "legacy_number": "263",
+ "legacy_header": "CoT- exemple 263 (Germinal, p.94)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "94",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X2859ae47",
+ "text": "Un frisson avait glacé Étienne. C’était stupide d’avoir attendu. Certes, non, à présent, il ne l’embrasserait pas, car elle croirait peut-être qu’il voulait faire comme l’autre. Dans sa vanité blessée, il éprouvait un véritable désespoir. – Pourquoi as-tu menti ? dit-il à voix basse. C’est ton amoureux.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "C’était stupide d’avoir attendu",
+  "end": "faire comme l’autre"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 31,
+   "text": "Un frisson avait glacé Étienne.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 32,
+   "char_end": 64,
+   "text": "C’était stupide d’avoir attendu.",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 65,
+   "char_end": 177,
+   "text": "Certes, non, à présent, il ne l’embrasserait pas, car elle croirait peut-être qu’il voulait faire comme l’autre.",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 178,
+   "char_end": 238,
+   "text": "Dans sa vanité blessée, il éprouvait un véritable désespoir.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 239,
+   "char_end": 263,
+   "text": "– Pourquoi as-tu menti ?",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 264,
+   "char_end": 284,
+   "text": "dit-il à voix basse.",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 285,
+   "char_end": 304,
+   "text": "C’est ton amoureux.",
+   "label": null
+  }
+ ],
+ "speaker": "Étienne",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [
+  "Incise"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Incise",
+   "cue": "Incise : « dit-il à voix basse »"
+  }
+ ],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Étienne)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "dépit amoureux et autoreproche",
+  "passage du DIL au discours direct"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si la description d’une émotion est suivie, sans verbe introducteur, ni guillemets, ni tirets, d’un jugement et d’une résolution aux temps et aux personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un déictique comme « à présent » accompagne un conditionnel du passé, alors le repère temporel du personnage se superpose à la narration."
+  },
+  {
+   "id": "R3",
+   "text": "Si un tiret, une incise et la 2e personne apparaissent, alors le DIL s’arrête et le discours direct commence."
+  }
+ ],
+ "reasoning": [
+  "« Un frisson avait glacé Étienne » : le narrateur décrit la réaction physique du personnage ; cette partie relève du récit.",
+  "« C’était stupide d’avoir attendu » : le jugement familier et autocritique est celui d’Étienne ; c’est le début du DIL.",
+  "« Certes, non, à présent » : les mots-phrases et le déictique font entendre sa résolution, au moment même où il la prend.",
+  "« embrasserait », « croirait » : le conditionnel transpose le futur de la pensée (« je ne l’embrasserai pas »).",
+  "« l’autre » : la désignation méprisante de Chaval est celle du personnage jaloux.",
+  "« Dans sa vanité blessée » : le narrateur reprend l’analyse ; puis le tiret, l’incise et « tu » ouvrent le discours direct."
+ ],
+ "expert_answer": "DIL de « C’était stupide d’avoir attendu » à « faire comme l’autre ». On entend le dépit d’Étienne, qui se reproche son attente et renonce à embrasser Catherine, à travers la voix du narrateur.",
+ "conversion_notes": [
+  "forme « dit-il à voix basse » (Incise) introuvable dans le passage ni dans les propositions précédentes"
+ ]
+}

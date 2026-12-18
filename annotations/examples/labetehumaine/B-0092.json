@@ -1,0 +1,138 @@
+{
+ "id": "B-0092",
+ "legacy_number": "359",
+ "legacy_header": "CoT- exemple 359 (La Bête humaine, p.280)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "280",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X4f82c1cf",
+ "text": "Pourquoi l’aurait-il forcée à causer brutalement de cette chose affreuse ? Plus tard, elle lui conterait tout, si elle en éprouvait le besoin. Cette façon de se tranquilliser, en se confessant à lui, sans rien dire, le touchait beaucoup, ainsi qu’une marque d’infinie tendresse. Elle était si confiante, si fragile, avec ses doux yeux de pervenche ! Elle lui apparaissait si femme, toute à l’homme, toujours prête à le subir, pour être heureuse ! Et, surtout, ce qui le ravissait, tandis que leurs mains restaient jointes et que leurs regards ne se quittaient plus, c’était de ne pas retrouver en lui son malaise, cet effrayant frisson qui l’agitait, près d’une femme, à l’idée de la possession. Les autres, il n’avait pu toucher à leur chair, sans éprouver le désir d’y mordre, dans une abominable faim d’égorgement. Pourrait-il donc l’aimer, celle-là, et ne point la tuer ?",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Pourquoi l’aurait-il forcée",
+  "end": "ne point la tuer"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 74,
+   "text": "Pourquoi l’aurait-il forcée à causer brutalement de cette chose affreuse ?",
+   "label": "DIL"
+  },
+  {
+   "n": 1,
+   "char_start": 75,
+   "char_end": 142,
+   "text": "Plus tard, elle lui conterait tout, si elle en éprouvait le besoin.",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 143,
+   "char_end": 278,
+   "text": "Cette façon de se tranquilliser, en se confessant à lui, sans rien dire, le touchait beaucoup, ainsi qu’une marque d’infinie tendresse.",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 279,
+   "char_end": 349,
+   "text": "Elle était si confiante, si fragile, avec ses doux yeux de pervenche !",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 350,
+   "char_end": 446,
+   "text": "Elle lui apparaissait si femme, toute à l’homme, toujours prête à le subir, pour être heureuse !",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 447,
+   "char_end": 695,
+   "text": "Et, surtout, ce qui le ravissait, tandis que leurs mains restaient jointes et que leurs regards ne se quittaient plus, c’était de ne pas retrouver en lui son malaise, cet effrayant frisson qui l’agitait, près d’une femme, à l’idée de la possession.",
+   "label": "DIL"
+  },
+  {
+   "n": 6,
+   "char_start": 696,
+   "char_end": 817,
+   "text": "Les autres, il n’avait pu toucher à leur chair, sans éprouver le désir d’y mordre, dans une abominable faim d’égorgement.",
+   "label": "DIL"
+  },
+  {
+   "n": 7,
+   "char_start": 818,
+   "char_end": 875,
+   "text": "Pourrait-il donc l’aimer, celle-là, et ne point la tuer ?",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Jacques",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Question",
+   "form": "Pourquoi l’aurait-il forcée",
+   "char_start": 0
+  },
+  {
+   "unit": 3,
+   "type": "Exclamation",
+   "form": "avec ses doux yeux de pervenche !",
+   "char_start": 316
+  },
+  {
+   "unit": 4,
+   "type": "Exclamation",
+   "form": "pour être heureuse !",
+   "char_start": 426
+  },
+  {
+   "unit": 7,
+   "type": "Question",
+   "form": "Pourrait-il donc l’aimer, celle-là, et ne point la tuer ?",
+   "char_start": 818
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Jacques)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "questions rhétoriques",
+  "tonalité tragique : l’amour hanté par le désir de tuer"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un paragraphe s’ouvre, sans verbe introducteur, sur une question au conditionnel passé à la 3e personne, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si des exclamations portent un jugement affectif sur l’autre (« si confiante, si fragile »), alors elles font entendre la voix du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si une question finale reprend l’obsession meurtrière du personnage, alors le passage produit une tonalité tragique."
+  }
+ ],
+ "reasoning": [
+  "« Pourquoi l’aurait-il forcée » : la question, qu’aucun « il se demandait » n’introduit, est celle que Jacques se pose ; c’est le début du DIL.",
+  "« Plus tard, elle lui conterait tout » : le conditionnel est un futur dans le passé, et « Plus tard » se mesure au moment du personnage.",
+  "« Cette façon de se tranquilliser » : la phrase analyse son émotion, mais sans rompre le fil de sa pensée.",
+  "« avec ses doux yeux de pervenche ! » : l’exclamation et l’image attendrie expriment l’admiration de Jacques pour Séverine.",
+  "« Les autres » : la désignation vague renvoie aux femmes que Jacques a approchées, telles qu’il se les rappelle.",
+  "« Pourrait-il donc l’aimer, celle-là, et ne point la tuer ? » : la question, le « donc » et le démonstratif « celle-là » font entendre son espoir angoissé ; c’est la fin du DIL."
+ ],
+ "expert_answer": "DIL de « Pourquoi l’aurait-il forcée » à « ne point la tuer ». On entend les pensées de Jacques, ému par la confiance de Séverine et espérant enfin aimer sans tuer, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

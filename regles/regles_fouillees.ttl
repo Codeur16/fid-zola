@@ -1,0 +1,252 @@
+@prefix fid: <https://w3id.org/fid-zola/ontology#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/fid-zola/data/rule/M01> a fid:MinedRule ;
+    rdfs:label "M01 — AttitudeVerb"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:requiresMarkType fid:AttitudeVerb ;
+    fid:support "35"^^xsd:nonNegativeInteger ;
+    fid:headCoverage "0.200"^^xsd:decimal ;
+    fid:confidence "0.897"^^xsd:decimal ;
+    fid:ruleText "Règle fouillée (AMIE 3) : si un passage contient des marques localisées de type AttitudeVerb, alors il s'agit du discours indirect libre (35 passages corrects sur 39 où le corps est vrai, parmi 267 passages)."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/M02> a fid:MinedRule ;
+    rdfs:label "M02 — Question"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:requiresMarkType fid:Question ;
+    fid:support "31"^^xsd:nonNegativeInteger ;
+    fid:headCoverage "0.177"^^xsd:decimal ;
+    fid:confidence "0.705"^^xsd:decimal ;
+    fid:ruleText "Règle fouillée (AMIE 3) : si un passage contient des marques localisées de type Question, alors il s'agit du discours indirect libre (31 passages corrects sur 44 où le corps est vrai, parmi 267 passages)."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/M03> a fid:MinedRule ;
+    rdfs:label "M03 — FamiliarLexicon"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:requiresMarkType fid:FamiliarLexicon ;
+    fid:support "29"^^xsd:nonNegativeInteger ;
+    fid:headCoverage "0.166"^^xsd:decimal ;
+    fid:confidence "0.763"^^xsd:decimal ;
+    fid:ruleText "Règle fouillée (AMIE 3) : si un passage contient des marques localisées de type FamiliarLexicon, alors il s'agit du discours indirect libre (29 passages corrects sur 38 où le corps est vrai, parmi 267 passages)."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/M04> a fid:MinedRule ;
+    rdfs:label "M04 — SpeechOrThoughtVerb"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:requiresMarkType fid:SpeechOrThoughtVerb ;
+    fid:support "16"^^xsd:nonNegativeInteger ;
+    fid:headCoverage "0.091"^^xsd:decimal ;
+    fid:confidence "0.941"^^xsd:decimal ;
+    fid:ruleText "Règle fouillée (AMIE 3) : si un passage contient des marques localisées de type SpeechOrThoughtVerb, alors il s'agit du discours indirect libre (16 passages corrects sur 17 où le corps est vrai, parmi 267 passages)."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/M05> a fid:MinedRule ;
+    rdfs:label "M05 — Colon"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:requiresMarkType fid:Colon ;
+    fid:support "15"^^xsd:nonNegativeInteger ;
+    fid:headCoverage "0.086"^^xsd:decimal ;
+    fid:confidence "1.000"^^xsd:decimal ;
+    fid:ruleText "Règle fouillée (AMIE 3) : si un passage contient des marques localisées de type Colon, alors il s'agit du discours indirect libre (15 passages corrects sur 15 où le corps est vrai, parmi 267 passages)."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/M06> a fid:MinedRule ;
+    rdfs:label "M06 — AttitudeVerb + Question"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:requiresMarkType fid:AttitudeVerb,
+        fid:Question ;
+    fid:support "14"^^xsd:nonNegativeInteger ;
+    fid:headCoverage "0.080"^^xsd:decimal ;
+    fid:confidence "1.000"^^xsd:decimal ;
+    fid:ruleText "Règle fouillée (AMIE 3) : si un passage contient des marques localisées de type AttitudeVerb, Question, alors il s'agit du discours indirect libre (14 passages corrects sur 14 où le corps est vrai, parmi 267 passages)."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/M07> a fid:MinedRule ;
+    rdfs:label "M07 — Connector"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:requiresMarkType fid:Connector ;
+    fid:support "14"^^xsd:nonNegativeInteger ;
+    fid:headCoverage "0.080"^^xsd:decimal ;
+    fid:confidence "0.933"^^xsd:decimal ;
+    fid:ruleText "Règle fouillée (AMIE 3) : si un passage contient des marques localisées de type Connector, alors il s'agit du discours indirect libre (14 passages corrects sur 15 où le corps est vrai, parmi 267 passages)."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/M08> a fid:MinedRule ;
+    rdfs:label "M08 — FamiliarLexicon + SpeechOrThoughtVerb"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:requiresMarkType fid:FamiliarLexicon,
+        fid:SpeechOrThoughtVerb ;
+    fid:support "11"^^xsd:nonNegativeInteger ;
+    fid:headCoverage "0.063"^^xsd:decimal ;
+    fid:confidence "1.000"^^xsd:decimal ;
+    fid:ruleText "Règle fouillée (AMIE 3) : si un passage contient des marques localisées de type FamiliarLexicon, SpeechOrThoughtVerb, alors il s'agit du discours indirect libre (11 passages corrects sur 11 où le corps est vrai, parmi 267 passages)."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/M09> a fid:MinedRule ;
+    rdfs:label "M09 — PronounOn"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:requiresMarkType fid:PronounOn ;
+    fid:support "11"^^xsd:nonNegativeInteger ;
+    fid:headCoverage "0.063"^^xsd:decimal ;
+    fid:confidence "1.000"^^xsd:decimal ;
+    fid:ruleText "Règle fouillée (AMIE 3) : si un passage contient des marques localisées de type PronounOn, alors il s'agit du discours indirect libre (11 passages corrects sur 11 où le corps est vrai, parmi 267 passages)."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/M10> a fid:MinedRule ;
+    rdfs:label "M10 — Exclamation + Question"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:requiresMarkType fid:Exclamation,
+        fid:Question ;
+    fid:support "11"^^xsd:nonNegativeInteger ;
+    fid:headCoverage "0.063"^^xsd:decimal ;
+    fid:confidence "0.917"^^xsd:decimal ;
+    fid:ruleText "Règle fouillée (AMIE 3) : si un passage contient des marques localisées de type Exclamation, Question, alors il s'agit du discours indirect libre (11 passages corrects sur 12 où le corps est vrai, parmi 267 passages)."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/M11> a fid:MinedRule ;
+    rdfs:label "M11 — AttitudeVerb + Exclamation"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:requiresMarkType fid:AttitudeVerb,
+        fid:Exclamation ;
+    fid:support "10"^^xsd:nonNegativeInteger ;
+    fid:headCoverage "0.057"^^xsd:decimal ;
+    fid:confidence "1.000"^^xsd:decimal ;
+    fid:ruleText "Règle fouillée (AMIE 3) : si un passage contient des marques localisées de type AttitudeVerb, Exclamation, alors il s'agit du discours indirect libre (10 passages corrects sur 10 où le corps est vrai, parmi 267 passages)."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/M12> a fid:MinedRule ;
+    rdfs:label "M12 — ThirdPerson"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:requiresMarkType fid:ThirdPerson ;
+    fid:support "8"^^xsd:nonNegativeInteger ;
+    fid:headCoverage "0.046"^^xsd:decimal ;
+    fid:confidence "0.800"^^xsd:decimal ;
+    fid:ruleText "Règle fouillée (AMIE 3) : si un passage contient des marques localisées de type ThirdPerson, alors il s'agit du discours indirect libre (8 passages corrects sur 10 où le corps est vrai, parmi 267 passages)."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/M13> a fid:MinedRule ;
+    rdfs:label "M13 — AttitudeVerb + Interjection"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:requiresMarkType fid:AttitudeVerb,
+        fid:Interjection ;
+    fid:support "7"^^xsd:nonNegativeInteger ;
+    fid:headCoverage "0.040"^^xsd:decimal ;
+    fid:confidence "1.000"^^xsd:decimal ;
+    fid:ruleText "Règle fouillée (AMIE 3) : si un passage contient des marques localisées de type AttitudeVerb, Interjection, alors il s'agit du discours indirect libre (7 passages corrects sur 7 où le corps est vrai, parmi 267 passages)."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/M14> a fid:MinedRule ;
+    rdfs:label "M14 — Connector + SpeechOrThoughtVerb"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:requiresMarkType fid:Connector,
+        fid:SpeechOrThoughtVerb ;
+    fid:support "6"^^xsd:nonNegativeInteger ;
+    fid:headCoverage "0.034"^^xsd:decimal ;
+    fid:confidence "1.000"^^xsd:decimal ;
+    fid:ruleText "Règle fouillée (AMIE 3) : si un passage contient des marques localisées de type Connector, SpeechOrThoughtVerb, alors il s'agit du discours indirect libre (6 passages corrects sur 6 où le corps est vrai, parmi 267 passages)."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/M15> a fid:MinedRule ;
+    rdfs:label "M15 — FamiliarLexicon + Interjection"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:requiresMarkType fid:FamiliarLexicon,
+        fid:Interjection ;
+    fid:support "6"^^xsd:nonNegativeInteger ;
+    fid:headCoverage "0.034"^^xsd:decimal ;
+    fid:confidence "0.857"^^xsd:decimal ;
+    fid:ruleText "Règle fouillée (AMIE 3) : si un passage contient des marques localisées de type FamiliarLexicon, Interjection, alors il s'agit du discours indirect libre (6 passages corrects sur 7 où le corps est vrai, parmi 267 passages)."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/M16> a fid:MinedRule ;
+    rdfs:label "M16 — AttitudeVerb + FamiliarLexicon"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:requiresMarkType fid:AttitudeVerb,
+        fid:FamiliarLexicon ;
+    fid:support "3"^^xsd:nonNegativeInteger ;
+    fid:headCoverage "0.017"^^xsd:decimal ;
+    fid:confidence "1.000"^^xsd:decimal ;
+    fid:ruleText "Règle fouillée (AMIE 3) : si un passage contient des marques localisées de type AttitudeVerb, FamiliarLexicon, alors il s'agit du discours indirect libre (3 passages corrects sur 3 où le corps est vrai, parmi 267 passages)."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/M17> a fid:MinedRule ;
+    rdfs:label "M17 — Imperfect + Interjection"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:requiresMarkType fid:Imperfect,
+        fid:Interjection ;
+    fid:support "3"^^xsd:nonNegativeInteger ;
+    fid:headCoverage "0.017"^^xsd:decimal ;
+    fid:confidence "1.000"^^xsd:decimal ;
+    fid:ruleText "Règle fouillée (AMIE 3) : si un passage contient des marques localisées de type Imperfect, Interjection, alors il s'agit du discours indirect libre (3 passages corrects sur 3 où le corps est vrai, parmi 267 passages)."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/M18> a fid:MinedRule ;
+    rdfs:label "M18 — Interjection + SpeechOrThoughtVerb"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:requiresMarkType fid:Interjection,
+        fid:SpeechOrThoughtVerb ;
+    fid:support "3"^^xsd:nonNegativeInteger ;
+    fid:headCoverage "0.017"^^xsd:decimal ;
+    fid:confidence "1.000"^^xsd:decimal ;
+    fid:ruleText "Règle fouillée (AMIE 3) : si un passage contient des marques localisées de type Interjection, SpeechOrThoughtVerb, alors il s'agit du discours indirect libre (3 passages corrects sur 3 où le corps est vrai, parmi 267 passages)."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/M19> a fid:MinedRule ;
+    rdfs:label "M19 — Deictic + Interjection"@en ;
+    fid:concludes fid:FreeIndirectDiscourse ;
+    fid:requiresMarkType fid:Deictic,
+        fid:Interjection ;
+    fid:support "3"^^xsd:nonNegativeInteger ;
+    fid:headCoverage "0.017"^^xsd:decimal ;
+    fid:confidence "0.750"^^xsd:decimal ;
+    fid:ruleText "Règle fouillée (AMIE 3) : si un passage contient des marques localisées de type Deictic, Interjection, alors il s'agit du discours indirect libre (3 passages corrects sur 4 où le corps est vrai, parmi 267 passages)."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/M20> a fid:MinedRule ;
+    rdfs:label "M20 — Incise"@en ;
+    fid:concludes fid:DirectDiscourse ;
+    fid:requiresMarkType fid:Incise ;
+    fid:support "30"^^xsd:nonNegativeInteger ;
+    fid:headCoverage "0.349"^^xsd:decimal ;
+    fid:confidence "0.811"^^xsd:decimal ;
+    fid:ruleText "Règle fouillée (AMIE 3) : si un passage contient des marques localisées de type Incise, alors il s'agit d'un discours direct (30 passages corrects sur 37 où le corps est vrai, parmi 267 passages)."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/M21> a fid:MinedRule ;
+    rdfs:label "M21 — Exclamation + Incise"@en ;
+    fid:concludes fid:DirectDiscourse ;
+    fid:requiresMarkType fid:Exclamation,
+        fid:Incise ;
+    fid:support "10"^^xsd:nonNegativeInteger ;
+    fid:headCoverage "0.116"^^xsd:decimal ;
+    fid:confidence "1.000"^^xsd:decimal ;
+    fid:ruleText "Règle fouillée (AMIE 3) : si un passage contient des marques localisées de type Exclamation, Incise, alors il s'agit d'un discours direct (10 passages corrects sur 10 où le corps est vrai, parmi 267 passages)."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/M22> a fid:MinedRule ;
+    rdfs:label "M22 — Incise + Interjection"@en ;
+    fid:concludes fid:DirectDiscourse ;
+    fid:requiresMarkType fid:Incise,
+        fid:Interjection ;
+    fid:support "9"^^xsd:nonNegativeInteger ;
+    fid:headCoverage "0.105"^^xsd:decimal ;
+    fid:confidence "0.900"^^xsd:decimal ;
+    fid:ruleText "Règle fouillée (AMIE 3) : si un passage contient des marques localisées de type Incise, Interjection, alors il s'agit d'un discours direct (9 passages corrects sur 10 où le corps est vrai, parmi 267 passages)."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/M23> a fid:MinedRule ;
+    rdfs:label "M23 — Deictic + Incise"@en ;
+    fid:concludes fid:DirectDiscourse ;
+    fid:requiresMarkType fid:Deictic,
+        fid:Incise ;
+    fid:support "4"^^xsd:nonNegativeInteger ;
+    fid:headCoverage "0.047"^^xsd:decimal ;
+    fid:confidence "1.000"^^xsd:decimal ;
+    fid:ruleText "Règle fouillée (AMIE 3) : si un passage contient des marques localisées de type Deictic, Incise, alors il s'agit d'un discours direct (4 passages corrects sur 4 où le corps est vrai, parmi 267 passages)."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/M24> a fid:MinedRule ;
+    rdfs:label "M24 — Incise + Question"@en ;
+    fid:concludes fid:DirectDiscourse ;
+    fid:requiresMarkType fid:Incise,
+        fid:Question ;
+    fid:support "4"^^xsd:nonNegativeInteger ;
+    fid:headCoverage "0.047"^^xsd:decimal ;
+    fid:confidence "1.000"^^xsd:decimal ;
+    fid:ruleText "Règle fouillée (AMIE 3) : si un passage contient des marques localisées de type Incise, Question, alors il s'agit d'un discours direct (4 passages corrects sur 4 où le corps est vrai, parmi 267 passages)."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/M25> a fid:MinedRule ;
+    rdfs:label "M25 — FirstSecondPerson"@en ;
+    fid:concludes fid:DirectDiscourse ;
+    fid:requiresMarkType fid:FirstSecondPerson ;
+    fid:support "3"^^xsd:nonNegativeInteger ;
+    fid:headCoverage "0.035"^^xsd:decimal ;
+    fid:confidence "1.000"^^xsd:decimal ;
+    fid:ruleText "Règle fouillée (AMIE 3) : si un passage contient des marques localisées de type FirstSecondPerson, alors il s'agit d'un discours direct (3 passages corrects sur 3 où le corps est vrai, parmi 267 passages)."^^xsd:string .
+
+<https://w3id.org/fid-zola/data/rule/M26> a fid:MinedRule ;
+    rdfs:label "M26 — SubordinatingSpeechVerb"@en ;
+    fid:concludes fid:IndirectDiscourse ;
+    fid:requiresMarkType fid:SubordinatingSpeechVerb ;
+    fid:support "4"^^xsd:nonNegativeInteger ;
+    fid:headCoverage "0.667"^^xsd:decimal ;
+    fid:confidence "1.000"^^xsd:decimal ;
+    fid:ruleText "Règle fouillée (AMIE 3) : si un passage contient des marques localisées de type SubordinatingSpeechVerb, alors il s'agit d'un discours indirect (4 passages corrects sur 4 où le corps est vrai, parmi 267 passages)."^^xsd:string .

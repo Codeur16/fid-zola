@@ -1,0 +1,65 @@
+{
+ "id": "B-0089",
+ "legacy_number": "354",
+ "legacy_header": "CoT- exemple 354 (La Bête humaine, p.131)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "131",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xc7ba0dc0",
+ "text": "En marchant le long du quai, les deux hommes étaient arrivés au bout de la halle couverte, à l’endroit où, sur la droite, se trouvait une remise, dans laquelle stationnaient les wagons de roulement, ceux qui, arrivés la veille, servaient à former les trains du lendemain. Et il avait relevé le front, ses regards s’étaient fixés sur une voiture de première classe, pourvue d’un coupé, le numéro 293, qu’un bec de gaz justement éclairait d’une lueur vacillante, lorsque l’autre s’écria :",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 271,
+   "text": "En marchant le long du quai, les deux hommes étaient arrivés au bout de la halle couverte, à l’endroit où, sur la droite, se trouvait une remise, dans laquelle stationnaient les wagons de roulement, ceux qui, arrivés la veille, servaient à former les trains du lendemain.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 272,
+   "char_end": 486,
+   "text": "Et il avait relevé le front, ses regards s’étaient fixés sur une voiture de première classe, pourvue d’un coupé, le numéro 293, qu’un bec de gaz justement éclairait d’une lueur vacillante, lorsque l’autre s’écria :",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "description précise et technique de la gare",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le lexique est technique et factuel (wagons, numéro, bec de gaz), sans interjection ni exclamation, alors il n’y a pas de superposition des voix."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe de parole suivi des deux-points clôt le paragraphe, alors il annonce un discours direct."
+  }
+ ],
+ "reasoning": [
+  "« étaient arrivés » : le plus-que-parfait et le groupe « les deux hommes » situent la scène de l’extérieur.",
+  "« la veille », « du lendemain » : ces repères sont transposés et anaphoriques ; ils relèvent du narrateur.",
+  "« ses regards s’étaient fixés sur une voiture de première classe » : le regard du personnage est décrit, mais aucune pensée n’est formulée.",
+  "« lorsque l’autre s’écria » : le passé simple et les deux-points annoncent une réplique au discours direct.",
+  "Aucune question, exclamation ni lexique familier n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit descriptif, pris en charge par le seul narrateur, qui annonce une réplique.",
+ "conversion_notes": []
+}

@@ -1,0 +1,116 @@
+{
+ "id": "G-0053",
+ "legacy_number": "259",
+ "legacy_header": "CoT- exemple 259 (Germinal, p.317)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "317",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X674508c7",
+ "text": "Maintenant, chaque soir, chez les Maheu, on s’attardait une demi-heure, avant de monter se coucher. Toujours Étienne reprenait la même causerie. Depuis que sa nature s’affirmait, il se trouvait blessé davantage par les promiscuités du coron. Est-ce qu’on était des bêtes, pour être ainsi parqués, les uns contre les autres, au milieu des champs, si entassés qu’on ne pouvait changer de chemise sans montrer son derrière aux voisins ! Et comme c’était bon pour la santé, et comme les filles et les garçons s’y pourrissaient forcément ensemble !",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Est-ce qu’on était des bêtes",
+  "end": "forcément ensemble"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 99,
+   "text": "Maintenant, chaque soir, chez les Maheu, on s’attardait une demi-heure, avant de monter se coucher.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 100,
+   "char_end": 144,
+   "text": "Toujours Étienne reprenait la même causerie.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 145,
+   "char_end": 241,
+   "text": "Depuis que sa nature s’affirmait, il se trouvait blessé davantage par les promiscuités du coron.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 242,
+   "char_end": 433,
+   "text": "Est-ce qu’on était des bêtes, pour être ainsi parqués, les uns contre les autres, au milieu des champs, si entassés qu’on ne pouvait changer de chemise sans montrer son derrière aux voisins !",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 434,
+   "char_end": 543,
+   "text": "Et comme c’était bon pour la santé, et comme les filles et les garçons s’y pourrissaient forcément ensemble !",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Étienne",
+ "introducer_unit": 2,
+ "marks": [
+  {
+   "unit": 2,
+   "type": "AttitudeVerb",
+   "form": "il se trouvait blessé",
+   "char_start": 179
+  },
+  {
+   "unit": 3,
+   "type": "Question",
+   "form": "Est-ce qu’on était des bêtes",
+   "char_start": 242
+  },
+  {
+   "unit": 4,
+   "type": "Exclamation",
+   "form": "et comme les filles et les garçons s’y pourrissaient forcément ensemble !",
+   "char_start": 470
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Étienne)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "oralité",
+  "tonalité ironique et polémique (antiphrase « comme c’était bon pour la santé »)",
+  "question rhétorique"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si l’annonce d’une causerie est suivie, sans subordination, ni guillemets, ni tirets, de questions et d’exclamations aux temps et aux personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une question commence par « est-ce que » et se termine par un point d’exclamation, alors elle est rhétorique et fait entendre l’indignation du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si une expression positive désigne une situation manifestement nuisible, alors elle produit une ironie."
+  },
+  {
+   "id": "R4",
+   "text": "Si le pronom « on » englobe le personnage et son groupe social, alors le DIL fait entendre une voix à la fois individuelle et collective."
+  }
+ ],
+ "reasoning": [
+  "« Maintenant, chaque soir, chez les Maheu » : l’imparfait d’habitude installe la scène ; « Maintenant » renvoie ici à la chronologie du récit.",
+  "« Toujours Étienne reprenait la même causerie » : le verbe de parole annonce les propos d’Étienne ; cette partie relève du récit.",
+  "« Est-ce qu’on était des bêtes » : la tournure orale « est-ce que », le « on » et l’exclamation finale font entendre la révolte d’Étienne ; c’est le début du DIL.",
+  "« parqués », « montrer son derrière aux voisins » : le lexique concret et familier est celui de la conversation, non de l’analyse du narrateur.",
+  "« Et comme c’était bon pour la santé » : l’antiphrase exclamative traduit l’ironie amère du personnage.",
+  "« était », « pouvait », « s’y pourrissaient » : les temps sont transposés ; au discours direct, on aurait « Est-ce qu’on est des bêtes… ! »."
+ ],
+ "expert_answer": "DIL de « Est-ce qu’on était des bêtes » à « forcément ensemble ». On entend l’indignation d’Étienne contre la promiscuité du coron, dans sa causerie du soir chez les Maheu, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

@@ -1,0 +1,151 @@
+{
+ "id": "A-0015",
+ "legacy_number": "019",
+ "legacy_header": "CoT- exemple 019 (L’Assommoir, p.342)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "342",
+ "source_reference": "P.342",
+ "paragraph_id": "LAssommoir_X12caadc2",
+ "text": "On pouvait parler à Coupeau de Bec-Salé, dit Boit-sans-Soif, il dirait tout de suite : c’est un zig ! Ah ! cet animal de Coupeau ! il était bien gentil, il rendait les tournées plus souvent qu’à son tour.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "c’est un zig !",
+  "end": "à son tour"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 86,
+   "text": "On pouvait parler à Coupeau de Bec-Salé, dit Boit-sans-Soif, il dirait tout de suite :",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 87,
+   "char_end": 101,
+   "text": "c’est un zig !",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 102,
+   "char_end": 106,
+   "text": "Ah !",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 107,
+   "char_end": 130,
+   "text": "cet animal de Coupeau !",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 131,
+   "char_end": 204,
+   "text": "il était bien gentil, il rendait les tournées plus souvent qu’à son tour.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Bec-Salé",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "SpeechOrThoughtVerb",
+   "form": "il dirait tout de suite",
+   "char_start": 61
+  },
+  {
+   "unit": 0,
+   "type": "Colon",
+   "form": ":",
+   "char_start": 85
+  },
+  {
+   "unit": 1,
+   "type": "FamiliarLexicon",
+   "form": "zig",
+   "char_start": 96
+  },
+  {
+   "unit": 2,
+   "type": "Interjection",
+   "form": "Ah !",
+   "char_start": 102
+  },
+  {
+   "unit": 3,
+   "type": "FamiliarLexicon",
+   "form": "cet animal de Coupeau",
+   "char_start": 107
+  },
+  {
+   "unit": 4,
+   "type": "FamiliarLexicon",
+   "form": "plus souvent qu’à son tour",
+   "char_start": 177
+  }
+ ],
+ "mark_types_shown": [
+  "Exclamation",
+  "Imperfect"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbaux : présent, puis imparfait"
+  },
+  {
+   "type": "Exclamation",
+   "cue": "Modalité exclamative"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Bec-Salé)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Tonalité comique",
+  "Oralité",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole est suivi des deux points, puis de propos sans guillemets ni tirets, alors le passage annonce la parole d’un personnage."
+  },
+  {
+   "id": "R2",
+   "text": "Si, après un passage au présent, des phrases exclamatives passent à l’imparfait sans verbe introducteur, avec la 3e personne, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si le passage contient des interjections et un lexique argotique, alors la voix du personnage se superpose à celle du narrateur."
+  },
+  {
+   "id": "R4",
+   "text": "Si le personnage convoque des mots familiers, alors le passage produit un effet d’oralité"
+  },
+  {
+   "id": "R5",
+   "text": "Si le passage renferme les mots et expressions drôles, alors on retient une tonalité comique"
+  }
+ ],
+ "reasoning": [
+  "« il dirait tout de suite » : « dirait » désigne un acte de parole, et les deux points annoncent son contenu. Les propos de Coupeau sont imaginés par Bec-Salé.",
+  "« c’est un zig ! » : le présent et l’exclamation donnent la parole telle qu’elle serait prononcée. C’est le début du DIL.",
+  "« Ah ! cet animal de Coupeau ! » : l’interjection fait entendre directement la voix du personnage.",
+  "« était, rendait » : l’imparfait transpose le présent"
+ ],
+ "expert_answer": "DIL de « c’est un zig » à « à son tour ». On entend Bec-Salé louer Coupeau et sa générosité, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

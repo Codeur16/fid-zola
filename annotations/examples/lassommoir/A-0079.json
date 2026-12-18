@@ -1,0 +1,100 @@
+{
+ "id": "A-0079",
+ "legacy_number": "340",
+ "legacy_header": "CoT- exemple 340 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X061cc8b0",
+ "text": "Aucun des convives n’émit le moindre doute. On était au dessert. Les garçons débarrassaient la table avec un grand bruit de vaisselle. Et Mme Lorilleux, jusque-là très convenable, très dame, laissa échapper un : « Sacré salaud ! » parce que l’un des garçons, en enlevant un plat, lui avait fait couler quelque chose de mouillé dans le cou.",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 43,
+   "text": "Aucun des convives n’émit le moindre doute.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 44,
+   "char_end": 64,
+   "text": "On était au dessert.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 65,
+   "char_end": 134,
+   "text": "Les garçons débarrassaient la table avec un grand bruit de vaisselle.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 135,
+   "char_end": 211,
+   "text": "Et Mme Lorilleux, jusque-là très convenable, très dame, laissa échapper un :",
+   "label": "DIRECT"
+  },
+  {
+   "n": 4,
+   "char_start": 212,
+   "char_end": 228,
+   "text": "« Sacré salaud !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 5,
+   "char_start": 229,
+   "char_end": 339,
+   "text": "» parce que l’un des garçons, en enlevant un plat, lui avait fait couler quelque chose de mouillé dans le cou.",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 4,
+   "type": "Exclamation",
+   "form": "Sacré salaud !",
+   "char_start": 214
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du narrateur et voix du personnage séparées par les guillemets",
+  "tonalité comique : contraste entre la dame convenable et le juron",
+  "oralité limitée au juron cité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si des guillemets encadrent un juron introduit par les deux-points, alors il s’agit de discours direct et non de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le reste du passage reste aux temps du récit, sans question ni exclamation, alors il relève du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le narrateur qualifie un personnage avec ironie (« très dame ») sans rupture syntaxique, alors c’est un commentaire du narrateur et non un DIL."
+  }
+ ],
+ "reasoning": [
+  "« Aucun des convives n’émit le moindre doute » : le narrateur résume la réaction collective à l’anecdote précédente.",
+  "« On était au dessert » : le « on » désigne la noce et situe la scène, sans faire entendre de voix.",
+  "« très convenable, très dame » : l’ironie est celle du narrateur, qui prépare le contraste.",
+  "« Sacré salaud ! » : le juron est cité entre guillemets après les deux-points ; c’est du discours direct.",
+  "« parce que l’un des garçons » : la causale explique le juron de l’extérieur."
+ ],
+ "expert_answer": "pas de DIL. Le passage est mixte (récit et discours direct), le juron de Mme Lorilleux étant cité entre guillemets.",
+ "conversion_notes": []
+}

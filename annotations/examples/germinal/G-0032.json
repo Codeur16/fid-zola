@@ -1,0 +1,79 @@
+{
+ "id": "G-0032",
+ "legacy_number": "110",
+ "legacy_header": "CoT- exemple 110 (Germinal, p.315)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "315",
+ "source_reference": "p.315",
+ "paragraph_id": "Germinal_X2caad04c",
+ "text": "Ce fut l’époque où Étienne entendit les idées qui bourdonnaient dans son crâne. Jusque-là, il n’avait eu que la révolte de l’instinct, au milieu de la sourde fermentation des camarades.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 79,
+   "text": "Ce fut l’époque où Étienne entendit les idées qui bourdonnaient dans son crâne.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 80,
+   "char_end": 185,
+   "text": "Jusque-là, il n’avait eu que la révolte de l’instinct, au milieu de la sourde fermentation des camarades.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "FamiliarLexicon",
+   "form": "Ce fut l’époque où",
+   "char_start": 0
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "Une seule voix : celle du narrateur",
+  "Pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un présentatif de datation situe une évolution, alors il relève du narrateur qui organise la chronologie."
+  },
+  {
+   "id": "R3",
+   "text": "Si « jusque-là » est associé au plus-que-parfait, alors il est un repère anaphorique du récit. Il se distingue de « maintenant », qui crée une discordance dans le DIL."
+  },
+  {
+   "id": "R4",
+   "text": "Si l’état intérieur du personnage est décrit par un vocabulaire d’analyse et une métaphore, alors c’est le narrateur qui l’interprète."
+  },
+  {
+   "id": "R5",
+   "text": "Si le lexique ne contient ni interjection, ni exclamation, ni terme familier, alors il n’y a pas de superposition des voix."
+  }
+ ],
+ "reasoning": [
+  "« Ce fut l’époque à Etienne entendit les idées » : le passé simple et le présentatif situent l’événement de l’extérieur.",
+  "« qui bourdonnaient dans son crâne » : la métaphore décrit les idées, sans les formuler.",
+  "« Jusque-là, il n’avait eu que la révolte de l’instinct » : « Jusque-là » et le plus-que-parfait organisent le passé du personnage depuis le narrateur.",
+  "« au milieu de la sourde fermentation des camarades » : le vocabulaire est analytique.",
+  "Aucune seconde voix n’est introduite"
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit analytique, pris en charge par le seul narrateur, qui décrit l’évolution intérieur d’Etienne.",
+ "conversion_notes": []
+}

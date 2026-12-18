@@ -1,0 +1,65 @@
+{
+ "id": "A-0044",
+ "legacy_number": "220",
+ "legacy_header": "CoT- exemple 220 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_Xd6ac3284",
+ "text": "Jamais elle ne sut comment elle avait monté les six étages. En haut, au moment où elle prenait le corridor, la petite Lalie, qui entendait son pas, accourut, les bras ouverts dans un geste de caresse, riant et disant :",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 59,
+   "text": "Jamais elle ne sut comment elle avait monté les six étages.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 60,
+   "char_end": 218,
+   "text": "En haut, au moment où elle prenait le corridor, la petite Lalie, qui entendait son pas, accourut, les bras ouverts dans un geste de caresse, riant et disant :",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "récit de l’arrivée de Gervaise ivre, avec annonce d’une réplique",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans question, exclamation ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une interrogation indirecte (« comment ») dépend d’un verbe de savoir au passé simple, alors elle relève du récit et non du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si un participe de parole est suivi des deux-points sans contenu dans le paragraphe, alors il annonce un discours direct."
+  }
+ ],
+ "reasoning": [
+  "« Jamais elle ne sut comment elle avait monté » : l’interrogation indirecte est subordonnée à « ne sut » ; le narrateur résume l’oubli de Gervaise.",
+  "« En haut, au moment où elle prenait le corridor » : les repères spatiaux et temporels sont ceux du narrateur.",
+  "« accourut » : le passé simple décrit l’action de Lalie de l’extérieur.",
+  "« riant et disant » : les participes et les deux-points annoncent une réplique hors du paragraphe.",
+  "Aucune question, exclamation ni interjection n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, qui raconte la montée de Gervaise et introduit une réplique de Lalie au discours direct.",
+ "conversion_notes": []
+}

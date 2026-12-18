@@ -1,0 +1,134 @@
+{
+ "id": "B-0076",
+ "legacy_number": "314",
+ "legacy_header": "CoT- exemple 314 (La Bête humaine, p.59)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "59",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X948ef1c2",
+ "text": "Il était très calme. Il refit le nœud de sa cravate devant la glace, mit son chapeau, puis s’en alla. Elle l’entendit qui fermait la porte, à double tour, et qui emportait la clef. La nuit croissait de plus en plus. Un instant, elle resta assise, l’oreille tendue à tous les bruits du dehors. Chez la voisine, la marchande de journaux, il y avait une plainte continue, assourdie : sans doute un petit chien oublié. En bas, chez les Dauvergne, le piano se taisait. C’était maintenant un tapage gai de casseroles et de vaisselle, les deux ménagères s’occupant au fond de leur cuisine, Claire à soigner un ragoût de mouton, Sophie à éplucher une salade. Et elle, anéantie, les écoutait rire, dans la détresse affreuse de cette nuit qui tombait.",
+ "verdict": "DIL_AMBIGUOUS",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "sans doute un petit",
+  "end": "éplucher une salade"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 20,
+   "text": "Il était très calme.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 21,
+   "char_end": 101,
+   "text": "Il refit le nœud de sa cravate devant la glace, mit son chapeau, puis s’en alla.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 102,
+   "char_end": 180,
+   "text": "Elle l’entendit qui fermait la porte, à double tour, et qui emportait la clef.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 181,
+   "char_end": 215,
+   "text": "La nuit croissait de plus en plus.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 216,
+   "char_end": 292,
+   "text": "Un instant, elle resta assise, l’oreille tendue à tous les bruits du dehors.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 293,
+   "char_end": 380,
+   "text": "Chez la voisine, la marchande de journaux, il y avait une plainte continue, assourdie :",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 381,
+   "char_end": 414,
+   "text": "sans doute un petit chien oublié.",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 7,
+   "char_start": 415,
+   "char_end": 463,
+   "text": "En bas, chez les Dauvergne, le piano se taisait.",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 8,
+   "char_start": 464,
+   "char_end": 650,
+   "text": "C’était maintenant un tapage gai de casseroles et de vaisselle, les deux ménagères s’occupant au fond de leur cuisine, Claire à soigner un ragoût de mouton, Sophie à éplucher une salade.",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 9,
+   "char_start": 651,
+   "char_end": 741,
+   "text": "Et elle, anéantie, les écoutait rire, dans la détresse affreuse de cette nuit qui tombait.",
+   "label": null
+  }
+ ],
+ "speaker": "Séverine",
+ "introducer_unit": 4,
+ "marks": [
+  {
+   "unit": 4,
+   "type": "AttitudeVerb",
+   "form": "l’oreille tendue",
+   "char_start": 247
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Séverine)"
+ ],
+ "effects": [
+  "ambiguïté entre la voix du narrateur et la perception du personnage",
+  "contraste pathétique entre la gaieté des voisines et la détresse du personnage"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si des perceptions suivent l’annonce d’une écoute attentive du personnage et sont commentées par une supposition, alors elles peuvent représenter son point de vue."
+  },
+  {
+   "id": "R2",
+   "text": "Si un déictique comme « maintenant » accompagne un imparfait, alors le repère temporel du personnage se superpose à la narration."
+  },
+  {
+   "id": "R3",
+   "text": "S’il n’y a ni interrogation, ni exclamation, ni lexique familier, alors le passage est ambigu entre le DIL et le récit focalisé."
+  }
+ ],
+ "reasoning": [
+  "« l’oreille tendue à tous les bruits du dehors » : le narrateur annonce l’écoute de Séverine ; la suite rapporte ce qu’elle perçoit.",
+  "« : » : après la plainte entendue, les deux-points introduisent une interprétation du bruit.",
+  "« sans doute un petit chien oublié » : la phrase nominale modalisée fait entendre l’hypothèse de la jeune femme, et non le savoir d’un narrateur omniscient ; c’est le début possible du DIL.",
+  "« C’était maintenant un tapage gai » : le déictique associé à l’imparfait situe les bruits dans le moment vécu par le personnage.",
+  "« Claire à soigner un ragoût de mouton, Sophie à éplucher une salade » : les prénoms et les détails ménagers correspondent à ce que Séverine imagine de ses voisines familières.",
+  "« Et elle, anéantie, les écoutait rire » : le narrateur reprend la description de l’extérieur ; le DIL possible s’arrête à « éplucher une salade ».",
+  "Toutefois, ces phrases peuvent aussi être lues comme une simple description focalisée, sans voix propre."
+ ],
+ "expert_answer": "DIL ambigu de « sans doute un petit » à « éplucher une salade ». On peut entendre les suppositions de Séverine sur les bruits du voisinage, mais en l’absence de question, d’exclamation ou de lexique familier, le passage peut aussi relever du récit focalisé.",
+ "conversion_notes": []
+}

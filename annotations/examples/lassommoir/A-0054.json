@@ -1,0 +1,157 @@
+{
+ "id": "A-0054",
+ "legacy_number": "254",
+ "legacy_header": "CoT- exemple 254 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X73f6423b",
+ "text": "Dans la maison, où chaque mois des filles s’envolaient comme des serins dont on laisserait les cages ouvertes, l’accident des Coupeau n’étonna personne. Mais les Lorilleux triomphaient. Ah ! ils l’avaient prédit que la petite leur chierait du poivre ! C’était mérité, toutes les fleuristes tournaient mal. Les Boche et les Poisson ricanaient également, en faisant une dépense et un étalage extraordinaire de vertu. Seul, Lantier défendait sournoisement Nana. Mon Dieu ! sans doute, déclarait-il de son air puritain, une demoiselle qui se cavalait offensait toutes les lois ; puis, il ajoutait, avec une flamme dans le coin des yeux, que, sacredié ! la gamine était aussi trop jolie pour foutre la misère à son âge.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Ah ! ils l’avaient prédit",
+  "end": "toutes les fleuristes tournaient mal"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 152,
+   "text": "Dans la maison, où chaque mois des filles s’envolaient comme des serins dont on laisserait les cages ouvertes, l’accident des Coupeau n’étonna personne.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 153,
+   "char_end": 185,
+   "text": "Mais les Lorilleux triomphaient.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 186,
+   "char_end": 190,
+   "text": "Ah !",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 191,
+   "char_end": 251,
+   "text": "ils l’avaient prédit que la petite leur chierait du poivre !",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 252,
+   "char_end": 305,
+   "text": "C’était mérité, toutes les fleuristes tournaient mal.",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 306,
+   "char_end": 414,
+   "text": "Les Boche et les Poisson ricanaient également, en faisant une dépense et un étalage extraordinaire de vertu.",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 415,
+   "char_end": 458,
+   "text": "Seul, Lantier défendait sournoisement Nana.",
+   "label": null
+  },
+  {
+   "n": 7,
+   "char_start": 459,
+   "char_end": 469,
+   "text": "Mon Dieu !",
+   "label": null
+  },
+  {
+   "n": 8,
+   "char_start": 470,
+   "char_end": 574,
+   "text": "sans doute, déclarait-il de son air puritain, une demoiselle qui se cavalait offensait toutes les lois ;",
+   "label": null
+  },
+  {
+   "n": 9,
+   "char_start": 575,
+   "char_end": 648,
+   "text": "puis, il ajoutait, avec une flamme dans le coin des yeux, que, sacredié !",
+   "label": null
+  },
+  {
+   "n": 10,
+   "char_start": 649,
+   "char_end": 714,
+   "text": "la gamine était aussi trop jolie pour foutre la misère à son âge.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 2,
+   "type": "Interjection",
+   "form": "Ah !",
+   "char_start": 186
+  },
+  {
+   "unit": 3,
+   "type": "Exclamation",
+   "form": "la petite leur chierait du poivre !",
+   "char_start": 216
+  }
+ ],
+ "mark_types_shown": [
+  "Incise"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Incise",
+   "cue": "Incise : « déclarait-il »"
+  }
+ ],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (?)"
+ ],
+ "effects": [
+  "oralité",
+  "tonalité satirique",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe d’attitude (« triomphaient ») est suivi, sans verbe introducteur ni guillemets, d’une interjection et d’une exclamation aux temps et aux personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un passage à la 3e personne et au passé conserve un lexique grossier propre aux personnages, alors leur voix se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si une généralisation péjorative (« toutes les fleuristes ») prolonge la satisfaction des personnages, alors le passage produit une tonalité satirique."
+  }
+ ],
+ "reasoning": [
+  "« n’étonna » : le passé simple et la comparaison des « serins » relèvent du récit et du commentaire du narrateur.",
+  "« triomphaient » : le verbe désigne l’attitude des Lorilleux et prépare l’expression de leur joie mauvaise.",
+  "« Ah ! » : l’interjection, sans tiret ni guillemets, ouvre le DIL.",
+  "« l’avaient prédit » : le plus-que-parfait transpose « on l’avait dit » ; la construction redondante « l’… que » est populaire.",
+  "« leur chierait du poivre » : le conditionnel transpose un futur, et l’expression grossière est celle des Lorilleux, non du narrateur.",
+  "« C’était mérité » : le jugement moral et la généralisation sur les fleuristes font entendre leur malveillance ; le DIL s’arrête avant « Les Boche et les Poisson ricanaient », qui revient au récit.",
+  "« déclarait-il » : dans la phrase sur Lantier, l’incise attribue explicitement les paroles (« Mon Dieu ! sans doute ») et la suite (« il ajoutait… que ») est du discours indirect teinté d’oralité ; ce second îlot n’est pas délimité."
+ ],
+ "expert_answer": "DIL de « Ah ! ils l’avaient prédit » à « toutes les fleuristes tournaient mal ». On entend la satisfaction malveillante des Lorilleux, qui avaient prédit la chute de Nana, à travers la voix du narrateur.",
+ "conversion_notes": [
+  "forme « déclarait-il » (Incise) introuvable dans le passage ni dans les propositions précédentes"
+ ]
+}

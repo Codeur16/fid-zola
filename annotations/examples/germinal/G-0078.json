@@ -1,0 +1,72 @@
+{
+ "id": "G-0078",
+ "legacy_number": "330",
+ "legacy_header": "CoT- exemple 330 (Germinal, p.94)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "94",
+ "source_reference": "",
+ "paragraph_id": "Germinal_Xd82d3c69",
+ "text": "Il lui maintenait la tête, il la regardait au fond des yeux. Ses moustaches et sa barbiche rouges flambaient dans son visage noir, au grand nez en bec d’aigle. Et il la lâcha enfin, et il s’en alla, sans dire un mot.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 60,
+   "text": "Il lui maintenait la tête, il la regardait au fond des yeux.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 61,
+   "char_end": 159,
+   "text": "Ses moustaches et sa barbiche rouges flambaient dans son visage noir, au grand nez en bec d’aigle.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 160,
+   "char_end": 216,
+   "text": "Et il la lâcha enfin, et il s’en alla, sans dire un mot.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "portrait menaçant du personnage",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un portrait est fait de l’extérieur, avec des images picturales, alors il relève de la description du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe de parole est nié (« sans dire un mot »), alors aucun propos n’est rapporté."
+  }
+ ],
+ "reasoning": [
+  "« Il lui maintenait la tête » : l’imparfait décrit un geste de l’extérieur.",
+  "« Ses moustaches et sa barbiche rouges flambaient » : le portrait est pictural, pris en charge par le narrateur.",
+  "« il la lâcha enfin » : le passé simple fait avancer l’action.",
+  "« sans dire un mot » : la négation exclut toute parole rapportée.",
+  "Aucune question, exclamation ni terme familier ne fait entendre Catherine ou son agresseur."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}

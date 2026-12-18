@@ -1,0 +1,128 @@
+{
+ "id": "A-0045",
+ "legacy_number": "221",
+ "legacy_header": "CoT- exemple 221 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X2fe0d66e",
+ "text": "– Il est très bien, monsieur Coupeau, ce soir, murmura Clémence à l’oreille de Boche. Il a tout ce qu’il lui faut, juste assez pour être aimable. La bonne manière du patron rétablit la gaieté, un moment compromise. Gervaise, tranquillisée, était redevenue toute souriante. Les convives achevaient le potage. Puis les litres circulèrent, et l’on but le premier verre de vin, quatre doigts de vin pur, pour faire couler les pâtes. Dans la pièce voisine, on entendait les enfants se disputer. Il y avait là Étienne, Nana, Pauline et le petit Victor Fauconnier. On s’était décidé à leur installer une table pour eux quatre, en leur recommandant d’être bien sages. Ce louchon d’Augustine, qui surveillait les fourneaux, devait manger sur ses genoux.",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 85,
+   "text": "– Il est très bien, monsieur Coupeau, ce soir, murmura Clémence à l’oreille de Boche.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 86,
+   "char_end": 145,
+   "text": "Il a tout ce qu’il lui faut, juste assez pour être aimable.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 146,
+   "char_end": 214,
+   "text": "La bonne manière du patron rétablit la gaieté, un moment compromise.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 215,
+   "char_end": 272,
+   "text": "Gervaise, tranquillisée, était redevenue toute souriante.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 4,
+   "char_start": 273,
+   "char_end": 307,
+   "text": "Les convives achevaient le potage.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 5,
+   "char_start": 308,
+   "char_end": 428,
+   "text": "Puis les litres circulèrent, et l’on but le premier verre de vin, quatre doigts de vin pur, pour faire couler les pâtes.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 6,
+   "char_start": 429,
+   "char_end": 489,
+   "text": "Dans la pièce voisine, on entendait les enfants se disputer.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 7,
+   "char_start": 490,
+   "char_end": 557,
+   "text": "Il y avait là Étienne, Nana, Pauline et le petit Victor Fauconnier.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 8,
+   "char_start": 558,
+   "char_end": 659,
+   "text": "On s’était décidé à leur installer une table pour eux quatre, en leur recommandant d’être bien sages.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 9,
+   "char_start": 660,
+   "char_end": 744,
+   "text": "Ce louchon d’Augustine, qui surveillait les fourneaux, devait manger sur ses genoux.",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Incise",
+   "form": "murmura Clémence à l’oreille de Boche",
+   "char_start": 47
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage et voix du narrateur séparées par le tiret et l’incise",
+  "tableau du repas pris en charge par le narrateur",
+  "oralité limitée à la réplique"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre une réplique au présent avec une incise, alors il s’agit de discours direct."
+  },
+  {
+   "id": "R2",
+   "text": "Si le récit qui suit reste au passé simple et à l’imparfait de tableau, sans question ni exclamation, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si un surnom familier est intégré à une phrase de narration, sans rupture de ton ni modalité expressive, alors il ne suffit pas à faire entendre un personnage."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique de Clémence, au présent, avec le déictique « ce soir » de la situation de parole.",
+  "« murmura Clémence à l’oreille de Boche » : l’incise au passé simple est un segment du narrateur.",
+  "« La bonne manière du patron rétablit la gaieté » : le passé simple reprend le récit du repas.",
+  "« Puis les litres circulèrent » : les actions des convives sont décrites de l’extérieur.",
+  "« Ce louchon d’Augustine » : le surnom reflète le regard des adultes, mais la phrase reste du récit, à l’imparfait, sans exclamation."
+ ],
+ "expert_answer": "pas de DIL. Le passage est mixte (discours direct et récit) : une réplique marquée par le tiret et l’incise, puis un récit du repas pris en charge par le narrateur.",
+ "conversion_notes": []
+}

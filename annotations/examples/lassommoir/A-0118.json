@@ -1,0 +1,98 @@
+{
+ "id": "A-0118",
+ "legacy_number": "450",
+ "legacy_header": "CoT- exemple 450 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X51598ddc",
+ "text": "Le jour avait grandi, une clarté louche éclairait l’Assommoir, dont le patron éteignait le gaz. Coupeau, pourtant, excusait son beau-frère, qui ne pouvait pas boire, ce dont, après tout, on n’avait pas à lui faire un crime. Il approuvait même Goujet, attendu que c’était un honneur de ne jamais avoir soif. Et il parlait d’aller travailler, lorsque Lantier, avec son grand air d’homme comme il faut, lui infligea une leçon : on payait sa tournée, au moins, avant de se cavaler ; on ne lâchait pas des amis comme un pleutre, même pour se rendre à son devoir.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "on payait sa tournée",
+  "end": "se rendre à son devoir"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 95,
+   "text": "Le jour avait grandi, une clarté louche éclairait l’Assommoir, dont le patron éteignait le gaz.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 96,
+   "char_end": 223,
+   "text": "Coupeau, pourtant, excusait son beau-frère, qui ne pouvait pas boire, ce dont, après tout, on n’avait pas à lui faire un crime.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 224,
+   "char_end": 306,
+   "text": "Il approuvait même Goujet, attendu que c’était un honneur de ne jamais avoir soif.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 307,
+   "char_end": 424,
+   "text": "Et il parlait d’aller travailler, lorsque Lantier, avec son grand air d’homme comme il faut, lui infligea une leçon :",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 425,
+   "char_end": 478,
+   "text": "on payait sa tournée, au moins, avant de se cavaler ;",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 479,
+   "char_end": 557,
+   "text": "on ne lâchait pas des amis comme un pleutre, même pour se rendre à son devoir.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Lantier",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Lantier)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "oralité",
+  "tonalité ironique : la morale de buveur présentée comme un devoir"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole est suivi des deux-points, puis de maximes à l’imparfait avec « on », sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si ces propos conservent un lexique familier et des connecteurs argumentatifs, alors la voix du personnage se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le narrateur qualifie le locuteur avec ironie (« son grand air d’homme comme il faut »), alors la leçon rapportée en DIL prend une tonalité ironique."
+  }
+ ],
+ "reasoning": [
+  "« excusait » : le verbe de parole résume la défense de Coupeau ; « après tout » peut déjà faire entendre sa voix, dans une relative encore liée au récit.",
+  "« infligea » : le passé simple et « une leçon » annoncent les propos de Lantier ; les deux-points marquent le début du DIL.",
+  "« on payait sa tournée » : la maxime à l’imparfait transpose « on paie sa tournée », règle de cabaret énoncée par Lantier.",
+  "« au moins » : le connecteur et « se cavaler » font entendre le reproche familier du chapelier.",
+  "« pleutre » : l’insulte et la concession « même pour se rendre à son devoir » retournent la morale du travail en morale de buveur."
+ ],
+ "expert_answer": "DIL de « on payait sa tournée » à « se rendre à son devoir ». On entend la leçon de Lantier, qui reproche à Coupeau de partir sans payer sa tournée, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

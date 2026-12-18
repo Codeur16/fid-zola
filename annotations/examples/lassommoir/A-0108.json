@@ -1,0 +1,118 @@
+{
+ "id": "A-0108",
+ "legacy_number": "427",
+ "legacy_header": "CoT- exemple 427 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X2680031d",
+ "text": "Gervaise pourtant avait rempli trois verres sur la table. Elle, ne voulait pas boire, se sentait le cœur tout barbouillé. Mais elle restait, regardant Lantier enlever les dernières cordes, prise du besoin de savoir ce que contenait la malle. Elle se souvenait, dans un coin, d’un tas de chaussettes, de deux chemises sales, d’un vieux chapeau. Estce que ces choses étaient encore là ? est-ce qu’elle allait retrouver les loques du passé ? Lantier, avant de soulever le couvercle, prit son verre et trinqua.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Estce que ces choses",
+  "end": "les loques du passé"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 57,
+   "text": "Gervaise pourtant avait rempli trois verres sur la table.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 58,
+   "char_end": 121,
+   "text": "Elle, ne voulait pas boire, se sentait le cœur tout barbouillé.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 122,
+   "char_end": 241,
+   "text": "Mais elle restait, regardant Lantier enlever les dernières cordes, prise du besoin de savoir ce que contenait la malle.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 242,
+   "char_end": 343,
+   "text": "Elle se souvenait, dans un coin, d’un tas de chaussettes, de deux chemises sales, d’un vieux chapeau.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 344,
+   "char_end": 384,
+   "text": "Estce que ces choses étaient encore là ?",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 385,
+   "char_end": 438,
+   "text": "est-ce qu’elle allait retrouver les loques du passé ?",
+   "label": "DIL"
+  },
+  {
+   "n": 6,
+   "char_start": 439,
+   "char_end": 506,
+   "text": "Lantier, avant de soulever le couvercle, prit son verre et trinqua.",
+   "label": null
+  }
+ ],
+ "speaker": "Gervaise",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 4,
+   "type": "Question",
+   "form": "Estce que ces choses étaient encore là ?",
+   "char_start": 344
+  },
+  {
+   "unit": 5,
+   "type": "Question",
+   "form": "est-ce qu’elle allait retrouver les loques du passé ?",
+   "char_start": 385
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Gervaise)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "oralité (tournure « est-ce que »)",
+  "tonalité pathétique : la crainte de retrouver le passé"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de mémoire est suivi, sans verbe introducteur ni guillemets, de questions à la 3e personne et à l’imparfait, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si la tournure orale « est-ce que » et un mot familier comme « loques » apparaissent dans une question transposée, alors la voix du personnage se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si un passé simple d’action d’un autre personnage suit les questions, alors le récit reprend et le DIL s’arrête."
+  }
+ ],
+ "reasoning": [
+  "« se souvenait » : le verbe de mémoire et l’énumération des objets préparent la pensée de Gervaise ; cette phrase relève encore du récit.",
+  "« Estce que ces choses étaient encore là ? » : la question n’est introduite par aucun « elle se demandait si » ; c’est le début du DIL.",
+  "« étaient », « allait retrouver » : les temps sont transposés ; au discours direct, on aurait « est-ce que ces choses sont encore là ? est-ce que je vais retrouver… ».",
+  "« loques » : le mot familier fait entendre le regard dépréciatif de Gervaise sur ses vieilles affaires.",
+  "« trinqua » : le passé simple ramène au geste de Lantier ; le DIL s’arrête à « les loques du passé »."
+ ],
+ "expert_answer": "DIL de « Estce que ces choses » à « les loques du passé ». On entend l’inquiétude de Gervaise, qui se demande si elle va retrouver les débris de sa vie passée, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

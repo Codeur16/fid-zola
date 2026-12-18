@@ -1,0 +1,105 @@
+{
+ "id": "A-0049",
+ "legacy_number": "233",
+ "legacy_header": "CoT- exemple 233 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X54593a22",
+ "text": "Et elle faillit se laisser enfermer. Il fallut qu’un gardien se mît à sa tête, la reconduisit jusqu’à une porte. Puis, dans la cour du Louvre, lorsqu’elle eut repris ses parapluies au vestiaire, elle respira. M. Madinier retrouvait son aplomb ; il avait eu tort de ne pas tourner à gauche ; maintenant, il se souvenait que les bijoux étaient à gauche. Toute la société, d’ailleurs, affectait d’être contente d’avoir vu ça.",
+ "verdict": "DIL_AMBIGUOUS",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "il avait eu tort",
+  "end": "les bijoux étaient à gauche"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 36,
+   "text": "Et elle faillit se laisser enfermer.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 37,
+   "char_end": 112,
+   "text": "Il fallut qu’un gardien se mît à sa tête, la reconduisit jusqu’à une porte.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 113,
+   "char_end": 208,
+   "text": "Puis, dans la cour du Louvre, lorsqu’elle eut repris ses parapluies au vestiaire, elle respira.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 209,
+   "char_end": 244,
+   "text": "M. Madinier retrouvait son aplomb ;",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 245,
+   "char_end": 290,
+   "text": "il avait eu tort de ne pas tourner à gauche ;",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 5,
+   "char_start": 291,
+   "char_end": 351,
+   "text": "maintenant, il se souvenait que les bijoux étaient à gauche.",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 6,
+   "char_start": 352,
+   "char_end": 422,
+   "text": "Toute la société, d’ailleurs, affectait d’être contente d’avoir vu ça.",
+   "label": null
+  }
+ ],
+ "speaker": "M. Madinier",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (M. Madinier)"
+ ],
+ "effects": [
+  "tonalité comique",
+  "ironie du narrateur envers le guide de la noce",
+  "ambiguïté entre le récit et la justification du personnage"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si après l’annonce d’un état du personnage une proposition juxtaposée au plus-que-parfait formule un jugement sur sa propre conduite, sans verbe introducteur, alors elle peut faire entendre sa voix."
+  },
+  {
+   "id": "R2",
+   "text": "Si un verbe de pensée suivi de « que » reprend le propos, alors on revient au discours indirect."
+  },
+  {
+   "id": "R3",
+   "text": "S’il n’y a ni exclamation, ni question, ni lexique familier dans le segment, alors le passage est ambigu entre le DIL et le récit."
+  }
+ ],
+ "reasoning": [
+  "« M. Madinier retrouvait son aplomb » : le narrateur décrit l’état du guide de la noce ; cette partie relève du récit.",
+  "« il avait eu tort de ne pas tourner à gauche » : la proposition juxtaposée donne l’excuse de Madinier, au plus-que-parfait transposé ; on peut y entendre « j’ai eu tort ».",
+  "« maintenant » : le déictique avec l’imparfait ancre la phrase dans le moment du personnage.",
+  "« il se souvenait que » : la subordination ramène toutefois au discours indirect, ce qui affaiblit la lecture en DIL.",
+  "« avoir vu ça » : le « ça » familier et « affectait » font entendre l’ironie du narrateur sur toute la société, hors du segment."
+ ],
+ "expert_answer": "DIL ambigu de « il avait eu tort » à « les bijoux étaient à gauche ». On peut entendre l’excuse de M. Madinier, mais l’absence d’exclamation et la subordination « se souvenait que » laissent la phrase au compte du narrateur.",
+ "conversion_notes": []
+}

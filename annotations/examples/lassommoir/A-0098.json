@@ -1,0 +1,86 @@
+{
+ "id": "A-0098",
+ "legacy_number": "403",
+ "legacy_header": "CoT- exemple 403 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X78137ed1",
+ "text": "Gervaise monta rapidement. Elle avait de l’amitié pour Mme Bijard, sa laveuse, qui était une femme d’un grand courage. Elle espérait mettre le holà. En haut, au sixième, la porte de la chambre était restée ouverte, quelques locataires s’exclamaient sur le carré, tandis que Mme Boche, devant la porte, criait :",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 26,
+   "text": "Gervaise monta rapidement.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 27,
+   "char_end": 118,
+   "text": "Elle avait de l’amitié pour Mme Bijard, sa laveuse, qui était une femme d’un grand courage.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 119,
+   "char_end": 148,
+   "text": "Elle espérait mettre le holà.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 149,
+   "char_end": 310,
+   "text": "En haut, au sixième, la porte de la chambre était restée ouverte, quelques locataires s’exclamaient sur le carré, tandis que Mme Boche, devant la porte, criait :",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 2,
+   "type": "AttitudeVerb",
+   "form": "Elle espérait",
+   "char_start": 119
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "récit d’action rapide qui prépare une réplique",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit (passé simple, imparfait, plus-que-parfait), sans discordance temporelle ni modalité expressive, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un verbe d’attitude est suivi d’un infinitif (« espérait mettre »), alors le contenu est rapporté de façon indirecte et non au DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si des deux-points ferment le paragraphe après un verbe de parole, alors ils annoncent un discours direct qui n’est pas dans le passage."
+  }
+ ],
+ "reasoning": [
+  "« monta » : le passé simple et le nom propre relèvent du récit d’action.",
+  "« Elle avait de l’amitié » : le narrateur explique le motif de Gervaise de l’extérieur, avec un jugement descriptif sur Mme Bijard.",
+  "« Elle espérait » : le verbe d’attitude et l’infinitif résument l’intention ; « mettre le holà » est familier, mais reste dans la phrase du narrateur.",
+  "« criait » : le verbe de parole et les deux-points annoncent la réplique de Mme Boche, qui suit hors du paragraphe.",
+  "Aucune question, exclamation ni interjection n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur, qui annonce une réplique au discours direct.",
+ "conversion_notes": []
+}

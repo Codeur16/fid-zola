@@ -1,0 +1,71 @@
+{
+ "id": "G-0049",
+ "legacy_number": "250",
+ "legacy_header": "CoT- exemple 250 (Germinal, p.77)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "77",
+ "source_reference": "",
+ "paragraph_id": "Germinal_Xc711a510",
+ "text": "Étienne, qui apprenait de Catherine à manœuvrer sa pelle, dut monter des bois dans la taille. Il y en avait de la veille une petite provision. Chaque matin, d’habitude, on les descendait tout coupés sur la mesure de la couche.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 93,
+   "text": "Étienne, qui apprenait de Catherine à manœuvrer sa pelle, dut monter des bois dans la taille.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 94,
+   "char_end": 142,
+   "text": "Il y en avait de la veille une petite provision.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 143,
+   "char_end": 226,
+   "text": "Chaque matin, d’habitude, on les descendait tout coupés sur la mesure de la couche.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "information technique sur le travail de la mine",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si l’imparfait d’habitude et le « on » des mineurs expliquent une pratique, sans modalité expressive, alors il s’agit d’une explication du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si un repère transposé comme « de la veille » est intégré au récit, alors il ne fait pas entendre le moment du personnage."
+  }
+ ],
+ "reasoning": [
+  "« Étienne, qui apprenait de Catherine à manœuvrer sa pelle » : la relative situe l’apprentissage de l’extérieur.",
+  "« dut monter des bois dans la taille » : le passé simple raconte l’action.",
+  "« de la veille » : le repère est transposé et appartient au récit.",
+  "« Chaque matin, d’habitude, on les descendait » : l’imparfait d’habitude explique la pratique ; on pourrait y entendre l’explication de Catherine, mais aucune marque de voix ne l’indique."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, qui explique une pratique de la mine sans faire entendre la voix d’un personnage.",
+ "conversion_notes": []
+}

@@ -1,0 +1,118 @@
+{
+ "id": "A-0018",
+ "legacy_number": "054",
+ "legacy_header": "CoT- exemple 054 (L’Assommoir, p.191)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "191",
+ "source_reference": "L.A., P.191",
+ "paragraph_id": "LAssommoir_Xb53686b7",
+ "text": "Lorilleux courut derrière elle. Mais tout ce qu’il put obtenir, ce fut qu’elle attendrait cinq minutes sur le trottoir, si l’on voulait partir ensemble. Elle aurait dû s’en aller après l’orage, comme elle en avait envie. Coupeau lui revaudrait cette journée-là.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Elle aurait",
+  "end": "journée-là"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 31,
+   "text": "Lorilleux courut derrière elle.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 32,
+   "char_end": 152,
+   "text": "Mais tout ce qu’il put obtenir, ce fut qu’elle attendrait cinq minutes sur le trottoir, si l’on voulait partir ensemble.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 153,
+   "char_end": 220,
+   "text": "Elle aurait dû s’en aller après l’orage, comme elle en avait envie.",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 221,
+   "char_end": 261,
+   "text": "Coupeau lui revaudrait cette journée-là.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Mme Lorilleux",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 2,
+   "type": "ThirdPerson",
+   "form": "Elle",
+   "char_start": 153
+  }
+ ],
+ "mark_types_shown": [
+  "Conditional",
+  "Imperfect"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbaux : conditionnel passé et présent, imparfait"
+  },
+  {
+   "type": "Conditional",
+   "cue": "Temps verbaux : conditionnel passé et présent, imparfait"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Mme Lorilleux)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Regret",
+  "Promesse de revanche",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un passage au discours indirect, aux temps et aux personnes transposés, est suivi sans verbe introducteur, ni guillemets, ni tirets, de phrases à la 3e personne qui expriment un regret ou une pensée, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un pronom anaphorique à la 3e personne est employé sans antécédent immédiat, et si ce pronom désigne un personnage nommé plus haut dans le contexte, alors c’est une marque de DIL sans contexte immédiat, car le lecteur doit rapporter le pronom à ce personnage et adopter sa perspective."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe au conditionnel passé exprime un regret, alors il fait entendre le jugement du personnage sur ce qu’il aurait dû faire."
+  },
+  {
+   "id": "R4",
+   "text": "Si le conditionnel exprime un futur dans le passé, alors il fait entendre la promesse ou la menace du personnage."
+  },
+  {
+   "id": "R5",
+   "text": "Si un événement est désigné par un démonstratif accompagné de « là », « cette journée-là », alors il est vu à travers la voix du personnage qui le juge."
+  }
+ ],
+ "reasoning": [
+  "« Lorilleux courut derrière elle. Mais tout ce qu’il put obtenir… » : le narrateur raconte la poursuite et rapporte le résultat de la négociation au discours indirect. Cette partie relève du récit.",
+  "« Elle aurait dû s’en aller » : le pronom « elle » n’est précédé d’aucun nom dans le passage. Le lecteur le rapporte à Mme Lorilleux, nommée plus haut dans le contexte, et adopte sa perspective. C’est le début du DIL.",
+  "« aurait dû, avait envie, revaudrait » : les temps sont transposés",
+  "« Elle aurait dû … en avait envie » : le regret exprime un jugement rétrospectif. L’envie de partir appartient au personnage, et le narrateur ne la rapporte pas de l’extérieur.",
+  "« Coupeau lui revaudrait » : le nom propre est celui que le personnage emploie pour son frère. Le conditionnel traduit une revanche qu’elle se promet, comme une menace intérieure.",
+  "« Cette journée-là » : le démonstratif met à distance une journée jugée détestable. Il fait entendre sa rancune."
+ ],
+ "expert_answer": "DIL de « elle aurait dû » à « cette journée-là ». On entend le regret et la rancune du personnage à travers la voix du narrateur.",
+ "conversion_notes": []
+}

@@ -1,0 +1,79 @@
+{
+ "id": "A-0075",
+ "legacy_number": "325",
+ "legacy_header": "CoT- exemple 325 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X1619d6d7",
+ "text": "Justement, le lendemain des Rois, midi et demi sonnait, que le café n’était pas prêt. Ce jourlà, il s’entêtait à ne pas vouloir passer. Maman Coupeau tapait sur le filtre avec une petite cuiller ; et l’on entendait les gouttes tomber une à une, lentement, sans se presser davantage.",
+ "verdict": "NO_FID",
+ "non_fid_type": "MIXED",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 85,
+   "text": "Justement, le lendemain des Rois, midi et demi sonnait, que le café n’était pas prêt.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 86,
+   "char_end": 135,
+   "text": "Ce jourlà, il s’entêtait à ne pas vouloir passer.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 136,
+   "char_end": 196,
+   "text": "Maman Coupeau tapait sur le filtre avec une petite cuiller ;",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 197,
+   "char_end": 282,
+   "text": "et l’on entendait les gouttes tomber une à une, lentement, sans se presser davantage.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "personnification comique du café",
+  "pas d’effet d’oralité marqué"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, avec des repères temporels du narrateur (« le lendemain des Rois », « Ce jourlà »), alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une personnification humoristique est intégrée à une phrase de récit, sans exclamation ni question, alors elle relève du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le lexique ne contient ni interjection, ni juron, ni modalité expressive, alors il n’y a pas de superposition des voix."
+  }
+ ],
+ "reasoning": [
+  "« Justement » : le connecteur relie l’anecdote à l’habitude décrite précédemment ; il organise le récit.",
+  "« Ce jourlà » : le repère est anaphorique et transposé, il appartient au narrateur.",
+  "« il s’entêtait à ne pas vouloir passer » : la personnification du café est comique, mais elle reste dans la phrase du narrateur, sans exclamation des ouvrières.",
+  "« l’on entendait les gouttes tomber une à une » : le pronom désigne les ouvrières qui attendent, mais seule leur perception est décrite.",
+  "Aucune interrogation, exclamation ni interjection n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur, qui raconte avec humour l’attente du café.",
+ "conversion_notes": []
+}

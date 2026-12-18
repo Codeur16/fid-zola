@@ -1,0 +1,97 @@
+{
+ "id": "A-0029",
+ "legacy_number": "090",
+ "legacy_header": "CoT- exemple 090 (L’Assommoir, p 229)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "229",
+ "source_reference": "p. 229",
+ "paragraph_id": "LAssommoir_Xd683e6f7",
+ "text": "– Alors, demain, si ça te plaît, dit son mari. Tu viendras me prendre vers six heures à la maison où je travaille, rue de la Nation, et nous passerons rue de la Goutte-d’Or, en rentrant.",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 46,
+   "text": "– Alors, demain, si ça te plaît, dit son mari.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 47,
+   "char_end": 186,
+   "text": "Tu viendras me prendre vers six heures à la maison où je travaille, rue de la Nation, et nous passerons rue de la Goutte-d’Or, en rentrant.",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Connector",
+   "form": "Alors",
+   "char_start": 2
+  },
+  {
+   "unit": 0,
+   "type": "FamiliarLexicon",
+   "form": "si ça te plaît",
+   "char_start": 17
+  },
+  {
+   "unit": 0,
+   "type": "Deictic",
+   "form": "ça",
+   "char_start": 20
+  },
+  {
+   "unit": 0,
+   "type": "Incise",
+   "form": "dit son mari",
+   "char_start": 33
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "Voix du personnage et voix du narrateur nettement séparées par l’incise",
+  "Oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le déictique « demain » est employé avec le futur dans une parole marquée par un tiret, alors il appartient à la situation de parole. Dans un DIL, il serait transposés en « le lendemain »"
+  },
+  {
+   "id": "R3",
+   "text": "Si le passage est à la 1ere et à la 2e personne, alors la parole n’est pas transposée à la 3e personne."
+  },
+  {
+   "id": "R4",
+   "text": "Si une incise de verbe de parole est séparée de la parole par la ponctuation, alors les deux voix ne se superposent pas."
+  },
+  {
+   "id": "R5",
+   "text": "Si les temps ne sont pas ramenés à l’imparfait ou au conditionnel du récit, alors il n’y a pas de DIL."
+  }
+ ],
+ "reasoning": [
+  "« - Alors, demain, si ça te plaît » : le tiret ouvre la réplique. « demain » et la formule de politesse relèvent de l’oral.",
+  "« dit son mari » : seul segment du narrateur, au passé simple, entre virgules.",
+  "« Tu viendras me … travaille » : le 2e et la 1ere personne et le futur sont ceux de la parole.",
+  "« nous passerons rue de la … » le futur et le « nous » associent les deux interlocuteurs.",
+  "Au DIL, le contenu serait transposé : « Le lendemain, elle viendrait le prendre… » le texte n’a aucune de ces transpositions."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, « demain », le futur, les 1ere et 2e personne et l’incise.",
+ "conversion_notes": []
+}

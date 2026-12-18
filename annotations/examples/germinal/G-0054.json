@@ -1,0 +1,76 @@
+{
+ "id": "G-0054",
+ "legacy_number": "260",
+ "legacy_header": "CoT- exemple 260 (Germinal, p.23)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "23",
+ "source_reference": "",
+ "paragraph_id": "Germinal_Xd4c1cc5e",
+ "text": "Un roulement de berlines, sur les tréteaux, fit dresser les oreilles du gros cheval jaune. En bas, la cage devait être réparée, les moulineurs avaient repris leur besogne. Pendant qu’il attelait sa bête, pour redescendre, le charretier ajouta doucement, en s’adressant à elle :",
+ "verdict": "DIL_AMBIGUOUS",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "En bas, la cage",
+  "end": "repris leur besogne"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 90,
+   "text": "Un roulement de berlines, sur les tréteaux, fit dresser les oreilles du gros cheval jaune.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 91,
+   "char_end": 171,
+   "text": "En bas, la cage devait être réparée, les moulineurs avaient repris leur besogne.",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 2,
+   "char_start": 172,
+   "char_end": 277,
+   "text": "Pendant qu’il attelait sa bête, pour redescendre, le charretier ajouta doucement, en s’adressant à elle :",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (le charretier)"
+ ],
+ "effects": [
+  "ambiguïté entre la voix du narrateur et la déduction du personnage",
+  "pas d’oralité marquée"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe modal à l’imparfait exprime une supposition tirée d’un bruit perçu, alors il peut traduire le raisonnement du personnage qui l’entend."
+  },
+  {
+   "id": "R2",
+   "text": "S’il n’y a ni interrogation, ni exclamation, ni marque d’oralité, alors le passage est ambigu entre le DIL et le récit du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe de parole suivi des deux-points annonce une réplique à venir, alors le paragraphe se termine dans le récit."
+  }
+ ],
+ "reasoning": [
+  "« fit dresser les oreilles du gros cheval jaune » : le passé simple décrit l’effet du bruit ; cette partie relève du récit.",
+  "« la cage devait être réparée » : « devait » exprime une supposition et non une certitude ; c’est ce que le vieux charretier déduit du roulement des berlines.",
+  "« En bas » : le repère spatial est celui des hommes qui sont au jour et pensent au fond.",
+  "« avaient repris leur besogne » : le plus-que-parfait et le mot « besogne » peuvent transposer la constatation du charretier, mais le narrateur pourrait aussi les prendre en charge.",
+  "« le charretier ajouta doucement » : le passé simple et le verbe de parole reprennent nettement le récit et annoncent une réplique."
+ ],
+ "expert_answer": "DIL ambigu de « En bas, la cage » à « repris leur besogne ». La supposition exprimée par « devait » peut être celle du charretier qui entend les berlines, mais aucune exclamation ni question ne permet de l’attribuer avec certitude.",
+ "conversion_notes": []
+}

@@ -1,0 +1,64 @@
+{
+ "id": "B-0082",
+ "legacy_number": "326",
+ "legacy_header": "CoT- exemple 326 (La Bête humaine, p.697)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "697",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xc88a7699",
+ "text": "– Je ne sais pas... J’ai tué l’autre, je n’ai pas tué celui-ci.",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 19,
+   "text": "– Je ne sais pas...",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 20,
+   "char_end": 63,
+   "text": "J’ai tué l’autre, je n’ai pas tué celui-ci.",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage seule",
+  "oralité : hésitation marquée par les points de suspension",
+  "pas de superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les propos sont à la 1re personne, au présent et au passé composé, alors la parole n’est pas transposée."
+  },
+  {
+   "id": "R3",
+   "text": "Si le verbe de parole se trouve à la fin du paragraphe précédent, suivi des deux-points, alors la réplique est le discours direct qu’il introduit."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique de Roubaud, annoncée dans le contexte par « Il finit par bégayer ».",
+  "« Je ne sais pas » : la 1re personne, le présent et les points de suspension notent l’égarement d’une parole prononcée.",
+  "« J’ai tué l’autre » : le passé composé est le temps du discours ; au DIL on aurait « il avait tué l’autre ».",
+  "« celui-ci » : le démonstratif désigne le crime dont on l’accuse, depuis la situation de parole."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, la 1re personne, le présent et le passé composé.",
+ "conversion_notes": []
+}

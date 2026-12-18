@@ -1,0 +1,64 @@
+{
+ "id": "A-0080",
+ "legacy_number": "341",
+ "legacy_header": "CoT- exemple 341 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X2a17277d",
+ "text": "En prononçant ces derniers mots, elle traça en l’air une croix, comme pour sceller à jamais son serment. Et, désireuse de rompre la conversation, elle parut s’éveiller en sursaut, elle cria aux ouvrières :",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 104,
+   "text": "En prononçant ces derniers mots, elle traça en l’air une croix, comme pour sceller à jamais son serment.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 105,
+   "char_end": 205,
+   "text": "Et, désireuse de rompre la conversation, elle parut s’éveiller en sursaut, elle cria aux ouvrières :",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "geste solennel qui clôt la confidence",
+  "transition vers une réplique annoncée"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans question ni exclamation, alors il ne s’agit pas de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un verbe de parole suivi des deux-points clôt le paragraphe sans contenu, alors il annonce un discours direct au paragraphe suivant."
+  },
+  {
+   "id": "R3",
+   "text": "Si une comparaison (« comme pour ») interprète un geste, alors l’interprétation est celle du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« En prononçant ces derniers mots » : le gérondif renvoie à la réplique précédente, désormais close.",
+  "« comme pour sceller à jamais son serment » : la comparaison interprète le geste du point de vue du narrateur.",
+  "« désireuse de rompre la conversation » : l’intention de Gervaise est analysée de l’extérieur.",
+  "« elle cria aux ouvrières » : le verbe de parole et les deux-points annoncent un discours direct qui n’est pas dans ce paragraphe."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, qui clôt une réplique et en annonce une autre par les deux-points.",
+ "conversion_notes": []
+}

@@ -1,0 +1,126 @@
+{
+ "id": "A-0037",
+ "legacy_number": "211",
+ "legacy_header": "CoT- exemple 211 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X55bf9ef2",
+ "text": "Coupeau s’offrait. Mon Dieu ! c’était bien simple : on empoignait les membres, on tirait dessus ; les morceaux restaient bons tout de même. Mais on se récria, on reprit de force le couteau de cuisine au zingueur ; quand il découpait, il faisait un vrai cimetière dans le plat. Pendant un moment, on chercha un homme de bonne volonté. Enfin, Mme Lerat dit d’une voix aimable :",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Mon Dieu !",
+  "end": "bons tout de même"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 18,
+   "text": "Coupeau s’offrait.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 19,
+   "char_end": 29,
+   "text": "Mon Dieu !",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 30,
+   "char_end": 51,
+   "text": "c’était bien simple :",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 52,
+   "char_end": 97,
+   "text": "on empoignait les membres, on tirait dessus ;",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 98,
+   "char_end": 139,
+   "text": "les morceaux restaient bons tout de même.",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 140,
+   "char_end": 213,
+   "text": "Mais on se récria, on reprit de force le couteau de cuisine au zingueur ;",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 214,
+   "char_end": 276,
+   "text": "quand il découpait, il faisait un vrai cimetière dans le plat.",
+   "label": null
+  },
+  {
+   "n": 7,
+   "char_start": 277,
+   "char_end": 333,
+   "text": "Pendant un moment, on chercha un homme de bonne volonté.",
+   "label": null
+  },
+  {
+   "n": 8,
+   "char_start": 334,
+   "char_end": 375,
+   "text": "Enfin, Mme Lerat dit d’une voix aimable :",
+   "label": null
+  }
+ ],
+ "speaker": "Coupeau",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Interjection",
+   "form": "Mon Dieu !",
+   "char_start": 19
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Coupeau)"
+ ],
+ "effects": [
+  "tonalité comique",
+  "oralité",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe qui implique une prise de parole est suivi d’une interjection et de propos aux temps et aux personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le pronom « on » et un lexique familier décrivent une recette avec une simplicité exagérée, alors le passage fait entendre l’assurance du personnage et produit un effet comique."
+  },
+  {
+   "id": "R3",
+   "text": "Si le récit reprend au passé simple avec un connecteur d’opposition, alors le DIL s’arrête."
+  }
+ ],
+ "reasoning": [
+  "« Coupeau s’offrait » : le verbe résume une proposition de Coupeau, que la suite développe ; cette phrase relève du récit.",
+  "« Mon Dieu ! » : l’interjection fait entendre directement Coupeau ; c’est le début du DIL.",
+  "« c’était bien simple » : l’imparfait transpose « c’est bien simple », et les deux-points annoncent sa méthode.",
+  "« on empoignait les membres, on tirait dessus » : le « on » et le lexique concret rendent la manière de parler du zingueur.",
+  "« Mais on se récria » : le passé simple et le connecteur ramènent le récit ; la remarque « un vrai cimetière dans le plat » prête ensuite la voix moqueuse des convives, sans DIL net."
+ ],
+ "expert_answer": "DIL de « Mon Dieu ! » à « bons tout de même ». On entend Coupeau expliquer avec assurance sa façon de découper l’oie, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

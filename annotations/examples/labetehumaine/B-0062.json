@@ -1,0 +1,121 @@
+{
+ "id": "B-0062",
+ "legacy_number": "284",
+ "legacy_header": "CoT- exemple 284 (La Bête humaine, p.371)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "371",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X9e73cc3c",
+ "text": "Et, ce qu’il n’avait pas fait trois fois dans sa vie, il prit la burette, pour la graisser en marche. Enjambant la rampe, il monta sur le tablier, qu’il suivit tout le long de la chaudière. Mais c’était une manœuvre des plus périlleuses : ses pieds glissaient sur l’étroite bande de fer, mouillée par la neige ; et il était aveuglé, et le vent terrible menaçait de le balayer comme une paille. La Lison, avec cet homme accroché à son flanc, continuait sa course haletante, dans la nuit, parmi l’immense couche blanche, où elle s’ouvrait profondément un sillon. Elle le secouait, l’emportait. Parvenu à la traverse d’avant, il s’accroupit devant le godet graisseur du cylindre de droite, il eut toutes les peines du monde à l’emplir, en se tenant d’une main à la tringle. Puis, il lui fallut faire le tour, ainsi qu’un insecte rampant, pour aller graisser le cylindre de gauche. Et, quand il revint, exténué, il était tout pâle, ayant senti passer la mort.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 101,
+   "text": "Et, ce qu’il n’avait pas fait trois fois dans sa vie, il prit la burette, pour la graisser en marche.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 102,
+   "char_end": 189,
+   "text": "Enjambant la rampe, il monta sur le tablier, qu’il suivit tout le long de la chaudière.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 190,
+   "char_end": 238,
+   "text": "Mais c’était une manœuvre des plus périlleuses :",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 239,
+   "char_end": 311,
+   "text": "ses pieds glissaient sur l’étroite bande de fer, mouillée par la neige ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 4,
+   "char_start": 312,
+   "char_end": 393,
+   "text": "et il était aveuglé, et le vent terrible menaçait de le balayer comme une paille.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 5,
+   "char_start": 394,
+   "char_end": 560,
+   "text": "La Lison, avec cet homme accroché à son flanc, continuait sa course haletante, dans la nuit, parmi l’immense couche blanche, où elle s’ouvrait profondément un sillon.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 6,
+   "char_start": 561,
+   "char_end": 591,
+   "text": "Elle le secouait, l’emportait.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 7,
+   "char_start": 592,
+   "char_end": 770,
+   "text": "Parvenu à la traverse d’avant, il s’accroupit devant le godet graisseur du cylindre de droite, il eut toutes les peines du monde à l’emplir, en se tenant d’une main à la tringle.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 8,
+   "char_start": 771,
+   "char_end": 877,
+   "text": "Puis, il lui fallut faire le tour, ainsi qu’un insecte rampant, pour aller graisser le cylindre de gauche.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 9,
+   "char_start": 878,
+   "char_end": 955,
+   "text": "Et, quand il revint, exténué, il était tout pâle, ayant senti passer la mort.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "tension dramatique du récit d’action",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit (passé simple, imparfait), sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les deux-points introduisent une explication descriptive du narrateur et non des propos, alors ils ne signalent pas le DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si des comparaisons et une personnification (« La Lison ») sont intégrées dans une syntaxe de récit, sans exclamation ni interrogation, alors elles restent à la charge du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« prit », « monta », « s’accroupit » : le passé simple enchaîne les gestes de Jacques, décrits de l’extérieur.",
+  "« : » : les deux-points développent le danger de la manœuvre par une description (« ses pieds glissaient »), non par des pensées formulées.",
+  "« des plus périlleuses » : le jugement est celui du narrateur, sans exclamation ni lexique familier.",
+  "« La Lison » : la personnification de la machine et la comparaison « ainsi qu’un insecte rampant » sont des images du narrateur.",
+  "« ayant senti passer la mort » : le participe résume l’émotion de l’extérieur ; aucune seconde voix n’est introduite."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit d’action, pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}

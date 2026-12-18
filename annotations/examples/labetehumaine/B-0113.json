@@ -1,0 +1,108 @@
+{
+ "id": "B-0113",
+ "legacy_number": "417",
+ "legacy_header": "CoT- exemple 417 (La Bête humaine, p.629)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "629",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X3890a7b8",
+ "text": "Deux jours encore se passèrent, la semaine s’achevait, et ainsi que le médecin l’avait prévu, les blessés allaient pouvoir reprendre leur service. Un matin, le mécanicien, étant à la fenêtre, vit passer, sur une machine toute neuve, son chauffeur Pecqueux, qui le salua de la main, comme s’il l’appelait. Mais il n’avait aucune hâte, un réveil de passion le retenait là, une sorte d’attente anxieuse de ce qui devait se produire. Le jour même, en bas, il entendit de nouveau les rires frais et jeunes, une gaieté de grandes filles, emplissant la triste demeure du tapage d’un pensionnat en récréation. Il avait reconnu les petites Dauvergne. Il n’en parla point à Séverine, qui, d’ailleurs, la journée entière, s’échappa, sans pouvoir rester cinq minutes près de lui. Puis, le soir, la maison tomba à un silence de mort. Et, comme, l’air grave, un peu pâle, elle s’attardait dans sa chambre, il la regarda fixement, il lui demanda :",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 146,
+   "text": "Deux jours encore se passèrent, la semaine s’achevait, et ainsi que le médecin l’avait prévu, les blessés allaient pouvoir reprendre leur service.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 147,
+   "char_end": 304,
+   "text": "Un matin, le mécanicien, étant à la fenêtre, vit passer, sur une machine toute neuve, son chauffeur Pecqueux, qui le salua de la main, comme s’il l’appelait.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 305,
+   "char_end": 429,
+   "text": "Mais il n’avait aucune hâte, un réveil de passion le retenait là, une sorte d’attente anxieuse de ce qui devait se produire.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 430,
+   "char_end": 601,
+   "text": "Le jour même, en bas, il entendit de nouveau les rires frais et jeunes, une gaieté de grandes filles, emplissant la triste demeure du tapage d’un pensionnat en récréation.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 4,
+   "char_start": 602,
+   "char_end": 641,
+   "text": "Il avait reconnu les petites Dauvergne.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 5,
+   "char_start": 642,
+   "char_end": 767,
+   "text": "Il n’en parla point à Séverine, qui, d’ailleurs, la journée entière, s’échappa, sans pouvoir rester cinq minutes près de lui.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 6,
+   "char_start": 768,
+   "char_end": 820,
+   "text": "Puis, le soir, la maison tomba à un silence de mort.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 7,
+   "char_start": 821,
+   "char_end": 932,
+   "text": "Et, comme, l’air grave, un peu pâle, elle s’attardait dans sa chambre, il la regarda fixement, il lui demanda :",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "récit de l’attente, avec une tension dramatique croissante",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage enchaîne des repères temporels du narrateur (« Un matin », « Le jour même », « le soir ») et des passés simples, alors il relève du récit."
+  },
+  {
+   "id": "R2",
+   "text": "Si l’état intérieur du personnage est nommé par un vocabulaire d’analyse (« un réveil de passion », « une sorte d’attente anxieuse »), alors c’est le narrateur qui l’interprète."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe de parole suivi des deux-points ferme le paragraphe, alors il annonce un discours direct qui n’est pas dans le passage."
+  }
+ ],
+ "reasoning": [
+  "« se passèrent » : le passé simple et la durée « Deux jours encore » font avancer la chronologie du récit.",
+  "« vit passer » : la perception de Jacques, désigné par « le mécanicien », est racontée de l’extérieur.",
+  "« n’avait aucune hâte » : l’absence de hâte est analysée par le narrateur, qui en donne la cause sans faire entendre la voix de Jacques.",
+  "« Il avait reconnu » : le plus-que-parfait rapporte une identification, sans exclamation ni présentatif du personnage.",
+  "« il lui demanda » : le verbe de parole et les deux-points annoncent la question de Jacques, qui viendra au discours direct.",
+  "Aucune interrogation, exclamation ni lexique familier n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur, qui conduit jusqu’à une réplique au discours direct.",
+ "conversion_notes": []
+}

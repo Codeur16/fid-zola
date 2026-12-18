@@ -1,0 +1,124 @@
+{
+ "id": "A-0120",
+ "legacy_number": null,
+ "legacy_header": "CoT- exemple O20 (L’Assommoir, p.357)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "357",
+ "source_reference": "P.357",
+ "paragraph_id": "LAssommoir_X5a47f69a",
+ "text": "Elle lui causa un bien grand contentement en parlant ainsi, parce qu’un moment il avait eu peur qu’elle le méprisât, après avoir vu les machines. Dame ! s’il était plus fort que Bec-Salé, dit Boit-sans-Soif, les machines étaient plus fortes que lui.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Dame !",
+  "end": "fortes que lui"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 145,
+   "text": "Elle lui causa un bien grand contentement en parlant ainsi, parce qu’un moment il avait eu peur qu’elle le méprisât, après avoir vu les machines.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 146,
+   "char_end": 152,
+   "text": "Dame !",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 153,
+   "char_end": 249,
+   "text": "s’il était plus fort que Bec-Salé, dit Boit-sans-Soif, les machines étaient plus fortes que lui.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Goujet",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Interjection",
+   "form": "Dame !",
+   "char_start": 146
+  },
+  {
+   "unit": 1,
+   "type": "FamiliarLexicon",
+   "form": "Dame !",
+   "char_start": 146
+  }
+ ],
+ "mark_types_shown": [
+  "Imperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbal : imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Goujet)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Oralité",
+  "concession",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une interjection orale ouvre une phrase au passé et à la 3e personne, sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une incise de parole « dit Boit-sans-soif » nomme un personnage d’une phrase transposée, alors la voix du personnage se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si une concession oppose deux forces pour excuser un personnage, alors le passage exprime son raisonnement."
+  },
+  {
+   "id": "R4",
+   "text": "Si le passage comporte des lexiques familiers, alors le DIL produit un effet d’oralité."
+  },
+  {
+   "id": "R5",
+   "text": "Raisonnent"
+  },
+  {
+   "id": "R6",
+   "text": "« Elle lui causa un bien grand …le méprisât » : le narrateur rapporte le sentiment de Goujet, sans trace d’oralité. C’est du récit et non le DIL."
+  },
+  {
+   "id": "R7",
+   "text": "« Dame ! » : l’interjection fait entendre directement la voix de Goujet, c’est le début du DIL."
+  },
+  {
+   "id": "R8",
+   "text": "« était, étaient » : les temps sont transposés."
+  },
+  {
+   "id": "R9",
+   "text": "« s’il était plus fort… les machines étaient plus fortes » : la concession présente sa modestie."
+  }
+ ],
+ "reasoning": [],
+ "expert_answer": "Oui, ce passage révèle le DIL. On entend Goujet expliquer, à travers la voix du narrateur, que les machines le dépassent.",
+ "conversion_notes": []
+}

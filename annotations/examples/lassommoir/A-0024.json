@@ -1,0 +1,114 @@
+{
+ "id": "A-0024",
+ "legacy_number": "067",
+ "legacy_header": "CoT- exemple 067 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X87772e77",
+ "text": "– Dites donc, madame Lantier, vous êtes bien matinale ! Gervaise se pencha. – Tiens ! c’est vous, madame Boche !... Oh ! j’ai un tas de besogne, aujourd’hui ! – Oui, n’est-ce pas ? les choses ne se font pas toutes seules.",
+ "verdict": "NO_FID",
+ "non_fid_type": "MIXED",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 55,
+   "text": "– Dites donc, madame Lantier, vous êtes bien matinale !",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 56,
+   "char_end": 75,
+   "text": "Gervaise se pencha.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 76,
+   "char_end": 85,
+   "text": "– Tiens !",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 86,
+   "char_end": 115,
+   "text": "c’est vous, madame Boche !...",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 116,
+   "char_end": 120,
+   "text": "Oh !",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 121,
+   "char_end": 158,
+   "text": "j’ai un tas de besogne, aujourd’hui !",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 159,
+   "char_end": 180,
+   "text": "– Oui, n’est-ce pas ?",
+   "label": null
+  },
+  {
+   "n": 7,
+   "char_start": 181,
+   "char_end": 221,
+   "text": "les choses ne se font pas toutes seules.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "Voix des personnages et voix du narrateur nettement séparées, sur des lignes distinctes",
+  "Oralité forte"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si des tirets ouvrent chaque réplique et si les locuteurs alternent, alors il s’agit de discours direct et non de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les propos sont au présent et à la 1ere et 2e personnes, avec des vocatifs, alors ils ne sont pas transposés et restent la parole des locutrices."
+  },
+  {
+   "id": "R3",
+   "text": "Si le récit est isolé sur sa ligne, au passé, entre deux répliques, alors les deux voix ne se superposent pas dans une phrase."
+  },
+  {
+   "id": "R4",
+   "text": "Si des interjections et un lexique familier apparaissent dans une réplique introduite par un tiret, alors ils sont attribués au locuteur par cette marque et ne signalent pas un DIL."
+  },
+  {
+   "id": "R5",
+   "text": "Si un déictique est employé avec le présent dans une réplique marquée, alors il appartient à la situation de parole et n’est pas une discordance énonciative qui ferait entendre un personnage dans le récit."
+  }
+ ],
+ "reasoning": [
+  "« - Dites donc, … ! » : le tiret ouvre la réplique de Mme Boche. Le présent, le vocatif et l’exclamation sont ceux d’une parole prononcée.",
+  "« Gervaise se pencha » : la phrase est au passé simple, avec le nom propre, et décrit un geste de l’extérieur. Elle relève du récit et ne contient aucune parole.",
+  "« - Tiens ! c’est … ! » le tiret ouvre la réplique de Gervaise. Les interjections, le lexique familier et « aujourd’hui » viennent d’elle.",
+  "« - Oui, n’est-ce pas ? … » le tiret ouvre la réplique de Mme Boche. La question de confirmation et le présent de vérité générale sont ceux d’une parole.",
+  "Au DIL, le même contenu serait à la 3e personne et à l’imparfait « elle avait un tas de besogne aujourd’hui ». Le texte ne contient aucune de ces transpositions."
+ ],
+ "expert_answer": "pas de DIL : le passage est du discours direct, marqué par les tirets, le présent, les vocatifs, les interjections et l’alternance des locutrices. La seule phrase du narrateur « Gervaise se pencha » est isolée.",
+ "conversion_notes": []
+}

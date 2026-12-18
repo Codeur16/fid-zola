@@ -1,0 +1,104 @@
+{
+ "id": "A-0109",
+ "legacy_number": "432",
+ "legacy_header": "CoT- exemple 432 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X9fc71a63",
+ "text": "Puis, lorsque l’ivrogne les avait dépassées, elle se relevait, et toutes le suivaient en pouffant de rire. Il la trouvera ! il ne la trouvera pas ! C’était un vrai jeu de cache-cache. Un jour pourtant, Boche était venu chercher Pauline par les deux oreilles, et Coupeau avait ramené Nana à coups de pied au derrière.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Il la trouvera !",
+  "end": "jeu de cache-cache"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 106,
+   "text": "Puis, lorsque l’ivrogne les avait dépassées, elle se relevait, et toutes le suivaient en pouffant de rire.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 107,
+   "char_end": 123,
+   "text": "Il la trouvera !",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 124,
+   "char_end": 147,
+   "text": "il ne la trouvera pas !",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 148,
+   "char_end": 183,
+   "text": "C’était un vrai jeu de cache-cache.",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 184,
+   "char_end": 316,
+   "text": "Un jour pourtant, Boche était venu chercher Pauline par les deux oreilles, et Coupeau avait ramené Nana à coups de pied au derrière.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Exclamation",
+   "form": "Il la trouvera !",
+   "char_start": 107
+  },
+  {
+   "unit": 2,
+   "type": "Exclamation",
+   "form": "il ne la trouvera pas !",
+   "char_start": 124
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (?)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "oralité",
+  "tonalité comique, avec une ironie tragique (l’ivrogne est le père de Nana)"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si des exclamations sans verbe introducteur, ni guillemets, ni tiret apparaissent dans un récit au passé, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le futur n’est pas transposé dans ces exclamations, alors la voix des personnages affleure presque directement dans le récit."
+  },
+  {
+   "id": "R3",
+   "text": "Si le récit reprend au plus-que-parfait avec des faits datés (« Un jour »), alors le DIL s’arrête."
+  }
+ ],
+ "reasoning": [
+  "« avait dépassées », « suivaient » : le narrateur raconte le jeu des fillettes à l’imparfait d’habitude.",
+  "« Il la trouvera ! » : l’exclamation au futur, sans verbe introducteur, fait entendre les cris des gamines qui parient ; c’est le début du DIL.",
+  "« il ne la trouvera pas ! » : l’alternance des deux exclamations imite le jeu oral du groupe.",
+  "« C’était » : l’imparfait et « un vrai jeu » prolongent l’amusement des fillettes, au point de vue collectif.",
+  "« était venu » : « Un jour pourtant » et le plus-que-parfait ramènent au récit ; le DIL s’arrête à « jeu de cache-cache »."
+ ],
+ "expert_answer": "DIL de « Il la trouvera ! » à « jeu de cache-cache ». On entend les cris et l’amusement de la bande de fillettes, qui jouent à cache-cache avec l’ivrogne, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

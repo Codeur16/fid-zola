@@ -1,0 +1,65 @@
+{
+ "id": "G-0088",
+ "legacy_number": "351",
+ "legacy_header": "CoT- exemple 351 (Germinal, p.787)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "787",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X531af45f",
+ "text": "– Va, ne regrette rien, tu ne perds pas grandchose, si tu savais quelle patraque je suis, guère plus grosse que deux sous de beurre, si mal fichue que je ne deviendrai jamais une femme, bien sûr !",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 196,
+   "text": "– Va, ne regrette rien, tu ne perds pas grandchose, si tu savais quelle patraque je suis, guère plus grosse que deux sous de beurre, si mal fichue que je ne deviendrai jamais une femme, bien sûr !",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Exclamation",
+   "form": "bien sûr !",
+   "char_start": 186
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage seule",
+  "oralité forte, mais sans superposition des voix",
+  "tonalité pathétique"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les propos sont à la 1re et à la 2e personne, au présent et au futur, alors la parole n’est pas transposée."
+  },
+  {
+   "id": "R3",
+   "text": "Si un lexique familier et une exclamation figurent dans une réplique introduite par un tiret, alors ils sont attribués à la locutrice et ne signalent pas un DIL."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique annoncée dans le contexte par « elle répondit : ».",
+  "« tu ne perds pas grandchose » : la 2e personne et le présent s’adressent à l’interlocuteur.",
+  "« je ne deviendrai jamais une femme » : la 1re personne et le futur sont ceux de la parole, sans transposition.",
+  "« patraque », « mal fichue » : le lexique familier appartient à la locutrice, à qui le tiret attribue la réplique.",
+  "Au DIL, le même contenu serait transposé : « elle ne deviendrait jamais une femme », à la 3e personne et au conditionnel ; le texte n’a aucune de ces transpositions."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, la 1re et la 2e personne, le présent et le futur.",
+ "conversion_notes": []
+}

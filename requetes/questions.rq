@@ -1,0 +1,63 @@
+# FID-Zola — competency questions / questions de contrôle. Chaque requête est exécutée par tests/test_questions.py.
+PREFIX fid:  <https://w3id.org/fid-zola/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# NB: queries use explicit patterns, so they run on any SPARQL engine without a reasoner. The defined classes
+# fid:FIDUnit, fid:FIDPassage, fid:FIDParagraph give the same answers under OWL reasoning (checked in outils/valider.py).
+
+# Q1. How many passages of each discourse type? / Combien de passages par type de discours ?
+SELECT ?type (COUNT(?p) AS ?passages) WHERE { ?p a fid:Passage ; fid:discourseType ?t . ?t rdfs:label ?type . FILTER (lang(?type) = "en") } GROUP BY ?type
+
+# Q2. Which paragraphs contain FID, per novel? / Quels paragraphes contiennent du DIL, par roman ?
+SELECT ?title (COUNT(?para) AS ?n) WHERE { ?para fid:containsFID true ; fid:inWork ?w . ?w fid:title ?title } GROUP BY ?title
+
+# Q3. Whose voice is heard in each FID passage? / Quelle voix entend-on dans chaque passage de DIL ?
+SELECT ?character (COUNT(?p) AS ?n) WHERE { ?p a fid:Passage ; fid:discourseType fid:FreeIndirectDiscourse ; fid:speaker ?c . ?c rdfs:label ?character } GROUP BY ?character ORDER BY DESC(?n)
+
+# Q4. Which marks accompany FID passages most, by polarity? / Quelles marques accompagnent le plus le DIL, par polarité ?
+SELECT ?markType ?polarity (COUNT(?m) AS ?n) WHERE { ?p a fid:Passage ; fid:discourseType fid:FreeIndirectDiscourse ; fid:hasMark ?m . ?m fid:markType ?t . ?t rdfs:label ?markType ; fid:polarity ?po . ?po rdfs:label ?polarity . FILTER (lang(?markType) = "en" && lang(?polarity) = "en") } GROUP BY ?markType ?polarity ORDER BY DESC(?n)
+
+# Q5. Which FID passages are introduced by a preceding unit, and which? / Quels passages de DIL sont introduits, et par quelle proposition ?
+SELECT ?p ?introducer WHERE { ?p a fid:Passage ; fid:discourseType fid:FreeIndirectDiscourse ; fid:introducedBy ?i . ?i fid:text ?introducer }
+
+# Q6. Exact text of each FID passage (to build a training answer). / Texte exact de chaque passage de DIL.
+SELECT ?p (GROUP_CONCAT(?t ; separator=" ") AS ?text) WHERE { ?p a fid:Passage ; fid:discourseType fid:FreeIndirectDiscourse ; fid:coversUnit ?u . ?u fid:rank ?r ; fid:text ?t } GROUP BY ?p
+
+# Q7. Which passages does each rule fire on (all required mark types present, no excluded type)? / Sur quels passages chaque règle se déclenche-t-elle ?
+SELECT ?rule ?p ?predicted WHERE {
+  ?rule a/rdfs:subClassOf* fid:Rule ; fid:concludes ?predicted . ?p a fid:Passage .
+  FILTER NOT EXISTS { ?rule fid:requiresMarkType ?req . FILTER NOT EXISTS { ?p (fid:hasMark/fid:markType | fid:showsMarkType) ?req } }
+  FILTER NOT EXISTS { ?rule fid:excludesMarkType ?ex . ?p (fid:hasMark/fid:markType | fid:showsMarkType) ?ex }
+}
+
+# Q8. Does each firing rule agree with the expert discourse type? (rule check against the graph) / La règle déclenchée est-elle d'accord avec le type de discours expert ?
+SELECT ?rule (SUM(IF(?agrees, 1, 0)) AS ?agree) (SUM(IF(?agrees, 0, 1)) AS ?disagree) WHERE {
+  ?rule a/rdfs:subClassOf* fid:Rule ; fid:concludes ?predicted . ?p a fid:Passage ; fid:discourseType ?actual .
+  FILTER NOT EXISTS { ?rule fid:requiresMarkType ?req . FILTER NOT EXISTS { ?p (fid:hasMark/fid:markType | fid:showsMarkType) ?req } }
+  FILTER NOT EXISTS { ?rule fid:excludesMarkType ?ex . ?p (fid:hasMark/fid:markType | fid:showsMarkType) ?ex }
+  BIND (?predicted = ?actual AS ?agrees)
+} GROUP BY ?rule
+
+# Q9. Paragraph-level detection target (T1): paragraph, label. / Cible de détection au niveau du paragraphe (T1).
+SELECT ?para ?hasFID WHERE { ?para a fid:Paragraph . OPTIONAL { ?para fid:containsFID ?c } BIND (COALESCE(?c, false) AS ?hasFID) }
+
+# Q10. Check a paragraph's text has not changed: stored digest. / Empreinte stockée pour vérifier le texte.
+SELECT ?para ?sha256 WHERE { ?para a fid:Paragraph ; fid:sha256 ?sha256 } LIMIT 5
+
+# Q11. Which reasoning steps rest on the mark type Imperfect, and what text do they quote? / Quelles étapes de raisonnement s'appuient sur le type « imparfait », et quel texte citent-elles ?
+SELECT ?step ?statement ?quoted WHERE {
+  { ?step fid:evokesMarkType fid:Imperfect } UNION { ?step fid:citesMark/fid:markType fid:Imperfect }
+  ?step fid:stepText ?statement .
+  OPTIONAL { ?step fid:charStart ?a ; fid:charEnd ?b . ?r fid:hasStep ?step ; fid:explains/fid:text ?t . BIND (SUBSTR(STR(?t), ?a + 1, ?b - ?a) AS ?quoted) }
+} LIMIT 25
+
+# Q12. For each mark type, how many steps rest on it (mark cited in the quoted text, or type talked about)? / Pour chaque type de marque, combien d'étapes s'appuient dessus ?
+SELECT ?markType (COUNT(DISTINCT ?step) AS ?steps) WHERE {
+  { ?step fid:evokesMarkType ?markType } UNION { ?step fid:citesMark/fid:markType ?markType }
+} GROUP BY ?markType ORDER BY DESC(?steps)
+
+# Q13. Which annotated marks are never cited by any reasoning step? (coverage check) / Quelles marques annotées ne sont citées par aucune étape ? (contrôle de couverture)
+SELECT ?mark ?type ?form WHERE {
+  ?mark a fid:Mark ; fid:markType ?type ; fid:form ?form .
+  FILTER NOT EXISTS { ?step fid:citesMark ?mark }
+}

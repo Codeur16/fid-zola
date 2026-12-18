@@ -1,0 +1,192 @@
+{
+ "id": "A-0040",
+ "legacy_number": "215",
+ "legacy_header": "CoT- exemple 215 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X1f26a13f",
+ "text": "Et Bibi-la-Grillade accepta une prune. Il devait être là, sur le banc, à attendre une tournée. Cependant, Lantier défendait les patrons ; ils avaient parfois joliment du mal, il en savait quelque chose, lui qui sortait des affaires. De la jolie fripouille, les ouvriers ! toujours en noce, se fichant de l’ouvrage, vous lâchant au beau milieu d’une commande, reparaissant quand leur monnaie est nettoyée. Ainsi, il avait eu un petit Picard, dont la toquade était de se trimbaler en voiture ; oui, dès qu’il touchait sa semaine, il prenait des fiacres pendant des journées. Est-ce que c’était là un goût de travailleur ? Puis, brusquement, Lantier se mit à attaquer aussi les patrons. Oh ! il voyait clair, il disait ses vérités à chacun. Une sale race après tout, des exploiteurs sans vergogne, des mangeurs de monde. Lui, Dieu merci ! pouvait dormir la conscience tranquille, car il s’était toujours conduit en ami avec ses hommes, et avait préféré ne pas gagner des millions comme les autres.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "ils avaient parfois joliment",
+  "end": "comme les autres"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 38,
+   "text": "Et Bibi-la-Grillade accepta une prune.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 39,
+   "char_end": 94,
+   "text": "Il devait être là, sur le banc, à attendre une tournée.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 95,
+   "char_end": 137,
+   "text": "Cependant, Lantier défendait les patrons ;",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 138,
+   "char_end": 232,
+   "text": "ils avaient parfois joliment du mal, il en savait quelque chose, lui qui sortait des affaires.",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 233,
+   "char_end": 271,
+   "text": "De la jolie fripouille, les ouvriers !",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 272,
+   "char_end": 404,
+   "text": "toujours en noce, se fichant de l’ouvrage, vous lâchant au beau milieu d’une commande, reparaissant quand leur monnaie est nettoyée.",
+   "label": "DIL"
+  },
+  {
+   "n": 6,
+   "char_start": 405,
+   "char_end": 491,
+   "text": "Ainsi, il avait eu un petit Picard, dont la toquade était de se trimbaler en voiture ;",
+   "label": "DIL"
+  },
+  {
+   "n": 7,
+   "char_start": 492,
+   "char_end": 572,
+   "text": "oui, dès qu’il touchait sa semaine, il prenait des fiacres pendant des journées.",
+   "label": "DIL"
+  },
+  {
+   "n": 8,
+   "char_start": 573,
+   "char_end": 619,
+   "text": "Est-ce que c’était là un goût de travailleur ?",
+   "label": "DIL"
+  },
+  {
+   "n": 9,
+   "char_start": 620,
+   "char_end": 683,
+   "text": "Puis, brusquement, Lantier se mit à attaquer aussi les patrons.",
+   "label": "DIL"
+  },
+  {
+   "n": 10,
+   "char_start": 684,
+   "char_end": 688,
+   "text": "Oh !",
+   "label": "DIL"
+  },
+  {
+   "n": 11,
+   "char_start": 689,
+   "char_end": 737,
+   "text": "il voyait clair, il disait ses vérités à chacun.",
+   "label": "DIL"
+  },
+  {
+   "n": 12,
+   "char_start": 738,
+   "char_end": 817,
+   "text": "Une sale race après tout, des exploiteurs sans vergogne, des mangeurs de monde.",
+   "label": "DIL"
+  },
+  {
+   "n": 13,
+   "char_start": 818,
+   "char_end": 835,
+   "text": "Lui, Dieu merci !",
+   "label": "DIL"
+  },
+  {
+   "n": 14,
+   "char_start": 836,
+   "char_end": 994,
+   "text": "pouvait dormir la conscience tranquille, car il s’était toujours conduit en ami avec ses hommes, et avait préféré ne pas gagner des millions comme les autres.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Lantier",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 4,
+   "type": "Exclamation",
+   "form": "De la jolie fripouille, les ouvriers !",
+   "char_start": 233
+  },
+  {
+   "unit": 8,
+   "type": "Question",
+   "form": "Est-ce que c’était là un goût de travailleur ?",
+   "char_start": 573
+  },
+  {
+   "unit": 10,
+   "type": "Interjection",
+   "form": "Oh !",
+   "char_start": 684
+  },
+  {
+   "unit": 13,
+   "type": "Interjection",
+   "form": "Dieu merci !",
+   "char_start": 823
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Lantier)"
+ ],
+ "effects": [
+  "tonalité comique et satirique",
+  "oralité",
+  "superposition des voix",
+  "retournement ironique de l’argumentation"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de prise de position est suivi de propositions non subordonnées qui la développent, avec des temps et des personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si des exclamations, des interjections, une question rhétorique et un lexique familier se succèdent à la 3e personne, alors la voix du personnage se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si deux îlots de DIL sont séparés par une courte phrase de récit qui annonce un nouveau propos du même personnage, alors ils peuvent être englobés dans une même délimitation."
+  },
+  {
+   "id": "R4",
+   "text": "Si un personnage défend puis attaque la même cause avec la même assurance, alors le passage produit une tonalité comique."
+  }
+ ],
+ "reasoning": [
+  "« Lantier défendait les patrons » : le verbe résume la prise de position, que la suite développe ; cette partie relève du récit.",
+  "« ils avaient parfois joliment du mal » : l’adverbe familier et l’imparfait transposé font entendre Lantier ; c’est le début du DIL.",
+  "« De la jolie fripouille, les ouvriers ! » : l’exclamation disloquée et « vous lâchant » gardent le ton de la conversation, avec un présent non transposé (« est nettoyée »).",
+  "« Est-ce que c’était là un goût de travailleur ? » : la question rhétorique, à l’imparfait, est celle du personnage qui argumente.",
+  "« Puis, brusquement, Lantier se mit à attaquer aussi les patrons » : courte phrase de récit au passé simple, qui annonce le retournement de Lantier.",
+  "« Oh ! », « Dieu merci ! » : les interjections relancent le DIL jusqu’à « comme les autres », où Lantier se donne le beau rôle."
+ ],
+ "expert_answer": "DIL de « ils avaient parfois joliment » à « comme les autres ». On entend les propos de Lantier, qui défend puis attaque les patrons avec la même faconde, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

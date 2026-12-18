@@ -1,0 +1,83 @@
+{
+ "id": "G-0019",
+ "legacy_number": "073",
+ "legacy_header": "CoT- exemple 073 (Germinal, p. 19)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "19",
+ "source_reference": "p. 19",
+ "paragraph_id": "Germinal_X72c327f2",
+ "text": "Tandis qu’il parlait, des morceaux de houille enflammés, qui, par moments, tombaient de la corbeille, allumaient sa face blême d’un reflet sanglant.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 148,
+   "text": "Tandis qu’il parlait, des morceaux de houille enflammés, qui, par moments, tombaient de la corbeille, allumaient sa face blême d’un reflet sanglant.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "ThirdPerson",
+   "form": "il",
+   "char_start": 10
+  },
+  {
+   "unit": 0,
+   "type": "SpeechOrThoughtVerb",
+   "form": "parlait",
+   "char_start": 13
+  },
+  {
+   "unit": 0,
+   "type": "ThirdPerson",
+   "form": "sa",
+   "char_start": 113
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "Une seule voix : celle du narrateur",
+  "Pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas de DIL"
+  },
+  {
+   "id": "R2",
+   "text": "Si un verbe de parole n’est suivi d’aucun contenu rapporté, alors il n’y a ni discours indirect, ni DIL : le verbe sert seulement de repère temporel."
+  },
+  {
+   "id": "R3",
+   "text": "Si le sujet de la phrase est un élément du décor et si le personnage est décrit comme un objet d’éclairage, alors c’est le regard du narrateur."
+  },
+  {
+   "id": "R4",
+   "text": "Si une image « reflet sanglant » qualifie un visage sans modalité expressive, alors elle relève de la description et non d’une perception formulée par un personnage."
+  },
+  {
+   "id": "R5",
+   "text": "Si le lexique ne contient ni interjection, ni exclamation, ni terme familier, alors il n’y a pas de superposition de voix."
+  }
+ ],
+ "reasoning": [
+  "« tandis qu’il parlait » : la subordonnée situe la scène. Le verbe « parlait » n’introduit aucun propos.",
+  "« des morceaux de houille enflammés, qui, par moments, tombaient de la corbeille » : le sujet est un objet du décor, décrit à l’imparfait.",
+  "« allumaient sa face blême d’un reflet sanglant » : l’image est forte, mais elle est protée par le narrateur, sans exclamation ni point de vue attribué à un témoin.",
+  "Aucune seconde voix n’est introduite."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit descriptif, pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}

@@ -1,0 +1,115 @@
+{
+ "id": "B-0098",
+ "legacy_number": "368",
+ "legacy_header": "CoT- exemple 368 (La Bête humaine, p.141)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "141",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xaa826127",
+ "text": "Mais celui-ci attendait, les yeux ronds et fixes ; et il ne s’en alla que lorsque le petit papier fut retombé sur la table, écarté du même geste indifférent. Un instant, il erra sous la marquise, perplexe, étourdi. L’horloge marquait huit heures trente-cinq, il n’avait plus de départ avant l’omnibus de neuf heures cinquante. D’ordinaire, il employait cette heure de répit à faire une tournée dans la gare. Il marcha pendant quelques minutes, sans savoir où ses pieds le conduisaient. Puis, comme il levait la tête et qu’il se retrouvait devant la voiture 293, il fit un brusque crochet, il s’éloigna vers le dépôt des machines, bien qu’il n’eût rien à voir de ce côté. Le soleil maintenant montait à l’horizon, une poussière d’or pleuvait dans l’air pâle. Et il ne jouissait plus de la belle matinée, il pressait le pas, l’air très affairé, tâchant de tuer l’obsession de son attente.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 50,
+   "text": "Mais celui-ci attendait, les yeux ronds et fixes ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 51,
+   "char_end": 157,
+   "text": "et il ne s’en alla que lorsque le petit papier fut retombé sur la table, écarté du même geste indifférent.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 158,
+   "char_end": 214,
+   "text": "Un instant, il erra sous la marquise, perplexe, étourdi.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 215,
+   "char_end": 326,
+   "text": "L’horloge marquait huit heures trente-cinq, il n’avait plus de départ avant l’omnibus de neuf heures cinquante.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 4,
+   "char_start": 327,
+   "char_end": 407,
+   "text": "D’ordinaire, il employait cette heure de répit à faire une tournée dans la gare.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 5,
+   "char_start": 408,
+   "char_end": 485,
+   "text": "Il marcha pendant quelques minutes, sans savoir où ses pieds le conduisaient.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 6,
+   "char_start": 486,
+   "char_end": 670,
+   "text": "Puis, comme il levait la tête et qu’il se retrouvait devant la voiture 293, il fit un brusque crochet, il s’éloigna vers le dépôt des machines, bien qu’il n’eût rien à voir de ce côté.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 7,
+   "char_start": 671,
+   "char_end": 757,
+   "text": "Le soleil maintenant montait à l’horizon, une poussière d’or pleuvait dans l’air pâle.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 8,
+   "char_start": 758,
+   "char_end": 886,
+   "text": "Et il ne jouissait plus de la belle matinée, il pressait le pas, l’air très affairé, tâchant de tuer l’obsession de son attente.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "focalisation interne sur Roubaud, sans parole ni pensée formulée",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans question, exclamation ni lexique familier propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le trouble d’un personnage est décrit par ses gestes et par un vocabulaire d’analyse (« perplexe », « obsession »), alors c’est le narrateur qui l’interprète."
+  },
+  {
+   "id": "R3",
+   "text": "Si « maintenant » accompagne une description de paysage à l’imparfait, sans autre marque de voix, alors il reste un repère du récit."
+  }
+ ],
+ "reasoning": [
+  "« il erra sous la marquise, perplexe, étourdi » : le passé simple et les adjectifs décrivent l’état de Roubaud de l’extérieur.",
+  "« L’horloge marquait huit heures trente-cinq » : l’heure peut être celle que regarde Roubaud, mais elle est donnée sans exclamation ni commentaire de sa part.",
+  "« D’ordinaire, il employait cette heure de répit » : l’imparfait d’habitude résume sa vie de l’extérieur.",
+  "« bien qu’il n’eût rien à voir de ce côté » : la concessive est une remarque du narrateur sur l’égarement du personnage.",
+  "« Le soleil maintenant montait à l’horizon » : le déictique s’intègre à une description et ne fait pas entendre la voix de Roubaud.",
+  "« tâchant de tuer l’obsession de son attente » : le vocabulaire d’analyse appartient au narrateur."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, en focalisation sur Roubaud, mais sans marque de sa voix.",
+ "conversion_notes": []
+}

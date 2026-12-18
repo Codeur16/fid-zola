@@ -1,0 +1,87 @@
+{
+ "id": "A-0022",
+ "legacy_number": "064",
+ "legacy_header": "CoT- exemple 064 (L’Assommoir, p.12)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "12",
+ "source_reference": "p.12",
+ "paragraph_id": "LAssommoir_Xfa84c495",
+ "text": "– Le bourgeois n’est donc pas là, madame Lantier ? – Mais non, monsieur Coupeau, répondit-elle en tâchant de sourire.",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 50,
+   "text": "– Le bourgeois n’est donc pas là, madame Lantier ?",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 51,
+   "char_end": 117,
+   "text": "– Mais non, monsieur Coupeau, répondit-elle en tâchant de sourire.",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "FamiliarLexicon",
+   "form": "Le bourgeois",
+   "char_start": 2
+  },
+  {
+   "unit": 1,
+   "type": "Incise",
+   "form": "répondit-elle",
+   "char_start": 81
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "Voix des personnages et voix du narrateur nettement séparées",
+  "Effet de dialogue vivant et d’oralité",
+  "Narration réduite à l’incise"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si des tirets de dialogue ouvrent les répliques, alors il s’agit de discours direct et non de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les propos sont au présent et ne sont pas transposés, avec des vocatifs « madame Lantier » qui s’adressent à un interlocuteur, alors ils restent la parole du locuteur, sans que le narrateur les prenne en charge."
+  },
+  {
+   "id": "R3",
+   "text": "Si une incise de verbe de parole sépare la parole du récit par la ponctuation, alors les deux voix ne se superposent pas."
+  },
+  {
+   "id": "R4",
+   "text": "Si une interrogation, une particule « donc » ou un lexique familier « le bourgeois » apparaissent dans une réplique, alors ils sont attribués au locuteur par les tirets et ne signalent pas un DIL, qui exigerait l’absence de ces marques de discours direct."
+  },
+  {
+   "id": "R5",
+   "text": "Si le passage au présent est signalé par les tirets, alors il n’y a pas de discordance énonciative : le présent est le temps du discours, et non un temps du personnage qui trancherait avec un récit au passé."
+  }
+ ],
+ "reasoning": [
+  "« - Le bourgeois n’est donc pas là, madame Lantier ? » : le tiret ouvre la réplique de Coupeau. Le présent, le vocatif et le point d’interrogation sont ceux d’une parole prononcée.",
+  "« donc », « le bourgeois » : l’étonnement et le terme familier ressemblent à des indices de DIL. Ici, ils sont portés par une réplique marquée par un tiret et ne font entendre que Coupeau.",
+  "« - Mais non, monsieur Coupeau » : le tiret ouvre la réplique de Gervaise. Le vocatif désigne son interlocuteur.",
+  "« répondit-elle… » : l’incise au passé simple est le seul segment du narrateur. La virgule et la construction de l’incise la séparent de la parole.",
+  "« tâchant de sourire » : le gérondif décrit l’attitude de Gervaise de l’extérieur, sans formuler ses pensées.",
+  "Le présent « n’est » est le temps de la parole. Il n’est pas discordant avec le récit, car les tirets le rattachent au locuteur."
+ ],
+ "expert_answer": "pas de DIL : le passage est du discours direct, marqué par les tirets, les vocatifs, le présent de l’incise.",
+ "conversion_notes": []
+}

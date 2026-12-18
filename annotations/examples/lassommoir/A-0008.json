@@ -1,0 +1,128 @@
+{
+ "id": "A-0008",
+ "legacy_number": "011",
+ "legacy_header": "CoT- exemple 011 (L’Assommoir, p. 212)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "212",
+ "source_reference": "P.212",
+ "paragraph_id": "LAssommoir_Xe8d3eb7b",
+ "text": "Mais Coupeau la défendait ; il allongerait les quinze francs de bon cœur ; après tout, ces femmes-là passaient leur jeunesse à étudier, elles avaient raison de demander cher.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "il allongerait",
+  "end": "de demander cher"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 27,
+   "text": "Mais Coupeau la défendait ;",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 28,
+   "char_end": 74,
+   "text": "il allongerait les quinze francs de bon cœur ;",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 75,
+   "char_end": 174,
+   "text": "après tout, ces femmes-là passaient leur jeunesse à étudier, elles avaient raison de demander cher.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Coupeau",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "SpeechOrThoughtVerb",
+   "form": "défendait",
+   "char_start": 16
+  },
+  {
+   "unit": 1,
+   "type": "FamiliarLexicon",
+   "form": "allongerait",
+   "char_start": 31
+  },
+  {
+   "unit": 1,
+   "type": "FamiliarLexicon",
+   "form": "de bon cœur",
+   "char_start": 61
+  },
+  {
+   "unit": 2,
+   "type": "Connector",
+   "form": "après tout",
+   "char_start": 75
+  },
+  {
+   "unit": 2,
+   "type": "FamiliarLexicon",
+   "form": "ces femmes-là",
+   "char_start": 87
+  }
+ ],
+ "mark_types_shown": [
+  "Conditional",
+  "Imperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbaux : conditionnel et imparfait"
+  },
+  {
+   "type": "Conditional",
+   "cue": "Temps verbaux : conditionnel et imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Coupeau)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Oralité",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe annonçant une prise de position orale est suivi de propositions non subordonnées qui la développent, avec des temps et des personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si ces propositions conservent un lexique familier et des désignations orales, alors la voix du personnage se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le connecteur « après tout » introduit un argument du personnage, alors il renforce l’hypothèse du DIL."
+  }
+ ],
+ "reasoning": [
+  "« Coupeau la défendait » : le narrateur annonce que Coupeau prend le parti d’une femme, et la suite développe ses paroles. Cette première proposition relève du récit.",
+  "« il allongerait » : la voix de Coupeau commence ici. Au DD, on pourrait avoir : « j’allongerai les quinze francs de bon cœur ».",
+  "« allongerait, passaient, avaient » : les temps sont transposés",
+  "« allongerait, ces femmes-là » : on entend le parler de Coupeau.",
+  "« après tout » : introduit la justification du prix"
+ ],
+ "expert_answer": "DIL de « il allongerait » à « demander cher ». On entend Coupeau accepter de payer les quinze francs et justifie ce prix, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

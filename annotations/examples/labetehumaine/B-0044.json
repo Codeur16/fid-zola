@@ -1,0 +1,53 @@
+{
+ "id": "B-0044",
+ "legacy_number": "212",
+ "legacy_header": "CoT- exemple 212 (La Bête humaine, p.21)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "21",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xfa1ba64e",
+ "text": "Elle regardait fixement le vide, elle murmura, comme se parlant à elle-même :",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 77,
+   "text": "Elle regardait fixement le vide, elle murmura, comme se parlant à elle-même :",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "annonce d’une parole, sans contenu rapporté",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole est suivi des deux-points sans contenu dans le paragraphe, alors il annonce un discours direct et ne constitue pas un DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une attitude est décrite de l’extérieur à l’imparfait et au passé simple, alors c’est le récit du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« Elle regardait fixement le vide » : l’attitude de Séverine est décrite de l’extérieur.",
+  "« murmura » : le verbe de parole au passé simple qualifie la voix de la locutrice.",
+  "« comme se parlant à elle-même » : la comparaison est une interprétation du narrateur.",
+  "« : » : les deux-points annoncent une réplique qui suit, hors du paragraphe ; aucune parole n’est rapportée ici."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, qui introduit un discours direct sans en contenir les mots.",
+ "conversion_notes": []
+}

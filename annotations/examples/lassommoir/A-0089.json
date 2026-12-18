@@ -1,0 +1,57 @@
+{
+ "id": "A-0089",
+ "legacy_number": "383",
+ "legacy_header": "CoT- exemple 383 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X5170a77f",
+ "text": "L’homme la regarda de côté et s’en alla en sifflant plus fort.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 62,
+   "text": "L’homme la regarda de côté et s’en alla en sifflant plus fort.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "récit d’actions, sans parole rapportée",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste au passé simple, avec des gestes décrits de l’extérieur, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un personnage est désigné par un nom générique (« L’homme ») et ne répond pas, alors aucune parole ni pensée n’est rapportée."
+  },
+  {
+   "id": "R3",
+   "text": "Si le lexique ne contient ni interjection, ni exclamation, ni terme familier, alors il n’y a pas de superposition des voix."
+  }
+ ],
+ "reasoning": [
+  "« L’homme » : le passant est désigné de l’extérieur ; il ne répond pas à l’appel de Gervaise du contexte.",
+  "« regarda de côté », « s’en alla » : le passé simple enchaîne deux gestes observés.",
+  "« en sifflant plus fort » : le gérondif décrit une attitude de mépris sans formuler de pensée.",
+  "Aucune question, exclamation ni interjection n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur, qui décrit le refus muet du passant.",
+ "conversion_notes": []
+}

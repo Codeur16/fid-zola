@@ -1,0 +1,72 @@
+{
+ "id": "A-0083",
+ "legacy_number": "353",
+ "legacy_header": "CoT- exemple 353 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_Xb3868fa5",
+ "text": "– Il est très distingué, déclara-t-elle en rentrant dans l’allée. S’il avait seulement des intentions honnêtes...",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 65,
+   "text": "– Il est très distingué, déclara-t-elle en rentrant dans l’allée.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 66,
+   "char_end": 113,
+   "text": "S’il avait seulement des intentions honnêtes...",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Incise",
+   "form": "déclara-t-elle",
+   "char_start": 25
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage et voix du narrateur nettement séparées par l’incise",
+  "oralité : souhait laissé en suspens",
+  "tonalité ironique"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une incise de verbe de parole est détachée par la ponctuation, alors les deux voix ne se superposent pas."
+  },
+  {
+   "id": "R3",
+   "text": "Si l’imparfait appartient à une hypothèse dans la parole citée, alors il ne signale pas un temps du récit transposé."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique de Mme Lerat, nommée dans le contexte.",
+  "« déclara-t-elle en rentrant dans l’allée » : l’incise au passé simple est le seul segment du narrateur.",
+  "« Il est très distingué » : le présent est celui de la parole ; « Il » désigne un tiers, le fabricant de boutons.",
+  "« S’il avait seulement des intentions honnêtes... » : l’imparfait est celui d’un souhait dans la parole, et la phrase reste dans la réplique ouverte par le tiret.",
+  "Au DIL, la phrase serait transposée : « il était très distingué », sans tiret ni incise ; le texte n’a pas cette transposition."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, l’incise et le présent de la parole.",
+ "conversion_notes": []
+}

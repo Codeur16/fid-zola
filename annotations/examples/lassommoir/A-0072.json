@@ -1,0 +1,78 @@
+{
+ "id": "A-0072",
+ "legacy_number": "310",
+ "legacy_header": "CoT- exemple 310 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X55a54859",
+ "text": "Mme Lorilleux, en effet, était en retard. Mme Lerat venait de passer chez elle, pour la prendre ; mais comme elle l’avait trouvée en train de mettre son corset, elles s’étaient disputées toutes les deux. La grande veuve ajouta à l’oreille de son frère :",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 41,
+   "text": "Mme Lorilleux, en effet, était en retard.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 42,
+   "char_end": 97,
+   "text": "Mme Lerat venait de passer chez elle, pour la prendre ;",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 98,
+   "char_end": 203,
+   "text": "mais comme elle l’avait trouvée en train de mettre son corset, elles s’étaient disputées toutes les deux.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 204,
+   "char_end": 253,
+   "text": "La grande veuve ajouta à l’oreille de son frère :",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "information narrative : explication du retard",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un connecteur comme « en effet » confirme ce qu’un personnage vient de dire, alors il relève de la voix du narrateur, qui atteste le fait."
+  },
+  {
+   "id": "R2",
+   "text": "Si le passage reste aux temps du récit, sans exclamation, question ni lexique familier, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe de parole suivi des deux-points annonce une réplique citée ensuite, alors il introduit un discours direct et non un DIL."
+  }
+ ],
+ "reasoning": [
+  "« en effet » : le narrateur confirme la remarque de Coupeau sur l’attente de sa sœur ; ce connecteur n’est pas celui d’un personnage.",
+  "« venait de passer », « s’étaient disputées » : l’imparfait et le plus-que-parfait organisent la chronologie du retard de l’extérieur.",
+  "« en train de mettre son corset » : le détail est piquant, mais il reste dans une phrase explicative du narrateur, sans exclamation.",
+  "« ajouta à l’oreille de son frère » : le passé simple et les deux-points annoncent la réplique de Mme Lerat, citée à la suite."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur, qui explique le retard et annonce une réplique au discours direct.",
+ "conversion_notes": []
+}

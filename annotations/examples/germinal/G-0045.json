@@ -1,0 +1,98 @@
+{
+ "id": "G-0045",
+ "legacy_number": "243",
+ "legacy_header": "CoT- exemple 243 (Germinal, p.199)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "199",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X1cdca0e7",
+ "text": "Bouteloup éclata d’un rire énorme et jeta une mie de pain saucée dans la bouche d’Achille. Les deux femmes achevaient de se soulager sur le compte de la Pierronne, une coquette pas plus belle qu’une autre, mais toujours occupée à se visiter les trous de la peau, à se laver, à se mettre de la pommade. Enfin, ça regardait le mari, s’il aimait ce pain-là. Il y avait des hommes si ambitieux qu’ils auraient torché les chefs, pour les entendre seulement dire merci. Et elles ne furent interrompues que par l’arrivée d’une voisine qui rapportait une mioche de neuf mois, Désirée, la dernière de Philomène : celle-ci, déjeunant au criblage, s’entendait pour qu’on lui amenât là-bas sa petite, et elle la faisait téter, assise un instant dans le charbon.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Enfin, ça regardait",
+  "end": "dire merci"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 90,
+   "text": "Bouteloup éclata d’un rire énorme et jeta une mie de pain saucée dans la bouche d’Achille.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 91,
+   "char_end": 301,
+   "text": "Les deux femmes achevaient de se soulager sur le compte de la Pierronne, une coquette pas plus belle qu’une autre, mais toujours occupée à se visiter les trous de la peau, à se laver, à se mettre de la pommade.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 302,
+   "char_end": 354,
+   "text": "Enfin, ça regardait le mari, s’il aimait ce pain-là.",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 355,
+   "char_end": 463,
+   "text": "Il y avait des hommes si ambitieux qu’ils auraient torché les chefs, pour les entendre seulement dire merci.",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 464,
+   "char_end": 603,
+   "text": "Et elles ne furent interrompues que par l’arrivée d’une voisine qui rapportait une mioche de neuf mois, Désirée, la dernière de Philomène :",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 604,
+   "char_end": 749,
+   "text": "celle-ci, déjeunant au criblage, s’entendait pour qu’on lui amenât là-bas sa petite, et elle la faisait téter, assise un instant dans le charbon.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (?)"
+ ],
+ "effects": [
+  "tonalité satirique",
+  "oralité",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une expression qui désigne une activité de parole est suivie, sans guillemets ni tirets, de propos aux temps et aux personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le lexique est familier et grossier, alors le DIL produit un effet d’oralité."
+  },
+  {
+   "id": "R3",
+   "text": "Si deux commères dénigrent une voisine absente, alors le passage peut produire une tonalité satirique."
+  }
+ ],
+ "reasoning": [
+  "« Les deux femmes achevaient de se soulager » : la formule désigne leurs médisances ; l’apposition « une coquette pas plus belle qu’une autre » en donne déjà le ton.",
+  "« Enfin, ça regardait le mari » : le connecteur et le « ça » familier font entendre les commères ; c’est le début du DIL.",
+  "« ce pain-là » : la métaphore grivoise désigne la Pierronne avec mépris.",
+  "« auraient torché les chefs » : le conditionnel et le verbe grossier visent Pierron et sa complaisance.",
+  "« Et elles ne furent interrompues » : le passé simple ramène au récit ; le DIL s’arrête à « dire merci »."
+ ],
+ "expert_answer": "DIL de « Enfin, ça regardait » à « dire merci ». On entend les médisances de la Maheude et de la Levaque contre la Pierronne et son mari, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

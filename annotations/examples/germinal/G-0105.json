@@ -1,0 +1,93 @@
+{
+ "id": "G-0105",
+ "legacy_number": "414",
+ "legacy_header": "CoT- exemple 414 (Germinal, p.410)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "410",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X10409920",
+ "text": "Dès la veille, dans une réunion tenue chez Rasseneur, Étienne et quelques camarades avaient choisi les délégués qui devaient se rendre le lendemain à la Direction. Lorsque, le soir, la Maheude sut que son homme en était, elle fut désolée, elle lui demanda s’il voulait qu’on les jetât à la rue. Maheu lui-même n’avait point accepté sans répugnance. Tous deux, au moment d’agir, malgré l’injustice de leur misère, retombaient à la résignation de la race, tremblant devant le lendemain, préférant encore plier l’échine. D’habitude, lui, pour la conduite de l’existence, s’en remettait au jugement de sa femme, qui était de bon conseil. Cette fois, cependant, il finit par se fâcher, d’autant plus qu’il partageait secrètement ses craintes.",
+ "verdict": "NO_FID",
+ "non_fid_type": "MIXED",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 163,
+   "text": "Dès la veille, dans une réunion tenue chez Rasseneur, Étienne et quelques camarades avaient choisi les délégués qui devaient se rendre le lendemain à la Direction.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 164,
+   "char_end": 294,
+   "text": "Lorsque, le soir, la Maheude sut que son homme en était, elle fut désolée, elle lui demanda s’il voulait qu’on les jetât à la rue.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 295,
+   "char_end": 348,
+   "text": "Maheu lui-même n’avait point accepté sans répugnance.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 349,
+   "char_end": 517,
+   "text": "Tous deux, au moment d’agir, malgré l’injustice de leur misère, retombaient à la résignation de la race, tremblant devant le lendemain, préférant encore plier l’échine.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 518,
+   "char_end": 633,
+   "text": "D’habitude, lui, pour la conduite de l’existence, s’en remettait au jugement de sa femme, qui était de bon conseil.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 634,
+   "char_end": 737,
+   "text": "Cette fois, cependant, il finit par se fâcher, d’autant plus qu’il partageait secrètement ses craintes.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "analyse sociale de la résignation des mineurs",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une question est introduite par « demander » et un « si » interrogatif, alors il s’agit d’une interrogation indirecte et non d’une question du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si l’état des personnages est décrit par un vocabulaire d’analyse (« la résignation de la race »), alors c’est le narrateur qui l’interprète."
+  },
+  {
+   "id": "R3",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni modalité expressive, alors il ne s’agit pas du DIL."
+  }
+ ],
+ "reasoning": [
+  "« avaient choisi » : le plus-que-parfait et le repère « Dès la veille » organisent la chronologie du récit.",
+  "« elle lui demanda s’il voulait » : la question de la Maheude est subordonnée ; au discours direct, on aurait « Tu veux qu’on nous jette à la rue ? ».",
+  "« retombaient » : l’imparfait et la formule « la résignation de la race » sont une analyse du narrateur, qui généralise.",
+  "« Cette fois, cependant » : les connecteurs opposent l’habitude à l’événement depuis la position du narrateur.",
+  "« finit par se fâcher » : la colère de Maheu est racontée, non rapportée ; aucune seconde voix n’apparaît."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, avec une question rapportée au discours indirect, pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}

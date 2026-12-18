@@ -1,0 +1,72 @@
+{
+ "id": "A-0060",
+ "legacy_number": "270",
+ "legacy_header": "CoT- exemple 270 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X58cffb58",
+ "text": "Cependant, Coupeau n’avait pas le sou. Sans chercher à crâner, il entendait agir en homme propre. Il emprunta cinquante francs à son patron.",
+ "verdict": "NO_FID",
+ "non_fid_type": "MIXED",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 38,
+   "text": "Cependant, Coupeau n’avait pas le sou.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 39,
+   "char_end": 97,
+   "text": "Sans chercher à crâner, il entendait agir en homme propre.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 98,
+   "char_end": 140,
+   "text": "Il emprunta cinquante francs à son patron.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "couleur populaire du lexique, sans superposition nette des voix",
+  "pas d’effet d’oralité marqué"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans question, exclamation ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un lexique familier est intégré à une phrase de narration, sans rupture de ton ni modalité expressive, alors il ne suffit pas à faire entendre un personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe comme « entendait » résume une intention, alors il s’agit d’une pensée narrativisée par le narrateur."
+  }
+ ],
+ "reasoning": [
+  "« Cependant, Coupeau n’avait pas le sou » : le connecteur et le nom propre organisent le récit de l’extérieur ; l’expression familière reste prise en charge par le narrateur.",
+  "« Sans chercher à crâner » : le verbe populaire colore la phrase, mais il est intégré à une construction narrative, sans exclamation.",
+  "« il entendait agir en homme propre » : le verbe résume l’intention de Coupeau sans reprendre ses mots.",
+  "« Il emprunta cinquante francs » : le passé simple conclut sur une action.",
+  "Aucune question, exclamation ou interjection n’introduit une seconde voix ; le DIL du paragraphe précédent ne se prolonge pas ici."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, qui résume la situation et l’intention de Coupeau avec un lexique populaire intégré à la narration.",
+ "conversion_notes": []
+}

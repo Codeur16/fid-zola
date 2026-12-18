@@ -1,0 +1,110 @@
+{
+ "id": "B-0012",
+ "legacy_number": "042",
+ "legacy_header": "CoT- exemple 042 (La Bête humaine, p. 553)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "553",
+ "source_reference": "P.553",
+ "paragraph_id": "LaBeteHumaine_X5fd05ee5",
+ "text": "Une surprise, maintenant, endormait sa souffrance : pourquoi n’avait-elle pas eu plus de chagrin, à la mort de sa mère ? et pourquoi, à cette heure encore, ne pleurait-elle pas ?",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "pourquoi n’avait-elle",
+  "end": "ne pleurait-elle pas"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 51,
+   "text": "Une surprise, maintenant, endormait sa souffrance :",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 52,
+   "char_end": 120,
+   "text": "pourquoi n’avait-elle pas eu plus de chagrin, à la mort de sa mère ?",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 121,
+   "char_end": 178,
+   "text": "et pourquoi, à cette heure encore, ne pleurait-elle pas ?",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Flore",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Colon",
+   "form": ":",
+   "char_start": 50
+  }
+ ],
+ "mark_types_shown": [
+  "Imperfect",
+  "Pluperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "temps verbaux: plus-que-parfait et imparfait"
+  },
+  {
+   "type": "Pluperfect",
+   "cue": "temps verbaux: plus-que-parfait et imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "point de vue du personnage (Flore)",
+  "Source énonciative: narrateur hétérodiégétique",
+  "point de vue du narrateur"
+ ],
+ "effects": [
+  "question rhétorique",
+  "tonalité pathétique",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si l’annonce d’un état intérieur est suivi, après deux points, de questions aux temps et aux personnes transposés, alors il s’agit probablement du DIL"
+  },
+  {
+   "id": "R2",
+   "text": "Si des questions n’attendent pas de réponse d’un interlocuteur, alors elles expriment avec insistance ce que ressent le personnage"
+  },
+  {
+   "id": "R3",
+   "text": "Si un déictique comme «à cette heure» accompagne des temps du passé, alors le repère temporel du personnage se superpose à la narration"
+  },
+  {
+   "id": "R4",
+   "text": "Si un personnage s’étonne de ne pas pleurer la mort d’un proche, alors le passage peut produire une tonalité pathétique"
+  }
+ ],
+ "reasoning": [
+  "« une surprise...endormait sa souffrance»: le narrateur décrit l’état intérieur du personnage. Cette partie relève du récit.",
+  "«: pourquoi...» les deux points font passer à la formulation de cette surprise. C’est le début du DIL.",
+  "«n’avait-elle pas eu, ne pleurait-elle pas» les temps et la personne sont transposés.",
+  "les deux questions rhétoriques soulignent un constat: selon elle, elle aurait dû éprouver plus de chagrin et pleurer.",
+  "La répétition de «pourquoi» et «encore» insiste sur la persistance de cette insensibilité."
+ ],
+ "expert_answer": "DIL dans ce passage délimité, car on entend les pensées du personnage, qui s’interroge sur son manque de chagrin, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

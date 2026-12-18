@@ -1,0 +1,69 @@
+{
+ "id": "A-0067",
+ "legacy_number": "290",
+ "legacy_header": "CoT- exemple 290 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X962a773e",
+ "text": "– Moi, je monterais volontiers, disait Mme Lerat, mais je ne veux pas qu’il y ait d’homme derrière moi.",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 103,
+   "text": "– Moi, je monterais volontiers, disait Mme Lerat, mais je ne veux pas qu’il y ait d’homme derrière moi.",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Incise",
+   "form": "disait Mme Lerat",
+   "char_start": 32
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage et voix du narrateur nettement séparées par l’incise",
+  "tonalité comique (pudeur affectée)",
+  "oralité, sans superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les propos sont à la 1re personne, alors la parole n’est pas transposée à la 3e personne."
+  },
+  {
+   "id": "R3",
+   "text": "Si le conditionnel appartient à la parole citée, alors il ne signale pas un futur dans le passé du narrateur."
+  },
+  {
+   "id": "R4",
+   "text": "Si une incise de verbe de parole est détachée par la ponctuation, alors les deux voix ne se superposent pas."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique de Mme Lerat.",
+  "« Moi », « je » : la dislocation et la 1re personne sont celles de la parole.",
+  "« monterais » : le conditionnel est un conditionnel de la locutrice, non un temps transposé.",
+  "« disait Mme Lerat » : l’incise est le seul segment du narrateur, entre virgules.",
+  "Au DIL, on aurait : « elle monterait volontiers, mais elle ne voulait pas qu’il y eût d’homme derrière elle »."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, la 1re personne, le présent et l’incise.",
+ "conversion_notes": []
+}

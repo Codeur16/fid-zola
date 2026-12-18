@@ -1,0 +1,824 @@
+id,conclut,requiert,support,corps,confiance,couverture_tete,gain
+MT01,DIL,AttitudeVerb,24,25,0.96,0.186,1.37
+MT02,DIL,FamiliarLexicon,22,26,0.846,0.171,1.21
+MT03,DIL,Question,21,29,0.724,0.163,1.03
+MT04,DIL,Connector,10,10,1.0,0.078,1.43
+MT05,DIL,Colon,9,9,1.0,0.07,1.43
+MT06,DIL,FamiliarLexicon+SpeechOrThoughtVerb,9,9,1.0,0.07,1.43
+MT07,DIL,SpeechOrThoughtVerb,9,10,0.9,0.07,1.28
+MT08,DIL,AttitudeVerb+Question,8,8,1.0,0.062,1.43
+MT09,DIL,Deictic,7,8,0.875,0.054,1.25
+MT10,DIL,ThirdPerson,6,8,0.75,0.047,1.07
+MT11,DIL,AttitudeVerb+Exclamation,5,5,1.0,0.039,1.43
+MT12,DIL,Exclamation+Question,5,5,1.0,0.039,1.43
+MT13,DIL,AttitudeVerb+Interjection,4,4,1.0,0.031,1.43
+MT14,DIL,PronounOn,3,3,1.0,0.023,1.43
+MT15,DIRECT,Incise,19,23,0.826,0.365,2.92
+MT16,DIRECT,Exclamation+Incise,6,6,1.0,0.115,3.54
+MT17,DIRECT,Incise+Interjection,6,6,1.0,0.115,3.54
+MT18,DIRECT,Incise+Question,3,3,1.0,0.058,3.54
+BT0001,DIL,FamiliarLexicon − Incise − ThirdPerson,21,21,1.0,0.163,1.43
+BT0002,DIL,Connector,10,10,1.0,0.078,1.43
+BT0003,DIL,Connector − Conditional,10,10,1.0,0.078,1.43
+BT0004,DIL,Connector − Exclamation,10,10,1.0,0.078,1.43
+BT0005,DIL,Connector − FirstSecondPerson,10,10,1.0,0.078,1.43
+BT0006,DIL,Connector − Incise,10,10,1.0,0.078,1.43
+BT0007,DIL,Connector − PronounOn,10,10,1.0,0.078,1.43
+BT0008,DIL,Connector − Question,10,10,1.0,0.078,1.43
+BT0009,DIL,Connector − SubordinatingSpeechVerb,10,10,1.0,0.078,1.43
+BT0010,DIL,Connector − ThirdPerson,10,10,1.0,0.078,1.43
+BT0011,DIL,Connector − WordSentence,10,10,1.0,0.078,1.43
+BT0012,DIL,Connector − Conditional − Exclamation,10,10,1.0,0.078,1.43
+BT0013,DIL,Connector − Conditional − FirstSecondPerson,10,10,1.0,0.078,1.43
+BT0014,DIL,Connector − Conditional − Incise,10,10,1.0,0.078,1.43
+BT0015,DIL,Connector − Conditional − PronounOn,10,10,1.0,0.078,1.43
+BT0016,DIL,Connector − Conditional − Question,10,10,1.0,0.078,1.43
+BT0017,DIL,Connector − Conditional − SubordinatingSpeechVerb,10,10,1.0,0.078,1.43
+BT0018,DIL,Connector − Conditional − ThirdPerson,10,10,1.0,0.078,1.43
+BT0019,DIL,Connector − Conditional − WordSentence,10,10,1.0,0.078,1.43
+BT0020,DIL,Connector − Exclamation − FirstSecondPerson,10,10,1.0,0.078,1.43
+BT0021,DIL,Connector − Exclamation − Incise,10,10,1.0,0.078,1.43
+BT0022,DIL,Connector − Exclamation − PronounOn,10,10,1.0,0.078,1.43
+BT0023,DIL,Connector − Exclamation − Question,10,10,1.0,0.078,1.43
+BT0024,DIL,Connector − Exclamation − SubordinatingSpeechVerb,10,10,1.0,0.078,1.43
+BT0025,DIL,Connector − Exclamation − ThirdPerson,10,10,1.0,0.078,1.43
+BT0026,DIL,Connector − Exclamation − WordSentence,10,10,1.0,0.078,1.43
+BT0027,DIL,Connector − FirstSecondPerson − Incise,10,10,1.0,0.078,1.43
+BT0028,DIL,Connector − FirstSecondPerson − PronounOn,10,10,1.0,0.078,1.43
+BT0029,DIL,Connector − FirstSecondPerson − Question,10,10,1.0,0.078,1.43
+BT0030,DIL,Connector − FirstSecondPerson − SubordinatingSpeechVerb,10,10,1.0,0.078,1.43
+BT0031,DIL,Connector − FirstSecondPerson − ThirdPerson,10,10,1.0,0.078,1.43
+BT0032,DIL,Connector − FirstSecondPerson − WordSentence,10,10,1.0,0.078,1.43
+BT0033,DIL,Connector − Incise − PronounOn,10,10,1.0,0.078,1.43
+BT0034,DIL,Connector − Incise − Question,10,10,1.0,0.078,1.43
+BT0035,DIL,Connector − Incise − SubordinatingSpeechVerb,10,10,1.0,0.078,1.43
+BT0036,DIL,Connector − Incise − ThirdPerson,10,10,1.0,0.078,1.43
+BT0037,DIL,Connector − Incise − WordSentence,10,10,1.0,0.078,1.43
+BT0038,DIL,Connector − PronounOn − Question,10,10,1.0,0.078,1.43
+BT0039,DIL,Connector − PronounOn − SubordinatingSpeechVerb,10,10,1.0,0.078,1.43
+BT0040,DIL,Connector − PronounOn − ThirdPerson,10,10,1.0,0.078,1.43
+BT0041,DIL,Connector − PronounOn − WordSentence,10,10,1.0,0.078,1.43
+BT0042,DIL,Connector − Question − SubordinatingSpeechVerb,10,10,1.0,0.078,1.43
+BT0043,DIL,Connector − Question − ThirdPerson,10,10,1.0,0.078,1.43
+BT0044,DIL,Connector − Question − WordSentence,10,10,1.0,0.078,1.43
+BT0045,DIL,Connector − SubordinatingSpeechVerb − ThirdPerson,10,10,1.0,0.078,1.43
+BT0046,DIL,Connector − SubordinatingSpeechVerb − WordSentence,10,10,1.0,0.078,1.43
+BT0047,DIL,Connector − ThirdPerson − WordSentence,10,10,1.0,0.078,1.43
+BT0048,DIL,Colon,9,9,1.0,0.07,1.43
+BT0049,DIL,Colon − Conditional,9,9,1.0,0.07,1.43
+BT0050,DIL,Colon − Exclamation,9,9,1.0,0.07,1.43
+BT0051,DIL,Colon − FirstSecondPerson,9,9,1.0,0.07,1.43
+BT0052,DIL,Colon − Imperfect,9,9,1.0,0.07,1.43
+BT0053,DIL,Colon − Incise,9,9,1.0,0.07,1.43
+BT0054,DIL,Colon − PronounOn,9,9,1.0,0.07,1.43
+BT0055,DIL,Colon − Question,9,9,1.0,0.07,1.43
+BT0056,DIL,Colon − SubordinatingSpeechVerb,9,9,1.0,0.07,1.43
+BT0057,DIL,Colon − ThirdPerson,9,9,1.0,0.07,1.43
+BT0058,DIL,Colon − WordSentence,9,9,1.0,0.07,1.43
+BT0059,DIL,Connector − AttitudeVerb,9,9,1.0,0.07,1.43
+BT0060,DIL,Connector − Colon,9,9,1.0,0.07,1.43
+BT0061,DIL,Connector − Imperfect,9,9,1.0,0.07,1.43
+BT0062,DIL,Connector − Interjection,9,9,1.0,0.07,1.43
+BT0063,DIL,FamiliarLexicon+SpeechOrThoughtVerb,9,9,1.0,0.07,1.43
+BT0064,DIL,Colon − Conditional − Exclamation,9,9,1.0,0.07,1.43
+BT0065,DIL,Colon − Conditional − FirstSecondPerson,9,9,1.0,0.07,1.43
+BT0066,DIL,Colon − Conditional − Imperfect,9,9,1.0,0.07,1.43
+BT0067,DIL,Colon − Conditional − Incise,9,9,1.0,0.07,1.43
+BT0068,DIL,Colon − Conditional − PronounOn,9,9,1.0,0.07,1.43
+BT0069,DIL,Colon − Conditional − Question,9,9,1.0,0.07,1.43
+BT0070,DIL,Colon − Conditional − SubordinatingSpeechVerb,9,9,1.0,0.07,1.43
+BT0071,DIL,Colon − Conditional − ThirdPerson,9,9,1.0,0.07,1.43
+BT0072,DIL,Colon − Conditional − WordSentence,9,9,1.0,0.07,1.43
+BT0073,DIL,Colon − Exclamation − FirstSecondPerson,9,9,1.0,0.07,1.43
+BT0074,DIL,Colon − Exclamation − Imperfect,9,9,1.0,0.07,1.43
+BT0075,DIL,Colon − Exclamation − Incise,9,9,1.0,0.07,1.43
+BT0076,DIL,Colon − Exclamation − PronounOn,9,9,1.0,0.07,1.43
+BT0077,DIL,Colon − Exclamation − Question,9,9,1.0,0.07,1.43
+BT0078,DIL,Colon − Exclamation − SubordinatingSpeechVerb,9,9,1.0,0.07,1.43
+BT0079,DIL,Colon − Exclamation − ThirdPerson,9,9,1.0,0.07,1.43
+BT0080,DIL,Colon − Exclamation − WordSentence,9,9,1.0,0.07,1.43
+BT0081,DIL,Colon − FirstSecondPerson − Imperfect,9,9,1.0,0.07,1.43
+BT0082,DIL,Colon − FirstSecondPerson − Incise,9,9,1.0,0.07,1.43
+BT0083,DIL,Colon − FirstSecondPerson − PronounOn,9,9,1.0,0.07,1.43
+BT0084,DIL,Colon − FirstSecondPerson − Question,9,9,1.0,0.07,1.43
+BT0085,DIL,Colon − FirstSecondPerson − SubordinatingSpeechVerb,9,9,1.0,0.07,1.43
+BT0086,DIL,Colon − FirstSecondPerson − ThirdPerson,9,9,1.0,0.07,1.43
+BT0087,DIL,Colon − FirstSecondPerson − WordSentence,9,9,1.0,0.07,1.43
+BT0088,DIL,Colon − Imperfect − Incise,9,9,1.0,0.07,1.43
+BT0089,DIL,Colon − Imperfect − PronounOn,9,9,1.0,0.07,1.43
+BT0090,DIL,Colon − Imperfect − Question,9,9,1.0,0.07,1.43
+BT0091,DIL,Colon − Imperfect − SubordinatingSpeechVerb,9,9,1.0,0.07,1.43
+BT0092,DIL,Colon − Imperfect − ThirdPerson,9,9,1.0,0.07,1.43
+BT0093,DIL,Colon − Imperfect − WordSentence,9,9,1.0,0.07,1.43
+BT0094,DIL,Colon − Incise − PronounOn,9,9,1.0,0.07,1.43
+BT0095,DIL,Colon − Incise − Question,9,9,1.0,0.07,1.43
+BT0096,DIL,Colon − Incise − SubordinatingSpeechVerb,9,9,1.0,0.07,1.43
+BT0097,DIL,Colon − Incise − ThirdPerson,9,9,1.0,0.07,1.43
+BT0098,DIL,Colon − Incise − WordSentence,9,9,1.0,0.07,1.43
+BT0099,DIL,Colon − PronounOn − Question,9,9,1.0,0.07,1.43
+BT0100,DIL,Colon − PronounOn − SubordinatingSpeechVerb,9,9,1.0,0.07,1.43
+BT0101,DIL,Colon − PronounOn − ThirdPerson,9,9,1.0,0.07,1.43
+BT0102,DIL,Colon − PronounOn − WordSentence,9,9,1.0,0.07,1.43
+BT0103,DIL,Colon − Question − SubordinatingSpeechVerb,9,9,1.0,0.07,1.43
+BT0104,DIL,Colon − Question − ThirdPerson,9,9,1.0,0.07,1.43
+BT0105,DIL,Colon − Question − WordSentence,9,9,1.0,0.07,1.43
+BT0106,DIL,Colon − SubordinatingSpeechVerb − ThirdPerson,9,9,1.0,0.07,1.43
+BT0107,DIL,Colon − SubordinatingSpeechVerb − WordSentence,9,9,1.0,0.07,1.43
+BT0108,DIL,Colon − ThirdPerson − WordSentence,9,9,1.0,0.07,1.43
+BT0109,DIL,Connector − AttitudeVerb − Conditional,9,9,1.0,0.07,1.43
+BT0110,DIL,Connector − AttitudeVerb − Exclamation,9,9,1.0,0.07,1.43
+BT0111,DIL,Connector − AttitudeVerb − FirstSecondPerson,9,9,1.0,0.07,1.43
+BT0112,DIL,Connector − AttitudeVerb − Incise,9,9,1.0,0.07,1.43
+BT0113,DIL,Connector − AttitudeVerb − Interjection,9,9,1.0,0.07,1.43
+BT0114,DIL,Connector − AttitudeVerb − PronounOn,9,9,1.0,0.07,1.43
+BT0115,DIL,Connector − AttitudeVerb − Question,9,9,1.0,0.07,1.43
+BT0116,DIL,Connector − AttitudeVerb − SubordinatingSpeechVerb,9,9,1.0,0.07,1.43
+BT0117,DIL,Connector − AttitudeVerb − ThirdPerson,9,9,1.0,0.07,1.43
+BT0118,DIL,Connector − AttitudeVerb − WordSentence,9,9,1.0,0.07,1.43
+BT0119,DIL,Connector − Colon − Conditional,9,9,1.0,0.07,1.43
+BT0120,DIL,Connector − Colon − Exclamation,9,9,1.0,0.07,1.43
+BT0121,DIL,Connector − Colon − FirstSecondPerson,9,9,1.0,0.07,1.43
+BT0122,DIL,Connector − Colon − Incise,9,9,1.0,0.07,1.43
+BT0123,DIL,Connector − Colon − PronounOn,9,9,1.0,0.07,1.43
+BT0124,DIL,Connector − Colon − Question,9,9,1.0,0.07,1.43
+BT0125,DIL,Connector − Colon − SubordinatingSpeechVerb,9,9,1.0,0.07,1.43
+BT0126,DIL,Connector − Colon − ThirdPerson,9,9,1.0,0.07,1.43
+BT0127,DIL,Connector − Colon − WordSentence,9,9,1.0,0.07,1.43
+BT0128,DIL,Connector − Conditional − Imperfect,9,9,1.0,0.07,1.43
+BT0129,DIL,Connector − Conditional − Interjection,9,9,1.0,0.07,1.43
+BT0130,DIL,Connector − Exclamation − Imperfect,9,9,1.0,0.07,1.43
+BT0131,DIL,Connector − Exclamation − Interjection,9,9,1.0,0.07,1.43
+BT0132,DIL,Connector − FirstSecondPerson − Imperfect,9,9,1.0,0.07,1.43
+BT0133,DIL,Connector − FirstSecondPerson − Interjection,9,9,1.0,0.07,1.43
+BT0134,DIL,Connector − Imperfect − Incise,9,9,1.0,0.07,1.43
+BT0135,DIL,Connector − Imperfect − PronounOn,9,9,1.0,0.07,1.43
+BT0136,DIL,Connector − Imperfect − Question,9,9,1.0,0.07,1.43
+BT0137,DIL,Connector − Imperfect − SubordinatingSpeechVerb,9,9,1.0,0.07,1.43
+BT0138,DIL,Connector − Imperfect − ThirdPerson,9,9,1.0,0.07,1.43
+BT0139,DIL,Connector − Imperfect − WordSentence,9,9,1.0,0.07,1.43
+BT0140,DIL,Connector − Incise − Interjection,9,9,1.0,0.07,1.43
+BT0141,DIL,Connector − Interjection − PronounOn,9,9,1.0,0.07,1.43
+BT0142,DIL,Connector − Interjection − Question,9,9,1.0,0.07,1.43
+BT0143,DIL,Connector − Interjection − SubordinatingSpeechVerb,9,9,1.0,0.07,1.43
+BT0144,DIL,Connector − Interjection − ThirdPerson,9,9,1.0,0.07,1.43
+BT0145,DIL,Connector − Interjection − WordSentence,9,9,1.0,0.07,1.43
+BT0146,DIL,FamiliarLexicon+SpeechOrThoughtVerb − AttitudeVerb,9,9,1.0,0.07,1.43
+BT0147,DIL,FamiliarLexicon+SpeechOrThoughtVerb − Conditional,9,9,1.0,0.07,1.43
+BT0148,DIL,FamiliarLexicon+SpeechOrThoughtVerb − Deictic,9,9,1.0,0.07,1.43
+BT0149,DIL,FamiliarLexicon+SpeechOrThoughtVerb − Exclamation,9,9,1.0,0.07,1.43
+BT0150,DIL,FamiliarLexicon+SpeechOrThoughtVerb − FirstSecondPerson,9,9,1.0,0.07,1.43
+BT0151,DIL,FamiliarLexicon+SpeechOrThoughtVerb − Imperfect,9,9,1.0,0.07,1.43
+BT0152,DIL,FamiliarLexicon+SpeechOrThoughtVerb − Incise,9,9,1.0,0.07,1.43
+BT0153,DIL,FamiliarLexicon+SpeechOrThoughtVerb − PronounOn,9,9,1.0,0.07,1.43
+BT0154,DIL,FamiliarLexicon+SpeechOrThoughtVerb − Question,9,9,1.0,0.07,1.43
+BT0155,DIL,FamiliarLexicon+SpeechOrThoughtVerb − SubordinatingSpeechVerb,9,9,1.0,0.07,1.43
+BT0156,DIL,FamiliarLexicon+SpeechOrThoughtVerb − ThirdPerson,9,9,1.0,0.07,1.43
+BT0157,DIL,FamiliarLexicon+SpeechOrThoughtVerb − WordSentence,9,9,1.0,0.07,1.43
+BT0158,DIL,AttitudeVerb+Question,8,8,1.0,0.062,1.43
+BT0159,DIL,Colon − AttitudeVerb,8,8,1.0,0.062,1.43
+BT0160,DIL,Colon − Connector,8,8,1.0,0.062,1.43
+BT0161,DIL,Colon − Deictic,8,8,1.0,0.062,1.43
+BT0162,DIL,Colon − Interjection,8,8,1.0,0.062,1.43
+BT0163,DIL,Connector − Deictic,8,8,1.0,0.062,1.43
+BT0164,DIL,AttitudeVerb+Question − Colon,8,8,1.0,0.062,1.43
+BT0165,DIL,AttitudeVerb+Question − Conditional,8,8,1.0,0.062,1.43
+BT0166,DIL,AttitudeVerb+Question − Connector,8,8,1.0,0.062,1.43
+BT0167,DIL,AttitudeVerb+Question − Deictic,8,8,1.0,0.062,1.43
+BT0168,DIL,AttitudeVerb+Question − FamiliarLexicon,8,8,1.0,0.062,1.43
+BT0169,DIL,AttitudeVerb+Question − FirstSecondPerson,8,8,1.0,0.062,1.43
+BT0170,DIL,AttitudeVerb+Question − Imperfect,8,8,1.0,0.062,1.43
+BT0171,DIL,AttitudeVerb+Question − Incise,8,8,1.0,0.062,1.43
+BT0172,DIL,AttitudeVerb+Question − PronounOn,8,8,1.0,0.062,1.43
+BT0173,DIL,AttitudeVerb+Question − SpeechOrThoughtVerb,8,8,1.0,0.062,1.43
+BT0174,DIL,AttitudeVerb+Question − SubordinatingSpeechVerb,8,8,1.0,0.062,1.43
+BT0175,DIL,AttitudeVerb+Question − ThirdPerson,8,8,1.0,0.062,1.43
+BT0176,DIL,AttitudeVerb+Question − WordSentence,8,8,1.0,0.062,1.43
+BT0177,DIL,Colon − AttitudeVerb − Conditional,8,8,1.0,0.062,1.43
+BT0178,DIL,Colon − AttitudeVerb − Exclamation,8,8,1.0,0.062,1.43
+BT0179,DIL,Colon − AttitudeVerb − FirstSecondPerson,8,8,1.0,0.062,1.43
+BT0180,DIL,Colon − AttitudeVerb − Imperfect,8,8,1.0,0.062,1.43
+BT0181,DIL,Colon − AttitudeVerb − Incise,8,8,1.0,0.062,1.43
+BT0182,DIL,Colon − AttitudeVerb − PronounOn,8,8,1.0,0.062,1.43
+BT0183,DIL,Colon − AttitudeVerb − Question,8,8,1.0,0.062,1.43
+BT0184,DIL,Colon − AttitudeVerb − SubordinatingSpeechVerb,8,8,1.0,0.062,1.43
+BT0185,DIL,Colon − AttitudeVerb − ThirdPerson,8,8,1.0,0.062,1.43
+BT0186,DIL,Colon − AttitudeVerb − WordSentence,8,8,1.0,0.062,1.43
+BT0187,DIL,Colon − Conditional − Connector,8,8,1.0,0.062,1.43
+BT0188,DIL,Colon − Conditional − Deictic,8,8,1.0,0.062,1.43
+BT0189,DIL,Colon − Conditional − Interjection,8,8,1.0,0.062,1.43
+BT0190,DIL,Colon − Connector − Exclamation,8,8,1.0,0.062,1.43
+BT0191,DIL,Colon − Connector − FirstSecondPerson,8,8,1.0,0.062,1.43
+BT0192,DIL,Colon − Connector − Imperfect,8,8,1.0,0.062,1.43
+BT0193,DIL,Colon − Connector − Incise,8,8,1.0,0.062,1.43
+BT0194,DIL,Colon − Connector − PronounOn,8,8,1.0,0.062,1.43
+BT0195,DIL,Colon − Connector − Question,8,8,1.0,0.062,1.43
+BT0196,DIL,Colon − Connector − SubordinatingSpeechVerb,8,8,1.0,0.062,1.43
+BT0197,DIL,Colon − Connector − ThirdPerson,8,8,1.0,0.062,1.43
+BT0198,DIL,Colon − Connector − WordSentence,8,8,1.0,0.062,1.43
+BT0199,DIL,Colon − Deictic − Exclamation,8,8,1.0,0.062,1.43
+BT0200,DIL,Colon − Deictic − FirstSecondPerson,8,8,1.0,0.062,1.43
+BT0201,DIL,Colon − Deictic − Imperfect,8,8,1.0,0.062,1.43
+BT0202,DIL,Colon − Deictic − Incise,8,8,1.0,0.062,1.43
+BT0203,DIL,Colon − Deictic − PronounOn,8,8,1.0,0.062,1.43
+BT0204,DIL,Colon − Deictic − Question,8,8,1.0,0.062,1.43
+BT0205,DIL,Colon − Deictic − SubordinatingSpeechVerb,8,8,1.0,0.062,1.43
+BT0206,DIL,Colon − Deictic − ThirdPerson,8,8,1.0,0.062,1.43
+BT0207,DIL,Colon − Deictic − WordSentence,8,8,1.0,0.062,1.43
+BT0208,DIL,Colon − Exclamation − Interjection,8,8,1.0,0.062,1.43
+BT0209,DIL,Colon − FirstSecondPerson − Interjection,8,8,1.0,0.062,1.43
+BT0210,DIL,Colon − Imperfect − Interjection,8,8,1.0,0.062,1.43
+BT0211,DIL,Colon − Incise − Interjection,8,8,1.0,0.062,1.43
+BT0212,DIL,Colon − Interjection − PronounOn,8,8,1.0,0.062,1.43
+BT0213,DIL,Colon − Interjection − Question,8,8,1.0,0.062,1.43
+BT0214,DIL,Colon − Interjection − SubordinatingSpeechVerb,8,8,1.0,0.062,1.43
+BT0215,DIL,Colon − Interjection − ThirdPerson,8,8,1.0,0.062,1.43
+BT0216,DIL,Colon − Interjection − WordSentence,8,8,1.0,0.062,1.43
+BT0217,DIL,Connector − AttitudeVerb − Colon,8,8,1.0,0.062,1.43
+BT0218,DIL,Connector − AttitudeVerb − Deictic,8,8,1.0,0.062,1.43
+BT0219,DIL,Connector − AttitudeVerb − Imperfect,8,8,1.0,0.062,1.43
+BT0220,DIL,Connector − Colon − Imperfect,8,8,1.0,0.062,1.43
+BT0221,DIL,Connector − Colon − Interjection,8,8,1.0,0.062,1.43
+BT0222,DIL,Connector − Conditional − Deictic,8,8,1.0,0.062,1.43
+BT0223,DIL,Connector − Deictic − Exclamation,8,8,1.0,0.062,1.43
+BT0224,DIL,Connector − Deictic − FirstSecondPerson,8,8,1.0,0.062,1.43
+BT0225,DIL,Connector − Deictic − Incise,8,8,1.0,0.062,1.43
+BT0226,DIL,Connector − Deictic − Interjection,8,8,1.0,0.062,1.43
+BT0227,DIL,Connector − Deictic − PronounOn,8,8,1.0,0.062,1.43
+BT0228,DIL,Connector − Deictic − Question,8,8,1.0,0.062,1.43
+BT0229,DIL,Connector − Deictic − SubordinatingSpeechVerb,8,8,1.0,0.062,1.43
+BT0230,DIL,Connector − Deictic − ThirdPerson,8,8,1.0,0.062,1.43
+BT0231,DIL,Connector − Deictic − WordSentence,8,8,1.0,0.062,1.43
+BT0232,DIL,Connector − Imperfect − Interjection,8,8,1.0,0.062,1.43
+BT0233,DIL,Colon − SpeechOrThoughtVerb,7,7,1.0,0.054,1.43
+BT0234,DIL,Connector − SpeechOrThoughtVerb,7,7,1.0,0.054,1.43
+BT0235,DIL,Deictic − Incise,7,7,1.0,0.054,1.43
+BT0236,DIL,AttitudeVerb+Question − Exclamation,7,7,1.0,0.054,1.43
+BT0237,DIL,AttitudeVerb+Question − Interjection,7,7,1.0,0.054,1.43
+BT0238,DIL,Colon − AttitudeVerb − Connector,7,7,1.0,0.054,1.43
+BT0239,DIL,Colon − AttitudeVerb − Deictic,7,7,1.0,0.054,1.43
+BT0240,DIL,Colon − AttitudeVerb − Interjection,7,7,1.0,0.054,1.43
+BT0241,DIL,Colon − Conditional − SpeechOrThoughtVerb,7,7,1.0,0.054,1.43
+BT0242,DIL,Colon − Connector − Deictic,7,7,1.0,0.054,1.43
+BT0243,DIL,Colon − Connector − Interjection,7,7,1.0,0.054,1.43
+BT0244,DIL,Colon − Deictic − Interjection,7,7,1.0,0.054,1.43
+BT0245,DIL,Colon − Exclamation − SpeechOrThoughtVerb,7,7,1.0,0.054,1.43
+BT0246,DIL,Colon − FirstSecondPerson − SpeechOrThoughtVerb,7,7,1.0,0.054,1.43
+BT0247,DIL,Colon − Imperfect − SpeechOrThoughtVerb,7,7,1.0,0.054,1.43
+BT0248,DIL,Colon − Incise − SpeechOrThoughtVerb,7,7,1.0,0.054,1.43
+BT0249,DIL,Colon − Interjection − SpeechOrThoughtVerb,7,7,1.0,0.054,1.43
+BT0250,DIL,Colon − PronounOn − SpeechOrThoughtVerb,7,7,1.0,0.054,1.43
+BT0251,DIL,Colon − Question − SpeechOrThoughtVerb,7,7,1.0,0.054,1.43
+BT0252,DIL,Colon − SpeechOrThoughtVerb − SubordinatingSpeechVerb,7,7,1.0,0.054,1.43
+BT0253,DIL,Colon − SpeechOrThoughtVerb − ThirdPerson,7,7,1.0,0.054,1.43
+BT0254,DIL,Colon − SpeechOrThoughtVerb − WordSentence,7,7,1.0,0.054,1.43
+BT0255,DIL,Connector − Colon − Deictic,7,7,1.0,0.054,1.43
+BT0256,DIL,Connector − Conditional − SpeechOrThoughtVerb,7,7,1.0,0.054,1.43
+BT0257,DIL,Connector − Deictic − Imperfect,7,7,1.0,0.054,1.43
+BT0258,DIL,Connector − Exclamation − SpeechOrThoughtVerb,7,7,1.0,0.054,1.43
+BT0259,DIL,Connector − FirstSecondPerson − SpeechOrThoughtVerb,7,7,1.0,0.054,1.43
+BT0260,DIL,Connector − Incise − SpeechOrThoughtVerb,7,7,1.0,0.054,1.43
+BT0261,DIL,Connector − PronounOn − SpeechOrThoughtVerb,7,7,1.0,0.054,1.43
+BT0262,DIL,Connector − Question − SpeechOrThoughtVerb,7,7,1.0,0.054,1.43
+BT0263,DIL,Connector − SpeechOrThoughtVerb − SubordinatingSpeechVerb,7,7,1.0,0.054,1.43
+BT0264,DIL,Connector − SpeechOrThoughtVerb − ThirdPerson,7,7,1.0,0.054,1.43
+BT0265,DIL,Connector − SpeechOrThoughtVerb − WordSentence,7,7,1.0,0.054,1.43
+BT0266,DIL,Deictic − Conditional − Incise,7,7,1.0,0.054,1.43
+BT0267,DIL,Deictic − Exclamation − Incise,7,7,1.0,0.054,1.43
+BT0268,DIL,Deictic − FirstSecondPerson − Incise,7,7,1.0,0.054,1.43
+BT0269,DIL,Deictic − Incise − PronounOn,7,7,1.0,0.054,1.43
+BT0270,DIL,Deictic − Incise − Question,7,7,1.0,0.054,1.43
+BT0271,DIL,Deictic − Incise − SpeechOrThoughtVerb,7,7,1.0,0.054,1.43
+BT0272,DIL,Deictic − Incise − SubordinatingSpeechVerb,7,7,1.0,0.054,1.43
+BT0273,DIL,Deictic − Incise − WordSentence,7,7,1.0,0.054,1.43
+BT0274,DIL,FamiliarLexicon+SpeechOrThoughtVerb − Colon,7,7,1.0,0.054,1.43
+BT0275,DIL,FamiliarLexicon+SpeechOrThoughtVerb − Interjection,7,7,1.0,0.054,1.43
+BT0276,DIL,ThirdPerson − FamiliarLexicon,6,6,1.0,0.047,1.43
+BT0277,DIL,Colon − AttitudeVerb − SpeechOrThoughtVerb,6,6,1.0,0.047,1.43
+BT0278,DIL,Colon − Connector − SpeechOrThoughtVerb,6,6,1.0,0.047,1.43
+BT0279,DIL,Colon − Deictic − SpeechOrThoughtVerb,6,6,1.0,0.047,1.43
+BT0280,DIL,Connector − AttitudeVerb − SpeechOrThoughtVerb,6,6,1.0,0.047,1.43
+BT0281,DIL,Connector − Colon − SpeechOrThoughtVerb,6,6,1.0,0.047,1.43
+BT0282,DIL,Connector − Imperfect − SpeechOrThoughtVerb,6,6,1.0,0.047,1.43
+BT0283,DIL,Connector − Interjection − SpeechOrThoughtVerb,6,6,1.0,0.047,1.43
+BT0284,DIL,Deictic − Colon − Incise,6,6,1.0,0.047,1.43
+BT0285,DIL,Deictic − Imperfect − Incise,6,6,1.0,0.047,1.43
+BT0286,DIL,Deictic − Incise − ThirdPerson,6,6,1.0,0.047,1.43
+BT0287,DIL,FamiliarLexicon+SpeechOrThoughtVerb − Connector,6,6,1.0,0.047,1.43
+BT0288,DIL,ThirdPerson − AttitudeVerb − FamiliarLexicon,6,6,1.0,0.047,1.43
+BT0289,DIL,ThirdPerson − Colon − FamiliarLexicon,6,6,1.0,0.047,1.43
+BT0290,DIL,ThirdPerson − Conditional − FamiliarLexicon,6,6,1.0,0.047,1.43
+BT0291,DIL,ThirdPerson − Connector − FamiliarLexicon,6,6,1.0,0.047,1.43
+BT0292,DIL,ThirdPerson − Exclamation − FamiliarLexicon,6,6,1.0,0.047,1.43
+BT0293,DIL,ThirdPerson − FamiliarLexicon − FirstSecondPerson,6,6,1.0,0.047,1.43
+BT0294,DIL,ThirdPerson − FamiliarLexicon − Incise,6,6,1.0,0.047,1.43
+BT0295,DIL,ThirdPerson − FamiliarLexicon − PronounOn,6,6,1.0,0.047,1.43
+BT0296,DIL,ThirdPerson − FamiliarLexicon − Question,6,6,1.0,0.047,1.43
+BT0297,DIL,ThirdPerson − FamiliarLexicon − SpeechOrThoughtVerb,6,6,1.0,0.047,1.43
+BT0298,DIL,ThirdPerson − FamiliarLexicon − SubordinatingSpeechVerb,6,6,1.0,0.047,1.43
+BT0299,DIL,AttitudeVerb+Exclamation,5,5,1.0,0.039,1.43
+BT0300,DIL,Colon − FamiliarLexicon,5,5,1.0,0.039,1.43
+BT0301,DIL,Connector − FamiliarLexicon,5,5,1.0,0.039,1.43
+BT0302,DIL,Connector+FamiliarLexicon,5,5,1.0,0.039,1.43
+BT0303,DIL,Deictic − FamiliarLexicon,5,5,1.0,0.039,1.43
+BT0304,DIL,Exclamation+Question,5,5,1.0,0.039,1.43
+BT0305,DIL,AttitudeVerb+Exclamation − Colon,5,5,1.0,0.039,1.43
+BT0306,DIL,AttitudeVerb+Exclamation − Conditional,5,5,1.0,0.039,1.43
+BT0307,DIL,AttitudeVerb+Exclamation − Connector,5,5,1.0,0.039,1.43
+BT0308,DIL,AttitudeVerb+Exclamation − Deictic,5,5,1.0,0.039,1.43
+BT0309,DIL,AttitudeVerb+Exclamation − FamiliarLexicon,5,5,1.0,0.039,1.43
+BT0310,DIL,AttitudeVerb+Exclamation − FirstSecondPerson,5,5,1.0,0.039,1.43
+BT0311,DIL,AttitudeVerb+Exclamation − Imperfect,5,5,1.0,0.039,1.43
+BT0312,DIL,AttitudeVerb+Exclamation − Incise,5,5,1.0,0.039,1.43
+BT0313,DIL,AttitudeVerb+Exclamation − PronounOn,5,5,1.0,0.039,1.43
+BT0314,DIL,AttitudeVerb+Exclamation − SpeechOrThoughtVerb,5,5,1.0,0.039,1.43
+BT0315,DIL,AttitudeVerb+Exclamation − SubordinatingSpeechVerb,5,5,1.0,0.039,1.43
+BT0316,DIL,AttitudeVerb+Exclamation − ThirdPerson,5,5,1.0,0.039,1.43
+BT0317,DIL,AttitudeVerb+Exclamation − WordSentence,5,5,1.0,0.039,1.43
+BT0318,DIL,Colon − Conditional − FamiliarLexicon,5,5,1.0,0.039,1.43
+BT0319,DIL,Colon − Exclamation − FamiliarLexicon,5,5,1.0,0.039,1.43
+BT0320,DIL,Colon − FamiliarLexicon − FirstSecondPerson,5,5,1.0,0.039,1.43
+BT0321,DIL,Colon − FamiliarLexicon − Imperfect,5,5,1.0,0.039,1.43
+BT0322,DIL,Colon − FamiliarLexicon − Incise,5,5,1.0,0.039,1.43
+BT0323,DIL,Colon − FamiliarLexicon − Interjection,5,5,1.0,0.039,1.43
+BT0324,DIL,Colon − FamiliarLexicon − PronounOn,5,5,1.0,0.039,1.43
+BT0325,DIL,Colon − FamiliarLexicon − Question,5,5,1.0,0.039,1.43
+BT0326,DIL,Colon − FamiliarLexicon − SpeechOrThoughtVerb,5,5,1.0,0.039,1.43
+BT0327,DIL,Colon − FamiliarLexicon − SubordinatingSpeechVerb,5,5,1.0,0.039,1.43
+BT0328,DIL,Colon − FamiliarLexicon − ThirdPerson,5,5,1.0,0.039,1.43
+BT0329,DIL,Colon − FamiliarLexicon − WordSentence,5,5,1.0,0.039,1.43
+BT0330,DIL,Connector − AttitudeVerb − FamiliarLexicon,5,5,1.0,0.039,1.43
+BT0331,DIL,Connector − Conditional − FamiliarLexicon,5,5,1.0,0.039,1.43
+BT0332,DIL,Connector − Deictic − SpeechOrThoughtVerb,5,5,1.0,0.039,1.43
+BT0333,DIL,Connector − Exclamation − FamiliarLexicon,5,5,1.0,0.039,1.43
+BT0334,DIL,Connector − FamiliarLexicon − FirstSecondPerson,5,5,1.0,0.039,1.43
+BT0335,DIL,Connector − FamiliarLexicon − Incise,5,5,1.0,0.039,1.43
+BT0336,DIL,Connector − FamiliarLexicon − Interjection,5,5,1.0,0.039,1.43
+BT0337,DIL,Connector − FamiliarLexicon − PronounOn,5,5,1.0,0.039,1.43
+BT0338,DIL,Connector − FamiliarLexicon − Question,5,5,1.0,0.039,1.43
+BT0339,DIL,Connector − FamiliarLexicon − SpeechOrThoughtVerb,5,5,1.0,0.039,1.43
+BT0340,DIL,Connector − FamiliarLexicon − SubordinatingSpeechVerb,5,5,1.0,0.039,1.43
+BT0341,DIL,Connector − FamiliarLexicon − ThirdPerson,5,5,1.0,0.039,1.43
+BT0342,DIL,Connector − FamiliarLexicon − WordSentence,5,5,1.0,0.039,1.43
+BT0343,DIL,Connector+FamiliarLexicon − Colon,5,5,1.0,0.039,1.43
+BT0344,DIL,Connector+FamiliarLexicon − Conditional,5,5,1.0,0.039,1.43
+BT0345,DIL,Connector+FamiliarLexicon − Exclamation,5,5,1.0,0.039,1.43
+BT0346,DIL,Connector+FamiliarLexicon − FirstSecondPerson,5,5,1.0,0.039,1.43
+BT0347,DIL,Connector+FamiliarLexicon − Imperfect,5,5,1.0,0.039,1.43
+BT0348,DIL,Connector+FamiliarLexicon − Incise,5,5,1.0,0.039,1.43
+BT0349,DIL,Connector+FamiliarLexicon − PronounOn,5,5,1.0,0.039,1.43
+BT0350,DIL,Connector+FamiliarLexicon − Question,5,5,1.0,0.039,1.43
+BT0351,DIL,Connector+FamiliarLexicon − SubordinatingSpeechVerb,5,5,1.0,0.039,1.43
+BT0352,DIL,Connector+FamiliarLexicon − ThirdPerson,5,5,1.0,0.039,1.43
+BT0353,DIL,Connector+FamiliarLexicon − WordSentence,5,5,1.0,0.039,1.43
+BT0354,DIL,Deictic − AttitudeVerb − Incise,5,5,1.0,0.039,1.43
+BT0355,DIL,Deictic − Conditional − FamiliarLexicon,5,5,1.0,0.039,1.43
+BT0356,DIL,Deictic − Connector − Incise,5,5,1.0,0.039,1.43
+BT0357,DIL,Deictic − Exclamation − FamiliarLexicon,5,5,1.0,0.039,1.43
+BT0358,DIL,Deictic − FamiliarLexicon − FirstSecondPerson,5,5,1.0,0.039,1.43
+BT0359,DIL,Deictic − FamiliarLexicon − Incise,5,5,1.0,0.039,1.43
+BT0360,DIL,Deictic − FamiliarLexicon − PronounOn,5,5,1.0,0.039,1.43
+BT0361,DIL,Deictic − FamiliarLexicon − Question,5,5,1.0,0.039,1.43
+BT0362,DIL,Deictic − FamiliarLexicon − SpeechOrThoughtVerb,5,5,1.0,0.039,1.43
+BT0363,DIL,Deictic − FamiliarLexicon − SubordinatingSpeechVerb,5,5,1.0,0.039,1.43
+BT0364,DIL,Deictic − FamiliarLexicon − WordSentence,5,5,1.0,0.039,1.43
+BT0365,DIL,Exclamation+Question − Colon,5,5,1.0,0.039,1.43
+BT0366,DIL,Exclamation+Question − Conditional,5,5,1.0,0.039,1.43
+BT0367,DIL,Exclamation+Question − Connector,5,5,1.0,0.039,1.43
+BT0368,DIL,Exclamation+Question − Deictic,5,5,1.0,0.039,1.43
+BT0369,DIL,Exclamation+Question − FamiliarLexicon,5,5,1.0,0.039,1.43
+BT0370,DIL,Exclamation+Question − FirstSecondPerson,5,5,1.0,0.039,1.43
+BT0371,DIL,Exclamation+Question − Imperfect,5,5,1.0,0.039,1.43
+BT0372,DIL,Exclamation+Question − Incise,5,5,1.0,0.039,1.43
+BT0373,DIL,Exclamation+Question − PronounOn,5,5,1.0,0.039,1.43
+BT0374,DIL,Exclamation+Question − SpeechOrThoughtVerb,5,5,1.0,0.039,1.43
+BT0375,DIL,Exclamation+Question − SubordinatingSpeechVerb,5,5,1.0,0.039,1.43
+BT0376,DIL,Exclamation+Question − ThirdPerson,5,5,1.0,0.039,1.43
+BT0377,DIL,Exclamation+Question − WordSentence,5,5,1.0,0.039,1.43
+BT0378,DIL,FamiliarLexicon+Interjection − Incise,5,5,1.0,0.039,1.43
+BT0379,DIL,ThirdPerson − Deictic − FamiliarLexicon,5,5,1.0,0.039,1.43
+BT0380,DIL,ThirdPerson − FamiliarLexicon − Imperfect,5,5,1.0,0.039,1.43
+BT0381,DIL,ThirdPerson − FamiliarLexicon − WordSentence,5,5,1.0,0.039,1.43
+BT0382,DIL,AttitudeVerb,24,25,0.96,0.186,1.37
+BT0383,DIL,AttitudeVerb − Conditional,24,25,0.96,0.186,1.37
+BT0384,DIL,AttitudeVerb − FirstSecondPerson,24,25,0.96,0.186,1.37
+BT0385,DIL,AttitudeVerb − Imperfect,24,25,0.96,0.186,1.37
+BT0386,DIL,AttitudeVerb − PronounOn,24,25,0.96,0.186,1.37
+BT0387,DIL,AttitudeVerb − SpeechOrThoughtVerb,24,25,0.96,0.186,1.37
+BT0388,DIL,AttitudeVerb − SubordinatingSpeechVerb,24,25,0.96,0.186,1.37
+BT0389,DIL,AttitudeVerb − ThirdPerson,24,25,0.96,0.186,1.37
+BT0390,DIL,AttitudeVerb − WordSentence,24,25,0.96,0.186,1.37
+BT0391,DIL,AttitudeVerb − Conditional − FirstSecondPerson,24,25,0.96,0.186,1.37
+BT0392,DIL,AttitudeVerb − Conditional − Imperfect,24,25,0.96,0.186,1.37
+BT0393,DIL,AttitudeVerb − Conditional − PronounOn,24,25,0.96,0.186,1.37
+BT0394,DIL,AttitudeVerb − Conditional − SpeechOrThoughtVerb,24,25,0.96,0.186,1.37
+BT0395,DIL,AttitudeVerb − Conditional − SubordinatingSpeechVerb,24,25,0.96,0.186,1.37
+BT0396,DIL,AttitudeVerb − Conditional − ThirdPerson,24,25,0.96,0.186,1.37
+BT0397,DIL,AttitudeVerb − Conditional − WordSentence,24,25,0.96,0.186,1.37
+BT0398,DIL,AttitudeVerb − FirstSecondPerson − Imperfect,24,25,0.96,0.186,1.37
+BT0399,DIL,AttitudeVerb − FirstSecondPerson − PronounOn,24,25,0.96,0.186,1.37
+BT0400,DIL,AttitudeVerb − FirstSecondPerson − SpeechOrThoughtVerb,24,25,0.96,0.186,1.37
+BT0401,DIL,AttitudeVerb − FirstSecondPerson − SubordinatingSpeechVerb,24,25,0.96,0.186,1.37
+BT0402,DIL,AttitudeVerb − FirstSecondPerson − ThirdPerson,24,25,0.96,0.186,1.37
+BT0403,DIL,AttitudeVerb − FirstSecondPerson − WordSentence,24,25,0.96,0.186,1.37
+BT0404,DIL,AttitudeVerb − Imperfect − PronounOn,24,25,0.96,0.186,1.37
+BT0405,DIL,AttitudeVerb − Imperfect − SpeechOrThoughtVerb,24,25,0.96,0.186,1.37
+BT0406,DIL,AttitudeVerb − Imperfect − SubordinatingSpeechVerb,24,25,0.96,0.186,1.37
+BT0407,DIL,AttitudeVerb − Imperfect − ThirdPerson,24,25,0.96,0.186,1.37
+BT0408,DIL,AttitudeVerb − Imperfect − WordSentence,24,25,0.96,0.186,1.37
+BT0409,DIL,AttitudeVerb − PronounOn − SpeechOrThoughtVerb,24,25,0.96,0.186,1.37
+BT0410,DIL,AttitudeVerb − PronounOn − SubordinatingSpeechVerb,24,25,0.96,0.186,1.37
+BT0411,DIL,AttitudeVerb − PronounOn − ThirdPerson,24,25,0.96,0.186,1.37
+BT0412,DIL,AttitudeVerb − PronounOn − WordSentence,24,25,0.96,0.186,1.37
+BT0413,DIL,AttitudeVerb − SpeechOrThoughtVerb − SubordinatingSpeechVerb,24,25,0.96,0.186,1.37
+BT0414,DIL,AttitudeVerb − SpeechOrThoughtVerb − ThirdPerson,24,25,0.96,0.186,1.37
+BT0415,DIL,AttitudeVerb − SpeechOrThoughtVerb − WordSentence,24,25,0.96,0.186,1.37
+BT0416,DIL,AttitudeVerb − SubordinatingSpeechVerb − ThirdPerson,24,25,0.96,0.186,1.37
+BT0417,DIL,AttitudeVerb − SubordinatingSpeechVerb − WordSentence,24,25,0.96,0.186,1.37
+BT0418,DIL,AttitudeVerb − ThirdPerson − WordSentence,24,25,0.96,0.186,1.37
+BT0419,DIL,AttitudeVerb − Colon,23,24,0.958,0.178,1.37
+BT0420,DIL,AttitudeVerb − Connector,23,24,0.958,0.178,1.37
+BT0421,DIL,AttitudeVerb − Incise,23,24,0.958,0.178,1.37
+BT0422,DIL,AttitudeVerb − Colon − Conditional,23,24,0.958,0.178,1.37
+BT0423,DIL,AttitudeVerb − Colon − FirstSecondPerson,23,24,0.958,0.178,1.37
+BT0424,DIL,AttitudeVerb − Colon − Imperfect,23,24,0.958,0.178,1.37
+BT0425,DIL,AttitudeVerb − Colon − PronounOn,23,24,0.958,0.178,1.37
+BT0426,DIL,AttitudeVerb − Colon − SpeechOrThoughtVerb,23,24,0.958,0.178,1.37
+BT0427,DIL,AttitudeVerb − Colon − SubordinatingSpeechVerb,23,24,0.958,0.178,1.37
+BT0428,DIL,AttitudeVerb − Colon − ThirdPerson,23,24,0.958,0.178,1.37
+BT0429,DIL,AttitudeVerb − Colon − WordSentence,23,24,0.958,0.178,1.37
+BT0430,DIL,AttitudeVerb − Conditional − Connector,23,24,0.958,0.178,1.37
+BT0431,DIL,AttitudeVerb − Conditional − Incise,23,24,0.958,0.178,1.37
+BT0432,DIL,AttitudeVerb − Connector − FirstSecondPerson,23,24,0.958,0.178,1.37
+BT0433,DIL,AttitudeVerb − Connector − Imperfect,23,24,0.958,0.178,1.37
+BT0434,DIL,AttitudeVerb − Connector − PronounOn,23,24,0.958,0.178,1.37
+BT0435,DIL,AttitudeVerb − Connector − SpeechOrThoughtVerb,23,24,0.958,0.178,1.37
+BT0436,DIL,AttitudeVerb − Connector − SubordinatingSpeechVerb,23,24,0.958,0.178,1.37
+BT0437,DIL,AttitudeVerb − Connector − ThirdPerson,23,24,0.958,0.178,1.37
+BT0438,DIL,AttitudeVerb − Connector − WordSentence,23,24,0.958,0.178,1.37
+BT0439,DIL,AttitudeVerb − FirstSecondPerson − Incise,23,24,0.958,0.178,1.37
+BT0440,DIL,AttitudeVerb − Imperfect − Incise,23,24,0.958,0.178,1.37
+BT0441,DIL,AttitudeVerb − Incise − PronounOn,23,24,0.958,0.178,1.37
+BT0442,DIL,AttitudeVerb − Incise − SpeechOrThoughtVerb,23,24,0.958,0.178,1.37
+BT0443,DIL,AttitudeVerb − Incise − SubordinatingSpeechVerb,23,24,0.958,0.178,1.37
+BT0444,DIL,AttitudeVerb − Incise − ThirdPerson,23,24,0.958,0.178,1.37
+BT0445,DIL,AttitudeVerb − Incise − WordSentence,23,24,0.958,0.178,1.37
+BT0446,DIL,AttitudeVerb − Deictic,22,23,0.957,0.171,1.36
+BT0447,DIL,AttitudeVerb − FamiliarLexicon,22,23,0.957,0.171,1.36
+BT0448,DIL,AttitudeVerb − Colon − Connector,22,23,0.957,0.171,1.36
+BT0449,DIL,AttitudeVerb − Colon − Incise,22,23,0.957,0.171,1.36
+BT0450,DIL,AttitudeVerb − Conditional − Deictic,22,23,0.957,0.171,1.36
+BT0451,DIL,AttitudeVerb − Conditional − FamiliarLexicon,22,23,0.957,0.171,1.36
+BT0452,DIL,AttitudeVerb − Connector − Deictic,22,23,0.957,0.171,1.36
+BT0453,DIL,AttitudeVerb − Connector − FamiliarLexicon,22,23,0.957,0.171,1.36
+BT0454,DIL,AttitudeVerb − Connector − Incise,22,23,0.957,0.171,1.36
+BT0455,DIL,AttitudeVerb − Deictic − FirstSecondPerson,22,23,0.957,0.171,1.36
+BT0456,DIL,AttitudeVerb − Deictic − Imperfect,22,23,0.957,0.171,1.36
+BT0457,DIL,AttitudeVerb − Deictic − PronounOn,22,23,0.957,0.171,1.36
+BT0458,DIL,AttitudeVerb − Deictic − SpeechOrThoughtVerb,22,23,0.957,0.171,1.36
+BT0459,DIL,AttitudeVerb − Deictic − SubordinatingSpeechVerb,22,23,0.957,0.171,1.36
+BT0460,DIL,AttitudeVerb − Deictic − ThirdPerson,22,23,0.957,0.171,1.36
+BT0461,DIL,AttitudeVerb − Deictic − WordSentence,22,23,0.957,0.171,1.36
+BT0462,DIL,AttitudeVerb − FamiliarLexicon − FirstSecondPerson,22,23,0.957,0.171,1.36
+BT0463,DIL,AttitudeVerb − FamiliarLexicon − Imperfect,22,23,0.957,0.171,1.36
+BT0464,DIL,AttitudeVerb − FamiliarLexicon − PronounOn,22,23,0.957,0.171,1.36
+BT0465,DIL,AttitudeVerb − FamiliarLexicon − SpeechOrThoughtVerb,22,23,0.957,0.171,1.36
+BT0466,DIL,AttitudeVerb − FamiliarLexicon − SubordinatingSpeechVerb,22,23,0.957,0.171,1.36
+BT0467,DIL,AttitudeVerb − FamiliarLexicon − ThirdPerson,22,23,0.957,0.171,1.36
+BT0468,DIL,AttitudeVerb − FamiliarLexicon − WordSentence,22,23,0.957,0.171,1.36
+BT0469,DIL,FamiliarLexicon − Incise,21,22,0.955,0.163,1.36
+BT0470,DIL,AttitudeVerb − Colon − Deictic,21,22,0.955,0.163,1.36
+BT0471,DIL,AttitudeVerb − Colon − FamiliarLexicon,21,22,0.955,0.163,1.36
+BT0472,DIL,AttitudeVerb − Deictic − FamiliarLexicon,21,22,0.955,0.163,1.36
+BT0473,DIL,AttitudeVerb − Deictic − Incise,21,22,0.955,0.163,1.36
+BT0474,DIL,AttitudeVerb − FamiliarLexicon − Incise,21,22,0.955,0.163,1.36
+BT0475,DIL,FamiliarLexicon − Conditional − Incise,21,22,0.955,0.163,1.36
+BT0476,DIL,FamiliarLexicon − Exclamation − Incise,21,22,0.955,0.163,1.36
+BT0477,DIL,FamiliarLexicon − FirstSecondPerson − Incise,21,22,0.955,0.163,1.36
+BT0478,DIL,FamiliarLexicon − Imperfect − Incise,21,22,0.955,0.163,1.36
+BT0479,DIL,FamiliarLexicon − Incise − PronounOn,21,22,0.955,0.163,1.36
+BT0480,DIL,FamiliarLexicon − Incise − Question,21,22,0.955,0.163,1.36
+BT0481,DIL,FamiliarLexicon − Incise − SubordinatingSpeechVerb,21,22,0.955,0.163,1.36
+BT0482,DIL,FamiliarLexicon − Incise − WordSentence,21,22,0.955,0.163,1.36
+BT0483,DIL,AttitudeVerb − Interjection,20,21,0.952,0.155,1.36
+BT0484,DIL,AttitudeVerb − Conditional − Interjection,20,21,0.952,0.155,1.36
+BT0485,DIL,AttitudeVerb − Connector − Interjection,20,21,0.952,0.155,1.36
+BT0486,DIL,AttitudeVerb − Deictic − Interjection,20,21,0.952,0.155,1.36
+BT0487,DIL,AttitudeVerb − FirstSecondPerson − Interjection,20,21,0.952,0.155,1.36
+BT0488,DIL,AttitudeVerb − Imperfect − Interjection,20,21,0.952,0.155,1.36
+BT0489,DIL,AttitudeVerb − Interjection − PronounOn,20,21,0.952,0.155,1.36
+BT0490,DIL,AttitudeVerb − Interjection − SpeechOrThoughtVerb,20,21,0.952,0.155,1.36
+BT0491,DIL,AttitudeVerb − Interjection − SubordinatingSpeechVerb,20,21,0.952,0.155,1.36
+BT0492,DIL,AttitudeVerb − Interjection − ThirdPerson,20,21,0.952,0.155,1.36
+BT0493,DIL,AttitudeVerb − Interjection − WordSentence,20,21,0.952,0.155,1.36
+BT0494,DIL,FamiliarLexicon − Deictic − ThirdPerson,20,21,0.952,0.155,1.36
+BT0495,DIL,AttitudeVerb − Exclamation,19,20,0.95,0.147,1.36
+BT0496,DIL,AttitudeVerb − Colon − Interjection,19,20,0.95,0.147,1.36
+BT0497,DIL,AttitudeVerb − Conditional − Exclamation,19,20,0.95,0.147,1.36
+BT0498,DIL,AttitudeVerb − Exclamation − FirstSecondPerson,19,20,0.95,0.147,1.36
+BT0499,DIL,AttitudeVerb − Exclamation − Imperfect,19,20,0.95,0.147,1.36
+BT0500,DIL,AttitudeVerb − Exclamation − PronounOn,19,20,0.95,0.147,1.36
+BT0501,DIL,AttitudeVerb − Exclamation − SpeechOrThoughtVerb,19,20,0.95,0.147,1.36
+BT0502,DIL,AttitudeVerb − Exclamation − SubordinatingSpeechVerb,19,20,0.95,0.147,1.36
+BT0503,DIL,AttitudeVerb − Exclamation − ThirdPerson,19,20,0.95,0.147,1.36
+BT0504,DIL,AttitudeVerb − Exclamation − WordSentence,19,20,0.95,0.147,1.36
+BT0505,DIL,AttitudeVerb − FamiliarLexicon − Interjection,19,20,0.95,0.147,1.36
+BT0506,DIL,AttitudeVerb − Incise − Interjection,19,20,0.95,0.147,1.36
+BT0507,DIL,FamiliarLexicon − AttitudeVerb − Incise,19,20,0.95,0.147,1.36
+BT0508,DIL,FamiliarLexicon − Deictic − Incise,19,20,0.95,0.147,1.36
+BT0509,DIL,AttitudeVerb − Colon − Exclamation,18,19,0.947,0.14,1.35
+BT0510,DIL,AttitudeVerb − Connector − Exclamation,18,19,0.947,0.14,1.35
+BT0511,DIL,AttitudeVerb − Exclamation − Incise,18,19,0.947,0.14,1.35
+BT0512,DIL,AttitudeVerb − Deictic − Exclamation,17,18,0.944,0.132,1.35
+BT0513,DIL,AttitudeVerb − Exclamation − FamiliarLexicon,17,18,0.944,0.132,1.35
+BT0514,DIL,AttitudeVerb − Exclamation − Interjection,17,18,0.944,0.132,1.35
+BT0515,DIL,FamiliarLexicon − Colon − Incise,17,18,0.944,0.132,1.35
+BT0516,DIL,FamiliarLexicon − Interjection − ThirdPerson,17,18,0.944,0.132,1.35
+BT0517,DIL,AttitudeVerb − Question,16,17,0.941,0.124,1.34
+BT0518,DIL,AttitudeVerb − Conditional − Question,16,17,0.941,0.124,1.34
+BT0519,DIL,AttitudeVerb − FirstSecondPerson − Question,16,17,0.941,0.124,1.34
+BT0520,DIL,AttitudeVerb − Imperfect − Question,16,17,0.941,0.124,1.34
+BT0521,DIL,AttitudeVerb − PronounOn − Question,16,17,0.941,0.124,1.34
+BT0522,DIL,AttitudeVerb − Question − SpeechOrThoughtVerb,16,17,0.941,0.124,1.34
+BT0523,DIL,AttitudeVerb − Question − SubordinatingSpeechVerb,16,17,0.941,0.124,1.34
+BT0524,DIL,AttitudeVerb − Question − ThirdPerson,16,17,0.941,0.124,1.34
+BT0525,DIL,AttitudeVerb − Question − WordSentence,16,17,0.941,0.124,1.34
+BT0526,DIL,FamiliarLexicon − Connector − Incise,16,17,0.941,0.124,1.34
+BT0527,DIL,FamiliarLexicon − Incise − Interjection,16,17,0.941,0.124,1.34
+BT0528,DIL,AttitudeVerb − Colon − Question,15,16,0.938,0.116,1.34
+BT0529,DIL,AttitudeVerb − Connector − Question,15,16,0.938,0.116,1.34
+BT0530,DIL,AttitudeVerb − Incise − Question,15,16,0.938,0.116,1.34
+BT0531,DIL,AttitudeVerb − Deictic − Question,14,15,0.933,0.109,1.33
+BT0532,DIL,AttitudeVerb − FamiliarLexicon − Question,14,15,0.933,0.109,1.33
+BT0533,DIL,AttitudeVerb − Interjection − Question,13,14,0.929,0.101,1.32
+BT0534,DIL,AttitudeVerb − Exclamation − Question,12,13,0.923,0.093,1.32
+BT0535,DIL,FamiliarLexicon − Incise − SpeechOrThoughtVerb,12,13,0.923,0.093,1.32
+BT0536,DIL,FamiliarLexicon − ThirdPerson,22,24,0.917,0.171,1.31
+BT0537,DIL,FamiliarLexicon − Conditional − ThirdPerson,22,24,0.917,0.171,1.31
+BT0538,DIL,FamiliarLexicon − Exclamation − ThirdPerson,22,24,0.917,0.171,1.31
+BT0539,DIL,FamiliarLexicon − FirstSecondPerson − ThirdPerson,22,24,0.917,0.171,1.31
+BT0540,DIL,FamiliarLexicon − Imperfect − ThirdPerson,22,24,0.917,0.171,1.31
+BT0541,DIL,FamiliarLexicon − PronounOn − ThirdPerson,22,24,0.917,0.171,1.31
+BT0542,DIL,FamiliarLexicon − Question − ThirdPerson,22,24,0.917,0.171,1.31
+BT0543,DIL,FamiliarLexicon − SubordinatingSpeechVerb − ThirdPerson,22,24,0.917,0.171,1.31
+BT0544,DIL,FamiliarLexicon − ThirdPerson − WordSentence,22,24,0.917,0.171,1.31
+BT0545,DIL,FamiliarLexicon − AttitudeVerb − ThirdPerson,20,22,0.909,0.155,1.3
+BT0546,DIL,FamiliarLexicon − Colon − ThirdPerson,18,20,0.9,0.14,1.28
+BT0547,DIL,SpeechOrThoughtVerb,9,10,0.9,0.07,1.28
+BT0548,DIL,SpeechOrThoughtVerb − AttitudeVerb,9,10,0.9,0.07,1.28
+BT0549,DIL,SpeechOrThoughtVerb − Conditional,9,10,0.9,0.07,1.28
+BT0550,DIL,SpeechOrThoughtVerb − Deictic,9,10,0.9,0.07,1.28
+BT0551,DIL,SpeechOrThoughtVerb − Exclamation,9,10,0.9,0.07,1.28
+BT0552,DIL,SpeechOrThoughtVerb − FirstSecondPerson,9,10,0.9,0.07,1.28
+BT0553,DIL,SpeechOrThoughtVerb − Imperfect,9,10,0.9,0.07,1.28
+BT0554,DIL,SpeechOrThoughtVerb − Incise,9,10,0.9,0.07,1.28
+BT0555,DIL,SpeechOrThoughtVerb − PronounOn,9,10,0.9,0.07,1.28
+BT0556,DIL,SpeechOrThoughtVerb − Question,9,10,0.9,0.07,1.28
+BT0557,DIL,SpeechOrThoughtVerb − SubordinatingSpeechVerb,9,10,0.9,0.07,1.28
+BT0558,DIL,SpeechOrThoughtVerb − ThirdPerson,9,10,0.9,0.07,1.28
+BT0559,DIL,SpeechOrThoughtVerb − WordSentence,9,10,0.9,0.07,1.28
+BT0560,DIL,SpeechOrThoughtVerb − AttitudeVerb − Conditional,9,10,0.9,0.07,1.28
+BT0561,DIL,SpeechOrThoughtVerb − AttitudeVerb − Deictic,9,10,0.9,0.07,1.28
+BT0562,DIL,SpeechOrThoughtVerb − AttitudeVerb − Exclamation,9,10,0.9,0.07,1.28
+BT0563,DIL,SpeechOrThoughtVerb − AttitudeVerb − FirstSecondPerson,9,10,0.9,0.07,1.28
+BT0564,DIL,SpeechOrThoughtVerb − AttitudeVerb − Imperfect,9,10,0.9,0.07,1.28
+BT0565,DIL,SpeechOrThoughtVerb − AttitudeVerb − Incise,9,10,0.9,0.07,1.28
+BT0566,DIL,SpeechOrThoughtVerb − AttitudeVerb − PronounOn,9,10,0.9,0.07,1.28
+BT0567,DIL,SpeechOrThoughtVerb − AttitudeVerb − Question,9,10,0.9,0.07,1.28
+BT0568,DIL,SpeechOrThoughtVerb − AttitudeVerb − SubordinatingSpeechVerb,9,10,0.9,0.07,1.28
+BT0569,DIL,SpeechOrThoughtVerb − AttitudeVerb − ThirdPerson,9,10,0.9,0.07,1.28
+BT0570,DIL,SpeechOrThoughtVerb − AttitudeVerb − WordSentence,9,10,0.9,0.07,1.28
+BT0571,DIL,SpeechOrThoughtVerb − Conditional − Deictic,9,10,0.9,0.07,1.28
+BT0572,DIL,SpeechOrThoughtVerb − Conditional − Exclamation,9,10,0.9,0.07,1.28
+BT0573,DIL,SpeechOrThoughtVerb − Conditional − FirstSecondPerson,9,10,0.9,0.07,1.28
+BT0574,DIL,SpeechOrThoughtVerb − Conditional − Imperfect,9,10,0.9,0.07,1.28
+BT0575,DIL,SpeechOrThoughtVerb − Conditional − Incise,9,10,0.9,0.07,1.28
+BT0576,DIL,SpeechOrThoughtVerb − Conditional − PronounOn,9,10,0.9,0.07,1.28
+BT0577,DIL,SpeechOrThoughtVerb − Conditional − Question,9,10,0.9,0.07,1.28
+BT0578,DIL,SpeechOrThoughtVerb − Conditional − SubordinatingSpeechVerb,9,10,0.9,0.07,1.28
+BT0579,DIL,SpeechOrThoughtVerb − Conditional − ThirdPerson,9,10,0.9,0.07,1.28
+BT0580,DIL,SpeechOrThoughtVerb − Conditional − WordSentence,9,10,0.9,0.07,1.28
+BT0581,DIL,SpeechOrThoughtVerb − Deictic − Exclamation,9,10,0.9,0.07,1.28
+BT0582,DIL,SpeechOrThoughtVerb − Deictic − FirstSecondPerson,9,10,0.9,0.07,1.28
+BT0583,DIL,SpeechOrThoughtVerb − Deictic − Imperfect,9,10,0.9,0.07,1.28
+BT0584,DIL,SpeechOrThoughtVerb − Deictic − Incise,9,10,0.9,0.07,1.28
+BT0585,DIL,SpeechOrThoughtVerb − Deictic − PronounOn,9,10,0.9,0.07,1.28
+BT0586,DIL,SpeechOrThoughtVerb − Deictic − Question,9,10,0.9,0.07,1.28
+BT0587,DIL,SpeechOrThoughtVerb − Deictic − SubordinatingSpeechVerb,9,10,0.9,0.07,1.28
+BT0588,DIL,SpeechOrThoughtVerb − Deictic − ThirdPerson,9,10,0.9,0.07,1.28
+BT0589,DIL,SpeechOrThoughtVerb − Deictic − WordSentence,9,10,0.9,0.07,1.28
+BT0590,DIL,SpeechOrThoughtVerb − Exclamation − FirstSecondPerson,9,10,0.9,0.07,1.28
+BT0591,DIL,SpeechOrThoughtVerb − Exclamation − Imperfect,9,10,0.9,0.07,1.28
+BT0592,DIL,SpeechOrThoughtVerb − Exclamation − Incise,9,10,0.9,0.07,1.28
+BT0593,DIL,SpeechOrThoughtVerb − Exclamation − PronounOn,9,10,0.9,0.07,1.28
+BT0594,DIL,SpeechOrThoughtVerb − Exclamation − Question,9,10,0.9,0.07,1.28
+BT0595,DIL,SpeechOrThoughtVerb − Exclamation − SubordinatingSpeechVerb,9,10,0.9,0.07,1.28
+BT0596,DIL,SpeechOrThoughtVerb − Exclamation − ThirdPerson,9,10,0.9,0.07,1.28
+BT0597,DIL,SpeechOrThoughtVerb − Exclamation − WordSentence,9,10,0.9,0.07,1.28
+BT0598,DIL,SpeechOrThoughtVerb − FirstSecondPerson − Imperfect,9,10,0.9,0.07,1.28
+BT0599,DIL,SpeechOrThoughtVerb − FirstSecondPerson − Incise,9,10,0.9,0.07,1.28
+BT0600,DIL,SpeechOrThoughtVerb − FirstSecondPerson − PronounOn,9,10,0.9,0.07,1.28
+BT0601,DIL,SpeechOrThoughtVerb − FirstSecondPerson − Question,9,10,0.9,0.07,1.28
+BT0602,DIL,SpeechOrThoughtVerb − FirstSecondPerson − SubordinatingSpeechVerb,9,10,0.9,0.07,1.28
+BT0603,DIL,SpeechOrThoughtVerb − FirstSecondPerson − ThirdPerson,9,10,0.9,0.07,1.28
+BT0604,DIL,SpeechOrThoughtVerb − FirstSecondPerson − WordSentence,9,10,0.9,0.07,1.28
+BT0605,DIL,SpeechOrThoughtVerb − Imperfect − Incise,9,10,0.9,0.07,1.28
+BT0606,DIL,SpeechOrThoughtVerb − Imperfect − PronounOn,9,10,0.9,0.07,1.28
+BT0607,DIL,SpeechOrThoughtVerb − Imperfect − Question,9,10,0.9,0.07,1.28
+BT0608,DIL,SpeechOrThoughtVerb − Imperfect − SubordinatingSpeechVerb,9,10,0.9,0.07,1.28
+BT0609,DIL,SpeechOrThoughtVerb − Imperfect − ThirdPerson,9,10,0.9,0.07,1.28
+BT0610,DIL,SpeechOrThoughtVerb − Imperfect − WordSentence,9,10,0.9,0.07,1.28
+BT0611,DIL,SpeechOrThoughtVerb − Incise − PronounOn,9,10,0.9,0.07,1.28
+BT0612,DIL,SpeechOrThoughtVerb − Incise − Question,9,10,0.9,0.07,1.28
+BT0613,DIL,SpeechOrThoughtVerb − Incise − SubordinatingSpeechVerb,9,10,0.9,0.07,1.28
+BT0614,DIL,SpeechOrThoughtVerb − Incise − ThirdPerson,9,10,0.9,0.07,1.28
+BT0615,DIL,SpeechOrThoughtVerb − Incise − WordSentence,9,10,0.9,0.07,1.28
+BT0616,DIL,SpeechOrThoughtVerb − PronounOn − Question,9,10,0.9,0.07,1.28
+BT0617,DIL,SpeechOrThoughtVerb − PronounOn − SubordinatingSpeechVerb,9,10,0.9,0.07,1.28
+BT0618,DIL,SpeechOrThoughtVerb − PronounOn − ThirdPerson,9,10,0.9,0.07,1.28
+BT0619,DIL,SpeechOrThoughtVerb − PronounOn − WordSentence,9,10,0.9,0.07,1.28
+BT0620,DIL,SpeechOrThoughtVerb − Question − SubordinatingSpeechVerb,9,10,0.9,0.07,1.28
+BT0621,DIL,SpeechOrThoughtVerb − Question − ThirdPerson,9,10,0.9,0.07,1.28
+BT0622,DIL,SpeechOrThoughtVerb − Question − WordSentence,9,10,0.9,0.07,1.28
+BT0623,DIL,SpeechOrThoughtVerb − SubordinatingSpeechVerb − ThirdPerson,9,10,0.9,0.07,1.28
+BT0624,DIL,SpeechOrThoughtVerb − SubordinatingSpeechVerb − WordSentence,9,10,0.9,0.07,1.28
+BT0625,DIL,SpeechOrThoughtVerb − ThirdPerson − WordSentence,9,10,0.9,0.07,1.28
+BT0626,DIL,FamiliarLexicon − Connector − ThirdPerson,17,19,0.895,0.132,1.28
+BT0627,DIL,Deictic,7,8,0.875,0.054,1.25
+BT0628,DIL,Deictic − Conditional,7,8,0.875,0.054,1.25
+BT0629,DIL,Deictic − Exclamation,7,8,0.875,0.054,1.25
+BT0630,DIL,Deictic − FirstSecondPerson,7,8,0.875,0.054,1.25
+BT0631,DIL,Deictic − PronounOn,7,8,0.875,0.054,1.25
+BT0632,DIL,Deictic − Question,7,8,0.875,0.054,1.25
+BT0633,DIL,Deictic − SpeechOrThoughtVerb,7,8,0.875,0.054,1.25
+BT0634,DIL,Deictic − SubordinatingSpeechVerb,7,8,0.875,0.054,1.25
+BT0635,DIL,Deictic − WordSentence,7,8,0.875,0.054,1.25
+BT0636,DIL,SpeechOrThoughtVerb − Colon,7,8,0.875,0.054,1.25
+BT0637,DIL,SpeechOrThoughtVerb − Interjection,7,8,0.875,0.054,1.25
+BT0638,DIL,Deictic − Conditional − Exclamation,7,8,0.875,0.054,1.25
+BT0639,DIL,Deictic − Conditional − FirstSecondPerson,7,8,0.875,0.054,1.25
+BT0640,DIL,Deictic − Conditional − PronounOn,7,8,0.875,0.054,1.25
+BT0641,DIL,Deictic − Conditional − Question,7,8,0.875,0.054,1.25
+BT0642,DIL,Deictic − Conditional − SpeechOrThoughtVerb,7,8,0.875,0.054,1.25
+BT0643,DIL,Deictic − Conditional − SubordinatingSpeechVerb,7,8,0.875,0.054,1.25
+BT0644,DIL,Deictic − Conditional − WordSentence,7,8,0.875,0.054,1.25
+BT0645,DIL,Deictic − Exclamation − FirstSecondPerson,7,8,0.875,0.054,1.25
+BT0646,DIL,Deictic − Exclamation − PronounOn,7,8,0.875,0.054,1.25
+BT0647,DIL,Deictic − Exclamation − Question,7,8,0.875,0.054,1.25
+BT0648,DIL,Deictic − Exclamation − SpeechOrThoughtVerb,7,8,0.875,0.054,1.25
+BT0649,DIL,Deictic − Exclamation − SubordinatingSpeechVerb,7,8,0.875,0.054,1.25
+BT0650,DIL,Deictic − Exclamation − WordSentence,7,8,0.875,0.054,1.25
+BT0651,DIL,Deictic − FirstSecondPerson − PronounOn,7,8,0.875,0.054,1.25
+BT0652,DIL,Deictic − FirstSecondPerson − Question,7,8,0.875,0.054,1.25
+BT0653,DIL,Deictic − FirstSecondPerson − SpeechOrThoughtVerb,7,8,0.875,0.054,1.25
+BT0654,DIL,Deictic − FirstSecondPerson − SubordinatingSpeechVerb,7,8,0.875,0.054,1.25
+BT0655,DIL,Deictic − FirstSecondPerson − WordSentence,7,8,0.875,0.054,1.25
+BT0656,DIL,Deictic − PronounOn − Question,7,8,0.875,0.054,1.25
+BT0657,DIL,Deictic − PronounOn − SpeechOrThoughtVerb,7,8,0.875,0.054,1.25
+BT0658,DIL,Deictic − PronounOn − SubordinatingSpeechVerb,7,8,0.875,0.054,1.25
+BT0659,DIL,Deictic − PronounOn − WordSentence,7,8,0.875,0.054,1.25
+BT0660,DIL,Deictic − Question − SpeechOrThoughtVerb,7,8,0.875,0.054,1.25
+BT0661,DIL,Deictic − Question − SubordinatingSpeechVerb,7,8,0.875,0.054,1.25
+BT0662,DIL,Deictic − Question − WordSentence,7,8,0.875,0.054,1.25
+BT0663,DIL,Deictic − SpeechOrThoughtVerb − SubordinatingSpeechVerb,7,8,0.875,0.054,1.25
+BT0664,DIL,Deictic − SpeechOrThoughtVerb − WordSentence,7,8,0.875,0.054,1.25
+BT0665,DIL,Deictic − SubordinatingSpeechVerb − WordSentence,7,8,0.875,0.054,1.25
+BT0666,DIL,SpeechOrThoughtVerb − AttitudeVerb − Colon,7,8,0.875,0.054,1.25
+BT0667,DIL,SpeechOrThoughtVerb − AttitudeVerb − Interjection,7,8,0.875,0.054,1.25
+BT0668,DIL,SpeechOrThoughtVerb − Colon − Conditional,7,8,0.875,0.054,1.25
+BT0669,DIL,SpeechOrThoughtVerb − Colon − Deictic,7,8,0.875,0.054,1.25
+BT0670,DIL,SpeechOrThoughtVerb − Colon − Exclamation,7,8,0.875,0.054,1.25
+BT0671,DIL,SpeechOrThoughtVerb − Colon − FirstSecondPerson,7,8,0.875,0.054,1.25
+BT0672,DIL,SpeechOrThoughtVerb − Colon − Imperfect,7,8,0.875,0.054,1.25
+BT0673,DIL,SpeechOrThoughtVerb − Colon − Incise,7,8,0.875,0.054,1.25
+BT0674,DIL,SpeechOrThoughtVerb − Colon − PronounOn,7,8,0.875,0.054,1.25
+BT0675,DIL,SpeechOrThoughtVerb − Colon − Question,7,8,0.875,0.054,1.25
+BT0676,DIL,SpeechOrThoughtVerb − Colon − SubordinatingSpeechVerb,7,8,0.875,0.054,1.25
+BT0677,DIL,SpeechOrThoughtVerb − Colon − ThirdPerson,7,8,0.875,0.054,1.25
+BT0678,DIL,SpeechOrThoughtVerb − Colon − WordSentence,7,8,0.875,0.054,1.25
+BT0679,DIL,SpeechOrThoughtVerb − Conditional − Interjection,7,8,0.875,0.054,1.25
+BT0680,DIL,SpeechOrThoughtVerb − Deictic − Interjection,7,8,0.875,0.054,1.25
+BT0681,DIL,SpeechOrThoughtVerb − Exclamation − Interjection,7,8,0.875,0.054,1.25
+BT0682,DIL,SpeechOrThoughtVerb − FirstSecondPerson − Interjection,7,8,0.875,0.054,1.25
+BT0683,DIL,SpeechOrThoughtVerb − Imperfect − Interjection,7,8,0.875,0.054,1.25
+BT0684,DIL,SpeechOrThoughtVerb − Incise − Interjection,7,8,0.875,0.054,1.25
+BT0685,DIL,SpeechOrThoughtVerb − Interjection − PronounOn,7,8,0.875,0.054,1.25
+BT0686,DIL,SpeechOrThoughtVerb − Interjection − Question,7,8,0.875,0.054,1.25
+BT0687,DIL,SpeechOrThoughtVerb − Interjection − SubordinatingSpeechVerb,7,8,0.875,0.054,1.25
+BT0688,DIL,SpeechOrThoughtVerb − Interjection − ThirdPerson,7,8,0.875,0.054,1.25
+BT0689,DIL,SpeechOrThoughtVerb − Interjection − WordSentence,7,8,0.875,0.054,1.25
+BT0690,DIL,FamiliarLexicon − Deictic,20,23,0.87,0.155,1.24
+BT0691,DIL,FamiliarLexicon − Conditional − Deictic,20,23,0.87,0.155,1.24
+BT0692,DIL,FamiliarLexicon − Deictic − Exclamation,20,23,0.87,0.155,1.24
+BT0693,DIL,FamiliarLexicon − Deictic − FirstSecondPerson,20,23,0.87,0.155,1.24
+BT0694,DIL,FamiliarLexicon − Deictic − Imperfect,20,23,0.87,0.155,1.24
+BT0695,DIL,FamiliarLexicon − Deictic − PronounOn,20,23,0.87,0.155,1.24
+BT0696,DIL,FamiliarLexicon − Deictic − Question,20,23,0.87,0.155,1.24
+BT0697,DIL,FamiliarLexicon − Deictic − SubordinatingSpeechVerb,20,23,0.87,0.155,1.24
+BT0698,DIL,FamiliarLexicon − Deictic − WordSentence,20,23,0.87,0.155,1.24
+BT0699,DIL,FamiliarLexicon − SpeechOrThoughtVerb − ThirdPerson,13,15,0.867,0.101,1.24
+BT0700,DIL,Exclamation − Incise − Interjection,19,22,0.864,0.147,1.23
+BT0701,DIL,FamiliarLexicon − AttitudeVerb − Deictic,19,22,0.864,0.147,1.23
+BT0702,DIL,Deictic − Colon,6,7,0.857,0.047,1.22
+BT0703,DIL,Deictic − Imperfect,6,7,0.857,0.047,1.22
+BT0704,DIL,Deictic − ThirdPerson,6,7,0.857,0.047,1.22
+BT0705,DIL,SpeechOrThoughtVerb − Connector,6,7,0.857,0.047,1.22
+BT0706,DIL,ThirdPerson − Incise,6,7,0.857,0.047,1.22
+BT0707,DIL,Deictic − Colon − Conditional,6,7,0.857,0.047,1.22
+BT0708,DIL,Deictic − Colon − Exclamation,6,7,0.857,0.047,1.22
+BT0709,DIL,Deictic − Colon − FirstSecondPerson,6,7,0.857,0.047,1.22
+BT0710,DIL,Deictic − Colon − PronounOn,6,7,0.857,0.047,1.22
+BT0711,DIL,Deictic − Colon − Question,6,7,0.857,0.047,1.22
+BT0712,DIL,Deictic − Colon − SpeechOrThoughtVerb,6,7,0.857,0.047,1.22
+BT0713,DIL,Deictic − Colon − SubordinatingSpeechVerb,6,7,0.857,0.047,1.22
+BT0714,DIL,Deictic − Colon − WordSentence,6,7,0.857,0.047,1.22
+BT0715,DIL,Deictic − Conditional − Imperfect,6,7,0.857,0.047,1.22
+BT0716,DIL,Deictic − Conditional − ThirdPerson,6,7,0.857,0.047,1.22
+BT0717,DIL,Deictic − Exclamation − Imperfect,6,7,0.857,0.047,1.22
+BT0718,DIL,Deictic − Exclamation − ThirdPerson,6,7,0.857,0.047,1.22
+BT0719,DIL,Deictic − FirstSecondPerson − Imperfect,6,7,0.857,0.047,1.22
+BT0720,DIL,Deictic − FirstSecondPerson − ThirdPerson,6,7,0.857,0.047,1.22
+BT0721,DIL,Deictic − Imperfect − PronounOn,6,7,0.857,0.047,1.22
+BT0722,DIL,Deictic − Imperfect − Question,6,7,0.857,0.047,1.22
+BT0723,DIL,Deictic − Imperfect − SpeechOrThoughtVerb,6,7,0.857,0.047,1.22
+BT0724,DIL,Deictic − Imperfect − SubordinatingSpeechVerb,6,7,0.857,0.047,1.22
+BT0725,DIL,Deictic − Imperfect − ThirdPerson,6,7,0.857,0.047,1.22
+BT0726,DIL,Deictic − Imperfect − WordSentence,6,7,0.857,0.047,1.22
+BT0727,DIL,Deictic − PronounOn − ThirdPerson,6,7,0.857,0.047,1.22
+BT0728,DIL,Deictic − Question − ThirdPerson,6,7,0.857,0.047,1.22
+BT0729,DIL,Deictic − SpeechOrThoughtVerb − ThirdPerson,6,7,0.857,0.047,1.22
+BT0730,DIL,Deictic − SubordinatingSpeechVerb − ThirdPerson,6,7,0.857,0.047,1.22
+BT0731,DIL,Deictic − ThirdPerson − WordSentence,6,7,0.857,0.047,1.22
+BT0732,DIL,SpeechOrThoughtVerb − AttitudeVerb − Connector,6,7,0.857,0.047,1.22
+BT0733,DIL,SpeechOrThoughtVerb − Colon − Interjection,6,7,0.857,0.047,1.22
+BT0734,DIL,SpeechOrThoughtVerb − Conditional − Connector,6,7,0.857,0.047,1.22
+BT0735,DIL,SpeechOrThoughtVerb − Connector − Deictic,6,7,0.857,0.047,1.22
+BT0736,DIL,SpeechOrThoughtVerb − Connector − Exclamation,6,7,0.857,0.047,1.22
+BT0737,DIL,SpeechOrThoughtVerb − Connector − FirstSecondPerson,6,7,0.857,0.047,1.22
+BT0738,DIL,SpeechOrThoughtVerb − Connector − Imperfect,6,7,0.857,0.047,1.22
+BT0739,DIL,SpeechOrThoughtVerb − Connector − Incise,6,7,0.857,0.047,1.22
+BT0740,DIL,SpeechOrThoughtVerb − Connector − PronounOn,6,7,0.857,0.047,1.22
+BT0741,DIL,SpeechOrThoughtVerb − Connector − Question,6,7,0.857,0.047,1.22
+BT0742,DIL,SpeechOrThoughtVerb − Connector − SubordinatingSpeechVerb,6,7,0.857,0.047,1.22
+BT0743,DIL,SpeechOrThoughtVerb − Connector − ThirdPerson,6,7,0.857,0.047,1.22
+BT0744,DIL,SpeechOrThoughtVerb − Connector − WordSentence,6,7,0.857,0.047,1.22
+BT0745,DIL,ThirdPerson − AttitudeVerb − Incise,6,7,0.857,0.047,1.22
+BT0746,DIL,ThirdPerson − Colon − Incise,6,7,0.857,0.047,1.22
+BT0747,DIL,ThirdPerson − Conditional − Incise,6,7,0.857,0.047,1.22
+BT0748,DIL,ThirdPerson − Connector − Incise,6,7,0.857,0.047,1.22
+BT0749,DIL,ThirdPerson − Exclamation − Incise,6,7,0.857,0.047,1.22
+BT0750,DIL,ThirdPerson − FirstSecondPerson − Incise,6,7,0.857,0.047,1.22
+BT0751,DIL,ThirdPerson − Incise − PronounOn,6,7,0.857,0.047,1.22
+BT0752,DIL,ThirdPerson − Incise − Question,6,7,0.857,0.047,1.22
+BT0753,DIL,ThirdPerson − Incise − SpeechOrThoughtVerb,6,7,0.857,0.047,1.22
+BT0754,DIL,ThirdPerson − Incise − SubordinatingSpeechVerb,6,7,0.857,0.047,1.22
+BT0755,DIL,FamiliarLexicon − Interjection,17,20,0.85,0.132,1.21
+BT0756,DIL,FamiliarLexicon − Conditional − Interjection,17,20,0.85,0.132,1.21
+BT0757,DIL,FamiliarLexicon − Exclamation − Interjection,17,20,0.85,0.132,1.21
+BT0758,DIL,FamiliarLexicon − FirstSecondPerson − Interjection,17,20,0.85,0.132,1.21
+BT0759,DIL,FamiliarLexicon − Imperfect − Interjection,17,20,0.85,0.132,1.21
+BT0760,DIL,FamiliarLexicon − Interjection − PronounOn,17,20,0.85,0.132,1.21
+BT0761,DIL,FamiliarLexicon − Interjection − Question,17,20,0.85,0.132,1.21
+BT0762,DIL,FamiliarLexicon − Interjection − SubordinatingSpeechVerb,17,20,0.85,0.132,1.21
+BT0763,DIL,FamiliarLexicon − Interjection − WordSentence,17,20,0.85,0.132,1.21
+BT0764,DIRECT,Exclamation+Incise,6,6,1.0,0.115,3.54
+BT0765,DIRECT,Incise+Interjection,6,6,1.0,0.115,3.54
+BT0766,DIRECT,Exclamation+Incise − AttitudeVerb,6,6,1.0,0.115,3.54
+BT0767,DIRECT,Exclamation+Incise − Colon,6,6,1.0,0.115,3.54
+BT0768,DIRECT,Exclamation+Incise − Conditional,6,6,1.0,0.115,3.54
+BT0769,DIRECT,Exclamation+Incise − Connector,6,6,1.0,0.115,3.54
+BT0770,DIRECT,Exclamation+Incise − Deictic,6,6,1.0,0.115,3.54
+BT0771,DIRECT,Exclamation+Incise − FamiliarLexicon,6,6,1.0,0.115,3.54
+BT0772,DIRECT,Exclamation+Incise − FirstSecondPerson,6,6,1.0,0.115,3.54
+BT0773,DIRECT,Exclamation+Incise − Imperfect,6,6,1.0,0.115,3.54
+BT0774,DIRECT,Exclamation+Incise − PronounOn,6,6,1.0,0.115,3.54
+BT0775,DIRECT,Exclamation+Incise − Question,6,6,1.0,0.115,3.54
+BT0776,DIRECT,Exclamation+Incise − SpeechOrThoughtVerb,6,6,1.0,0.115,3.54
+BT0777,DIRECT,Exclamation+Incise − SubordinatingSpeechVerb,6,6,1.0,0.115,3.54
+BT0778,DIRECT,Exclamation+Incise − ThirdPerson,6,6,1.0,0.115,3.54
+BT0779,DIRECT,Exclamation+Incise − WordSentence,6,6,1.0,0.115,3.54
+BT0780,DIRECT,Incise+Interjection − AttitudeVerb,6,6,1.0,0.115,3.54
+BT0781,DIRECT,Incise+Interjection − Colon,6,6,1.0,0.115,3.54
+BT0782,DIRECT,Incise+Interjection − Conditional,6,6,1.0,0.115,3.54
+BT0783,DIRECT,Incise+Interjection − Connector,6,6,1.0,0.115,3.54
+BT0784,DIRECT,Incise+Interjection − FirstSecondPerson,6,6,1.0,0.115,3.54
+BT0785,DIRECT,Incise+Interjection − Imperfect,6,6,1.0,0.115,3.54
+BT0786,DIRECT,Incise+Interjection − PronounOn,6,6,1.0,0.115,3.54
+BT0787,DIRECT,Incise+Interjection − SpeechOrThoughtVerb,6,6,1.0,0.115,3.54
+BT0788,DIRECT,Incise+Interjection − SubordinatingSpeechVerb,6,6,1.0,0.115,3.54
+BT0789,DIRECT,Incise+Interjection − ThirdPerson,6,6,1.0,0.115,3.54
+BT0790,DIRECT,Incise+Interjection − WordSentence,6,6,1.0,0.115,3.54
+BT0791,DIRECT,Incise+Interjection − Deictic,5,5,1.0,0.096,3.54
+BT0792,DIRECT,Incise+Interjection − FamiliarLexicon,5,5,1.0,0.096,3.54
+BT0793,DIRECT,Incise − AttitudeVerb − FamiliarLexicon,16,18,0.889,0.308,3.15
+BT0794,DIRECT,Incise − AttitudeVerb,19,22,0.864,0.365,3.06
+BT0795,DIRECT,Incise − AttitudeVerb − Colon,19,22,0.864,0.365,3.06
+BT0796,DIRECT,Incise − AttitudeVerb − Conditional,19,22,0.864,0.365,3.06
+BT0797,DIRECT,Incise − AttitudeVerb − Connector,19,22,0.864,0.365,3.06
+BT0798,DIRECT,Incise − AttitudeVerb − Imperfect,19,22,0.864,0.365,3.06
+BT0799,DIRECT,Incise − AttitudeVerb − PronounOn,19,22,0.864,0.365,3.06
+BT0800,DIRECT,Incise − AttitudeVerb − SpeechOrThoughtVerb,19,22,0.864,0.365,3.06
+BT0801,DIRECT,Incise − AttitudeVerb − SubordinatingSpeechVerb,19,22,0.864,0.365,3.06
+BT0802,DIRECT,Incise − AttitudeVerb − WordSentence,19,22,0.864,0.365,3.06
+BT0803,DIRECT,Incise − AttitudeVerb − Deictic,18,21,0.857,0.346,3.03
+BT0804,DIRECT,Incise − AttitudeVerb − FirstSecondPerson,18,21,0.857,0.346,3.03
+BT0805,DIRECT,Incise − AttitudeVerb − ThirdPerson,18,21,0.857,0.346,3.03

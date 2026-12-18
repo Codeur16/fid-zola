@@ -1,0 +1,98 @@
+{
+ "id": "B-0027",
+ "legacy_number": "082",
+ "legacy_header": "CoT- exemple 082 (La bête humaine, p. 653)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "653",
+ "source_reference": "P.653",
+ "paragraph_id": "LaBeteHumaine_X2e99211f",
+ "text": "Jacques s’était arrêté, surpris. Cinq minutes seulement ! comme se serait long, d’attendre une demi-heure !",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "cinq minutes",
+  "end": "demi-heure"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 32,
+   "text": "Jacques s’était arrêté, surpris.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 33,
+   "char_end": 57,
+   "text": "Cinq minutes seulement !",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 58,
+   "char_end": 107,
+   "text": "comme se serait long, d’attendre une demi-heure !",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Jacques",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [
+  "Conditional",
+  "Exclamation"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Exclamation",
+   "cue": "Modalité exclamative"
+  },
+  {
+   "type": "Conditional",
+   "cue": "Temps verbal : conditionnel"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Jacques)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Tonalité pathétique",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une phrase décrivant une réaction de surprise est suivie, sans verbe introducteur, ni guillemets, ni tirets, d’exclamation aux temps et aux personnes transposés, alors il s’agit probablement du DIL"
+  },
+  {
+   "id": "R2",
+   "text": "Si une modalité exclamative formule un constat, alors elle fait entendre la réaction immédiate du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si le conditionnel exprime un futur dans le passé, alors il fait entendre l’anticipation du personnage."
+  },
+  {
+   "id": "R4",
+   "text": "Si un personnage trouve interminable une attente courte, alors le passage peut produire une tonalité pathétique."
+  }
+ ],
+ "reasoning": [
+  "« Jacques s’était, surpris » : le narrateur décrit le geste et l’émotion du personnage. Cette partie relève du récit.",
+  "« Cinq minutes seulement ! » : l’exclamation nominale fait entendre directement sa réaction. C’est le début du DIL.",
+  "« serait » : le conditionnel est transposé.",
+  "« seulement » : l’adverbe exprime la déception de Jacques, qui attendait un moment plus avancé.",
+  "« comme ce serait long, d’attendre une demi-heure ! » : l’exclamation anticipe l’attente à venir. La disproportion entre « cinq minutes » et « une demi-heure » traduit son impatience."
+ ],
+ "expert_answer": "DIL de « cinq minutes » à « une demi-heure ! ». On entend la réaction impatiente de Jacques à travers la voix du narrateur, avec une tonalité pathétique.",
+ "conversion_notes": []
+}

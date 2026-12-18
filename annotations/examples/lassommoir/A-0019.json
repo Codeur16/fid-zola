@@ -1,0 +1,93 @@
+{
+ "id": "A-0019",
+ "legacy_number": "057",
+ "legacy_header": "CoT- exemple 057 ( L’Assommoir, p.359)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "359",
+ "source_reference": "L.A., P.359",
+ "paragraph_id": "LAssommoir_X62617714",
+ "text": "Lorsqu’elle arriva chez les Goujet, où elle tenait à aller elle-même, son panier lui avait tellement cassé les bras, qu’elle étouffa pendant deux bonnes minutes. On ne sait pas comme le linge pèse, surtout quand il y a des draps.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "On ne sait",
+  "end": "des draps"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 161,
+   "text": "Lorsqu’elle arriva chez les Goujet, où elle tenait à aller elle-même, son panier lui avait tellement cassé les bras, qu’elle étouffa pendant deux bonnes minutes.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 162,
+   "char_end": 229,
+   "text": "On ne sait pas comme le linge pèse, surtout quand il y a des draps.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Gervaise",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "PronounOn",
+   "form": "On",
+   "char_start": 162
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Gervaise)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Oralité",
+  "plainte",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une phrase décrivant une sensation ou une réaction du personnage est suivie, sans verbe introducteur, ni guillemets, ni tirets, d’un propos exprimant son ressenti, alors il s’agit probablement du DIL"
+  },
+  {
+   "id": "R2",
+   "text": "Si le temps du passage n’est pas le passé, alors que le récit est au passé, alors il y a non transposition des temps, c’est-à-dire discordance énonciative : le passage garde le temps du personnage et signale sa voix."
+  },
+  {
+   "id": "R3",
+   "text": "Si un « on » généralisant, avec un verbe au présent de vérité générale, exprime une expérience vécue par le personnage, alors il fait entendre sa voix et non celle du narrateur."
+  },
+  {
+   "id": "R4",
+   "text": "Si le vocabulaire est familier « comme pour combien » et la syntaxe orale, alors le DIL produit un effet d’oralité."
+  },
+  {
+   "id": "R5",
+   "text": "Si un personnage se plaint d’une peine physique en la généralisant, avec une précision concrète (des draps), alors le passage peut produire un effet plaintif."
+  }
+ ],
+ "reasoning": [
+  "« Lorsqu’elle arriva… elle étouffa pendant deux bonnes minutes » : le narrateur raconte l’arrivée et l’essoufflement de Gervaise au passé simple et au plus-que-parfait. Cette partie relève du récit.",
+  "« On ne sait pas comme le linge pèse » : le verbe passe brusquement au présent, sans transition. Cette discordance avec le temps du récit est l’indice principal : c’est le début du DIL",
+  "« ne sait, pèse, il y a » : les temps ne sont pas transposés. Au DD, la phrase serait inchangée. Le DIL se distingue donc DD par le contexte et l’absence de marques typographiques.",
+  "« on » le pronom part de l’expérience de Gervaise et l’élargit à tous ceux qui portent du linge. Il rapporte la plainte de Gervaise d’une vérité générale.",
+  "« comme le linge pèse » : la tournure familière imite le parler spontané du personnage",
+  "« surtout quand il y a des draps » : la précision concrète vient de l’expérience de la blanchisseuse. Le narrateur ne commente pas ce jugement",
+  "Le contraste entre la narration au passé et la plainte au présent donne au passage son ton plaintif et sa familiarité."
+ ],
+ "expert_answer": "DIL de « On ne sait » à « des draps ». On entend la plainte de Gervaise, marquée par la non transposition du présent, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

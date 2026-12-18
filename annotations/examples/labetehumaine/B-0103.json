@@ -1,0 +1,65 @@
+{
+ "id": "B-0103",
+ "legacy_number": "378",
+ "legacy_header": "CoT- exemple 378 (La Bête humaine, p.85)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "85",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xb9a35857",
+ "text": "Le fardier était passé, on entendait s’éloigner les secousses profondes des roues dans les ornières. Alors, elle revint à sa préoccupation constante, à l’idée de la santé, chez les autres autant que chez elle.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 100,
+   "text": "Le fardier était passé, on entendait s’éloigner les secousses profondes des roues dans les ornières.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 101,
+   "char_end": 209,
+   "text": "Alors, elle revint à sa préoccupation constante, à l’idée de la santé, chez les autres autant que chez elle.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "transition narrative entre deux moments de la conversation",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans question, exclamation, interjection ni lexique familier, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un passage annonce le sujet d’une conversation (« sa préoccupation constante ») sans en rapporter les phrases, alors il s’agit d’un résumé du narrateur et non du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si le pronom « on » désigne simplement les témoins d’une perception, dans une description, alors il ne fait pas entendre la voix d’un personnage."
+  }
+ ],
+ "reasoning": [
+  "« était passé » : le plus-que-parfait clôt un événement de l’extérieur.",
+  "« on entendait » : le « on » et l’imparfait décrivent une perception sonore, sans jugement ni émotion d’un personnage.",
+  "« Alors, elle revint » : le connecteur et le passé simple organisent la chronologie du récit.",
+  "« à sa préoccupation constante » : le narrateur résume le thème des propos de la mère de Flore sans les rapporter ; les paroles elles-mêmes viendront ensuite.",
+  "Aucune question, exclamation ni interjection n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, qui résume le sujet de la conversation sans rapporter les paroles.",
+ "conversion_notes": []
+}

@@ -1,0 +1,104 @@
+{
+ "id": "B-0009",
+ "legacy_number": "035",
+ "legacy_header": "CoT- exemple 035 (La bête humaine, p.489)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "489",
+ "source_reference": "P.489",
+ "paragraph_id": "LaBeteHumaine_Xa61324f2",
+ "text": "Puis, cela lui ayant paru extrêmement dangereux, il avait imaginé d’aller à l’autre bout du Havre, sans sa casquette d’uniforme, acheter n’importe quoi. Seulement, ne s’étonnerait-on pas de le voir, pour un petit objet, remuer une si grosse somme ?",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Seulement",
+  "end": "grosse somme"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 152,
+   "text": "Puis, cela lui ayant paru extrêmement dangereux, il avait imaginé d’aller à l’autre bout du Havre, sans sa casquette d’uniforme, acheter n’importe quoi.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 153,
+   "char_end": 248,
+   "text": "Seulement, ne s’étonnerait-on pas de le voir, pour un petit objet, remuer une si grosse somme ?",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Roubaud",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Connector",
+   "form": "Seulement",
+   "char_start": 153
+  }
+ ],
+ "mark_types_shown": [
+  "Conditional",
+  "Question",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Question",
+   "cue": "Phrase interrogative directe, avec inversion du sujet"
+  },
+  {
+   "type": "Conditional",
+   "cue": "Temps verbal : conditionnel présent"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Roubaud)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Mise en scène de l’inquiétude du personnage",
+  "Question rhétorique",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une phrase interrogative directe, sans verbe introducteur, ni guillemets ni tirets, apparaît à la 3e personne et au conditionnel dans un récit au passé, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un connecteur d’opposition ouvre une phrase qui conteste ce qui précède, alors le passage rend l’objection que le personnage se fait à lui-même."
+  },
+  {
+   "id": "R3",
+   "text": "Si un pronom indéfini désigne les autres tels que le personnage les imagine, alors il signale son point de vue."
+  },
+  {
+   "id": "R4",
+   "text": "Si des adjectifs appréciatifs « petit, si grosse » évaluent une situation, alors ils font entendre le jugement du personnage et non celui du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« puis, cela lui ayant…quoi » : le narrateur rapporte le projet du personnage. « il avait imaginé » est suivi d’un infinitif, donc d’une construction de DI.",
+  "« seulement » : le connecteur marque une rupture. Il oppose au projet une difficulté, et c’est la pensée du personnage qui se corrige. C’est le début du DIL",
+  "« ne s’étonnerait-on pas de le voir » : la phrase est une question sans verbe introducteur comme « se demanda.",
+  "« on » : ce pronom désigne des personnes qui pourraient le remarquer.",
+  "« ? » : la question est une interrogation anxieuse, car le personnage connaît déjà la réponse."
+ ],
+ "expert_answer": "DIL de « seulement…une si grosse somme ? ». On entend l’inquiétude du personnage, qui se demande si son achat n’éveillera pas les soupçons, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

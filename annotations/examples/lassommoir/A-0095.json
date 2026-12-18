@@ -1,0 +1,79 @@
+{
+ "id": "A-0095",
+ "legacy_number": "392",
+ "legacy_header": "CoT- exemple 392 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X41f93e6c",
+ "text": "– J’accepte... C’est de bonne amitié de part et d’autre, n’est-ce pas ? Oui, j’accepte pour l’enfant.",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 14,
+   "text": "– J’accepte...",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 15,
+   "char_end": 71,
+   "text": "C’est de bonne amitié de part et d’autre, n’est-ce pas ?",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 72,
+   "char_end": 101,
+   "text": "Oui, j’accepte pour l’enfant.",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Question",
+   "form": "n’est-ce pas ?",
+   "char_start": 57
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage seule",
+  "solennité affectée et hypocrite de Lantier",
+  "pas de superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, annoncée par un verbe de parole et des deux-points (« en disant : »), alors il s’agit de discours direct et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les propos sont à la 1re personne et au présent, alors la parole n’est pas transposée."
+  },
+  {
+   "id": "R3",
+   "text": "Si une question de confirmation s’adresse à l’interlocuteur, alors elle appartient à la parole citée."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique de Lantier, introduite dans le contexte par « en disant : ».",
+  "« J’accepte » : la 1re personne et le présent performatif sont ceux de la parole.",
+  "« n’est-ce pas ? » : la question de confirmation s’adresse à Coupeau.",
+  "« Oui, j’accepte pour l’enfant » : la reprise insiste sur l’acceptation et lui donne un ton de générosité calculée.",
+  "Au DIL, on aurait la 3e personne et l’imparfait ; le texte n’en a aucune marque."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, la 1re personne, le présent et la question adressée.",
+ "conversion_notes": []
+}

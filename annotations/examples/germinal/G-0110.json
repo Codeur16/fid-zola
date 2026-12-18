@@ -1,0 +1,113 @@
+{
+ "id": "G-0110",
+ "legacy_number": "422",
+ "legacy_header": "CoT- exemple 422 (Germinal, p.351)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "351",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X1231447f",
+ "text": "La Maheude regarda Étienne, le vit muet et accablé. Alors, elle pleura aussi. Comment faire vivre neuf personnes, avec cinquante francs pour quinze jours ? Son aîné les avait quittés, le vieux ne pouvait plus remuer les jambes : c’était la mort bientôt. Alzire se jeta au cou de sa mère, bouleversée de l’entendre pleurer. Estelle hurlait, Lénore et Henri sanglotaient.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Comment faire vivre neuf personnes",
+  "end": "la mort bientôt"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 51,
+   "text": "La Maheude regarda Étienne, le vit muet et accablé.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 52,
+   "char_end": 77,
+   "text": "Alors, elle pleura aussi.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 78,
+   "char_end": 155,
+   "text": "Comment faire vivre neuf personnes, avec cinquante francs pour quinze jours ?",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 156,
+   "char_end": 228,
+   "text": "Son aîné les avait quittés, le vieux ne pouvait plus remuer les jambes :",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 229,
+   "char_end": 253,
+   "text": "c’était la mort bientôt.",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 254,
+   "char_end": 322,
+   "text": "Alzire se jeta au cou de sa mère, bouleversée de l’entendre pleurer.",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 323,
+   "char_end": 369,
+   "text": "Estelle hurlait, Lénore et Henri sanglotaient.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 2,
+   "type": "Question",
+   "form": "Comment faire vivre neuf personnes, avec cinquante francs pour quinze jours ?",
+   "char_start": 78
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (la Maheude)"
+ ],
+ "effects": [
+  "tonalité pathétique",
+  "question rhétorique",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un récit de réaction émotive est suivi, sans verbe introducteur, ni guillemets, ni tirets, d’une question et de constats aux temps et aux personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les membres de la famille sont désignés comme la mère les nomme (« Son aîné », « le vieux »), alors son point de vue domine."
+  },
+  {
+   "id": "R3",
+   "text": "Si le passé simple d’action reprend avec un autre sujet, alors le DIL s’arrête."
+  }
+ ],
+ "reasoning": [
+  "« regarda », « pleura » : le narrateur raconte les gestes et les larmes de la Maheude ; cette partie relève du récit.",
+  "« Comment faire vivre neuf personnes » : la question sans destinataire, avec ses chiffres concrets, est le calcul désespéré de la mère ; c’est le début du DIL.",
+  "« les avait quittés » : le plus-que-parfait transpose « il nous a quittés ».",
+  "« le vieux » : la désignation familière de Bonnemort est celle de la famille.",
+  "« : » : les deux-points mènent à la conclusion brutale « c’était la mort bientôt », où « bientôt » est le futur proche vu par le personnage.",
+  "« se jeta » : le passé simple et le nouveau sujet Alzire ramènent le récit ; le DIL s’arrête à « la mort bientôt »."
+ ],
+ "expert_answer": "DIL de « Comment faire vivre neuf personnes » à « la mort bientôt ». On entend le désespoir de la Maheude devant la paie insuffisante, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

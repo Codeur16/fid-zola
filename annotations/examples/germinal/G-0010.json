@@ -1,0 +1,95 @@
+{
+ "id": "G-0010",
+ "legacy_number": "048",
+ "legacy_header": "CoT- exemple 048 (Germinal, p. 191)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "191",
+ "source_reference": "P.191",
+ "paragraph_id": "Germinal_X0251faa0",
+ "text": "Elle s’arrêta une seconde, elle les reconnut : c’était madame Hennebeau, qui faisait visiter le coron à ses invités, le monsieur décoré et la dame en manteau de fourrure.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "c’était madame",
+  "end": "de fourrure"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 46,
+   "text": "Elle s’arrêta une seconde, elle les reconnut :",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 47,
+   "char_end": 170,
+   "text": "c’était madame Hennebeau, qui faisait visiter le coron à ses invités, le monsieur décoré et la dame en manteau de fourrure.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "La Maheude",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Colon",
+   "form": ":",
+   "char_start": 45
+  },
+  {
+   "unit": 1,
+   "type": "FamiliarLexicon",
+   "form": "c’était",
+   "char_start": 47
+  }
+ ],
+ "mark_types_shown": [
+  "Imperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "temps verbaux: imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "point de vue du personnage (La Maheude)",
+  "source énonciative: narrateur hétérodiégétique",
+  "point de vue du narrateur"
+ ],
+ "effects": [
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de perception est suivi, après deux points, de son résultat aux temps et aux personnes transposés, sans guillemets ni tirets, alors il peut s’agir du DIL"
+  },
+  {
+   "id": "R2",
+   "text": "Si le présentatif « c’était» exprime l’identification d’une personne, alors il fait entendre la découverte du personnage"
+  },
+  {
+   "id": "R3",
+   "text": "Si des personnes sont désignées par leur apparence plutôt que leur nom, alors elles sont vues par un personnage qui ne les connaît pas."
+  }
+ ],
+ "reasoning": [],
+ "expert_answer": null,
+ "conversion_notes": [
+  "pas de réponse dans le document : certitude DIL (certain) par défaut",
+  "pas de raisonnement dans le document"
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "G-0042",
+ "legacy_number": "236",
+ "legacy_header": "CoT- exemple 236 (Germinal, p.89)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "89",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X75ab06c0",
+ "text": "Il y eut un silence. Quand il pensait à ces choses, un vacillement pâlissait ses yeux noirs, la courte angoisse de la lésion dont il couvait l’inconnu, dans sa belle santé de jeunesse. Un instant, il resta les regards noyés au fond des ténèbres de la mine ; et, à cette profondeur, sous le poids et l’étouffement de la terre, il revoyait son enfance, sa mère jolie encore et vaillante, lâchée par son père, puis reprise après s’être mariée à un autre, vivant entre les deux hommes qui la mangeaient, roulant avec eux au ruisseau, dans le vin, dans l’ordure. C’était là-bas, il se rappelait la rue, des détails lui revenaient : le linge sale au milieu de la boutique, et des ivresses qui empuantissaient la maison, et des gifles à casser les mâchoires.",
+ "verdict": "DIL_AMBIGUOUS",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "C’était là-bas",
+  "end": "casser les mâchoires"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 20,
+   "text": "Il y eut un silence.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 21,
+   "char_end": 184,
+   "text": "Quand il pensait à ces choses, un vacillement pâlissait ses yeux noirs, la courte angoisse de la lésion dont il couvait l’inconnu, dans sa belle santé de jeunesse.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 185,
+   "char_end": 257,
+   "text": "Un instant, il resta les regards noyés au fond des ténèbres de la mine ;",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 258,
+   "char_end": 557,
+   "text": "et, à cette profondeur, sous le poids et l’étouffement de la terre, il revoyait son enfance, sa mère jolie encore et vaillante, lâchée par son père, puis reprise après s’être mariée à un autre, vivant entre les deux hommes qui la mangeaient, roulant avec eux au ruisseau, dans le vin, dans l’ordure.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 558,
+   "char_end": 626,
+   "text": "C’était là-bas, il se rappelait la rue, des détails lui revenaient :",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 5,
+   "char_start": 627,
+   "char_end": 751,
+   "text": "le linge sale au milieu de la boutique, et des ivresses qui empuantissaient la maison, et des gifles à casser les mâchoires.",
+   "label": "DIL_AMBIGUOUS"
+  }
+ ],
+ "speaker": "Étienne",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 4,
+   "type": "Incise",
+   "form": "il se rappelait la rue",
+   "char_start": 574
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Étienne)"
+ ],
+ "effects": [
+  "tonalité pathétique",
+  "accumulation",
+  "ambiguïté entre le récit de souvenir et la voix du personnage"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de mémoire est suivi, après deux-points, d’une énumération nominale de souvenirs, sans guillemets ni tirets, alors il peut s’agir du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un déictique comme « là-bas » accompagne l’imparfait, alors le repère du personnage se superpose à la narration."
+  },
+  {
+   "id": "R3",
+   "text": "Si les souvenirs restent encadrés par des verbes de mémoire, sans exclamation ni question, alors le passage est ambigu entre le DIL et le récit de pensée."
+  }
+ ],
+ "reasoning": [
+  "« il revoyait son enfance » : le verbe de mémoire et les participes qui suivent résument le souvenir du point de vue du narrateur.",
+  "« qui la mangeaient » : l’image familière annonce déjà le regard d’Étienne sur sa mère et les deux hommes.",
+  "« C’était là-bas » : le présentatif et le déictique situent le souvenir depuis le personnage ; c’est le début possible du DIL.",
+  "« des détails lui revenaient » : les deux-points ouvrent une énumération nominale, comme un souvenir qui affleure.",
+  "« des gifles à casser les mâchoires » : l’hyperbole populaire fait entendre le parler du milieu où Étienne a grandi.",
+  "Toutefois, « il se rappelait » et « lui revenaient » maintiennent le narrateur qui rapporte la mémoire ; aucune exclamation ne permet de trancher."
+ ],
+ "expert_answer": "DIL ambigu de « C’était là-bas » à « casser les mâchoires ». On peut entendre les souvenirs d’Étienne, mais les verbes de mémoire et l’absence d’exclamation laissent l’énumération au compte du narrateur.",
+ "conversion_notes": []
+}

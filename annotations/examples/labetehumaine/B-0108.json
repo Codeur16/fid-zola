@@ -1,0 +1,94 @@
+{
+ "id": "B-0108",
+ "legacy_number": "393",
+ "legacy_header": "CoT- exemple 393 (La Bête humaine, p.397)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "397",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xc9d3b535",
+ "text": "Séverine refusait, bien couverte, disait-elle. Puis, les trois cents mètres dans la neige l’effrayaient un peu. Alors, s’approchant, Flore, qui la regardait de ses grands yeux fixes, dit enfin :",
+ "verdict": "DIL_AMBIGUOUS",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "bien couverte, disait-elle",
+  "end": "l’effrayaient un peu"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 46,
+   "text": "Séverine refusait, bien couverte, disait-elle.",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 1,
+   "char_start": 47,
+   "char_end": 111,
+   "text": "Puis, les trois cents mètres dans la neige l’effrayaient un peu.",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 2,
+   "char_start": 112,
+   "char_end": 194,
+   "text": "Alors, s’approchant, Flore, qui la regardait de ses grands yeux fixes, dit enfin :",
+   "label": null
+  }
+ ],
+ "speaker": "Séverine",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "AttitudeVerb",
+   "form": "refusait",
+   "char_start": 9
+  },
+  {
+   "unit": 0,
+   "type": "Incise",
+   "form": "disait-elle",
+   "char_start": 34
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Séverine)"
+ ],
+ "effects": [
+  "ambiguïté entre la voix du narrateur et la justification de Séverine",
+  "superposition des voix limitée à l’incise",
+  "distance légère du narrateur (« disait-elle »)"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une incise de parole (« disait-elle ») attribue un segment sans guillemets ni tirets au personnage, alors ce segment peut relever du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un connecteur comme « puis » ajoute une seconde raison au refus d’un personnage, alors il peut prolonger son argumentation."
+  },
+  {
+   "id": "R3",
+   "text": "S’il n’y a ni interrogation, ni exclamation, ni lexique familier, alors le passage reste ambigu entre le DIL et le récit."
+  },
+  {
+   "id": "R4",
+   "text": "Si un verbe de parole au passé simple suivi de deux-points annonce la réplique d’un autre personnage, alors le DIL s’arrête avant lui."
+  }
+ ],
+ "reasoning": [
+  "« Séverine refusait » : le narrateur résume le refus de Séverine, qui répond à l’invitation du contexte.",
+  "« bien couverte, disait-elle » : l’incise attribue à Séverine la justification « je suis bien couverte », rapportée sans guillemets ni tiret ; c’est le début possible du DIL.",
+  "« Puis, les trois cents mètres dans la neige l’effrayaient un peu » : le connecteur ajoute une seconde raison, qui peut être son aveu ou l’analyse du narrateur.",
+  "Toutefois, ni question, ni exclamation, ni lexique familier ne permet d’attribuer sûrement cette seconde phrase à Séverine.",
+  "« dit enfin » : le passé simple et les deux-points annoncent la réplique de Flore et ramènent au récit."
+ ],
+ "expert_answer": "DIL ambigu de « bien couverte, disait-elle » à « l’effrayaient un peu ». L’incise attribue la justification à Séverine, mais la seconde raison peut aussi être une analyse du narrateur, sans marque d’oralité.",
+ "conversion_notes": []
+}

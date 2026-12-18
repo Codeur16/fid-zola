@@ -1,0 +1,90 @@
+{
+ "id": "G-0100",
+ "legacy_number": "400",
+ "legacy_header": "CoT- exemple 400 (Germinal, p.887)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "887",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X25dca5c7",
+ "text": "Pourtant, la cage avait franchi l’obstacle. Elle descendait maintenant sous une pluie d’orage, si violente, que les ouvriers écoutaient avec inquiétude ce ruissellement. Il s’était donc déclaré bien des fuites, dans le brandissage des joints ?",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Il s’était donc déclaré",
+  "end": "brandissage des joints"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 43,
+   "text": "Pourtant, la cage avait franchi l’obstacle.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 44,
+   "char_end": 169,
+   "text": "Elle descendait maintenant sous une pluie d’orage, si violente, que les ouvriers écoutaient avec inquiétude ce ruissellement.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 170,
+   "char_end": 243,
+   "text": "Il s’était donc déclaré bien des fuites, dans le brandissage des joints ?",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": 1,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "AttitudeVerb",
+   "form": "écoutaient avec inquiétude",
+   "char_start": 125
+  },
+  {
+   "unit": 2,
+   "type": "Question",
+   "form": "dans le brandissage des joints ?",
+   "char_start": 211
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (?)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "tonalité tragique : l’angoisse des mineurs annonce la catastrophe",
+  "question sans destinataire"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si la description d’une inquiétude collective est suivie, sans verbe introducteur, d’une question aux temps et aux personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une particule comme « donc » accompagne une question, alors elle fait entendre la déduction inquiète des personnages."
+  },
+  {
+   "id": "R3",
+   "text": "Si un terme technique du métier (« brandissage des joints ») apparaît dans la question, alors il fait entendre le savoir des mineurs et non celui du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« Pourtant, la cage avait franchi l’obstacle » : le narrateur répond à la crainte exprimée par Étienne dans le contexte ; c’est du récit.",
+  "« écoutaient avec inquiétude » : le narrateur décrit l’état des ouvriers et oriente vers leur conscience.",
+  "« Il s’était donc déclaré bien des fuites » : la phrase interrogative n’a pas de verbe introducteur ; le plus-que-parfait et « donc » transposent la déduction des mineurs ; c’est le début du DIL.",
+  "« dans le brandissage des joints ? » : la question n’est pas celle d’un narrateur omniscient, qui saurait ; elle fait entendre l’inquiétude des ouvriers devant l’eau qui ruisselle.",
+  "Le discours direct donnerait le passé composé : on aurait « Il s’est donc déclaré bien des fuites ? »."
+ ],
+ "expert_answer": "DIL de « Il s’était donc déclaré » à « brandissage des joints ». On entend la question inquiète des ouvriers, qui devinent les fuites du cuvelage, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

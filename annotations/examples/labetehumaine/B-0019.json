@@ -1,0 +1,81 @@
+{
+ "id": "B-0019",
+ "legacy_number": "068",
+ "legacy_header": "CoT- exemple 068 (La bête humaine, p. 9)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "9",
+ "source_reference": "P. 9",
+ "paragraph_id": "LaBeteHumaine_X0541f4a7",
+ "text": "Elle l’avait rejoint à la fenêtre, elle demeura là quelques secondes, appuyée à son épaule, regardant le vaste champ de la gare. Pour le moment, les fumées s’en étaient allées, le disque cuivré du soleil descendait dans la brume, derrière les maisons de la rue de Rome. En bas, une machine de manœuvre amenait, tout formé, le train de Mantes, qui devait partir à quatre heures vingt-cinq. Elle le refoula le long du quai, sous la marquise, fut dételée.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 128,
+   "text": "Elle l’avait rejoint à la fenêtre, elle demeura là quelques secondes, appuyée à son épaule, regardant le vaste champ de la gare.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 129,
+   "char_end": 269,
+   "text": "Pour le moment, les fumées s’en étaient allées, le disque cuivré du soleil descendait dans la brume, derrière les maisons de la rue de Rome.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 270,
+   "char_end": 388,
+   "text": "En bas, une machine de manœuvre amenait, tout formé, le train de Mantes, qui devait partir à quatre heures vingt-cinq.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 389,
+   "char_end": 452,
+   "text": "Elle le refoula le long du quai, sous la marquise, fut dételée.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "AttitudeVerb",
+   "form": "appuyée à son épaule, regardant le vaste champ de la gare",
+   "char_start": 70
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "Une seule voix : celle du narrateur",
+  "Description visuelle et technique de la gare, avec un effet de tableau",
+  "Pas d’effet d’oralité",
+  "Règles négatives",
+  "R1 : Si le passage reste aux temps du récit, sans discordance temporelle, ni déictique propre au personnage, alors il ne s’agit pas de DIL.",
+  "R2 : Si les actions et les attitudes sont décrites de l’extérieur, alors c’est le point de vue du narrateur omniscient",
+  "R3 : Si une description est faite d’imparfaits de tableau, avec des repères spatiaux neutres, sans modalités expressives, alors elle relève du récit.",
+  "R4 : Si un participe présent introduit un paysage sans reprendre les pensées du personnage, alors il s’agit d’une description et non d’un DIL de perception.",
+  "R5 : Si le lexique est technique et factuel (heures, noms de lieux, termes ferroviaires), sans interjection, ni exclamation, ni terme familier, alors il n’y a pas de superposition des voix."
+ ],
+ "rules": [],
+ "reasoning": [
+  "« Elle l’avait rejoint à la fenêtre, elle demeura là quelques secondes » : le plus-que-parfait et le passé simple relèvent du récit. Le personnage est décrit de l’extérieur.",
+  "« regardant le vaste champ de la gare » : le participe annonce un regard. Le passage montre un narrateur omniscient.",
+  "« pour le moment, les fumée s’en étaient allées » : « pour le moment » ressemble à un déictique de personnage, mais le plus-que-parfait est celui du récit, et le segment décrit l’état de la gare.",
+  "« le disque cuivré du soleil descendait dans la brume » : l’imparfait est un imparfait de tableau. Le groupe « cuivré » est une qualification picturale, sans exclamation.",
+  "« une machine de manœuvre amenait, tout formé, … vingt-cinq » : les précisions techniques et l’horaire sont donnés de l’extérieur.",
+  "« Elle le refoula le long du quai… fut dételée » : le passé simple clôt la séquence.",
+  "Aucune seconde voix n’est introduite."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit descriptif, pris en charge par le seul narrateur omniscient.",
+ "conversion_notes": []
+}

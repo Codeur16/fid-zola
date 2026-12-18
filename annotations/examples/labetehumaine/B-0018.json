@@ -1,0 +1,129 @@
+{
+ "id": "B-0018",
+ "legacy_number": "065",
+ "legacy_header": "CoT- exemple 065 (La bête humaine, p. 8)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "8",
+ "source_reference": "P. 8",
+ "paragraph_id": "LaBeteHumaine_Xb69641d3",
+ "text": "« Oh ! j’ai couru… Imagine-toi, impossible d’avoir un omnibus. Alors, ne voulant pas dépenser l’argent d’une voiture, j’ai couru… Regarde comme j’ai chaud. – Voyons, dit-il violemment, tu ne me feras pas croire que tu viens du Bon Marché. »",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 6,
+   "text": "« Oh !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 7,
+   "char_end": 18,
+   "text": "j’ai couru…",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 19,
+   "char_end": 62,
+   "text": "Imagine-toi, impossible d’avoir un omnibus.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 63,
+   "char_end": 129,
+   "text": "Alors, ne voulant pas dépenser l’argent d’une voiture, j’ai couru…",
+   "label": "DIRECT"
+  },
+  {
+   "n": 4,
+   "char_start": 130,
+   "char_end": 155,
+   "text": "Regarde comme j’ai chaud.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 5,
+   "char_start": 156,
+   "char_end": 238,
+   "text": "– Voyons, dit-il violemment, tu ne me feras pas croire que tu viens du Bon Marché.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 6,
+   "char_start": 239,
+   "char_end": 240,
+   "text": "»",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 2,
+   "type": "FirstSecondPerson",
+   "form": "Imagine-toi",
+   "char_start": 19
+  },
+  {
+   "unit": 4,
+   "type": "FirstSecondPerson",
+   "form": "Regarde",
+   "char_start": 130
+  },
+  {
+   "unit": 5,
+   "type": "Incise",
+   "form": "dit-il violemment",
+   "char_start": 166
+  },
+  {
+   "unit": 5,
+   "type": "FirstSecondPerson",
+   "form": "tu ne me feras pas croire",
+   "char_start": 185
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "Voix des personnages et voix du narrateur nettement séparées",
+  "Oralité forte"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si des guillemets encadrent le passage et si un tiret ouvre la réplique du second locuteur, alors il s’agit de discours direct et non de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les propos sont à la 1ere et 2e personne, avec des impératifs qui s’adressent à un interlocuteur, alors la parole n’est pas transposée à la 3e personne et reste celle du locuteur"
+  },
+  {
+   "id": "R3",
+   "text": "Si une incise de verbe de parole sépare la parole du récit par la ponctuation, alors les deux voix ne se superposent pas."
+  },
+  {
+   "id": "R4",
+   "text": "Si des interjections et des exclamations apparaissent à l’intérieur de guillemets ou après un tiret, alors elles sont attribuées au locuteur par ces marques et ne signalent pas un DIL"
+  }
+ ],
+ "reasoning": [
+  "« Oh ! j’ai couru… Imagine-toi… Regarde comme j’ai chaud » : les guillemets ouvrent la première réplique. La 1ere personne, les impératifs et les points de suspension sont ceux d’une parole prononcée.",
+  "« ne voulant pas dépenser l’argent d’une voiture, j’ai couru… » : le participe présent et la justification de la dépense sont portés par la locutrice elle-même, à la 1ere personne.",
+  "« voyons, dit-il violemment, tu ne me feras pas croire… » : le tiret ouvre la réplique de l’homme. le futur et la 2e personne s’adressent à son interlocutrice.",
+  "« dit-il violemment » : l’incise est le seul segment du narrateur. Elle est au passé simple et entre virgule. L’adverbe qualifie le ton de l’extérieur.",
+  "« Oh ! » et « Voyons » : ces interjections figurent dans des exemples de DIL, mais ici elles sont dans une parole marquée par les guillemets et le tiret.",
+  "Au DIL, le même contenu aurait été à la 3e personne et à l’imparfait. Le texte ne contient aucune de ces transpositions."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par les guillemets, le tiret, les 1ere et 2e personne, et l’incise.",
+ "conversion_notes": []
+}

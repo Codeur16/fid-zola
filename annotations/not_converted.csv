@@ -1,0 +1,5 @@
+legacy_number,reason
+015,Début « dans un logement » ou Fin « de papier » introuvable dans le texte : exemple non converti
+031,pas de délimitation Début/Fin du DIL dans le document et la réponse ne dit pas « pas de DIL » : exemple non converti
+033,Début « il fallait » ou Fin « clarté vive » introuvable dans le texte : exemple non converti
+053,pas de délimitation Début/Fin du DIL dans le document et la réponse ne dit pas « pas de DIL » : exemple non converti

@@ -1,0 +1,123 @@
+{
+ "id": "G-0013",
+ "legacy_number": "051",
+ "legacy_header": "CoT- exemple 051 (Germinal, p. 227)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "227",
+ "source_reference": "P.227",
+ "paragraph_id": "Germinal_Xb53f24c1",
+ "text": "Levaque, délassé et excité d’avoir tapé sur sa femme, tâcha vainement d’entraîner Maheu chez Rasseneur. Voyons, est ce qu’une chope l’effrayait ? On ferait une partie de quilles, on flânerait un instant avec les camarades, puis on rentrerait dîner.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Voyons",
+  "end": "dîner"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 103,
+   "text": "Levaque, délassé et excité d’avoir tapé sur sa femme, tâcha vainement d’entraîner Maheu chez Rasseneur.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 104,
+   "char_end": 145,
+   "text": "Voyons, est ce qu’une chope l’effrayait ?",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 146,
+   "char_end": 248,
+   "text": "On ferait une partie de quilles, on flânerait un instant avec les camarades, puis on rentrerait dîner.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Levaque",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "WordSentence",
+   "form": "Voyons",
+   "char_start": 104
+  },
+  {
+   "unit": 2,
+   "type": "PronounOn",
+   "form": "On",
+   "char_start": 146
+  }
+ ],
+ "mark_types_shown": [
+  "Conditional",
+  "FamiliarLexicon",
+  "Imperfect",
+  "Question",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "temps verbaux: imparfait et conditionnel"
+  },
+  {
+   "type": "Conditional",
+   "cue": "temps verbaux: imparfait et conditionnel"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  },
+  {
+   "type": "Question",
+   "cue": "modalité interrogative"
+  },
+  {
+   "type": "FamiliarLexicon",
+   "cue": "lexique familier"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "point de vue du personnage (Levaque)",
+  "source énonciative : narrateur hétérodiégétique",
+  "point de vue du narrateur"
+ ],
+ "effects": [
+  "tonalité comique",
+  "oralité",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une phrase commence par un mot phrase, de questions et de projets aux temps et aux personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL"
+  },
+  {
+   "id": "R2",
+   "text": "Si un mot-phrase comme «voyons» ouvre le passage, alors la voix du personnage s’adresse à un interlocuteur et se superpose à celle du narrateur"
+  },
+  {
+   "id": "R3",
+   "text": "Si le conditionnel exprime un futur dans le passé, alors il fait entendre les projets que le personnage propose"
+  },
+  {
+   "id": "R4",
+   "text": "Si un personnage promet une sortie anodine pour masquer sa violence récente, alors le passage peut produire une tonalité comique."
+  }
+ ],
+ "reasoning": [],
+ "expert_answer": null,
+ "conversion_notes": [
+  "pas de réponse dans le document : certitude DIL (certain) par défaut",
+  "pas de raisonnement dans le document"
+ ]
+}

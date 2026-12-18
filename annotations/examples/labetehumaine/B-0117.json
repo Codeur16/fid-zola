@@ -1,0 +1,53 @@
+{
+ "id": "B-0117",
+ "legacy_number": "438",
+ "legacy_header": "CoT- exemple 438 (La Bête humaine, p.532)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "532",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xc2202c0f",
+ "text": "Mais ses pensées la débordaient, ses lèvres s’ouvrirent, d’un souffle à peine distinct.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 87,
+   "text": "Mais ses pensées la débordaient, ses lèvres s’ouvrirent, d’un souffle à peine distinct.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "annonce d’une parole à venir",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage nomme les pensées d’un personnage sans en formuler le contenu, alors il s’agit du récit et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un geste au passé simple annonce une parole qui n’est pas citée, alors le paragraphe prépare un discours direct."
+  }
+ ],
+ "reasoning": [
+  "« débordaient » : le narrateur décrit l’état intérieur de Séverine par une image, sans reprendre ses pensées.",
+  "« s’ouvrirent » : le passé simple décrit un geste de l’extérieur.",
+  "« d’un souffle à peine distinct » : le complément qualifie la voix de l’extérieur ; les questions du contexte précédent ne se poursuivent pas ici.",
+  "Aucune question, exclamation ni lexique familier n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, qui décrit le geste de Séverine et annonce ses paroles sans les rapporter.",
+ "conversion_notes": []
+}

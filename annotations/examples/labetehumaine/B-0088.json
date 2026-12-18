@@ -1,0 +1,93 @@
+{
+ "id": "B-0088",
+ "legacy_number": "349",
+ "legacy_header": "CoT- exemple 349 (La Bête humaine, p.438)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "438",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xbaa391bc",
+ "text": "Jacques, qui, lui non plus, ne quittait pas du regard la tache saignante, entendait bien ce qu’elle allait dire. Contre lui, dans ce corps délicat noué à son corps, il venait de suivre le flot montant de cette chose obscure, énorme, à laquelle tous deux pensaient, sans jamais en parler. Jusque-là, il l’avait fait taire, craignant le frisson précurseur de son mal de jadis, tremblant que cela ne changeât leur existence, de causer de sang entre eux. Mais, cette fois, il était sans force, même pour pencher la tête et lui fermer la bouche d’un baiser, tellement une langueur délicieuse l’avait envahi, dans ce lit tiède, aux bras souples de cette femme. Il crut que c’était fait, qu’elle dirait tout. Aussi fut-il soulagé de son attente anxieuse, lorsqu’elle parut se troubler, hésiter, puis reculer et dire :",
+ "verdict": "NO_FID",
+ "non_fid_type": "MIXED",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 112,
+   "text": "Jacques, qui, lui non plus, ne quittait pas du regard la tache saignante, entendait bien ce qu’elle allait dire.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 113,
+   "char_end": 287,
+   "text": "Contre lui, dans ce corps délicat noué à son corps, il venait de suivre le flot montant de cette chose obscure, énorme, à laquelle tous deux pensaient, sans jamais en parler.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 288,
+   "char_end": 450,
+   "text": "Jusque-là, il l’avait fait taire, craignant le frisson précurseur de son mal de jadis, tremblant que cela ne changeât leur existence, de causer de sang entre eux.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 451,
+   "char_end": 654,
+   "text": "Mais, cette fois, il était sans force, même pour pencher la tête et lui fermer la bouche d’un baiser, tellement une langueur délicieuse l’avait envahi, dans ce lit tiède, aux bras souples de cette femme.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 655,
+   "char_end": 701,
+   "text": "Il crut que c’était fait, qu’elle dirait tout.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 702,
+   "char_end": 810,
+   "text": "Aussi fut-il soulagé de son attente anxieuse, lorsqu’elle parut se troubler, hésiter, puis reculer et dire :",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "analyse psychologique de la tentation",
+  "tension dramatique avant l’aveu"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une pensée est introduite par « crut que », avec concordance des temps, alors il s’agit de discours indirect et non de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si l’état intérieur est décrit par un vocabulaire d’analyse, sans question ni exclamation, alors c’est le narrateur qui l’interprète."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe de parole suivi des deux-points clôt le paragraphe, alors il annonce un discours direct."
+  }
+ ],
+ "reasoning": [
+  "« Jacques, qui, lui non plus, ne quittait pas du regard la tache saignante » : le personnage est nommé et décrit de l’extérieur.",
+  "« cette chose obscure, énorme » : le démonstratif renvoie à ce que les amants taisent, mais la désignation reste celle du narrateur, sans exclamation.",
+  "« Jusque-là, il l’avait fait taire » : le repère anaphorique et le plus-que-parfait organisent le passé du personnage depuis le narrateur.",
+  "« Il crut que c’était fait, qu’elle dirait tout » : « crut que » subordonne la pensée ; c’est du discours indirect.",
+  "« Aussi fut-il soulagé » : le passé simple et le connecteur ramènent au récit ; les deux-points annoncent la réplique de Séverine."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit analytique, avec une pensée rapportée au discours indirect (« Il crut que »), pris en charge par le narrateur.",
+ "conversion_notes": []
+}

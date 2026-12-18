@@ -1,0 +1,61 @@
+{
+ "id": "G-0076",
+ "legacy_number": "327",
+ "legacy_header": "CoT- exemple 327 (Germinal, p.893)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "893",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X1cecc055",
+ "text": "Mouque parut avec Bataille, qu’il conduisait à la corvée ; et il dut le tenir des deux mains, le vieux cheval somnolent s’était brusquement cabré, la tête allongée vers le puits, hennissant à la mort.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 58,
+   "text": "Mouque parut avec Bataille, qu’il conduisait à la corvée ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 59,
+   "char_end": 200,
+   "text": "et il dut le tenir des deux mains, le vieux cheval somnolent s’était brusquement cabré, la tête allongée vers le puits, hennissant à la mort.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "pas d’effet d’oralité",
+  "présage dramatique porté par l’image du cheval"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit (passé simple, imparfait, plus-que-parfait), sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une image dramatique est intégrée à une phrase de récit, sans exclamation ni interrogation, alors elle reste à la charge du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« Mouque parut avec Bataille » : le passé simple et les noms propres introduisent une action vue de l’extérieur.",
+  "« il dut le tenir des deux mains » : le geste est décrit par le narrateur, sans pensée rapportée.",
+  "« s’était brusquement cabré » : le plus-que-parfait explique le geste ; c’est l’analyse du narrateur.",
+  "« hennissant à la mort » : l’image est forte, mais elle reste dans la phrase du narrateur, sans exclamation.",
+  "Le DIL du paragraphe précédent ne se prolonge pas ici : aucune question, exclamation ou tournure orale n’apparaît."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}

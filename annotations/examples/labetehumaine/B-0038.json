@@ -1,0 +1,75 @@
+{
+ "id": "B-0038",
+ "legacy_number": "109",
+ "legacy_header": "CoT- exemple 109 (La bête humaine, p. 192)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "192",
+ "source_reference": "P. 192",
+ "paragraph_id": "LaBeteHumaine_X62b76712",
+ "text": "Jacques lui ayant demandé s’il ne savait rien de l’état de la voie, il venait de s’approcher et de lui serrer la main, en répondant qu’il n’avait pas de dépêche encore ; et, comme Séverine descendait, enveloppée d’un grand manteau, il la conduisit luimême à un compartiment de première classe, où il l’installa.",
+ "verdict": "NO_FID",
+ "non_fid_type": "MIXED",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 169,
+   "text": "Jacques lui ayant demandé s’il ne savait rien de l’état de la voie, il venait de s’approcher et de lui serrer la main, en répondant qu’il n’avait pas de dépêche encore ;",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 170,
+   "char_end": 311,
+   "text": "et, comme Séverine descendait, enveloppée d’un grand manteau, il la conduisit luimême à un compartiment de première classe, où il l’installa.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "Une seule voix : celle du narrateur",
+  "Pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole, introduit les propos par « si » ou « que », avec concordance de temps, alors il s’agit de discours indirect et non de DIL"
+  },
+  {
+   "id": "R2",
+   "text": "Si une question est introduite par « demander » et un « si » interrogatif, alors c’est une interrogation indirecte et non une question du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si les imparfaits sont accordés à un verbe introducteur dans une subordination, alors ils ne signalent pas une transposition autonome des propos."
+  },
+  {
+   "id": "R4",
+   "text": "Si les gestes sont décrits de l’extérieur au passé simple, alors c’est le point de vue du narrateur qui domine."
+  },
+  {
+   "id": "R5",
+   "text": "Si le passage ne contient ni interjection, ni exclamation, ni phrase indépendante après le verbe introducteur, alors il n’y a pas de superposition des voix."
+  }
+ ],
+ "reasoning": [
+  "« Jacques lui ayant demandé… » : la participiale résume la question de Jacques. Le « si » la subordonne.",
+  "« en répondant qu’il n’avait … » : le gérondif et « que » introduisent la réponse. L’imparfait s’accorde avec le verbe de parole",
+  "« il venait de … » : les geste sont décrites de l’extérieur.",
+  "« comme Séverine descendait,… » : la subordonnée situe l’action et décrit le personnage.",
+  "« il la conduisit lui-même…où il l’installa » : le passé simple conclut la séquence.",
+  "Au DIL, l’échange aurait des phrases indépendantes, à la 2e et à la 1ere personne. Le texte n’en contient aucune marque."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, avec deux paroles rapportées au discours indirect, prises en charge par le seul narrateur.",
+ "conversion_notes": [
+  "forme « si » (Question) introuvable dans le passage ni dans les propositions précédentes"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "id": "A-0048",
+ "legacy_number": "226",
+ "legacy_header": "CoT- exemple 226 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X26ccc33d",
+ "text": "– Qu’est-ce que vous regardez donc ? Il se pencha, il reconnut Lantier.",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 36,
+   "text": "– Qu’est-ce que vous regardez donc ?",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 37,
+   "char_end": 71,
+   "text": "Il se pencha, il reconnut Lantier.",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Question",
+   "form": "Qu’est-ce que vous regardez donc ?",
+   "char_start": 2
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage et voix du narrateur nettement séparées",
+  "oralité de la réplique, sans superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique et que la 2e personne s’adresse à un interlocuteur, alors il s’agit de discours direct et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si la phrase suivante est au passé simple et décrit des gestes de l’extérieur, alors elle relève du récit."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique de Coupeau, que le contexte annonce par « leur demanda : ».",
+  "« Qu’est-ce que vous regardez donc ? » : la question au présent et à la 2e personne s’adresse aux trois femmes ; elle n’est pas transposée.",
+  "« Il se pencha, il reconnut Lantier » : le passé simple et les gestes vus de l’extérieur appartiennent au narrateur.",
+  "Aucune phrase ne mêle les deux voix : la réplique et le récit restent séparés."
+ ],
+ "expert_answer": "pas de DIL. Le passage est mixte (discours direct et récit) : une réplique au tiret, à la 2e personne et au présent, suivie de deux propositions de récit au passé simple.",
+ "conversion_notes": []
+}

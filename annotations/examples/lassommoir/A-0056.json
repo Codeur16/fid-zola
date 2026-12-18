@@ -1,0 +1,126 @@
+{
+ "id": "A-0056",
+ "legacy_number": "262",
+ "legacy_header": "CoT- exemple 262 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X3031ff51",
+ "text": "Le zingueur, d’une poussée, écarta la foule. Nom de Dieu ! oui, c’était Nana ! Et dans une jolie toilette encore ! Elle n’avait plus sur le derrière qu’une vieille robe de soie, toute poissée d’avoir essuyé les tables des caboulots, et dont les volants arrachés dégobillaient de partout. Avec ça, en taille, sans un bout de châle sur les épaules, montrant son corsage nu aux boutonnières craquées. Dire que cette gueuse-là avait eu un vieux rempli d’attentions, et qu’elle en était tombée à ce point, pour suivre quelque marlou qui devait la battre ! N’importe, elle restait joliment fraîche et friande, ébouriffée comme un caniche, et le bec rose sous son grand coquin de chapeau.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Nom de Dieu !",
+  "end": "coquin de chapeau"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 44,
+   "text": "Le zingueur, d’une poussée, écarta la foule.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 45,
+   "char_end": 58,
+   "text": "Nom de Dieu !",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 59,
+   "char_end": 78,
+   "text": "oui, c’était Nana !",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 79,
+   "char_end": 114,
+   "text": "Et dans une jolie toilette encore !",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 115,
+   "char_end": 287,
+   "text": "Elle n’avait plus sur le derrière qu’une vieille robe de soie, toute poissée d’avoir essuyé les tables des caboulots, et dont les volants arrachés dégobillaient de partout.",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 288,
+   "char_end": 397,
+   "text": "Avec ça, en taille, sans un bout de châle sur les épaules, montrant son corsage nu aux boutonnières craquées.",
+   "label": "DIL"
+  },
+  {
+   "n": 6,
+   "char_start": 398,
+   "char_end": 550,
+   "text": "Dire que cette gueuse-là avait eu un vieux rempli d’attentions, et qu’elle en était tombée à ce point, pour suivre quelque marlou qui devait la battre !",
+   "label": "DIL"
+  },
+  {
+   "n": 7,
+   "char_start": 551,
+   "char_end": 681,
+   "text": "N’importe, elle restait joliment fraîche et friande, ébouriffée comme un caniche, et le bec rose sous son grand coquin de chapeau.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Coupeau",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Interjection",
+   "form": "Nom de Dieu !",
+   "char_start": 45
+  },
+  {
+   "unit": 3,
+   "type": "Exclamation",
+   "form": "Et dans une jolie toilette encore !",
+   "char_start": 79
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Coupeau)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "oralité forte",
+  "tonalité ironique et pathétique : le père juge sa fille déchue avec une admiration trouble"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un récit d’action est suivi, sans verbe introducteur, ni guillemets, ni tirets, d’un juron et d’exclamations aux temps et aux personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le lexique est très familier et argotique dans un passage à la 3e personne, alors la voix du personnage se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si un connecteur comme « N’importe » renverse un jugement sévère en admiration, alors il reproduit le mouvement de la pensée du personnage."
+  }
+ ],
+ "reasoning": [
+  "« Le zingueur, d’une poussée, écarta la foule » : le passé simple et la désignation par le métier relèvent du récit.",
+  "« Nom de Dieu ! oui, c’était Nana ! » : le juron, le mot-phrase et l’exclamation font entendre la reconnaissance de Coupeau ; c’est le début du DIL.",
+  "« Et dans une jolie toilette encore ! » : l’antiphrase exclamative est ironique.",
+  "« sur le derrière », « dégobillaient », « caboulots », « marlou » : ce vocabulaire populaire est celui du zingueur, non du narrateur.",
+  "« Dire que cette gueuse-là avait eu un vieux » : l’infinitif exclamatif et le démonstratif méprisant expriment l’indignation paternelle.",
+  "« N’importe, elle restait joliment fraîche » : le connecteur oral fait basculer le jugement vers une admiration complaisante, jusqu’à « coquin de chapeau »."
+ ],
+ "expert_answer": "DIL de « Nom de Dieu ! » à « coquin de chapeau ». On entend Coupeau, qui reconnaît Nana au bal et passe de l’indignation à l’admiration, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

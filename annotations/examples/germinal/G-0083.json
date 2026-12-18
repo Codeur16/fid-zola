@@ -1,0 +1,79 @@
+{
+ "id": "G-0083",
+ "legacy_number": "343",
+ "legacy_header": "CoT- exemple 343 (Germinal, p.508)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "508",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X8d4cce99",
+ "text": "Il mentait, il regardait d’un air sombre les enfants se jeter sur la nourriture. Le père et la mère, eux aussi, se retenaient, afin d’en laisser davantage ; mais le vieux, goulûment, avalait tout. On dut lui reprendre une pomme de terre pour Alzire.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 80,
+   "text": "Il mentait, il regardait d’un air sombre les enfants se jeter sur la nourriture.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 81,
+   "char_end": 156,
+   "text": "Le père et la mère, eux aussi, se retenaient, afin d’en laisser davantage ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 157,
+   "char_end": 196,
+   "text": "mais le vieux, goulûment, avalait tout.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 197,
+   "char_end": 249,
+   "text": "On dut lui reprendre une pomme de terre pour Alzire.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "tonalité pathétique de la misère",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le narrateur dément la parole d’un personnage (« Il mentait »), alors il fait entendre un savoir omniscient et non la voix du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si le lexique ne contient ni interjection, ni exclamation, ni terme familier, alors il n’y a pas de superposition des voix."
+  }
+ ],
+ "reasoning": [
+  "« Il mentait » : le narrateur dément la réplique précédente d’Étienne ; c’est un commentaire omniscient.",
+  "« il regardait d’un air sombre » : le regard est décrit de l’extérieur, sans pensée formulée.",
+  "« afin d’en laisser davantage » : la finalité est expliquée par le narrateur.",
+  "« On dut lui reprendre une pomme de terre pour Alzire » : le « on » désigne la famille et le passé simple raconte un geste.",
+  "Aucune question, exclamation ou lexique familier n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}

@@ -1,0 +1,117 @@
+{
+ "id": "G-0086",
+ "legacy_number": "347",
+ "legacy_header": "CoT- exemple 347 (Germinal, p.950)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "950",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X123da764",
+ "text": "Le flot battait leur poitrine, ils marchaient très lentement. Tant qu’ils auraient de la lumière, ils ne désespéreraient pas ; et ils soufflèrent l’une des lampes, pour en économiser l’huile, avec la pensée de la vider dans l’autre. Ils atteignaient la cheminée, lorsqu’un bruit, derrière eux, les fit se tourner. Étaient-ce donc les camarades, barrés à leur tour, qui revenaient ? Un souffle ronflait au loin, ils ne s’expliquaient pas cette tempête qui se rapprochait, dans un éclaboussement d’écume. Et ils crièrent, quand ils virent une masse géante, blanchâtre, sortir de l’ombre et lutter pour les rejoindre, entre les boisages trop étroits, où elle s’écrasait.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Étaient-ce donc les camarades",
+  "end": "qui revenaient"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 61,
+   "text": "Le flot battait leur poitrine, ils marchaient très lentement.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 62,
+   "char_end": 126,
+   "text": "Tant qu’ils auraient de la lumière, ils ne désespéreraient pas ;",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 127,
+   "char_end": 232,
+   "text": "et ils soufflèrent l’une des lampes, pour en économiser l’huile, avec la pensée de la vider dans l’autre.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 233,
+   "char_end": 313,
+   "text": "Ils atteignaient la cheminée, lorsqu’un bruit, derrière eux, les fit se tourner.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 314,
+   "char_end": 381,
+   "text": "Étaient-ce donc les camarades, barrés à leur tour, qui revenaient ?",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 382,
+   "char_end": 502,
+   "text": "Un souffle ronflait au loin, ils ne s’expliquaient pas cette tempête qui se rapprochait, dans un éclaboussement d’écume.",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 503,
+   "char_end": 667,
+   "text": "Et ils crièrent, quand ils virent une masse géante, blanchâtre, sortir de l’ombre et lutter pour les rejoindre, entre les boisages trop étroits, où elle s’écrasait.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 4,
+   "type": "Question",
+   "form": "Étaient-ce donc les camarades",
+   "char_start": 314
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (?)"
+ ],
+ "effects": [
+  "angoisse et suspense",
+  "tonalité tragique",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une question sans verbe introducteur, à l’imparfait et à la 3e personne, apparaît dans un récit au passé, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une particule comme « donc » accompagne la question, alors elle fait entendre l’étonnement et l’espoir des personnages."
+  },
+  {
+   "id": "R3",
+   "text": "Si le conditionnel exprime un futur dans le passé (« Tant qu’ils auraient »), alors il peut faire entendre la résolution des personnages."
+  },
+  {
+   "id": "R4",
+   "text": "Si le passé simple d’action reprend aussitôt, alors le DIL s’arrête."
+  }
+ ],
+ "reasoning": [
+  "« Tant qu’ils auraient de la lumière, ils ne désespéreraient pas » : le conditionnel transpose une résolution (« tant que nous aurons… ») et annonce la voix des personnages, mais reste intégré au récit.",
+  "« ils soufflèrent l’une des lampes » : le passé simple raconte un geste ; c’est du récit.",
+  "« Étaient-ce donc les camarades » : la question, sans verbe introducteur, est celle des deux fugitifs qui espèrent du secours ; c’est le DIL.",
+  "« barrés à leur tour » : l’hypothèse est formulée depuis leur situation dans la galerie.",
+  "« ils ne s’expliquaient pas cette tempête » : le narrateur reprend en décrivant leur incompréhension de l’extérieur.",
+  "« Et ils crièrent » : le passé simple et la vision de la masse géante ramènent au récit."
+ ],
+ "expert_answer": "DIL de « Étaient-ce donc les camarades » à « qui revenaient ». On entend l’espoir inquiet des deux fugitifs, qui croient au retour de leurs camarades, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

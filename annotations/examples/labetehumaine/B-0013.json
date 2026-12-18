@@ -1,0 +1,99 @@
+{
+ "id": "B-0013",
+ "legacy_number": "043",
+ "legacy_header": "CoT- exemple 043 (La Bête humaine, p. 557)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "557",
+ "source_reference": "P.557",
+ "paragraph_id": "LaBeteHumaine_X9ee38bd3",
+ "text": "La semaine d’auparavant, l’idée brusque s’était plantée, enfoncée en elle, comme sous un coup de marteau venu elle ne savait d’où : les tuer, pour qu’ils ne passent plus, qu’ils n’aillent plus là-bas ensemble.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "les tuer,",
+  "end": "ensemble"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 131,
+   "text": "La semaine d’auparavant, l’idée brusque s’était plantée, enfoncée en elle, comme sous un coup de marteau venu elle ne savait d’où :",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 132,
+   "char_end": 209,
+   "text": "les tuer, pour qu’ils ne passent plus, qu’ils n’aillent plus là-bas ensemble.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Flore",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Colon",
+   "form": ":",
+   "char_start": 130
+  },
+  {
+   "unit": 1,
+   "type": "Deictic",
+   "form": "là-bas",
+   "char_start": 193
+  }
+ ],
+ "mark_types_shown": [
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Flore)",
+  "Source énonciative: narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "tonalité tragique",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un nom de pensée est suivi, après deux points, de son contenu sans guillemets ni tirets, avec des formes propres au point de vue du personnage, alors il peut s’agir du DIL"
+  },
+  {
+   "id": "R2",
+   "text": "Si un infinitif sans sujet formule un projet, alors il peut présenter la pensée telle qu’elle surgit chez le personnage"
+  },
+  {
+   "id": "R3",
+   "text": "Si un déictique comme «là-bas» renvoie au repère du personnage, alors sa voix se superpose à celle du narrateur."
+  },
+  {
+   "id": "R4",
+   "text": "Si un personnage envisage le meurtre comme le moyen de mettre fin à sa souffrance, alors le passage peut produire une tonalité tragique."
+  }
+ ],
+ "reasoning": [
+  "« l’idée brusque s’était plantée, enfoncée en elle»: le narrateur annonce une pensée et décrit sa violence. Cette partie relève du récit.",
+  "« comme sous un coup de marteau» la comparaison présente l’idée comme une force subie par le personnage.",
+  "«: les tuer» les deux points font passer à la formulation de l’idée. C’est le début du DIL.",
+  "« les tuer» l’infinitif exprime le projet de façon brute, sans verbe conjugué.",
+  "« passent, aillent» sont les indices de la non-transposition, marque du DIL",
+  "« ne... plus», « ensemble»: la répétition et le dernier mot font entendre une jalousie obsédante."
+ ],
+ "expert_answer": "DIL de « les tuer» à « ensemble». On entend l’idée meurtrière du personnage à travers la voix du narrateur.",
+ "conversion_notes": []
+}

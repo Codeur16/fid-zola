@@ -1,0 +1,68 @@
+{
+ "id": "G-0022",
+ "legacy_number": "091",
+ "legacy_header": "CoT- exemple 091 (Germinal, p. 287)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "287",
+ "source_reference": "p.287",
+ "paragraph_id": "Germinal_X3f4d42a6",
+ "text": "Le vieux Bonnemort partit ensuite, et Maheu se décida à prendre l’air, après avoir demandé à la Maheude si elle le rejoindrait, là-bas.",
+ "verdict": "NO_FID",
+ "non_fid_type": "MIXED",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 135,
+   "text": "Le vieux Bonnemort partit ensuite, et Maheu se décida à prendre l’air, après avoir demandé à la Maheude si elle le rejoindrait, là-bas.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "Une seule voix : celle du narrateur",
+  "Pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, avec des actions décrites de l’extérieur, sans discordance temporelle, alors il ne s’agit pas de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une question est introduite par « demander » et un « si » interrogatif, alors il s’agit d’une interrogation indirecte et non d’une question du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si le conditionnel dépend d’un verbe de parole, alors il est un futur dans le passé du discours indirect."
+  },
+  {
+   "id": "R4",
+   "text": "Si le déictique comme « là-bas » est contenu dans une subordonnée, alors il ne fait pas entendre une voix distincte de celle du narrateur."
+  },
+  {
+   "id": "R5",
+   "text": "Si le passage tient dans une seule phrase, sans phrase indépendante ni ponctuation expressive après le verbe introducteur, alors il n’y a pas de DIL."
+  }
+ ],
+ "reasoning": [
+  "« le vieux Bonnemort partit ensuite, et Maheu se décida à prendre l’air » : le passé simple et les connecteur relèvent du récit pur.",
+  "« après avoir demandé à la Maheude » : infinitif passé et le verbe « demander » introduisent une question de l’extérieur.",
+  "« si elle le rejoindrait, là-bas » : le « si » subordonne la question, et le conditionnel s’accorde avec « demandé ».",
+  "« là-bas » : le déictique reste dans la subordonnée.",
+  "Au DD : « Me rejoindras-tu, là-bas ? » la phrase serait indépendante, à la 2e personne et au futur. Le texte n’en contient aucune marque."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, avec une question rapportée au discours direct, prise en charge par le seul narrateur.",
+ "conversion_notes": [
+  "forme « après avoir demandé si elle le rejoindrait » (Question) introuvable dans le passage ni dans les propositions précédentes",
+  "forme « demander » (Question) introuvable dans le passage ni dans les propositions précédentes"
+ ]
+}

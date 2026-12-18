@@ -1,0 +1,111 @@
+{
+ "id": "A-0094",
+ "legacy_number": "390",
+ "legacy_header": "CoT- exemple 390 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_Xbc82675c",
+ "text": "– Ah ! ma pauvre femme ! dit Coupeau en embrassant Gervaise. Et moi qui rigolais, il n’y a pas une heure, pendant que tu criais aux petits pâtés !... Dis donc, tu n’es pas embarrassée, tu vous lâches ça, le temps d’éternuer.",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 6,
+   "text": "– Ah !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 7,
+   "char_end": 24,
+   "text": "ma pauvre femme !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 25,
+   "char_end": 60,
+   "text": "dit Coupeau en embrassant Gervaise.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 61,
+   "char_end": 149,
+   "text": "Et moi qui rigolais, il n’y a pas une heure, pendant que tu criais aux petits pâtés !...",
+   "label": "DIRECT"
+  },
+  {
+   "n": 4,
+   "char_start": 150,
+   "char_end": 224,
+   "text": "Dis donc, tu n’es pas embarrassée, tu vous lâches ça, le temps d’éternuer.",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Interjection",
+   "form": "Ah !",
+   "char_start": 2
+  },
+  {
+   "unit": 1,
+   "type": "Exclamation",
+   "form": "ma pauvre femme !",
+   "char_start": 7
+  },
+  {
+   "unit": 2,
+   "type": "Incise",
+   "form": "dit Coupeau",
+   "char_start": 25
+  },
+  {
+   "unit": 4,
+   "type": "Interjection",
+   "form": "Dis donc",
+   "char_start": 150
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage et voix du narrateur séparées par l’incise",
+  "oralité forte, tonalité comique et attendrie",
+  "pas de superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les propos sont à la 1re et à la 2e personne, avec un repère temporel de la situation de parole (« il n’y a pas une heure »), alors ils ne sont pas transposés."
+  },
+  {
+   "id": "R3",
+   "text": "Si des interjections, des exclamations et un lexique familier figurent dans une réplique à tiret, alors ils sont attribués au locuteur."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique de Coupeau, qui découvre Gervaise accouchée.",
+  "« dit Coupeau » : l’incise et le gérondif « en embrassant Gervaise » sont le seul segment du narrateur.",
+  "« Et moi qui rigolais » : l’imparfait est celui de la parole, à la 1re personne, avec un mot familier.",
+  "« il n’y a pas une heure » : le repère se mesure depuis le moment où Coupeau parle.",
+  "« tu vous lâches ça, le temps d’éternuer » : la 2e personne et l’image familière s’adressent à Gervaise."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, l’incise, la 1re et la 2e personne, les interjections et le lexique familier.",
+ "conversion_notes": []
+}

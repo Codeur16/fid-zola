@@ -1,0 +1,137 @@
+{
+ "id": "A-0017",
+ "legacy_number": "022",
+ "legacy_header": "CoT-exemple 022 (L’Assommoir, p.386)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "386",
+ "source_reference": "P.386",
+ "paragraph_id": "LAssommoir_X968b0f0d",
+ "text": "Mais elle se secoua, elle se mit debout. Ah bien ! en voilà une après-midi passée à faire les rosses ! C’était ça qui n’emplissait pas la bourse !",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Ah bien !",
+  "end": "la bourse"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 40,
+   "text": "Mais elle se secoua, elle se mit debout.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 41,
+   "char_end": 50,
+   "text": "Ah bien !",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 51,
+   "char_end": 102,
+   "text": "en voilà une après-midi passée à faire les rosses !",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 103,
+   "char_end": 146,
+   "text": "C’était ça qui n’emplissait pas la bourse !",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Gervaise",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Interjection",
+   "form": "Ah bien !",
+   "char_start": 41
+  },
+  {
+   "unit": 2,
+   "type": "FamiliarLexicon",
+   "form": "en voilà une",
+   "char_start": 51
+  },
+  {
+   "unit": 2,
+   "type": "FamiliarLexicon",
+   "form": "faire les rosses",
+   "char_start": 84
+  },
+  {
+   "unit": 3,
+   "type": "FamiliarLexicon",
+   "form": "C’était ça qui",
+   "char_start": 103
+  }
+ ],
+ "mark_types_shown": [
+  "Exclamation",
+  "Imperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbal : imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  },
+  {
+   "type": "Exclamation",
+   "cue": "Modalités exclamatives"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Gervaise)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Oralité",
+  "Autoreproche",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si, après des actions qui marquent une prise de conscience, des phrases exclamatives sans verbe introducteur se succèdent, avec la 3e personne et des temps du passé, sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le passage contient des interjections et des présentatifs oraux, alors la voix du personnage se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le lexique est familier et dévalorisant pour le personnage lui-même, alors le passage exprime un jugement sévère sur soi."
+  },
+  {
+   "id": "R4",
+   "text": "Si une constatation est formulée de façon ironique, avec exagération, alors le passage produit un effet d’ironie."
+  }
+ ],
+ "reasoning": [
+  "« elle se secoua, elle se mit debout » : le narrateur décrit des gestes de réaction. Ce sont des actions, non des paroles ni des pensées : c’est du récit.",
+  "« Ah bien ! » : l’interjection fait entendre directement le personnage et marque le début du DIL",
+  "« en voilà une après-midi… ! » : le présentatif et l’exclamation expriment une vive désapprobation.",
+  "« passée à faire les rosses » : l’expression familière traduit un jugement sévère sur soi",
+  "« c’était ça qui n’emplissait pas la bourse ! » : l’imparfait transpose le présent.",
+  "Le personnage se reproche son oisiveté sur un ton de dérision"
+ ],
+ "expert_answer": "DIL de « Ah bien ! » à « la bourse ». On entend le reproche que Gervaise s’adresse à elle-même pour son après-midi perdue, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

@@ -1,0 +1,99 @@
+{
+ "id": "B-0021",
+ "legacy_number": "070",
+ "legacy_header": "CoT- exemple 070 (La Bête humaine, p. 540-541)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "540-541",
+ "source_reference": "P.540-541",
+ "paragraph_id": "LaBeteHumaine_X9160a83c",
+ "text": "En vain, il la poursuivit un instant, car cette brusque disparition achevait de la bouleverser. Etait-elle donc si fâchée de sa faiblesse ? Le méprisait-elle ?",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Etait-elle",
+  "end": "le méprisait-elle"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 95,
+   "text": "En vain, il la poursuivit un instant, car cette brusque disparition achevait de la bouleverser.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 96,
+   "char_end": 139,
+   "text": "Etait-elle donc si fâchée de sa faiblesse ?",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 140,
+   "char_end": 159,
+   "text": "Le méprisait-elle ?",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Jacques",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [
+  "Imperfect",
+  "Question",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbal : imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  },
+  {
+   "type": "Question",
+   "cue": "Modalité interrogative"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Jacques)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Tonalité pathétique",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si la description d’un trouble est suivie, sans verbe introducteur, ni guillemets, ni tirets, de questions aux temps et aux personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si des questions directes n’attendent pas de réponse d’un interlocuteur, alors elles expriment avec insistance l’inquiétude du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si une particule comme « donc » ou un intensif comme « si » accompagne une question, alors le passage fait entendre l’étonnement du personnage."
+  },
+  {
+   "id": "R4",
+   "text": "Si un personnage craint le mépris de l’autre à cause de sa propre faiblesse, alors le passage peut produire une tonalité pathétique."
+  }
+ ],
+ "reasoning": [],
+ "expert_answer": "oui, DIL dans ce passage, car on entend le point de vue du personnage qui se superpose à la voix du narrateur.",
+ "conversion_notes": [
+  "pas de raisonnement dans le document"
+ ]
+}

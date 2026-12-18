@@ -1,0 +1,85 @@
+{
+ "id": "G-0063",
+ "legacy_number": "283",
+ "legacy_header": "CoT- exemple 283 (Germinal, p.193)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "193",
+ "source_reference": "",
+ "paragraph_id": "Germinal_Xcc505832",
+ "text": "En effet, ça ne faisait rien. Et toutes deux burent lentement. Entre les bocaux de biscuits et de bonbons, leurs regards s’étaient arrêtés sur les maisons d’en face, qui alignaient, aux fenêtres, leurs petits rideaux, dont le plus ou le moins de blancheur disait les vertus des ménagères. Ceux des Levaque étaient très sales, de véritables torchons, qui semblaient avoir essuyé le cul des marmites.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Ceux des Levaque",
+  "end": "cul des marmites"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 29,
+   "text": "En effet, ça ne faisait rien.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 30,
+   "char_end": 62,
+   "text": "Et toutes deux burent lentement.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 63,
+   "char_end": 288,
+   "text": "Entre les bocaux de biscuits et de bonbons, leurs regards s’étaient arrêtés sur les maisons d’en face, qui alignaient, aux fenêtres, leurs petits rideaux, dont le plus ou le moins de blancheur disait les vertus des ménagères.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 289,
+   "char_end": 398,
+   "text": "Ceux des Levaque étaient très sales, de véritables torchons, qui semblaient avoir essuyé le cul des marmites.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (?)"
+ ],
+ "effects": [
+  "tonalité satirique : le commérage des voisines",
+  "oralité",
+  "hyperbole",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une phrase décrivant le regard des personnages est suivie, sans verbe introducteur, ni guillemets, ni tirets, d’un jugement aux temps transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un lexique familier et hyperbolique dénigre des voisins, alors il fait entendre le parler des personnages et non le récit neutre du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si une phrase reprend en écho une réplique qui précède, alors la voix du personnage se prolonge dans le récit."
+  }
+ ],
+ "reasoning": [
+  "« En effet, ça ne faisait rien » : la phrase reprend la question de la réplique précédente avec le « ça » oral ; elle confirme l’avis des buveuses, mais reste un raccord du narrateur.",
+  "« burent », « s’étaient arrêtés » : le passé simple et le plus-que-parfait racontent les gestes et le regard des deux femmes ; c’est du récit.",
+  "« Ceux des Levaque étaient très sales » : le jugement porte sur une voisine nommée, du point de vue des commères qui la regardent ; c’est le début du DIL.",
+  "« de véritables torchons », « le cul des marmites » : l’hyperbole et le mot grossier font entendre le parler moqueur des femmes du coron.",
+  "« étaient » : l’imparfait transpose le présent du commérage (« Ils sont très sales, de vrais torchons »)."
+ ],
+ "expert_answer": "DIL de « Ceux des Levaque » à « cul des marmites ». On entend le commérage méprisant des deux femmes sur les rideaux de la Levaque, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

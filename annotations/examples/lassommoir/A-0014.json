@@ -1,0 +1,112 @@
+{
+ "id": "A-0014",
+ "legacy_number": "018",
+ "legacy_header": "CoT- exemple 018 (L’Assommoir, p. 303)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "303",
+ "source_reference": "P.303",
+ "paragraph_id": "LAssommoir_Xf52101c8",
+ "text": "Ce louchon d’Augustine éclata, tant le mot lui parut drôle. On la gronda. En voilà une morveuse qui riait des mots qu’elle ne devait pas comprendre !",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "En voilà",
+  "end": "pas comprendre"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 59,
+   "text": "Ce louchon d’Augustine éclata, tant le mot lui parut drôle.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 60,
+   "char_end": 73,
+   "text": "On la gronda.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 74,
+   "char_end": 149,
+   "text": "En voilà une morveuse qui riait des mots qu’elle ne devait pas comprendre !",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": 1,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "SpeechOrThoughtVerb",
+   "form": "On la gronda",
+   "char_start": 60
+  },
+  {
+   "unit": 2,
+   "type": "FamiliarLexicon",
+   "form": "morveuse",
+   "char_start": 87
+  }
+ ],
+ "mark_types_shown": [
+  "Exclamation",
+  "Imperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbaux : imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  },
+  {
+   "type": "Exclamation",
+   "cue": "Modalité exclamative"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Gervaise, Clémence et Mme Putois)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Oralité",
+  "Indignation moralisatrice",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole, ici « gronda », résume une réprimande et si une phrase exclamative sans subordination la prolonge, avec des temps du passé et des personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le passage contient un vocabulaire familier et une modalité exclamative, alors la voix du personnage se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si un lexique péjoratif familier qualifie un autre personnage, alors le jugement est celui du personnage qui perle"
+  }
+ ],
+ "reasoning": [
+  "« ce louchon d’Augustine éclata, tant le mot lui parut drôle » : le narrateur décrit le rire d’Augustine. Le surnom « louchon » peut déjà refléter le regard des adultes, mais la phrase reste du récit.",
+  "« On la gronda » : gronda désigne un acte de parole. La phrase résume la réprimande sans la rapporter : c’est du discours narratif, non du DIL",
+  "« en voilà une morveuse … ! » : le présentatif et l’exclamation font entendre la réprimande elle-même : c’est le DIL",
+  "« riait, devait » : les temps sont transposés.",
+  "« morveuse » : le mot fait entendre l’insulte des adultes"
+ ],
+ "expert_answer": "oui, ce passage contient du DIL. On entend l’indignation des adultes contre Augustine, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

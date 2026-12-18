@@ -1,0 +1,78 @@
+{
+ "id": "B-0072",
+ "legacy_number": "305",
+ "legacy_header": "CoT- exemple 305 (La Bête humaine, p.337)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "337",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xd7550220",
+ "text": "Cette cantine consistait simplement en une petite salle nue, peinte en jaune, où il n’y avait qu’un fourneau pour faire chauffer les aliments, et qu’une table, scellée au sol, recouverte d’une feuille de zinc, en guise de nappe. Deux bancs complétaient le mobilier. Les hommes devaient apporter leur nourriture, et mangeaient sur du papier, avec la pointe de leur couteau. Une large fenêtre éclairait la pièce.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 228,
+   "text": "Cette cantine consistait simplement en une petite salle nue, peinte en jaune, où il n’y avait qu’un fourneau pour faire chauffer les aliments, et qu’une table, scellée au sol, recouverte d’une feuille de zinc, en guise de nappe.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 229,
+   "char_end": 265,
+   "text": "Deux bancs complétaient le mobilier.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 266,
+   "char_end": 372,
+   "text": "Les hommes devaient apporter leur nourriture, et mangeaient sur du papier, avec la pointe de leur couteau.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 373,
+   "char_end": 410,
+   "text": "Une large fenêtre éclairait la pièce.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "description réaliste d’un lieu de travail, avec un effet de tableau",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une description est faite d’imparfaits de tableau et de précisions matérielles, sans modalité expressive, alors elle relève du récit."
+  },
+  {
+   "id": "R3",
+   "text": "Si le lexique ne contient ni interjection, ni exclamation, ni terme familier, alors il n’y a pas de superposition des voix."
+  }
+ ],
+ "reasoning": [
+  "« consistait simplement en une petite salle nue » : l’imparfait de description présente le lieu de l’extérieur.",
+  "« en guise de nappe » : la précision ironique reste dans la phrase du narrateur, sans exclamation.",
+  "« Les hommes devaient apporter leur nourriture » : l’imparfait d’habitude décrit un usage, sans pensée rapportée.",
+  "Aucun personnage n’est le centre de la perception et aucune seconde voix n’est introduite."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit descriptif, pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}

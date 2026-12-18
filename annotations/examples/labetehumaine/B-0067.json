@@ -1,0 +1,85 @@
+{
+ "id": "B-0067",
+ "legacy_number": "299",
+ "legacy_header": "CoT- exemple 299 (La Bête humaine, p.384)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "384",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X61b09692",
+ "text": "On fit signe au conducteur d’arrière, qui, lui aussi, était descendu du fourgon. Il arriva à grand-peine, noyé par instants. Mais cet arrêt en pleine campagne, au milieu de cette solitude blanche, ce bruit clair des voix discutant ce qu’il y avait à faire, cet employé sautant le long du train, à pénibles enjambées, avaient inquiété les voyageurs. Des glaces se baissèrent. On criait, on questionnait, toute une confusion, vague encore et grandissante.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 80,
+   "text": "On fit signe au conducteur d’arrière, qui, lui aussi, était descendu du fourgon.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 81,
+   "char_end": 124,
+   "text": "Il arriva à grand-peine, noyé par instants.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 125,
+   "char_end": 348,
+   "text": "Mais cet arrêt en pleine campagne, au milieu de cette solitude blanche, ce bruit clair des voix discutant ce qu’il y avait à faire, cet employé sautant le long du train, à pénibles enjambées, avaient inquiété les voyageurs.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 349,
+   "char_end": 374,
+   "text": "Des glaces se baissèrent.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 4,
+   "char_start": 375,
+   "char_end": 453,
+   "text": "On criait, on questionnait, toute une confusion, vague encore et grandissante.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "accumulation qui rend la montée de l’inquiétude",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si des verbes de parole sont employés sans contenu rapporté, alors il n’y a ni discours indirect ni DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si « on » désigne un groupe décrit de l’extérieur, sans exclamation ni question, alors il relève du récit et non d’une voix collective."
+  }
+ ],
+ "reasoning": [
+  "« On fit signe », « arriva » : le passé simple raconte les actions de l’équipe du train.",
+  "« avaient inquiété » : le sujet accumulé (« cet arrêt », « ce bruit », « cet employé ») explique de l’extérieur l’inquiétude des voyageurs.",
+  "« On criait, on questionnait » : les verbes de parole n’introduisent aucun propos ; ils décrivent un bruit collectif.",
+  "« toute une confusion » : l’apposition résume la scène dans les mots du narrateur."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur, qui décrit l’agitation des voyageurs sans rapporter leurs paroles.",
+ "conversion_notes": []
+}

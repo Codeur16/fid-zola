@@ -1,0 +1,79 @@
+{
+ "id": "B-0046",
+ "legacy_number": "222",
+ "legacy_header": "CoT- exemple 222 (La Bête humaine, p.642)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "642",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xe17e3557",
+ "text": "Et ils se turent, il y eut un nouveau silence, sous le poids lourd de cette résolution. Autour d’eux, ils sentaient le désert, la désolation de ce pays farouche. Ils avaient très chaud, les membres moites, enlacés, fondus ensemble.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 87,
+   "text": "Et ils se turent, il y eut un nouveau silence, sous le poids lourd de cette résolution.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 88,
+   "char_end": 161,
+   "text": "Autour d’eux, ils sentaient le désert, la désolation de ce pays farouche.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 162,
+   "char_end": 231,
+   "text": "Ils avaient très chaud, les membres moites, enlacés, fondus ensemble.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "AttitudeVerb",
+   "form": "ils sentaient",
+   "char_start": 102
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "description d’une atmosphère, avec une tonalité lourde et sensuelle",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans question, exclamation ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un verbe de sensation introduit une perception décrite par des groupes nominaux, sans modalité expressive, alors il s’agit d’une description et non d’un DIL de perception."
+  },
+  {
+   "id": "R3",
+   "text": "Si le sujet est un couple décrit de l’extérieur, sans pensée formulée, alors aucun point de vue de personnage n’est rapporté."
+  }
+ ],
+ "reasoning": [
+  "« Et ils se turent » : le passé simple et le silence excluent toute parole rapportée.",
+  "« sous le poids lourd de cette résolution » : la métaphore est celle du narrateur, qui commente la décision du meurtre.",
+  "« ils sentaient le désert » : le verbe de sensation annonce une perception, mais les groupes nominaux qui suivent restent descriptifs.",
+  "« Ils avaient très chaud, les membres moites » : l’état physique est décrit de l’extérieur.",
+  "Aucune question, exclamation ni interjection n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit descriptif, pris en charge par le seul narrateur, qui décrit le silence du couple après sa résolution.",
+ "conversion_notes": []
+}

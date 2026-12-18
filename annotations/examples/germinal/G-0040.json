@@ -1,0 +1,120 @@
+{
+ "id": "G-0040",
+ "legacy_number": "230",
+ "legacy_header": "CoT- exemple 230 (Germinal, p.845)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "845",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X8ff15012",
+ "text": "Et, furieusement, son long silence creva en un flot de paroles. Une belle avance, ce que lui apporterait Catherine ! à peine trente sous, auxquels on pouvait ajouter vingt sous, si les chefs voulaient bien trouver une besogne pour ce bandit de Jeanlin. Cinquante sous, et sept bouches à nourrir ! Les mioches n’étaient bons qu’à engloutir de la soupe. Quant au grand-père, il devait s’être cassé quelque chose dans la cervelle, en tombant, car il semblait imbécile ; à moins qu’il n’eût les sangs tournés, d’avoir vu les soldats tirer sur les camarades.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Une belle avance",
+  "end": "tirer sur les camarades"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 63,
+   "text": "Et, furieusement, son long silence creva en un flot de paroles.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 64,
+   "char_end": 116,
+   "text": "Une belle avance, ce que lui apporterait Catherine !",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 117,
+   "char_end": 252,
+   "text": "à peine trente sous, auxquels on pouvait ajouter vingt sous, si les chefs voulaient bien trouver une besogne pour ce bandit de Jeanlin.",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 253,
+   "char_end": 296,
+   "text": "Cinquante sous, et sept bouches à nourrir !",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 297,
+   "char_end": 351,
+   "text": "Les mioches n’étaient bons qu’à engloutir de la soupe.",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 352,
+   "char_end": 466,
+   "text": "Quant au grand-père, il devait s’être cassé quelque chose dans la cervelle, en tombant, car il semblait imbécile ;",
+   "label": "DIL"
+  },
+  {
+   "n": 6,
+   "char_start": 467,
+   "char_end": 553,
+   "text": "à moins qu’il n’eût les sangs tournés, d’avoir vu les soldats tirer sur les camarades.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Exclamation",
+   "form": "Une belle avance, ce que lui apporterait Catherine !",
+   "char_start": 64
+  },
+  {
+   "unit": 3,
+   "type": "Exclamation",
+   "form": "Cinquante sous, et sept bouches à nourrir !",
+   "char_start": 253
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (la Maheude)"
+ ],
+ "effects": [
+  "tonalité pathétique",
+  "antiphrase ironique et amère",
+  "oralité",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une expression qui désigne un acte de parole est suivie, sans guillemets ni tirets, de phrases exclamatives aux temps et aux personnes transposés, alors il s’agit du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une expression positive désigne une situation misérable, alors elle produit une antiphrase ironique."
+  },
+  {
+   "id": "R3",
+   "text": "Si le lexique est familier et propre au personnage, alors le DIL produit un effet d’oralité."
+  }
+ ],
+ "reasoning": [
+  "« creva en un flot de paroles » : la métaphore annonce un acte de parole, que la suite développe ; cette phrase relève du récit.",
+  "« Une belle avance » : l’antiphrase exclamative fait entendre l’amertume de la mère ; c’est le début du DIL.",
+  "« apporterait », « pouvait », « devait » : les temps sont transposés ; au discours direct, on aurait « ce que m’apportera Catherine ».",
+  "« ce bandit de Jeanlin », « Les mioches » : le vocabulaire et la colère sont ceux de la Maheude.",
+  "« Cinquante sous, et sept bouches à nourrir ! » : le calcul nominal exclamatif rend le désespoir du personnage.",
+  "« les sangs tournés » : la locution populaire prolonge la voix de la mère jusqu’à la fin du paragraphe."
+ ],
+ "expert_answer": "DIL de « Une belle avance » à « tirer sur les camarades ». On entend les plaintes furieuses de la Maheude sur la misère de la famille, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

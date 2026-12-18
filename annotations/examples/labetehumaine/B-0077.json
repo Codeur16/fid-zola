@@ -1,0 +1,128 @@
+{
+ "id": "B-0077",
+ "legacy_number": "315",
+ "legacy_header": "CoT- exemple 315 (La Bête humaine, p.65)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "65",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X93527ef0",
+ "text": "Alors, le sous-chef de service leva sa lanterne, pour que le mécanicien demandât la voie. Il y eut deux coups de sifflet, et là-bas, près du poste de l’aiguilleur, le feu rouge s’effaça, fut remplacé par un feu blanc. Debout à la porte du fourgon, le conducteur-chef attendait l’ordre du départ, qu’il transmit. Le mécanicien siffla encore, longuement, ouvrit son régulateur, démarrant la machine. On partait. D’abord, le mouvement fut insensible, puis le train roula. Il fila sous le pont de l’Europe, s’enfonça vers le tunnel des Batignolles. On ne voyait de lui, saignant comme des blessures ouvertes, que les trois feux de l’arrière, le triangle rouge. Quelques secondes encore, on put le suivre, dans le frisson noir de la nuit. Maintenant, il fuyait, et rien ne devait plus arrêter ce train lancé à toute vapeur. Il disparut.",
+ "verdict": "NO_FID",
+ "non_fid_type": "MIXED",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 89,
+   "text": "Alors, le sous-chef de service leva sa lanterne, pour que le mécanicien demandât la voie.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 90,
+   "char_end": 217,
+   "text": "Il y eut deux coups de sifflet, et là-bas, près du poste de l’aiguilleur, le feu rouge s’effaça, fut remplacé par un feu blanc.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 218,
+   "char_end": 311,
+   "text": "Debout à la porte du fourgon, le conducteur-chef attendait l’ordre du départ, qu’il transmit.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 312,
+   "char_end": 397,
+   "text": "Le mécanicien siffla encore, longuement, ouvrit son régulateur, démarrant la machine.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 398,
+   "char_end": 409,
+   "text": "On partait.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 410,
+   "char_end": 468,
+   "text": "D’abord, le mouvement fut insensible, puis le train roula.",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 469,
+   "char_end": 544,
+   "text": "Il fila sous le pont de l’Europe, s’enfonça vers le tunnel des Batignolles.",
+   "label": null
+  },
+  {
+   "n": 7,
+   "char_start": 545,
+   "char_end": 656,
+   "text": "On ne voyait de lui, saignant comme des blessures ouvertes, que les trois feux de l’arrière, le triangle rouge.",
+   "label": null
+  },
+  {
+   "n": 8,
+   "char_start": 657,
+   "char_end": 733,
+   "text": "Quelques secondes encore, on put le suivre, dans le frisson noir de la nuit.",
+   "label": null
+  },
+  {
+   "n": 9,
+   "char_start": 734,
+   "char_end": 818,
+   "text": "Maintenant, il fuyait, et rien ne devait plus arrêter ce train lancé à toute vapeur.",
+   "label": null
+  },
+  {
+   "n": 10,
+   "char_start": 819,
+   "char_end": 831,
+   "text": "Il disparut.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "tonalité tragique et prémonitoire (le train du crime)",
+  "métaphore : les feux « saignant comme des blessures ouvertes »"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage enchaîne des actions au passé simple, décrites de l’extérieur, alors il relève du récit."
+  },
+  {
+   "id": "R2",
+   "text": "Si « on » désigne des témoins indéterminés qui voient partir le train, sans propos ni jugement rapporté, alors il ne fait pas entendre une voix de personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si un déictique comme « maintenant » accompagne un commentaire prémonitoire du narrateur, sans question ni exclamation, alors il ne suffit pas à signaler un DIL."
+  }
+ ],
+ "reasoning": [
+  "« leva », « siffla », « fila » : la succession des passés simples raconte le départ du train de l’extérieur.",
+  "« On partait » : la phrase brève marque le départ du point de vue des témoins sur le quai, sans voix distincte.",
+  "« là-bas » : le déictique situe le poste de l’aiguilleur dans le champ visuel de la scène, comme repère du narrateur.",
+  "« Maintenant, il fuyait » : le déictique et l’imparfait créent une tension, mais « rien ne devait plus arrêter ce train » est une anticipation du narrateur, qui sait ce qui va se passer dans le train.",
+  "Aucune interrogation, exclamation, interjection ni lexique familier n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur, qui décrit le départ du train avec une tonalité prémonitoire.",
+ "conversion_notes": []
+}

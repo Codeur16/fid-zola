@@ -1,0 +1,112 @@
+{
+ "id": "A-0092",
+ "legacy_number": "386",
+ "legacy_header": "CoT- exemple 386 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X32b1a79f",
+ "text": "– Ah ! c’est ça qui te chiffonne ! dit le zingueur, sans cesser de ricaner. Tu veux ta part. Alors, grande cruche, pourquoi refuses-tu une consommation ?... Prends donc, c’est tout bénéfice.",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 6,
+   "text": "– Ah !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 7,
+   "char_end": 34,
+   "text": "c’est ça qui te chiffonne !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 35,
+   "char_end": 75,
+   "text": "dit le zingueur, sans cesser de ricaner.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 76,
+   "char_end": 92,
+   "text": "Tu veux ta part.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 4,
+   "char_start": 93,
+   "char_end": 156,
+   "text": "Alors, grande cruche, pourquoi refuses-tu une consommation ?...",
+   "label": "DIRECT"
+  },
+  {
+   "n": 5,
+   "char_start": 157,
+   "char_end": 190,
+   "text": "Prends donc, c’est tout bénéfice.",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Interjection",
+   "form": "Ah !",
+   "char_start": 2
+  },
+  {
+   "unit": 2,
+   "type": "Incise",
+   "form": "dit le zingueur",
+   "char_start": 35
+  },
+  {
+   "unit": 4,
+   "type": "Question",
+   "form": "pourquoi refuses-tu une consommation ?",
+   "char_start": 115
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage et voix du narrateur nettement séparées par l’incise",
+  "oralité forte et tonalité moqueuse, sans superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les propos sont à la 2e personne, avec une apostrophe et un impératif adressés à l’interlocutrice, alors la parole n’est pas transposée."
+  },
+  {
+   "id": "R3",
+   "text": "Si des interjections, des exclamations et un lexique familier figurent dans une réplique introduite par un tiret, alors ils sont attribués au locuteur par cette marque et ne signalent pas un DIL."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique de Coupeau, qui répond à Gervaise.",
+  "« dit le zingueur » : l’incise au passé simple est le seul segment du narrateur, avec le gérondif « sans cesser de ricaner ».",
+  "« Tu veux ta part » : la 2e personne et le présent sont ceux de la parole.",
+  "« grande cruche » : l’apostrophe injurieuse s’adresse directement à Gervaise.",
+  "« Prends donc » : l’impératif clôt la réplique sur une invitation adressée.",
+  "Au DIL, le contenu serait à la 3e personne et à l’imparfait, sans tiret ; le texte n’a aucune de ces transpositions."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, l’incise, la 2e personne, l’apostrophe et l’impératif.",
+ "conversion_notes": []
+}

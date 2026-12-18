@@ -1,0 +1,79 @@
+{
+ "id": "B-0036",
+ "legacy_number": "107",
+ "legacy_header": "CoT- exemple 107 (La bête humaine, p. 185)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "185",
+ "source_reference": "p. 185",
+ "paragraph_id": "LaBeteHumaine_Xc005575c",
+ "text": "Depuis quatre mois déjà, Jacques et Séverine vivaient ainsi, d’une passion croissante. Ils étaient véritablement neufs tous les deux, dans l’enfance de leur cœur, cette innocence étonnée du premier amour, ravie des moindres caresses. En eux, continuait le combat de soumission, à qui se sacrifierait davantage.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 86,
+   "text": "Depuis quatre mois déjà, Jacques et Séverine vivaient ainsi, d’une passion croissante.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 87,
+   "char_end": 233,
+   "text": "Ils étaient véritablement neufs tous les deux, dans l’enfance de leur cœur, cette innocence étonnée du premier amour, ravie des moindres caresses.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 234,
+   "char_end": 310,
+   "text": "En eux, continuait le combat de soumission, à qui se sacrifierait davantage.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "Une seule voix : celle du narrateur",
+  "Pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre à un personnage, alors il ne s’agit pas de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si l’état intérieur des personnages est décrit par un vocabulaire d’analyse, alors c’est le narrateur qui l’interprète, et non les personnages qui s’expriment."
+  },
+  {
+   "id": "R3",
+   "text": "Si un conditionnel est intégré à une subordonnée dépendant d’un nom, alors il n’est pas futur dans le passé d’une pensée autonome."
+  },
+  {
+   "id": "R4",
+   "text": "Si des adverbes comme « véritablement » et « ainsi » qualifient la situation depuis l’extérieur, alors ils relèvent de la voix du narrateur."
+  },
+  {
+   "id": "R5",
+   "text": "Si le lexique ne contient ni interjection, ni exclamation, ni terme familier, alors il n’y a pas de superposition de voix."
+  }
+ ],
+ "reasoning": [
+  "« Depuis quatre mois… » : le repère temporel et l’imparfait de durée relèvent du récit.",
+  "« Ils étaient véritablement neufs tous les deux » : le jugement est porté par le narrateur, qui analyse leur état.",
+  "« cette innocence étonnée du premier… » : l’apposition est une analyse abstraite, sans marque d’un locuteur.",
+  "« En eux, continuait… » : l’inversion et le vocabulaire sont ceux du narrateur. Le conditionnel est subordonné.",
+  "Aucune seconde voix n’est introduite."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit analytique, pris en charge par le seul narrateur, qui décrit l’état intérieur du couple.",
+ "conversion_notes": []
+}

@@ -1,0 +1,118 @@
+{
+ "id": "G-0028",
+ "legacy_number": "099",
+ "legacy_header": "CoT- exemple 099 (Germinal P.90)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "90",
+ "source_reference": "P.90",
+ "paragraph_id": "Germinal_Xa9686ceb",
+ "text": "Et elle lui tendit sa gourde. Elle s’était relevée sur les genoux, il la voyait tout près de lui, éclairée par les deux lampes. Pourquoi donc l’avait-il trouvée laide ? Maintenant qu’elle était noire, la face poudrée de charbon fin, elle lui semblait d’un charme singulier.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Pourquoi donc",
+  "end": "charme singulier"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 29,
+   "text": "Et elle lui tendit sa gourde.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 30,
+   "char_end": 127,
+   "text": "Elle s’était relevée sur les genoux, il la voyait tout près de lui, éclairée par les deux lampes.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 128,
+   "char_end": 168,
+   "text": "Pourquoi donc l’avait-il trouvée laide ?",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 169,
+   "char_end": 273,
+   "text": "Maintenant qu’elle était noire, la face poudrée de charbon fin, elle lui semblait d’un charme singulier.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [
+  "Colon",
+  "Imperfect",
+  "Pluperfect",
+  "Question",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Colon",
+   "cue": "Il n’y a ni subordination, ni guillemets, ni tirets, ni deux points"
+  },
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbal : plus-que-parfait, imparfait"
+  },
+  {
+   "type": "Pluperfect",
+   "cue": "Temps verbal : plus-que-parfait, imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne : elle, lui, il la"
+  },
+  {
+   "type": "Question",
+   "cue": "Modalité interrogative"
+  }
+ ],
+ "types_asserted_absent": [
+  "SpeechOrThoughtVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue collectif du personnage",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Lyrique",
+  "Sensation",
+  "transposion"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si l’interrogation directe ne vient pas du narrateur mais de la pensée du personnage, alors il s’agit du DIL"
+  },
+  {
+   "id": "R2",
+   "text": "Si ce passage présente des temps et des personnes transposés, sans verbe introducteur, subordination, guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si le narrateur parle dans un style soutenu mais on est collé à la troisième personne sans introduction de « je », il y a le DIL."
+  },
+  {
+   "id": "R4",
+   "text": "Si on glisse la description tout en transposition le noir en beauté, c’est l’implication du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« Pourquoi donc l’avait-il trouvée laide » : le personnage s’interroge sur sa beauté sous la lumière",
+  "« Maintenant qu’elle était noire » : l’adverbe du temps fait passer ce qui est claire en noir dans un ton du narrateur. C’est le début du DIL",
+  "les temps et les personnes sont transposés en troisième personne et au passé",
+  "« elle lui semblait d’un charme singulier» : sa sensation transpose le noir en beauté."
+ ],
+ "expert_answer": "DIL de « pourquoi donc » à « d’un charme singulier ». On la pensée du personnage est décrite par le propos du narrateur. Cela signifie que le narrateur approuve le désir né de la sensation du personnage.",
+ "conversion_notes": []
+}

@@ -1,0 +1,111 @@
+{
+ "id": "B-0003",
+ "legacy_number": "024",
+ "legacy_header": "CoT- exemple 024 (La bête humaine, p. 110-111)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "110-111",
+ "source_reference": "P.110-111",
+ "paragraph_id": "LaBeteHumaine_X4c80ed63",
+ "text": "La campagne restait noyée d’ombre, il n’y avait de lumière qu’au ciel, le fin brouillard, l’immense coupole de verre dépoli, que la lune, cachée derrière, éclairait d’un pâle reflet jaune ; et l’horizon noir dormait, d’une immobilité de mort. Allons ! il devait être près de neuf heures, le mieux était de rentrer et de se coucher.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Allons !",
+  "end": "se coucher"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 189,
+   "text": "La campagne restait noyée d’ombre, il n’y avait de lumière qu’au ciel, le fin brouillard, l’immense coupole de verre dépoli, que la lune, cachée derrière, éclairait d’un pâle reflet jaune ;",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 190,
+   "char_end": 242,
+   "text": "et l’horizon noir dormait, d’une immobilité de mort.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 243,
+   "char_end": 251,
+   "text": "Allons !",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 252,
+   "char_end": 331,
+   "text": "il devait être près de neuf heures, le mieux était de rentrer et de se coucher.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Jacques",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 2,
+   "type": "Interjection",
+   "form": "Allons !",
+   "char_start": 243
+  }
+ ],
+ "mark_types_shown": [
+  "Imperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbaux : imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Jacques)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Rupture de ton entre la description contemplative et la pensée pratique du personnage",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une interjection apparaît sans verbe introducteur, ni guillemets ni tirets, dans un récit à la 3e personne et au passé, alors elle ouvre probablement un DIL"
+  },
+  {
+   "id": "R2",
+   "text": "Si un verbe modal à l’imparfait exprime une estimation « devait être » et non une certitude du narrateur, alors le passage exprime le jugement du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si un passage exprime une résolution ou un conseil que le personnage se donne à lui-même, alors le DIL rend sa pensée intérieure."
+  },
+  {
+   "id": "R4",
+   "text": "Si une description à l’imparfait est suivie d’un passage à la tonalité brusquement pratique et familière, alors ce changement de registre signale le passage à la voix du personnage."
+  }
+ ],
+ "reasoning": [
+  "« La campagne restait noyée d’ombre… d’une immobilité de mort » : description du paysage par le narrateur",
+  "« Allons ! » l’interjection marque une rupture. Elle ne décrit rien, elle exprime une décision et se rapproche d’un mouvement de pensée du personnage : c’est le début du DIL",
+  "« il devait être près de neuf heures » : le verbe « devoir » à l’imparfait exprime une approximation. Le narrateur omniscient connaîtrait l’heure, mais Jacques, désorienté, l’évalue.",
+  "La structure tout entière traduit un mouvement de reprise en main."
+ ],
+ "expert_answer": "DIL de « Allons !... se coucher ». On entend la pensée de Jacques, qui se ressaisit et décide de rentrer, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

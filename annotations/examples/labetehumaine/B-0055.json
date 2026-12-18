@@ -1,0 +1,78 @@
+{
+ "id": "B-0055",
+ "legacy_number": "249",
+ "legacy_header": "CoT- exemple 249 (La Bête humaine, p.386)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "386",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X73a94eae",
+ "text": "Le froid était terrible, la neige entrait, et les têtes disparurent, les glaces se relevèrent. Mais, au fond des voitures closes, une agitation persistait, une anxiété, dont on sentait le sourd bourdonnement. Seules, deux glaces restaient baissées ; et, accoudés, à trois compartiments de distance, deux voyageurs causaient, un Américain d’une quarantaine d’années, un jeune homme habitant Le Havre, très intéressés l’un et l’autre par le travail de déblaiement.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 94,
+   "text": "Le froid était terrible, la neige entrait, et les têtes disparurent, les glaces se relevèrent.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 95,
+   "char_end": 208,
+   "text": "Mais, au fond des voitures closes, une agitation persistait, une anxiété, dont on sentait le sourd bourdonnement.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 209,
+   "char_end": 249,
+   "text": "Seules, deux glaces restaient baissées ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 250,
+   "char_end": 462,
+   "text": "et, accoudés, à trois compartiments de distance, deux voyageurs causaient, un Américain d’une quarantaine d’années, un jeune homme habitant Le Havre, très intéressés l’un et l’autre par le travail de déblaiement.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "description du train bloqué",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un verbe de parole n’est suivi d’aucun contenu rapporté, alors il n’y a ni discours indirect ni DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si le pronom « on » désigne un observateur indéterminé, sans jugement propre, alors il ne fait pas entendre une voix de personnage."
+  }
+ ],
+ "reasoning": [
+  "« Le froid était terrible » : l’adjectif intensif reste un constat du narrateur, sans exclamation.",
+  "« les têtes disparurent, les glaces se relevèrent » : le passé simple décrit le mouvement de l’extérieur.",
+  "« dont on sentait le sourd bourdonnement » : le « on » désigne un observateur indéterminé.",
+  "« deux voyageurs causaient » : le verbe de parole n’est suivi d’aucun propos ; le narrateur présente les causeurs par leur âge et leur ville."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit descriptif, pris en charge par le seul narrateur, qui présente les voyageurs bloqués par la neige.",
+ "conversion_notes": []
+}

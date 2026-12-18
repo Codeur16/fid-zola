@@ -1,0 +1,90 @@
+{
+ "id": "G-0021",
+ "legacy_number": "077",
+ "legacy_header": "CoT- exemple 077 (Germinal, p. 23)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "23",
+ "source_reference": "p. 23",
+ "paragraph_id": "Germinal_X007bd924",
+ "text": "– Faut pas t’habituer à bavarder, fichu paresseux !... Si monsieur Hennebeau savait à quoi tu perds le temps !",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 54,
+   "text": "– Faut pas t’habituer à bavarder, fichu paresseux !...",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 55,
+   "char_end": 110,
+   "text": "Si monsieur Hennebeau savait à quoi tu perds le temps !",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "FamiliarLexicon",
+   "form": "Faut pas",
+   "char_start": 2
+  },
+  {
+   "unit": 1,
+   "type": "ThirdPerson",
+   "form": "monsieur Hennebeau",
+   "char_start": 58
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [
+  "SpeechOrThoughtVerb"
+ ],
+ "point_of_view_cues": [],
+ "effects": [
+  "Voix du personnage seule",
+  "Oralité forte"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le passage contient la 2e personne, alors la parole s’adresse à un interlocuteur et n’est pas transposée à la 3e personne."
+  },
+  {
+   "id": "R3",
+   "text": "Si l’imparfait appartient à une hypothèse dans la parole citée, alors il ne signale pas un temps du récit transposé."
+  },
+  {
+   "id": "R4",
+   "text": "Si la négation est effacée et si l’apostrophe est injurieuse, alors l’oralité est celle du locuteur, attribuée par le tiret, et non un indice de superposition des voix."
+  },
+  {
+   "id": "R5",
+   "text": "Si un nom propre à la 3e personne figure dans une réplique à la 2e personne, alors il désigne un tiers dont on parle et non le sujet de la pensée d’un personnage."
+  }
+ ],
+ "reasoning": [
+  "« - Faut pas t’habituer à bavarder » : le tiret ouvre la réplique. La tournure orale et la 2e personne sont celles d’un supérieur qui réprimande.",
+  "« fichu paresseux !... » : l’apostrophe s’adresse à l’interlocuteur",
+  "« Si monsieur Hennebeau… ! » : l’imparfait est celui de l’hypothèse, et « tu » reste à la 2e personne.",
+  "« monsieur Hennebeau » : le nom désigne un tiers, utilisé comme menace.",
+  "Au DIL, le même contenu serait à la 3e personne. Le texte n’a aucune de ces transpositions."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, la 2e personne, l’apostrophe et les exclamations.",
+ "conversion_notes": [
+  "forme « il » (FamiliarLexicon) introuvable dans le passage ni dans les propositions précédentes",
+  "forme « ne » (FamiliarLexicon) introuvable dans le passage ni dans les propositions précédentes"
+ ]
+}

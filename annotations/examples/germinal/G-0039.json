@@ -1,0 +1,111 @@
+{
+ "id": "G-0039",
+ "legacy_number": "227",
+ "legacy_header": "CoT- exemple 227 (Germinal, p.572)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "572",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X7a447ed7",
+ "text": "Deneulin arrivait par l’escalier du criblage. Malgré la faible clarté des lanternes, d’un vif regard il embrassa la scène, cette cohue noyée d’ombre, dont il connaissait chaque face, les haveurs, les chargeurs, les moulineurs, les herscheuses, jusqu’aux galibots. Dans la nef, neuve et encore propre, la besogne arrêtée attendait : la machine, sous pression, avait de légers sifflements de vapeur ; les cages demeuraient pendues aux câbles immobiles ; les berlines, abandonnées en route, encombraient les dalles de fonte. On venait de prendre à peine quatre-vingts lampes, les autres flambaient dans la lampisterie. Mais un mot de lui suffirait sans doute, et toute la vie du travail recommencerait.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Mais un mot de lui",
+  "end": "du travail recommencerait"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 45,
+   "text": "Deneulin arrivait par l’escalier du criblage.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 46,
+   "char_end": 263,
+   "text": "Malgré la faible clarté des lanternes, d’un vif regard il embrassa la scène, cette cohue noyée d’ombre, dont il connaissait chaque face, les haveurs, les chargeurs, les moulineurs, les herscheuses, jusqu’aux galibots.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 264,
+   "char_end": 331,
+   "text": "Dans la nef, neuve et encore propre, la besogne arrêtée attendait :",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 332,
+   "char_end": 398,
+   "text": "la machine, sous pression, avait de légers sifflements de vapeur ;",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 399,
+   "char_end": 451,
+   "text": "les cages demeuraient pendues aux câbles immobiles ;",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 452,
+   "char_end": 521,
+   "text": "les berlines, abandonnées en route, encombraient les dalles de fonte.",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 522,
+   "char_end": 615,
+   "text": "On venait de prendre à peine quatre-vingts lampes, les autres flambaient dans la lampisterie.",
+   "label": null
+  },
+  {
+   "n": 7,
+   "char_start": 616,
+   "char_end": 699,
+   "text": "Mais un mot de lui suffirait sans doute, et toute la vie du travail recommencerait.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Deneulin",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Deneulin)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "assurance du patron, que la suite du récit rend ironique"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si après un regard du personnage qui embrasse la scène une phrase au conditionnel, sans verbe introducteur ni guillemets, exprime une prévision modalisée par « sans doute », alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le conditionnel exprime un futur dans le passé, alors il fait entendre la prévision du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si une description reste à l’imparfait de tableau, sans marque expressive, alors elle relève du récit, même si elle est vue par le personnage."
+  }
+ ],
+ "reasoning": [
+  "« d’un vif regard il embrassa la scène » : le passé simple et le regard du patron introduisent une description focalisée sur lui ; c’est encore le récit.",
+  "« : » : les deux-points ouvrent l’inventaire de la nef arrêtée, à l’imparfait de tableau, sans marque de voix.",
+  "« On venait de prendre à peine quatre-vingts lampes » : le constat chiffré peut déjà être celui de Deneulin, mais il reste descriptif.",
+  "« Mais un mot de lui suffirait sans doute » : le connecteur, le conditionnel de futur dans le passé et la modalisation font entendre la certitude du patron ; c’est le début du DIL.",
+  "« recommencerait » : au discours direct, on aurait « un mot de moi suffira, et tout recommencera »."
+ ],
+ "expert_answer": "DIL de « Mais un mot de lui » à « du travail recommencerait ». On entend la confiance de Deneulin, persuadé qu’un mot suffira à faire reprendre le travail, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

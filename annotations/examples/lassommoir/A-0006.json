@@ -1,0 +1,101 @@
+{
+ "id": "A-0006",
+ "legacy_number": "009",
+ "legacy_header": "CoT- exemple 009 (L’Assommoir, p. 205)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "205",
+ "source_reference": "P.205",
+ "paragraph_id": "LAssommoir_X2f210585",
+ "text": "Elle ne voulait pas s’en aller tout de suite, restant là à se tortiller sur une chaise, donnant un coup de fer quand ça se calmait un peu ; les rideaux pressaient, elle s’entêtait à les finir ; puis ça n’était peut-être qu’une colique, il ne fallait pas s’écouter pour un mal de ventre.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "puis ça n’était",
+  "end": "un mal de ventre"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 139,
+   "text": "Elle ne voulait pas s’en aller tout de suite, restant là à se tortiller sur une chaise, donnant un coup de fer quand ça se calmait un peu ;",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 140,
+   "char_end": 193,
+   "text": "les rideaux pressaient, elle s’entêtait à les finir ;",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 194,
+   "char_end": 286,
+   "text": "puis ça n’était peut-être qu’une colique, il ne fallait pas s’écouter pour un mal de ventre.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Gervaise",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 2,
+   "type": "Connector",
+   "form": "puis",
+   "char_start": 194
+  },
+  {
+   "unit": 2,
+   "type": "FamiliarLexicon",
+   "form": "ça",
+   "char_start": 199
+  }
+ ],
+ "mark_types_shown": [
+  "Imperfect"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbal : imparfait"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Gervaise)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Oralité",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si, dans un récit au passé, le connecteur « puis » ou autre connecteur ajoute aux raisons d’agir d’un personnage un argument formulé selon son point de vue, alors il peut signaler le passage au DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si ce passage présente des temps transposés, sans verbe introducteur, subordination, guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si le passage contient un modalisateur et un lexique familier propre à la réflexion du personnage, alors sa voix se superpose à celle du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« Elle ne voulait pas s’en aller », « elle s’entêtait » : le narrateur décrit l’attitude de Gervaise, qui cherche à rester.",
+  "« puis » : le connecteur ajoute une justification et marque ici le début du DIL",
+  "« n’était, fallait » : les temps sont transposés.",
+  "« peut-être », « ça » : on entend l’hypothèse et le parler du personnage"
+ ],
+ "expert_answer": "DIL de « puis » à « un mal de ventre ». On entend Gervaise se persuader que sa douleur est sans gravité, pour continuer son travail, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

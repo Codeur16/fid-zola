@@ -1,0 +1,58 @@
+{
+ "id": "B-0042",
+ "legacy_number": "208",
+ "legacy_header": "CoT- exemple 208 (La Bête humaine, p.239)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "239",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xad06f74d",
+ "text": "Mais, comme les trois sortaient, il ne put résister au besoin de savoir, d’éclaircir le point grave qui détruisait son nouveau système, bien qu’on lui recommandât de ne plus rien faire, sans une entente préalable.",
+ "verdict": "NO_FID",
+ "non_fid_type": "MIXED",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 213,
+   "text": "Mais, comme les trois sortaient, il ne put résister au besoin de savoir, d’éclaircir le point grave qui détruisait son nouveau système, bien qu’on lui recommandât de ne plus rien faire, sans une entente préalable.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "analyse de la curiosité du juge, avec une légère ironie",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans question, exclamation ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une consigne est rapportée par un verbe de parole suivi d’un infinitif, alors il s’agit du discours indirect et non du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si le désir du personnage est nommé par un vocabulaire d’analyse (« besoin de savoir »), alors c’est le narrateur qui l’interprète."
+  }
+ ],
+ "reasoning": [
+  "« comme les trois sortaient » : la subordonnée situe l’action de l’extérieur.",
+  "« il ne put résister au besoin de savoir » : le passé simple et le nom abstrait « besoin » décrivent l’état du juge sans formuler sa pensée.",
+  "« son nouveau système » : le possessif rappelle l’hypothèse du juge, mais dans une relative intégrée au récit.",
+  "« bien qu’on lui recommandât » : la concessive résume une consigne au discours indirect, avec l’infinitif « de ne plus rien faire ».",
+  "Aucune question, exclamation ni interjection n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, avec une consigne rapportée au discours indirect, pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}

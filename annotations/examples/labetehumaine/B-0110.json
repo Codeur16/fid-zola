@@ -1,0 +1,71 @@
+{
+ "id": "B-0110",
+ "legacy_number": "401",
+ "legacy_header": "CoT- exemple 401 (La Bête humaine, p.469)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "469",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xd1a9afeb",
+ "text": "Mais il ne bougeait pas, car il savait que, s’il se retournait, avec ce couteau dans la main, s’il la revoyait seulement, si fine, si jolie, en sa nudité et son désordre, c’en était fait de la volonté qui le raidissait là, près d’elle. Malgré lui, sa main se lèverait, lui planterait le couteau dans le cou.",
+ "verdict": "DIL_AMBIGUOUS",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Malgré lui, sa main",
+  "end": "le couteau dans le cou"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 235,
+   "text": "Mais il ne bougeait pas, car il savait que, s’il se retournait, avec ce couteau dans la main, s’il la revoyait seulement, si fine, si jolie, en sa nudité et son désordre, c’en était fait de la volonté qui le raidissait là, près d’elle.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 236,
+   "char_end": 307,
+   "text": "Malgré lui, sa main se lèverait, lui planterait le couteau dans le cou.",
+   "label": "DIL_AMBIGUOUS"
+  }
+ ],
+ "speaker": "Jacques",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Jacques)"
+ ],
+ "effects": [
+  "tonalité tragique",
+  "ambiguïté entre la voix du narrateur et la pensée obsessionnelle du personnage",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un savoir du personnage est d’abord rapporté au discours indirect (« il savait que »), puis prolongé par une phrase indépendante au conditionnel, sans verbe introducteur, alors cette phrase peut relever du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le conditionnel exprime un futur dans le passé, alors il fait entendre l’anticipation du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "S’il n’y a ni interrogation, ni exclamation, ni marque d’oralité, alors le passage reste ambigu entre le DIL et le récit du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« il savait que » : le verbe de pensée et la conjonction subordonnent la crainte de Jacques ; cette première phrase relève du discours indirect.",
+  "« c’en était fait » : la locution est expressive, mais elle reste prise dans la subordination et n’ouvre pas encore le DIL.",
+  "« Malgré lui, sa main » : la phrase devient indépendante et poursuit la même pensée sans introducteur ; c’est le début possible du DIL.",
+  "« se lèverait » : le conditionnel transpose un futur que Jacques redoute, comme au discours direct « ma main se lèvera ».",
+  "« planterait » : le geste meurtrier anticipé dit l’obsession du personnage, qui se voit agir contre sa volonté.",
+  "Toutefois, aucune question, exclamation ni lexique familier ne permet d’exclure que le narrateur explique lui-même ce qui se passerait."
+ ],
+ "expert_answer": "DIL ambigu de « Malgré lui, sa main » à « le couteau dans le cou ». On peut y entendre la pensée obsessionnelle de Jacques, qui se voit tuer malgré lui, mais l’absence de marque d’oralité laisse possible une explication du narrateur.",
+ "conversion_notes": []
+}

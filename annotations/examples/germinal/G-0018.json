@@ -1,0 +1,77 @@
+{
+ "id": "G-0018",
+ "legacy_number": "062",
+ "legacy_header": "CoT- exemple 062 (Germinal, p.883)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "883",
+ "source_reference": " p 883",
+ "paragraph_id": "Germinal_Xdbebb5b3",
+ "text": "Étienne protestait, déclarait qu’il ne laissait à personne le soin de juger sa conduite.",
+ "verdict": "NO_FID",
+ "non_fid_type": "INDIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 88,
+   "text": "Étienne protestait, déclarait qu’il ne laissait à personne le soin de juger sa conduite.",
+   "label": "INDIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "SubordinatingSpeechVerb",
+   "form": "protestait",
+   "char_start": 8
+  },
+  {
+   "unit": 0,
+   "type": "SubordinatingSpeechVerb",
+   "form": "déclarait",
+   "char_start": 20
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "Pas de superposition des voix",
+  "Deux voix bien distinctes"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole introduit les propos par une subordonnée en « que », alors il s’agit de discours indirect et non le DIL"
+  },
+  {
+   "id": "R2",
+   "text": "Si les temps et les personnes sont transposés dans une syntaxe de subordination, sans rupture entre le verbe introducteur et les propos, alors il n’y a pas de superposition des voix."
+  },
+  {
+   "id": "R3",
+   "text": "Si le locuteur est désigné par son nom et si un verbe comme protestait qualifie son attitude, alors le narrateur décrit l’acte de parole de l’extérieur."
+  },
+  {
+   "id": "R4",
+   "text": "Si le lexique est soutenu, sans terme familier, juron ni tournure orale, alors rien ne fait entendre une voix de personnage distincte."
+  },
+  {
+   "id": "R5",
+   "text": "Si le passage ne contient pas de ponctuation expressive après le verbe introducteur, alors il n’y a pas de DIL."
+  }
+ ],
+ "reasoning": [
+  "« Etienne protestait, déclarait » : le narrateur nomme le locuteur et qualifie son attitude. Les deux verbes sont les verbes introducteurs.",
+  "« qu’il ne laissait à personne le soin de juger sa conduite » : la conjonction « que » subordonne les propos. L’imparfait s’accorde avec « déclarait », et « il » désigne Etienne de l’extérieur.",
+  "« le soin de juger sa conduite » : la formule est soutenue. Elle ne contient aucune marque d’oralité ni d’expressivité propre au personnage.",
+  "Le narrateur rapporte la déclaration en transposant le temps et la personne."
+ ],
+ "expert_answer": "pas de DIL. Le passage est au discours indirect, pris en charge par le narrateur.",
+ "conversion_notes": []
+}

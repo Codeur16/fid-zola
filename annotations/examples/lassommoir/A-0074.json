@@ -1,0 +1,141 @@
+{
+ "id": "A-0074",
+ "legacy_number": "324",
+ "legacy_header": "CoT- exemple 324 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X819e572c",
+ "text": "Il lui avait glissé délicatement sous le dos une de ses grosses mains, et il l’attirait, il lui baisait le ventre à travers le drap, pris d’un attendrissement d’homme rude pour cette fécondité endolorie encore. Il demandait s’il ne lui faisait pas du mal, il aurait voulu la guérir en soufflant dessus. Et Gervaise était bien heureuse. Elle lui jurait qu’elle ne souffrait plus du tout. Elle songeait seulement à se relever le plus tôt possible, parce qu’il ne fallait pas se croiser les bras, maintenant. Mais lui, la rassurait. Est-ce qu’il ne se chargeait pas de gagner la pâtée de la petite ? Il serait un grand lâche, si jamais il lui laissait cette gamine sur le dos. Ça ne lui semblait pas malin de savoir faire un enfant ; le mérite, pas vrai ? c’était de le nourrir.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Est-ce qu’il ne se",
+  "end": "c’était de le nourrir"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 210,
+   "text": "Il lui avait glissé délicatement sous le dos une de ses grosses mains, et il l’attirait, il lui baisait le ventre à travers le drap, pris d’un attendrissement d’homme rude pour cette fécondité endolorie encore.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 211,
+   "char_end": 302,
+   "text": "Il demandait s’il ne lui faisait pas du mal, il aurait voulu la guérir en soufflant dessus.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 303,
+   "char_end": 335,
+   "text": "Et Gervaise était bien heureuse.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 336,
+   "char_end": 386,
+   "text": "Elle lui jurait qu’elle ne souffrait plus du tout.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 387,
+   "char_end": 505,
+   "text": "Elle songeait seulement à se relever le plus tôt possible, parce qu’il ne fallait pas se croiser les bras, maintenant.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 506,
+   "char_end": 529,
+   "text": "Mais lui, la rassurait.",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 530,
+   "char_end": 596,
+   "text": "Est-ce qu’il ne se chargeait pas de gagner la pâtée de la petite ?",
+   "label": "DIL"
+  },
+  {
+   "n": 7,
+   "char_start": 597,
+   "char_end": 673,
+   "text": "Il serait un grand lâche, si jamais il lui laissait cette gamine sur le dos.",
+   "label": "DIL"
+  },
+  {
+   "n": 8,
+   "char_start": 674,
+   "char_end": 730,
+   "text": "Ça ne lui semblait pas malin de savoir faire un enfant ;",
+   "label": "DIL"
+  },
+  {
+   "n": 9,
+   "char_start": 731,
+   "char_end": 752,
+   "text": "le mérite, pas vrai ?",
+   "label": "DIL"
+  },
+  {
+   "n": 10,
+   "char_start": 753,
+   "char_end": 775,
+   "text": "c’était de le nourrir.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Coupeau",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 6,
+   "type": "Question",
+   "form": "Est-ce qu’il ne se chargeait pas de gagner la pâtée de la petite ?",
+   "char_start": 530
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Coupeau)"
+ ],
+ "effects": [
+  "oralité",
+  "superposition des voix",
+  "tonalité attendrie, teintée d’ironie pour le lecteur qui connaît la suite"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole est suivi de phrases indépendantes qui développent les propos annoncés, aux temps et aux personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si des propos introduits par « demander si » ou « jurer que » sont subordonnés, alors ils relèvent du discours indirect et non du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si le passage conserve une question, un mot-phrase comme « pas vrai ? » et un lexique familier, alors la voix du personnage se superpose à celle du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« Il demandait s’il » : la question de Coupeau est subordonnée par « si » ; c’est du discours indirect, comme « Elle lui jurait qu’elle ne souffrait plus ».",
+  "« maintenant » : dans la causale « parce qu’il ne fallait pas se croiser les bras », le déictique et la locution familière font déjà affleurer la voix de Gervaise, mais l’îlot reste subordonné à « songeait ».",
+  "« la rassurait » : le verbe de parole annonce les propos de Coupeau, que la suite développe sans subordination.",
+  "« Est-ce qu’il ne se chargeait pas de gagner la pâtée de la petite ? » : la question rhétorique, à l’imparfait et à la 3e personne, transpose « Est-ce que je ne me charge pas… ? » ; c’est le début du DIL.",
+  "« serait », « la pâtée », « sur le dos » : le conditionnel et le lexique populaire font entendre le parler de l’ouvrier.",
+  "« pas vrai ? » : le mot-phrase interpelle Gervaise au milieu de la maxime ; le DIL va jusqu’à « c’était de le nourrir »."
+ ],
+ "expert_answer": "DIL de « Est-ce qu’il ne se » à « c’était de le nourrir ». On entend les paroles rassurantes et fières de Coupeau, qui promet de nourrir l’enfant, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

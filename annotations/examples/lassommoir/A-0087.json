@@ -1,0 +1,141 @@
+{
+ "id": "A-0087",
+ "legacy_number": "369",
+ "legacy_header": "CoT- exemple 369 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X9e942c57",
+ "text": "On commanda deux nouveaux litres. Les verres ne désemplissaient plus, la soûlerie montait. Vers cinq heures, ça commençait à devenir dégoûtant, si bien que Lantier se taisait et songeait à filer ; du moment où l’on gueulait et où l’on fichait le vin par terre, ce n’était plus son genre. Justement, Coupeau se leva pour faire le signe de croix des pochards. Sur la tête il prononça Montpernasse, à l’épaule droite Menilmonte, à l’épaule gauche la Courtille, au milieu du ventre Bagnolet, et dans le creux de l’estomac trois fois Lapin sauté. Alors, le chapelier, profitant de la clameur soulevée par cet exercice, prit tranquillement la porte. Les camarades ne s’aperçurent même pas de son départ. Lui, avait déjà un joli coup de sirop. Mais, dehors, il se secoua, il retrouva son aplomb ; et il regagna tranquillement la boutique, où il raconta à Gervaise que Coupeau était avec des amis.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "du moment où l’on",
+  "end": "plus son genre"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 33,
+   "text": "On commanda deux nouveaux litres.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 34,
+   "char_end": 90,
+   "text": "Les verres ne désemplissaient plus, la soûlerie montait.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 91,
+   "char_end": 196,
+   "text": "Vers cinq heures, ça commençait à devenir dégoûtant, si bien que Lantier se taisait et songeait à filer ;",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 197,
+   "char_end": 287,
+   "text": "du moment où l’on gueulait et où l’on fichait le vin par terre, ce n’était plus son genre.",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 288,
+   "char_end": 357,
+   "text": "Justement, Coupeau se leva pour faire le signe de croix des pochards.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 358,
+   "char_end": 541,
+   "text": "Sur la tête il prononça Montpernasse, à l’épaule droite Menilmonte, à l’épaule gauche la Courtille, au milieu du ventre Bagnolet, et dans le creux de l’estomac trois fois Lapin sauté.",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 542,
+   "char_end": 643,
+   "text": "Alors, le chapelier, profitant de la clameur soulevée par cet exercice, prit tranquillement la porte.",
+   "label": null
+  },
+  {
+   "n": 7,
+   "char_start": 644,
+   "char_end": 697,
+   "text": "Les camarades ne s’aperçurent même pas de son départ.",
+   "label": null
+  },
+  {
+   "n": 8,
+   "char_start": 698,
+   "char_end": 736,
+   "text": "Lui, avait déjà un joli coup de sirop.",
+   "label": null
+  },
+  {
+   "n": 9,
+   "char_start": 737,
+   "char_end": 789,
+   "text": "Mais, dehors, il se secoua, il retrouva son aplomb ;",
+   "label": null
+  },
+  {
+   "n": 10,
+   "char_start": 790,
+   "char_end": 889,
+   "text": "et il regagna tranquillement la boutique, où il raconta à Gervaise que Coupeau était avec des amis.",
+   "label": null
+  }
+ ],
+ "speaker": "Lantier",
+ "introducer_unit": 2,
+ "marks": [
+  {
+   "unit": 2,
+   "type": "AttitudeVerb",
+   "form": "songeait à filer",
+   "char_start": 178
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Lantier)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "oralité",
+  "tonalité ironique : Lantier fait le délicat au milieu de la soûlerie"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une phrase de récit qui annonce la réflexion d’un personnage est suivie, sans verbe introducteur, d’une justification aux temps transposés et au lexique familier, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une formule orale comme « ce n’était plus son genre » exprime le jugement du personnage sur lui-même, alors sa voix se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le passé simple d’action reprend aussitôt après, alors le DIL s’arrête et le récit continue."
+  }
+ ],
+ "reasoning": [
+  "« si bien que Lantier se taisait et songeait à filer » : le narrateur nomme Lantier et annonce sa réflexion ; c’est encore du récit.",
+  "« du moment où l’on gueulait » : après le point-virgule, la justification est formulée selon le jugement de Lantier, sans verbe introducteur ; c’est le début du DIL.",
+  "« gueulait », « fichait le vin par terre » : le lexique familier et dédaigneux fait entendre la voix du chapelier.",
+  "« ce n’était plus son genre » : la formule orale exprime le mépris affecté de Lantier pour la soûlerie ; c’est la fin du DIL.",
+  "« Justement, Coupeau se leva » : le passé simple et la scène du signe de croix ramènent le récit, au style familier du narrateur.",
+  "« il raconta à Gervaise que Coupeau était avec des amis » : la fin du paragraphe est un discours indirect."
+ ],
+ "expert_answer": "DIL de « du moment où l’on » à « plus son genre ». On entend Lantier justifier son départ par son dégoût de la soûlerie, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

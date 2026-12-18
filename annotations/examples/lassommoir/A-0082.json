@@ -1,0 +1,79 @@
+{
+ "id": "A-0082",
+ "legacy_number": "352",
+ "legacy_header": "CoT- exemple 352 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X8857dc06",
+ "text": "Elle le regardait toujours ; et, en le voyant si bon, si triste, avec sa belle barbe jaune, elle fut sur le point d’accepter son ancienne proposition, de s’en aller avec lui, pour être heureux ensemble quelque part. Puis, il lui vint une autre mauvaise pensée, celle de lui emprunter ses deux termes, à n’importe quel prix. Elle tremblait, elle reprit d’une voix caressante :",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 28,
+   "text": "Elle le regardait toujours ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 29,
+   "char_end": 215,
+   "text": "et, en le voyant si bon, si triste, avec sa belle barbe jaune, elle fut sur le point d’accepter son ancienne proposition, de s’en aller avec lui, pour être heureux ensemble quelque part.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 216,
+   "char_end": 323,
+   "text": "Puis, il lui vint une autre mauvaise pensée, celle de lui emprunter ses deux termes, à n’importe quel prix.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 324,
+   "char_end": 375,
+   "text": "Elle tremblait, elle reprit d’une voix caressante :",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "pas d’effet d’oralité",
+  "annonce d’une réplique au discours direct"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans question, exclamation ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une pensée est nommée et jugée par le narrateur (« mauvaise pensée ») et que son contenu est résumé par des infinitifs, alors il s’agit du récit et non du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe de parole suivi des deux-points clôt le paragraphe, alors il annonce un discours direct qui n’est pas encore rapporté."
+  }
+ ],
+ "reasoning": [
+  "« elle fut sur le point d’accepter son ancienne proposition » : le passé simple et la locution résument de l’extérieur la tentation de Gervaise.",
+  "« une autre mauvaise pensée » : le narrateur nomme et juge la pensée au lieu de la faire entendre.",
+  "« de lui emprunter ses deux termes » : l’infinitif résume le contenu de la pensée, sans phrase autonome ni marque de voix.",
+  "« elle reprit d’une voix caressante » : le verbe de parole et les deux-points annoncent une réplique qui n’est pas dans le paragraphe.",
+  "Aucune question, exclamation ni lexique familier n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, qui résume les tentations de Gervaise et annonce sa réplique.",
+ "conversion_notes": []
+}

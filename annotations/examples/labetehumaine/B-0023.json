@@ -1,0 +1,95 @@
+{
+ "id": "B-0023",
+ "legacy_number": "074",
+ "legacy_header": "CoT- exemple 074 (La bête humaine, p. 17)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "17",
+ "source_reference": "p.17",
+ "paragraph_id": "LaBeteHumaine_X8cb4ba12",
+ "text": "« Es-tu drôle ! On assure que le président a des millions, quel mal y aurait-il à ce qu’il mît sa filleule dans son testament ? Personne n’en serait surpris, et ça arrangerait joliment nos affaires. »",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 15,
+   "text": "« Es-tu drôle !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 16,
+   "char_end": 127,
+   "text": "On assure que le président a des millions, quel mal y aurait-il à ce qu’il mît sa filleule dans son testament ?",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 128,
+   "char_end": 198,
+   "text": "Personne n’en serait surpris, et ça arrangerait joliment nos affaires.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 199,
+   "char_end": 200,
+   "text": "»",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "FirstSecondPerson",
+   "form": "Es-tu drôle !",
+   "char_start": 2
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [
+  "SpeechOrThoughtVerb"
+ ],
+ "point_of_view_cues": [],
+ "effects": [
+  "Voix du personnage seule",
+  "Oralité forte, mais sans superposition de voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si des guillemets encadrent tout le passage, alors il s’agit de discours direct et non de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le passage contient la 2e personne, la 1ere personne et des questions adressées à un interlocuteur, alors la parole n’est pas transposée à la 3e personne"
+  },
+  {
+   "id": "R3",
+   "text": "Si le présent est le temps du discours, rattaché au locuteur par les guillemets, alors on a affaire à un discours direct."
+  },
+  {
+   "id": "R4",
+   "text": "Si le conditionnel et le subjonctif imparfait appartiennent à la parole citée, alors ils ne signalent pas un futur dans le passé du narrateur."
+  },
+  {
+   "id": "R5",
+   "text": "Si une exclamation, une interrogation et un lexique familier figurent entre guillemets, alors ils sont attribués au locuteur par cette marque et ne signalent pas un DIL."
+  }
+ ],
+ "reasoning": [
+  "« Es-tu drôle ! » : l’exclamation et la 2e personne s’adressent à un interlocuteur présent",
+  "« on assure que le président a des millions » : le présent et « on » rapportent une rumeur dans la parole du locuteur.",
+  "« quel mal y aurait-il à ce qu’il … ? » : la question est adressée à l’interlocuteur. Le subjonctif imparfait appartient au registre soigné de la parole citée.",
+  "« personne n’en …affaires » : le conditionnel exprime l’hypothèse du locuteur. « ça » et « nos » montrent l’oralité et l’intérêt commun",
+  "Au DIL, le même contenu serait à la 3e personne et à l’imparfait. Le texte n’a aucune de ces transpositions."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par les guillemets, la 2e personne, le présent, l’exclamation et la question adressée.",
+ "conversion_notes": []
+}

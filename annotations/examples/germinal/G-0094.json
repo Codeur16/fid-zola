@@ -1,0 +1,72 @@
+{
+ "id": "G-0094",
+ "legacy_number": "377",
+ "legacy_header": "CoT- exemple 377 (Germinal, p.692)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "692",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X023a26e2",
+ "text": "– Enfin, je n’y peux rien, tâchez de vous défendre. Et je vous conseille de rentrer tout de suite, car les voilà qui demandent encore du pain... Écoutez...",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 51,
+   "text": "– Enfin, je n’y peux rien, tâchez de vous défendre.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 52,
+   "char_end": 144,
+   "text": "Et je vous conseille de rentrer tout de suite, car les voilà qui demandent encore du pain...",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 145,
+   "char_end": 155,
+   "text": "Écoutez...",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage seule, sans incise du narrateur",
+  "oralité : impératifs, points de suspension, présentatif « les voilà »",
+  "pas de superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les propos sont à la 1re et à la 2e personne, avec des impératifs adressés à un interlocuteur, alors la parole n’est pas transposée à la 3e personne."
+  },
+  {
+   "id": "R3",
+   "text": "Si le présent et un déictique comme « tout de suite » sont rattachés au locuteur par le tiret, alors il n’y a pas de discordance énonciative avec un récit au passé."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique du directeur, qui répond à la femme venue lui demander de l’aide.",
+  "« je n’y peux rien » : la 1re personne et le présent sont ceux de la parole prononcée.",
+  "« tâchez de vous défendre » : l’impératif et « vous » s’adressent directement à l’interlocutrice.",
+  "« les voilà qui demandent encore du pain » : le présentatif et le présent renvoient à la situation de parole, celle des grévistes qu’on entend dehors.",
+  "Le DIL exigerait des transpositions : 3e personne et imparfait (« il n’y pouvait rien »), sans tiret ; le texte n’en a aucune."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, la 1re et la 2e personne, le présent et les impératifs.",
+ "conversion_notes": []
+}

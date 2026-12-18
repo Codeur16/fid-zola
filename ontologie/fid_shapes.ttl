@@ -1,0 +1,228 @@
+# FID-Zola — SHACL shapes v1.1.0
+# Copyright © 2026 Charles Loic Njiosseu, Laura Njoya, Yashrajsinh Chudasama, Disha Purohit and Maria-Esther Vidal.
+# Released under the CC BY 4.0 licence (https://creativecommons.org/licenses/by/4.0/).
+# They check the SHAPE and the INTERNAL CONSISTENCY of the data (text, offsets, passages, ranks, digests,
+# rules). They do not check that a literary judgement is right: that is what the experts are for.
+@prefix fid:  <https://w3id.org/fid-zola/ontology#> .
+@prefix fs:   <https://w3id.org/fid-zola/shapes#> .
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+
+<https://w3id.org/fid-zola/shapes> a owl:Ontology ;
+    owl:versionInfo "1.1.0" ;
+    sh:declare [ sh:prefix "fid" ; sh:namespace "https://w3id.org/fid-zola/ontology#"^^xsd:anyURI ] ,
+               [ sh:prefix "xsd" ; sh:namespace "http://www.w3.org/2001/XMLSchema#"^^xsd:anyURI ] .
+
+# ───────────────────────── Work ─────────────────────────
+fs:WorkShape a sh:NodeShape ; sh:targetClass fid:Work ;
+    sh:property [ sh:path fid:title ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] .
+
+# ───────────────────────── Paragraph ─────────────────────────
+fs:ParagraphShape a sh:NodeShape ; sh:targetClass fid:Paragraph ;
+    sh:property [ sh:path fid:inWork ; sh:minCount 1 ; sh:maxCount 1 ; sh:class fid:Work ] ,
+                [ sh:path fid:text ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] ,
+                [ sh:path fid:sha256 ; sh:minCount 1 ; sh:maxCount 1 ; sh:pattern "^[0-9a-f]{64}$" ] ,
+                [ sh:path fid:number ; sh:maxCount 1 ; sh:datatype xsd:integer ] ,
+                [ sh:path fid:hasUnit ; sh:minCount 1 ; sh:class fid:Unit ] ,
+                [ sh:path fid:containsFID ; sh:maxCount 1 ; sh:datatype xsd:boolean ] ;
+    sh:sparql [ sh:message "The SHA-256 digest does not match the paragraph text." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:text ?t ; fid:sha256 ?h . FILTER (SHA256(STR(?t)) != STR(?h)) }" ] ;
+    sh:sparql [ sh:message "A paragraph with units must have a unit of rank 0." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:hasUnit ?any . FILTER NOT EXISTS { $this fid:hasUnit ?u . ?u fid:rank 0 } }" ] ;
+    sh:sparql [ sh:message "fid:hasUnit and fid:inParagraph disagree." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { { $this fid:hasUnit ?u . FILTER NOT EXISTS { ?u fid:inParagraph $this } } UNION { ?u fid:inParagraph $this . FILTER NOT EXISTS { $this fid:hasUnit ?u } } }" ] ;
+    sh:sparql [ sh:message "fid:hasPassage and fid:passageIn disagree." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { { $this fid:hasPassage ?s . FILTER NOT EXISTS { ?s fid:passageIn $this } } UNION { ?s fid:passageIn $this . FILTER NOT EXISTS { $this fid:hasPassage ?s } } }" ] ;
+    sh:sparql [ sh:message "containsFID must be true exactly when a unit is free indirect discourse (and false only if every unit is labelled and none is FID)." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select """SELECT $this WHERE {
+            { $this fid:containsFID true . FILTER NOT EXISTS { $this fid:hasUnit ?u . ?u fid:discourseType fid:FreeIndirectDiscourse } }
+            UNION { $this fid:containsFID false . ?u fid:inParagraph $this . ?u fid:discourseType fid:FreeIndirectDiscourse }
+            UNION { $this fid:containsFID false . ?u fid:inParagraph $this . FILTER NOT EXISTS { ?u fid:discourseType ?t } }
+            UNION { FILTER NOT EXISTS { $this fid:containsFID ?x } ?u fid:inParagraph $this . ?u fid:discourseType fid:FreeIndirectDiscourse }
+        }""" ] .
+
+# ───────────────────────── Unit ─────────────────────────
+fs:UnitShape a sh:NodeShape ; sh:targetClass fid:Unit ;
+    sh:property [ sh:path fid:inParagraph ; sh:minCount 1 ; sh:maxCount 1 ; sh:class fid:Paragraph ] ,
+                [ sh:path fid:rank ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 0 ] ,
+                [ sh:path fid:charStart ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 0 ] ,
+                [ sh:path fid:charEnd ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ] ,
+                [ sh:path fid:text ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] ,
+                [ sh:path fid:discourseType ; sh:maxCount 1 ; sh:class fid:DiscourseType ] ,
+                [ sh:path fid:certainty ; sh:maxCount 1 ; sh:class fid:Certainty ] ;
+    sh:sparql [ sh:message "charStart must be smaller than charEnd." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:charStart ?s ; fid:charEnd ?e . FILTER (?s >= ?e) }" ] ;
+    sh:sparql [ sh:message "charEnd goes beyond the end of the paragraph text." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:inParagraph ?p ; fid:charEnd ?e . ?p fid:text ?pt . FILTER (?e > STRLEN(STR(?pt))) }" ] ;
+    sh:sparql [ sh:message "The text of a unit must be the slice of the paragraph text between charStart and charEnd." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:inParagraph ?p ; fid:charStart ?s ; fid:charEnd ?e ; fid:text ?t . ?p fid:text ?pt . FILTER (SUBSTR(STR(?pt), ?s + 1, ?e - ?s) != STR(?t)) }" ] ;
+    sh:sparql [ sh:message "Two units of the same paragraph overlap." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:inParagraph ?p ; fid:charStart ?s ; fid:charEnd ?e . ?o fid:inParagraph ?p ; fid:charStart ?s2 ; fid:charEnd ?e2 . FILTER (?o != $this && ?s < ?e2 && ?s2 < ?e) }" ] ;
+    sh:sparql [ sh:message "Two units of the same paragraph have the same rank." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:inParagraph ?p ; fid:rank ?r . ?o fid:inParagraph ?p ; fid:rank ?r . FILTER (?o != $this) }" ] ;
+    sh:sparql [ sh:message "Ranks of the units of a paragraph must be contiguous from 0 (a rank is missing before this one)." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:inParagraph ?p ; fid:rank ?r . FILTER (?r > 0) FILTER NOT EXISTS { ?o fid:inParagraph ?p ; fid:rank ?r0 . FILTER (?r0 = ?r - 1) } }" ] ;
+    sh:sparql [ sh:message "Rank order must follow text order (a unit of lower rank starts after this one)." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:inParagraph ?p ; fid:rank ?r ; fid:charStart ?s . ?o fid:inParagraph ?p ; fid:rank ?r0 ; fid:charStart ?s0 . FILTER (?r0 < ?r && ?s0 >= ?s) }" ] ;
+    sh:sparql [ sh:message "Certainty is only stated for free indirect discourse." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:certainty ?c . FILTER NOT EXISTS { $this fid:discourseType fid:FreeIndirectDiscourse } }" ] ;
+    sh:sparql [ sh:message "A free indirect discourse unit must have a certainty." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:discourseType fid:FreeIndirectDiscourse . FILTER NOT EXISTS { $this fid:certainty ?c } }" ] ;
+    sh:sparql [ sh:message "A labelled non-narration unit must be covered by a passage." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:discourseType ?t . FILTER (?t != fid:Narration) FILTER NOT EXISTS { ?s fid:coversUnit $this } }" ] ;
+    sh:sparql [ sh:message "A narration unit must not be covered by a passage." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:discourseType fid:Narration . ?s fid:coversUnit $this }" ] .
+
+# ───────────────────────── Passage ─────────────────────────
+fs:PassageShape a sh:NodeShape ; sh:targetClass fid:Passage ;
+    sh:property [ sh:path fid:passageIn ; sh:minCount 1 ; sh:maxCount 1 ; sh:class fid:Paragraph ] ,
+                [ sh:path fid:rank ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 1 ] ,
+                [ sh:path fid:discourseType ; sh:minCount 1 ; sh:maxCount 1 ; sh:class fid:DiscourseType ;
+                  sh:not [ sh:hasValue fid:Narration ] ;
+                  sh:message "A passage is never narration: narration is what remains outside passages." ] ,
+                [ sh:path fid:certainty ; sh:maxCount 1 ; sh:class fid:Certainty ] ,
+                [ sh:path fid:coversUnit ; sh:minCount 1 ; sh:class fid:Unit ] ,
+                [ sh:path fid:charStart ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ] ,
+                [ sh:path fid:charEnd ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ] ,
+                [ sh:path fid:speaker ; sh:maxCount 1 ; sh:class fid:Character ] ,
+                [ sh:path fid:introducedBy ; sh:maxCount 1 ; sh:class fid:Unit ] ,
+                [ sh:path fid:hasMark ; sh:class fid:Mark ] ,
+                [ sh:path fid:showsMarkType ; sh:class fid:MarkType ; sh:message "showsMarkType must point to one of the 20 mark types." ] ;
+    sh:sparql [ sh:message "A free indirect discourse passage must have a certainty." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:discourseType fid:FreeIndirectDiscourse . FILTER NOT EXISTS { $this fid:certainty ?c } }" ] ;
+    sh:sparql [ sh:message "Certainty is only stated for free indirect discourse." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:certainty ?c . FILTER NOT EXISTS { $this fid:discourseType fid:FreeIndirectDiscourse } }" ] ;
+    sh:sparql [ sh:message "Only a free indirect discourse passage has a speaker." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:speaker ?c . FILTER NOT EXISTS { $this fid:discourseType fid:FreeIndirectDiscourse } }" ] ;
+    sh:sparql [ sh:message "A passage covers a unit of another paragraph." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:passageIn ?p ; fid:coversUnit ?u . FILTER NOT EXISTS { ?u fid:inParagraph ?p } }" ] ;
+    sh:sparql [ sh:message "A covered unit does not have the discourse type of its passage (or has none)." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:coversUnit ?u ; fid:discourseType ?pt . FILTER NOT EXISTS { ?u fid:discourseType ?pt } }" ] ;
+    sh:sparql [ sh:message "A covered unit does not have the certainty of its passage." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { { $this fid:coversUnit ?u ; fid:certainty ?c . FILTER NOT EXISTS { ?u fid:certainty ?c } } UNION { $this fid:coversUnit ?u2 . ?u2 fid:certainty ?c2 . FILTER NOT EXISTS { $this fid:certainty ?c2 } } }" ] ;
+    sh:sparql [ sh:message "charStart of a passage must be the start of its first covered unit." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { { $this fid:charStart ?s . FILTER NOT EXISTS { $this fid:coversUnit ?u . ?u fid:charStart ?s } } UNION { $this fid:charStart ?s1 ; fid:coversUnit ?v . ?v fid:charStart ?s2 . FILTER (?s2 < ?s1) } }" ] ;
+    sh:sparql [ sh:message "charEnd of a passage must be the end of its last covered unit." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { { $this fid:charEnd ?e . FILTER NOT EXISTS { $this fid:coversUnit ?u . ?u fid:charEnd ?e } } UNION { $this fid:charEnd ?e1 ; fid:coversUnit ?v . ?v fid:charEnd ?e2 . FILTER (?e2 > ?e1) } }" ] ;
+    sh:sparql [ sh:message "The units covered by a passage must be consecutive in the paragraph." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:passageIn ?p ; fid:coversUnit ?a , ?b . ?a fid:rank ?ra . ?b fid:rank ?rb . ?c fid:inParagraph ?p ; fid:rank ?rc . FILTER (?ra < ?rc && ?rc < ?rb) FILTER NOT EXISTS { $this fid:coversUnit ?c } }" ] ;
+    sh:sparql [ sh:message "Two passages cover the same unit." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:coversUnit ?u . ?o fid:coversUnit ?u . FILTER (?o != $this) }" ] ;
+    sh:sparql [ sh:message "Two passages of the same paragraph have the same rank." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:passageIn ?p ; fid:rank ?r . ?o fid:passageIn ?p ; fid:rank ?r . FILTER (?o != $this) }" ] ;
+    sh:sparql [ sh:message "Passage ranks must be contiguous from 1 and follow text order." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { { $this fid:passageIn ?p ; fid:rank ?r . FILTER (?r > 1) FILTER NOT EXISTS { ?o fid:passageIn ?p ; fid:rank ?r0 . FILTER (?r0 = ?r - 1) } } UNION { $this fid:passageIn ?p2 ; fid:rank ?r2 ; fid:charStart ?s2 . ?o2 fid:passageIn ?p2 ; fid:rank ?r3 ; fid:charStart ?s3 . FILTER (?r3 < ?r2 && ?s3 >= ?s2) } }" ] ;
+    sh:sparql [ sh:message "The introducing unit must be in the same paragraph and end before the passage starts." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { { $this fid:introducedBy ?i ; fid:passageIn ?p . FILTER NOT EXISTS { ?i fid:inParagraph ?p } } UNION { $this fid:introducedBy ?i2 ; fid:charStart ?s . ?i2 fid:charEnd ?e . FILTER (?e > ?s) } }" ] ;
+    sh:sparql [ sh:message "A mark of a passage must lie in one of its units or in its introducing unit." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:hasMark ?m . ?m fid:inUnit ?u . FILTER NOT EXISTS { $this fid:coversUnit ?u } FILTER NOT EXISTS { $this fid:introducedBy ?u } }" ] .
+
+# ───────────────────────── Character ─────────────────────────
+fs:CharacterShape a sh:NodeShape ; sh:targetClass fid:Character ;
+    sh:property [ sh:path rdfs:label ; sh:minCount 1 ] .
+
+# ───────────────────────── Mark ─────────────────────────
+fs:MarkShape a sh:NodeShape ; sh:targetClass fid:Mark ;
+    sh:property [ sh:path fid:markType ; sh:minCount 1 ; sh:maxCount 1 ; sh:class fid:MarkType ] ,
+                [ sh:path fid:form ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] ,
+                [ sh:path fid:inUnit ; sh:minCount 1 ; sh:maxCount 1 ; sh:class fid:Unit ] ,
+                [ sh:path fid:charStart ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ] ,
+                [ sh:path fid:charEnd ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ] ;
+    sh:sparql [ sh:message "A mark must lie entirely within its unit." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:inUnit ?u ; fid:charStart ?s ; fid:charEnd ?e . ?u fid:charStart ?us ; fid:charEnd ?ue . FILTER (?s < ?us || ?e > ?ue || ?s >= ?e) }" ] ;
+    sh:sparql [ sh:message "The form of a mark must be the slice of the paragraph text between its charStart and charEnd." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:inUnit ?u ; fid:charStart ?s ; fid:charEnd ?e ; fid:form ?f . ?u fid:inParagraph ?p . ?p fid:text ?pt . FILTER (SUBSTR(STR(?pt), ?s + 1, ?e - ?s) != STR(?f)) }" ] .
+
+# ───────────────────────── Controlled vocabularies ─────────────────────────
+fs:MarkTypeShape a sh:NodeShape ; sh:targetClass fid:MarkType ;
+    sh:property [ sh:path fid:polarity ; sh:minCount 1 ; sh:maxCount 1 ; sh:class fid:Polarity ] ,
+                [ sh:path rdfs:label ; sh:minCount 1 ] .
+
+# ───────────────────────── Reasoning ─────────────────────────
+fs:ReasoningShape a sh:NodeShape ; sh:targetClass fid:Reasoning ;
+    sh:property [ sh:path fid:explains ; sh:minCount 1 ; sh:maxCount 1 ; sh:class fid:Paragraph ] ,
+                [ sh:path fid:hasStep ; sh:minCount 1 ; sh:class fid:Step ] ;
+    sh:sparql [ sh:message "Step ranks must be contiguous from 1, without duplicates." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { { $this fid:hasStep ?a , ?b . ?a fid:rank ?r . ?b fid:rank ?r . FILTER (?a != ?b) } UNION { $this fid:hasStep ?a . ?a fid:rank ?r . FILTER (?r > 1) FILTER NOT EXISTS { $this fid:hasStep ?b . ?b fid:rank ?r0 . FILTER (?r0 = ?r - 1) } } UNION { $this fid:hasStep ?a . FILTER NOT EXISTS { $this fid:hasStep ?b . ?b fid:rank 1 } } }" ] .
+
+fs:StepShape a sh:NodeShape ; sh:targetClass fid:Step ;
+    sh:property [ sh:path fid:rank ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 1 ] ,
+                [ sh:path fid:stepText ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] ;
+    sh:sparql [ sh:message "A step states charStart and charEnd together." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { { $this fid:charStart ?x FILTER NOT EXISTS { $this fid:charEnd ?y } } UNION { $this fid:charEnd ?y FILTER NOT EXISTS { $this fid:charStart ?x } } }" ]  ;
+    sh:sparql [ sh:message "The text quoted by a step must lie within the paragraph the reasoning explains." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:charStart ?a ; fid:charEnd ?b . ?r fid:hasStep $this ; fid:explains ?p . ?p fid:text ?t . FILTER (?a < 0 || ?b <= ?a || ?b > STRLEN(STR(?t))) }" ]  ;
+    sh:sparql [ sh:message "A unit a step is about must belong to the paragraph the reasoning explains." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:aboutUnit ?u . ?r fid:hasStep $this ; fid:explains ?p . FILTER NOT EXISTS { ?u fid:inParagraph ?p } }" ]  ;
+    sh:sparql [ sh:message "A unit a step is about must overlap the text the step quotes." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:charStart ?a ; fid:charEnd ?b ; fid:aboutUnit ?u . ?u fid:charStart ?us ; fid:charEnd ?ue . FILTER (?ue <= ?a || ?us >= ?b) }" ]  ;
+    sh:sparql [ sh:message "Every unit that overlaps the text a step quotes must be listed as a unit the step is about." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:charStart ?a ; fid:charEnd ?b . ?r fid:hasStep $this ; fid:explains ?p . ?u fid:inParagraph ?p ; fid:charStart ?us ; fid:charEnd ?ue . FILTER (?us < ?b && ?ue > ?a) FILTER NOT EXISTS { $this fid:aboutUnit ?u } }" ]  ;
+    sh:sparql [ sh:message "A mark a step cites must belong to the paragraph the reasoning explains." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:citesMark ?m . ?m fid:inUnit ?u . ?r fid:hasStep $this ; fid:explains ?p . FILTER NOT EXISTS { ?u fid:inParagraph ?p } }" ]  ;
+    sh:sparql [ sh:message "A mark a step cites must lie in a unit the step is about." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:citesMark ?m . ?m fid:inUnit ?u . FILTER NOT EXISTS { $this fid:aboutUnit ?u } }" ]  ;
+    sh:sparql [ sh:message "A mark a step cites must lie within the text the step quotes." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:charStart ?a ; fid:charEnd ?b ; fid:citesMark ?m . ?m fid:charStart ?ms ; fid:charEnd ?me . FILTER (?ms < ?a || ?me > ?b) }" ]  .
+
+# ───────────────────────── Rules ─────────────────────────
+fs:RuleShape a sh:NodeShape ; sh:targetClass fid:Rule ;
+    sh:property [ sh:path fid:ruleText ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] ,
+                [ sh:path fid:concludes ; sh:minCount 1 ; sh:maxCount 1 ; sh:class fid:DiscourseType ] ,
+                [ sh:path fid:concludesCertainty ; sh:maxCount 1 ; sh:class fid:Certainty ] ,
+                [ sh:path fid:requiresMarkType ; sh:minCount 1 ; sh:class fid:MarkType ] ,
+                [ sh:path fid:excludesMarkType ; sh:class fid:MarkType ] ;
+    sh:sparql [ sh:message "A mark type cannot be both required and excluded by the same rule." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:requiresMarkType ?t ; fid:excludesMarkType ?t }" ] ;
+    sh:sparql [ sh:message "A certainty is only concluded together with free indirect discourse." ;
+        sh:prefixes <https://w3id.org/fid-zola/shapes> ;
+        sh:select "SELECT $this WHERE { $this fid:concludesCertainty ?c . FILTER NOT EXISTS { $this fid:concludes fid:FreeIndirectDiscourse } }" ] .
+
+fs:MinedRuleShape a sh:NodeShape ; sh:targetClass fid:MinedRule ;
+    sh:property [ sh:path fid:support ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:nonNegativeInteger ] ,
+                [ sh:path fid:headCoverage ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:decimal ; sh:minInclusive 0 ; sh:maxInclusive 1 ] ,
+                [ sh:path fid:confidence ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:decimal ; sh:minInclusive 0 ; sh:maxInclusive 1 ] .

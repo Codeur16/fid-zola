@@ -1,0 +1,91 @@
+{
+ "id": "B-0120",
+ "legacy_number": "447",
+ "legacy_header": "CoT- exemple 447 (La Bête humaine, p.672)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "672",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xcf474113",
+ "text": "Deux fois encore, Pecqueux rouvrit le foyer, y jeta du charbon, par désobéissance, cherchant une dispute sans doute ; et Jacques feignit de ne pas s’en apercevoir, l’air tout à la manœuvre, avec l’unique précaution chaque fois de tourner le volant de l’injecteur, pour diminuer la pression. Il faisait si doux, le petit vent frais de la marche était si bon, dans la chaude nuit de juillet ! À onze heures cinq, lorsque l’express arriva au Havre, les deux hommes firent la toilette de la machine d’un air de bon accord, comme autrefois.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Il faisait si doux",
+  "end": "nuit de juillet"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 117,
+   "text": "Deux fois encore, Pecqueux rouvrit le foyer, y jeta du charbon, par désobéissance, cherchant une dispute sans doute ;",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 118,
+   "char_end": 290,
+   "text": "et Jacques feignit de ne pas s’en apercevoir, l’air tout à la manœuvre, avec l’unique précaution chaque fois de tourner le volant de l’injecteur, pour diminuer la pression.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 291,
+   "char_end": 390,
+   "text": "Il faisait si doux, le petit vent frais de la marche était si bon, dans la chaude nuit de juillet !",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 391,
+   "char_end": 535,
+   "text": "À onze heures cinq, lorsque l’express arriva au Havre, les deux hommes firent la toilette de la machine d’un air de bon accord, comme autrefois.",
+   "label": null
+  }
+ ],
+ "speaker": "Jacques",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 2,
+   "type": "Exclamation",
+   "form": "dans la chaude nuit de juillet !",
+   "char_start": 358
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Jacques)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "contraste entre la tension des deux hommes et la douceur de la nuit",
+  "tonalité lyrique"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une phrase exclamative à l’imparfait et à la 3e personne apparaît dans un récit au passé, sans verbe introducteur ni guillemets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si des intensifs (« si doux », « si bon ») expriment une sensation agréable, alors ils font entendre le ressenti du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si un repère horaire précis et le passé simple suivent l’exclamation, alors le narrateur reprend le récit."
+  }
+ ],
+ "reasoning": [
+  "« rouvrit », « feignit » : le passé simple raconte la provocation de Pecqueux et l’indifférence feinte de Jacques ; c’est du récit.",
+  "« Il faisait si doux » : sans verbe introducteur, l’intensif ouvre une sensation éprouvée par le mécanicien ; c’est le début du DIL.",
+  "« était si bon » : le jugement « bon » et la répétition de « si » font entendre le plaisir de Jacques, qui oublie la querelle.",
+  "« dans la chaude nuit de juillet ! » : l’exclamation n’est pas celle d’un narrateur neutre ; elle traduit l’apaisement du personnage.",
+  "« arriva » : « À onze heures cinq » et le passé simple ramènent au récit ; le DIL s’arrête à « nuit de juillet »."
+ ],
+ "expert_answer": "DIL de « Il faisait si doux » à « nuit de juillet ». On entend le plaisir de Jacques, apaisé par la douceur de la nuit malgré la provocation de Pecqueux, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

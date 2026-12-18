@@ -1,0 +1,78 @@
+{
+ "id": "B-0045",
+ "legacy_number": "219",
+ "legacy_header": "CoT- exemple 219 (La Bête humaine, p.115)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "115",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X23400421",
+ "text": "Misard, dans le coin, avait dérangé le pot à beurre ; et, à quatre pattes par terre, une lanterne allumée posée près de lui, il sondait le mur à légers coups de poing, il cherchait. Le bruit de la porte le fit se redresser. Du reste, il ne se troubla pas le moins du monde, il dit simplement, d’un air naturel :",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 53,
+   "text": "Misard, dans le coin, avait dérangé le pot à beurre ;",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 54,
+   "char_end": 181,
+   "text": "et, à quatre pattes par terre, une lanterne allumée posée près de lui, il sondait le mur à légers coups de poing, il cherchait.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 182,
+   "char_end": 223,
+   "text": "Le bruit de la porte le fit se redresser.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 224,
+   "char_end": 311,
+   "text": "Du reste, il ne se troubla pas le moins du monde, il dit simplement, d’un air naturel :",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "scène vue par Jacques depuis le seuil, sans formulation de sa pensée",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans question, exclamation ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les gestes d’un personnage sont décrits de l’extérieur, alors c’est le narrateur qui les observe."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe de parole suivi des deux-points n’est suivi d’aucun contenu dans le paragraphe, alors il annonce un discours direct."
+  }
+ ],
+ "reasoning": [
+  "« Misard, dans le coin, avait dérangé le pot à beurre » : le plus-que-parfait et la description extérieure relèvent du récit.",
+  "« il sondait le mur à légers coups de poing, il cherchait » : l’imparfait de tableau décrit l’action telle qu’elle apparaît sur le seuil, sans pensée formulée.",
+  "« Du reste, il ne se troubla pas le moins du monde » : le connecteur et le passé simple sont ceux du narrateur qui commente le sang-froid de Misard.",
+  "« il dit simplement, d’un air naturel » : le verbe de parole et les deux-points annoncent une réplique hors du paragraphe."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, qui décrit la fouille de Misard et introduit une réplique au discours direct.",
+ "conversion_notes": []
+}

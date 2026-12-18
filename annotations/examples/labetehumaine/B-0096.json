@@ -1,0 +1,60 @@
+{
+ "id": "B-0096",
+ "legacy_number": "365",
+ "legacy_header": "CoT- exemple 365 (La Bête humaine, p.440)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "440",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xf28ccfb8",
+ "text": "Mais, de nouveau, blottie de la sorte, sans presque détacher les lèvres collées à son cou, elle dit doucement :",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 111,
+   "text": "Mais, de nouveau, blottie de la sorte, sans presque détacher les lèvres collées à son cou, elle dit doucement :",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "AttitudeVerb",
+   "form": "blottie de la sorte",
+   "char_start": 18
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "pas d’effet d’oralité",
+  "annonce d’une réplique au discours direct"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans question ni exclamation, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un verbe de parole suivi des deux-points clôt le paragraphe sans contenu, alors il annonce un discours direct."
+  }
+ ],
+ "reasoning": [
+  "« blottie de la sorte » : l’apposition décrit l’attitude de la jeune femme de l’extérieur.",
+  "« elle dit doucement » : le passé simple et l’adverbe qualifient l’acte de parole depuis le narrateur.",
+  "« : » : les deux-points annoncent une réplique qui n’est pas dans le paragraphe.",
+  "Aucune parole ni pensée n’est rapportée dans ce paragraphe."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, qui introduit une réplique au discours direct.",
+ "conversion_notes": []
+}

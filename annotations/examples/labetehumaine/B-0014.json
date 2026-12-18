@@ -1,0 +1,106 @@
+{
+ "id": "B-0014",
+ "legacy_number": "044",
+ "legacy_header": "CoT- exemple 044 (La bête humaine, p. 559)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "559",
+ "source_reference": "P.559",
+ "paragraph_id": "LaBeteHumaine_X84f51d0f",
+ "text": "Puis, tout d’un coup, la terreur l’avait emportée, au hasard, droit devant elle, dans un galop furieux. Non, non ! elle ne voulait pas être tuée, avant d’avoir tué les deux autres !",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Non, non!",
+  "end": "les deux autres"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 103,
+   "text": "Puis, tout d’un coup, la terreur l’avait emportée, au hasard, droit devant elle, dans un galop furieux.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 104,
+   "char_end": 114,
+   "text": "Non, non !",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 115,
+   "char_end": 181,
+   "text": "elle ne voulait pas être tuée, avant d’avoir tué les deux autres !",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Flore",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Exclamation",
+   "form": "Non, non !",
+   "char_start": 104
+  }
+ ],
+ "mark_types_shown": [
+  "Imperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "temps verbal: imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "point de vue du personnage (Flore)",
+  "source énonciative: narrateur hétérodiégétique",
+  "point de vue du narrateur"
+ ],
+ "effects": [
+  "tonalité tragique",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un récit est suivi, sans verbe introducteur, d’exclamation avec des temps et des personnes transposés, alors il s’agit probablement du DIL"
+  },
+  {
+   "id": "R2",
+   "text": "Si une négation exclamative est répétée dans un passage à la 3e personne, alors elle fait entendre le cri intérieur du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si des personnes sont désignée sans être nommées, comme des réalités déjà présentes à l’esprit du personnage, alors son point de vue domine."
+  },
+  {
+   "id": "R4",
+   "text": "Si un personnage lie sa propre survie à l’accomplissement d’un meurtre, alors le passage peut produire une tonalité tragique."
+  }
+ ],
+ "reasoning": [
+  "« la terreur l’avait emportée... dans un galop furieux» le narrateur décrit l’émotion et la fuite. Cette partie relève du récit.",
+  "« Non, non!» le refus surgit directement, sans verbe introducteur: c’est le début du DIL.",
+  "« elle ne voulait pas»: la personne et le temps sont transposés.",
+  "« être tuée... avoir tué»: la reprise du verbe «tuer», au passif puis à l’actif, oppose la mort qu’elle redoute à celle qu’elle veut donner.",
+  "« les deux autres» l’expression renvoie aux cibles de son obsession.",
+  "la peur de mourir ne la fait pas renoncer au meurtre, ce qui donne au passage sa tonalité tragique."
+ ],
+ "expert_answer": "DIL de « Non, non!» à «les deux autres!». On entend le refus affolé du personnage et sa détermination meurtrière à travers la voix du narrateur.",
+ "conversion_notes": []
+}

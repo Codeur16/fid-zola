@@ -1,0 +1,79 @@
+{
+ "id": "G-0043",
+ "legacy_number": "238",
+ "legacy_header": "CoT- exemple 238 (Germinal, p.112)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "112",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X6827250a",
+ "text": "Mais, comme Catherine lisait à voix haute les noms, sur les plaques de zinc, au-dessus des mangeoires, elle eut un léger cri, en voyant un corps se dresser brusquement devant elle. C’était la Mouquette, effarée, qui sortait d’un tas de paille, où elle dormait. Le lundi, lorsqu’elle était trop lasse des farces du dimanche, elle se donnait un violent coup de poing sur le nez, quittait sa taille sous le prétexte d’aller chercher de l’eau, et venait s’enfouir là, avec les bêtes, dans la litière chaude. Son père, d’une grande faiblesse pour elle, la tolérait, au risque d’avoir des ennuis.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 180,
+   "text": "Mais, comme Catherine lisait à voix haute les noms, sur les plaques de zinc, au-dessus des mangeoires, elle eut un léger cri, en voyant un corps se dresser brusquement devant elle.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 181,
+   "char_end": 260,
+   "text": "C’était la Mouquette, effarée, qui sortait d’un tas de paille, où elle dormait.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 261,
+   "char_end": 503,
+   "text": "Le lundi, lorsqu’elle était trop lasse des farces du dimanche, elle se donnait un violent coup de poing sur le nez, quittait sa taille sous le prétexte d’aller chercher de l’eau, et venait s’enfouir là, avec les bêtes, dans la litière chaude.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 504,
+   "char_end": 590,
+   "text": "Son père, d’une grande faiblesse pour elle, la tolérait, au risque d’avoir des ennuis.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "information narrative sur les habitudes de la Mouquette",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un imparfait d’habitude résume les conduites d’un personnage de l’extérieur, alors il s’agit du récit itératif."
+  },
+  {
+   "id": "R3",
+   "text": "Si un mot familier est intégré à une phrase de narration, sans rupture de ton ni modalité expressive, alors il ne suffit pas à faire entendre un personnage."
+  }
+ ],
+ "reasoning": [
+  "« elle eut un léger cri » : le passé simple décrit la réaction de Catherine de l’extérieur.",
+  "« C’était la Mouquette » : le présentatif identifie la dormeuse, mais sans verbe de perception ni deux-points, et l’apposition « effarée » relève de la description.",
+  "« Le lundi, lorsqu’elle était trop lasse » : l’imparfait d’habitude résume les conduites de la Mouquette du point de vue du narrateur.",
+  "« farces du dimanche » : le mot familier reste dans une phrase narrative, sans exclamation.",
+  "« Son père, d’une grande faiblesse pour elle, la tolérait » : le jugement est porté par le narrateur."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, qui raconte la rencontre puis résume les habitudes de la Mouquette, sans faire entendre sa voix.",
+ "conversion_notes": []
+}

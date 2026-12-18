@@ -1,0 +1,85 @@
+{
+ "id": "G-0091",
+ "legacy_number": "371",
+ "legacy_header": "CoT- exemple 371 (Germinal, p.743)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "743",
+ "source_reference": "",
+ "paragraph_id": "Germinal_Xce57bc2b",
+ "text": "– Elle a dit ça, elle a dit ça, hurla Maheu. C’est bon ! j’y vais, moi, et si elle dit qu’elle l’a dit, je lui colle ma main sur la gueule.",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 44,
+   "text": "– Elle a dit ça, elle a dit ça, hurla Maheu.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 45,
+   "char_end": 56,
+   "text": "C’est bon !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 57,
+   "char_end": 139,
+   "text": "j’y vais, moi, et si elle dit qu’elle l’a dit, je lui colle ma main sur la gueule.",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Incise",
+   "form": "hurla Maheu",
+   "char_start": 32
+  },
+  {
+   "unit": 1,
+   "type": "Exclamation",
+   "form": "C’est bon !",
+   "char_start": 45
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage et voix du narrateur séparées par l’incise",
+  "oralité forte : répétition et menace",
+  "tonalité violente, presque comique"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une incise de verbe de parole est détachée par la ponctuation, alors les deux voix ne se superposent pas."
+  },
+  {
+   "id": "R3",
+   "text": "Si un lexique très familier et une menace à la 1re personne figurent dans une réplique à tiret, alors ils sont attribués au locuteur et ne signalent pas un DIL."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique de Maheu.",
+  "« hurla Maheu » : l’incise au passé simple est le seul segment du narrateur et qualifie le ton de l’extérieur.",
+  "« Elle a dit ça, elle a dit ça » : le passé composé et la répétition sont ceux de la parole indignée ; « Elle » désigne la Pierronne, un tiers.",
+  "« j’y vais, moi » : la 1re personne et le présent ne sont pas transposés.",
+  "« je lui colle ma main sur la gueule » : la menace familière appartient au locuteur, à qui le tiret l’attribue."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, l’incise, la 1re personne, le présent et l’exclamation.",
+ "conversion_notes": []
+}

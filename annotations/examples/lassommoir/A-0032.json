@@ -1,0 +1,78 @@
+{
+ "id": "A-0032",
+ "legacy_number": "105",
+ "legacy_header": "CoT- exemple 105 (L’Assommoir, p. 225)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "225",
+ "source_reference": "p.225",
+ "paragraph_id": "LAssommoir_X67c45a40",
+ "text": "Les Coupeau sortaient presque tous les dimanches avec les Goujet. C’étaient des parties gentilles, une friture à Saint-Ouen ou un lapin à Vincennes, mangés sans épate, sous le bosquet d’un traiteur.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 65,
+   "text": "Les Coupeau sortaient presque tous les dimanches avec les Goujet.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 66,
+   "char_end": 198,
+   "text": "C’étaient des parties gentilles, une friture à Saint-Ouen ou un lapin à Vincennes, mangés sans épate, sous le bosquet d’un traiteur.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "FamiliarLexicon",
+   "form": "sans épate",
+   "char_start": 156
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "Une seule voix : narrateur omniscient"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre à un personnage, alors il ne s’agit pas de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les personnages sont désignés par un nom collectif et décrits par leurs habitudes, alors c’est le narrateur qui résume leur vie."
+  },
+  {
+   "id": "R3",
+   "text": "Si le présentatif introduit une qualification sans interjection ni exclamation, alors il relève d’un commentaire du narrateur."
+  },
+  {
+   "id": "R4",
+   "text": "Si un lexique familier est intégré à une phrase de narration, sans rupture de ton ni modalité expressive, alors il ne suffit pas à faire entendre un personnage."
+  },
+  {
+   "id": "R5",
+   "text": "Si l’énumération est descriptive et neutre, sans exclamation, alors il n’y a pas de superposition de voix."
+  }
+ ],
+ "reasoning": [
+  "« Les Coupeau … les Goujet » : l’imparfait d’habitude et le repère de fréquence relèvent du récit.",
+  "« C’étaient des parties gentilles » : le présentatif qualifie les sorties.",
+  "« une friture à… » : l’énumération donne des exemples concrets.",
+  "« mangés sans épate, sous le bosquet d’un traiteur » : « sans épate » est familier, mais reste dans la phrase du narrateur.",
+  "Aucune seconde voix n’est introduite."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur, qui résume les habitudes de deux couples.",
+ "conversion_notes": []
+}

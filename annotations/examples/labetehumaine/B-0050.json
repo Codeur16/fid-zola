@@ -1,0 +1,114 @@
+{
+ "id": "B-0050",
+ "legacy_number": "232",
+ "legacy_header": "CoT- exemple 232 (La Bête humaine, p.382)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "382",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xb972b4ec",
+ "text": "Quand le foyer fut chargé, la pression remonta ; et il était temps, la Lison venait de s’engager au fond d’une tranchée, où elle avait à fendre une épaisseur de plus d’un mètre. Elle avançait dans un effort extrême, dont elle tremblait toute. Un instant, elle s’épuisa, il sembla qu’elle allait s’immobiliser, ainsi qu’un navire qui a touché un banc de sable. Ce qui la chargeait, c’était la neige dont une couche pesante avait peu à peu couvert la toiture des wagons. Ils filaient ainsi, noirs dans le sillage blanc, avec ce drap blanc tendu sur eux ; et ellemême n’avait que des bordures d’hermine, habillant ses reins sombres, où les flocons fondaient et ruisselaient en pluie. Une fois de plus, malgré le poids, elle se dégagea, elle passa. Le long d’une large courbe, sur un remblai, on put suivre encore le train, qui s’avançait à l’aise, pareil à un ruban d’ombre, perdu au milieu d’un pays des légendes, éclatant de blancheur.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 48,
+   "text": "Quand le foyer fut chargé, la pression remonta ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 49,
+   "char_end": 177,
+   "text": "et il était temps, la Lison venait de s’engager au fond d’une tranchée, où elle avait à fendre une épaisseur de plus d’un mètre.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 178,
+   "char_end": 242,
+   "text": "Elle avançait dans un effort extrême, dont elle tremblait toute.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 243,
+   "char_end": 359,
+   "text": "Un instant, elle s’épuisa, il sembla qu’elle allait s’immobiliser, ainsi qu’un navire qui a touché un banc de sable.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 4,
+   "char_start": 360,
+   "char_end": 468,
+   "text": "Ce qui la chargeait, c’était la neige dont une couche pesante avait peu à peu couvert la toiture des wagons.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 5,
+   "char_start": 469,
+   "char_end": 552,
+   "text": "Ils filaient ainsi, noirs dans le sillage blanc, avec ce drap blanc tendu sur eux ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 6,
+   "char_start": 553,
+   "char_end": 680,
+   "text": "et ellemême n’avait que des bordures d’hermine, habillant ses reins sombres, où les flocons fondaient et ruisselaient en pluie.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 7,
+   "char_start": 681,
+   "char_end": 744,
+   "text": "Une fois de plus, malgré le poids, elle se dégagea, elle passa.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 8,
+   "char_start": 745,
+   "char_end": 934,
+   "text": "Le long d’une large courbe, sur un remblai, on put suivre encore le train, qui s’avançait à l’aise, pareil à un ruban d’ombre, perdu au milieu d’un pays des légendes, éclatant de blancheur.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "personnification épique de la machine",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une comparaison ou une métaphore filée personnifie la machine sans exclamation ni question, alors elle relève de la description du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le pronom « on » désigne des observateurs indéterminés sans jugement propre, alors il ne fait pas entendre une voix de personnage."
+  }
+ ],
+ "reasoning": [
+  "« la pression remonta » : le passé simple raconte l’action de l’extérieur.",
+  "« et il était temps » : la remarque pourrait venir des mécaniciens, mais elle est aussitôt expliquée par le narrateur, sans exclamation.",
+  "« il sembla qu’elle allait s’immobiliser » : le verbe d’apparence et la comparaison au navire sont ceux du narrateur.",
+  "« bordures d’hermine » : la métaphore picturale relève de l’écriture du narrateur.",
+  "« on put suivre encore le train » : le « on » désigne un observateur indéterminé, et le passé simple clôt la description."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit descriptif, pris en charge par le seul narrateur, qui personnifie la Lison sans faire entendre de voix de personnage.",
+ "conversion_notes": []
+}

@@ -1,0 +1,80 @@
+{
+ "id": "B-0069",
+ "legacy_number": "301",
+ "legacy_header": "CoT- exemple 301 (La Bête humaine, p.220)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "220",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xfe94f7cf",
+ "text": "Cette insistance finissait par terrifier le sous- chef de gare, dans l’anxiété où il était de savoir quel parti il devait prendre, lâcher l’invention de l’homme, ou s’y entêter. Si l’on avait des preuves contre lui, l’hypothèse de l’assassin inconnu n’était guère soutenable et pouvait même aggraver son cas. Il attendait de comprendre, il répondit par des explications confuses, longuement.",
+ "verdict": "DIL_AMBIGUOUS",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Si l’on avait des preuves",
+  "end": "aggraver son cas"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 177,
+   "text": "Cette insistance finissait par terrifier le sous- chef de gare, dans l’anxiété où il était de savoir quel parti il devait prendre, lâcher l’invention de l’homme, ou s’y entêter.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 178,
+   "char_end": 308,
+   "text": "Si l’on avait des preuves contre lui, l’hypothèse de l’assassin inconnu n’était guère soutenable et pouvait même aggraver son cas.",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 2,
+   "char_start": 309,
+   "char_end": 391,
+   "text": "Il attendait de comprendre, il répondit par des explications confuses, longuement.",
+   "label": null
+  }
+ ],
+ "speaker": "Roubaud",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "AttitudeVerb",
+   "form": "finissait par terrifier",
+   "char_start": 17
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Roubaud)"
+ ],
+ "effects": [
+  "ambiguïté entre la voix du narrateur et la pensée du personnage",
+  "tonalité dramatique : l’angoisse du suspect qui calcule ses chances"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si des phrases sans verbe introducteur suivent l’annonce d’une délibération du personnage et en développent le contenu, aux temps et à la personne transposés, alors elles peuvent représenter sa pensée."
+  },
+  {
+   "id": "R2",
+   "text": "S’il n’y a ni interrogation, ni exclamation, ni marque d’oralité, alors le passage est ambigu entre le DIL et le récit du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« dans l’anxiété où il était de savoir quel parti il devait prendre » : le narrateur annonce la délibération du sous-chef de gare par une interrogation indirecte ; cette partie relève du récit.",
+  "« Si l’on avait des preuves contre lui » : l’hypothèse, sans verbe introducteur, développe le calcul du personnage ; c’est le début possible du DIL.",
+  "« n’était guère soutenable » : l’évaluation peut transposer la pensée « l’hypothèse n’est guère soutenable et peut aggraver mon cas ».",
+  "« l’on » : le pronom désigne les enquêteurs tels que Roubaud les redoute, sans les nommer.",
+  "« répondit » : le passé simple ramène au récit des actions ; le DIL possible s’arrête à « aggraver son cas ».",
+  "Toutefois, aucune question, exclamation ni lexique familier ne distingue ce calcul d’une analyse du narrateur omniscient."
+ ],
+ "expert_answer": "DIL ambigu de « Si l’on avait des preuves » à « aggraver son cas ». On peut entendre le calcul anxieux de Roubaud, mais aucune modalité expressive ni marque d’oralité ne permet de le distinguer du récit analytique du narrateur.",
+ "conversion_notes": []
+}

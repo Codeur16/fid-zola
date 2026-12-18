@@ -1,0 +1,136 @@
+{
+ "id": "A-0042",
+ "legacy_number": "217",
+ "legacy_header": "CoT- exemple 217 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X5c641f84",
+ "text": "Gervaise s’était jetée sur Bijard et lui arrachait le fouet. Lui, hébété, restait devant le lit de sangle. Qu’est-ce qu’elle chantait là, cette morveuse ? Est-ce qu’on meurt si jeune, quand on n’a pas été malade ! Quelque frime pour se faire donner du sucre ! Ah ! il allait se renseigner, et si elle mentait !",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Qu’est-ce qu’elle chantait là",
+  "end": "si elle mentait"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 60,
+   "text": "Gervaise s’était jetée sur Bijard et lui arrachait le fouet.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 61,
+   "char_end": 106,
+   "text": "Lui, hébété, restait devant le lit de sangle.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 107,
+   "char_end": 154,
+   "text": "Qu’est-ce qu’elle chantait là, cette morveuse ?",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 155,
+   "char_end": 213,
+   "text": "Est-ce qu’on meurt si jeune, quand on n’a pas été malade !",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 214,
+   "char_end": 259,
+   "text": "Quelque frime pour se faire donner du sucre !",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 260,
+   "char_end": 264,
+   "text": "Ah !",
+   "label": "DIL"
+  },
+  {
+   "n": 6,
+   "char_start": 265,
+   "char_end": 310,
+   "text": "il allait se renseigner, et si elle mentait !",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Bijard",
+ "introducer_unit": 1,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "AttitudeVerb",
+   "form": "hébété",
+   "char_start": 66
+  },
+  {
+   "unit": 2,
+   "type": "Question",
+   "form": "Qu’est-ce qu’elle chantait là, cette morveuse ?",
+   "char_start": 107
+  },
+  {
+   "unit": 3,
+   "type": "Exclamation",
+   "form": "quand on n’a pas été malade !",
+   "char_start": 184
+  },
+  {
+   "unit": 5,
+   "type": "Interjection",
+   "form": "Ah !",
+   "char_start": 260
+  },
+  {
+   "unit": 6,
+   "type": "Exclamation",
+   "form": "et si elle mentait !",
+   "char_start": 290
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Bijard)"
+ ],
+ "effects": [
+  "tonalité tragique, par le décalage entre la brutalité du père et l’agonie de l’enfant",
+  "oralité",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une phrase de récit décrivant l’hébétude d’un personnage est suivie, sans verbe introducteur, ni guillemets, ni tirets, de questions et d’exclamations à la 3e personne, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une maxime au présent avec « on » prolonge des pensées au DIL, alors elle fait entendre la morale brutale du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si un lexique familier et injurieux qualifie un autre personnage, alors le jugement est celui du locuteur."
+  }
+ ],
+ "reasoning": [
+  "« Lui, hébété, restait devant le lit de sangle » : le narrateur décrit l’état de Bijard ; cette phrase relève du récit et prépare sa réaction.",
+  "« Qu’est-ce qu’elle chantait là, cette morveuse ? » : la question familière, avec la dislocation injurieuse, fait entendre Bijard ; c’est le début du DIL.",
+  "« Est-ce qu’on meurt si jeune » : le présent non transposé et « on » donnent une portée générale à son incrédulité.",
+  "« Quelque frime pour se faire donner du sucre ! » : la phrase nominale et le mot argotique « frime » rendent son soupçon.",
+  "« Ah ! il allait se renseigner » : l’interjection et la menace inachevée closent le DIL sur l’exclamation."
+ ],
+ "expert_answer": "DIL de « Qu’est-ce qu’elle chantait là » à « si elle mentait ». On entend l’incrédulité brutale et la menace de Bijard envers Lalie mourante, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

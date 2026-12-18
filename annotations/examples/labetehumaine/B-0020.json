@@ -1,0 +1,98 @@
+{
+ "id": "B-0020",
+ "legacy_number": "069",
+ "legacy_header": "CoT -exemple 069 (La Bête humaine, p. 539)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "539",
+ "source_reference": "P.539",
+ "paragraph_id": "LaBeteHumaine_Xb0a87623",
+ "text": "Sa résolution, tendue à se rompre, restait inébranlable. Il voulait tuer, il savait pourquoi il tuerait.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "il voulait",
+  "end": "il tuerait"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 56,
+   "text": "Sa résolution, tendue à se rompre, restait inébranlable.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 57,
+   "char_end": 104,
+   "text": "Il voulait tuer, il savait pourquoi il tuerait.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Jacques",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [
+  "Conditional",
+  "Imperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbaux : imparfait et conditionnel"
+  },
+  {
+   "type": "Conditional",
+   "cue": "Temps verbaux : imparfait et conditionnel"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Jacques)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Tonalité tragique",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si la description d’une résolution est suivie, sans verbe introducteur, ni guillemets, ni tirets, aux temps et personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le conditionnel exprime un futur dans le passé, alors il fait entendre le projet du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si une même racine verbale est répétée dans des propositions juxtaposées, alors elle peut suivre le mouvement obsessionnel de la pensée du personnage."
+  },
+  {
+   "id": "R4",
+   "text": "Si un personnage affirme connaître la raison de son meurtre, avec une résolution décrite comme inébranlable, alors le passage peut produire une tonalité tragique."
+  }
+ ],
+ "reasoning": [
+  "« Sa résolution, tendue à se rompre, restait inébranlable » : le narrateur décrit l’état intérieur du personnage et en souligne la tension. Cette phrase relève du récit et prépare l’expression de la pensée.",
+  "« il voulait tuer » le contenu de la résolution apparaît directement, sans introduction. C’est le début du DIL",
+  "« voulait, savait, tuerait » les temps sont transposés",
+  "« tuerait » : le conditionnel marque un futur vu depuis le passé. Il traduit l’acte envisagé par le personnage.",
+  "« il voulait tuer, il savait pourquoi il tuerait » : la juxtaposition et la répétition de « tuer » rendent une pensée qui se referme sur elle-même, avec une obstination glaçante.",
+  "« il savait pourquoi » le personnage se rassure par la modalité de certitude",
+  "L’association entre meurtre voulu et une cause assurée donne au passage sa tonalité tragique."
+ ],
+ "expert_answer": "DIL dans ce passage délimité, car on entend la résolution meurtrière du personnage, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

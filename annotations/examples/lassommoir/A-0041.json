@@ -1,0 +1,65 @@
+{
+ "id": "A-0041",
+ "legacy_number": "216",
+ "legacy_header": "CoT- exemple 216 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_Xe1a308ab",
+ "text": "Gervaise ne disait rien, ne bougeait pas, les yeux fixes dans le vide. Elle finit par hocher lentement la tête, comme pour répondre aux idées qu’elle gardait en elle, pendant que le chapelier, la mine friande, murmurait :",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 70,
+   "text": "Gervaise ne disait rien, ne bougeait pas, les yeux fixes dans le vide.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 71,
+   "char_end": 221,
+   "text": "Elle finit par hocher lentement la tête, comme pour répondre aux idées qu’elle gardait en elle, pendant que le chapelier, la mine friande, murmurait :",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "description d’un silence, avec annonce d’une réplique",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole est nié ou si le personnage se tait, alors aucun propos n’est rapporté et il n’y a ni discours indirect ni DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une comparaison interprète un geste (« comme pour répondre »), alors l’interprétation est celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe de parole est suivi des deux-points sans contenu dans le paragraphe, alors il annonce un discours direct."
+  }
+ ],
+ "reasoning": [
+  "« Gervaise ne disait rien, ne bougeait pas » : la négation exclut toute parole ; l’attitude est décrite de l’extérieur.",
+  "« comme pour répondre aux idées qu’elle gardait en elle » : le narrateur signale des pensées sans en donner le contenu.",
+  "« finit par hocher » : le passé simple décrit le geste de l’extérieur.",
+  "« murmurait » : le verbe de parole et les deux-points annoncent la réplique du chapelier, hors du paragraphe.",
+  "Aucune question, exclamation ni interjection n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, qui décrit le silence de Gervaise et introduit une réplique au discours direct.",
+ "conversion_notes": []
+}

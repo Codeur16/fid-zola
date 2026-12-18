@@ -1,0 +1,125 @@
+{
+ "id": "G-0015",
+ "legacy_number": "055",
+ "legacy_header": "CoT- exemple 055 (Germinal, p.254)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "254",
+ "source_reference": "G., P.254",
+ "paragraph_id": "Germinal_X56f24ea3",
+ "text": "Resté en arrière, Étienne était bien obligé de les suivre, irrité de ce qu’ils barraient le chemin, assistant quand même à ces choses dont la vue l’exaspérait. C’était donc vrai, ce qu’elle lui avait juré le matin : elle n’était encore la maîtresse de personne ; et lui qui ne l’avait pas crue, qui s’était privé d’elle pour ne pas faire comme l’autre ! et lui qui venait de se la laisser prendre sous le nez, qui avait poussé la bêtise jusqu’à s’égayer salement à les voir !",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "C’était donc vrai",
+  "end": "les voir"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 159,
+   "text": "Resté en arrière, Étienne était bien obligé de les suivre, irrité de ce qu’ils barraient le chemin, assistant quand même à ces choses dont la vue l’exaspérait.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 160,
+   "char_end": 215,
+   "text": "C’était donc vrai, ce qu’elle lui avait juré le matin :",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 216,
+   "char_end": 262,
+   "text": "elle n’était encore la maîtresse de personne ;",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 263,
+   "char_end": 353,
+   "text": "et lui qui ne l’avait pas crue, qui s’était privé d’elle pour ne pas faire comme l’autre !",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 354,
+   "char_end": 475,
+   "text": "et lui qui venait de se la laisser prendre sous le nez, qui avait poussé la bêtise jusqu’à s’égayer salement à les voir !",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Étienne",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [
+  "Exclamation",
+  "Imperfect",
+  "Pluperfect"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbaux : imparfait et plus-que-parfait"
+  },
+  {
+   "type": "Pluperfect",
+   "cue": "Temps verbaux : imparfait et plus-que-parfait"
+  },
+  {
+   "type": "Exclamation",
+   "cue": "Modalités exclamatives"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Etienne)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Tonalité pathétique",
+  "Remords",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si la description d’un état intérieur est suivi, sans verbe introducteur, ni guillemets, ni tirets, de propos aux temps et aux personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les pronoms de 3e personne qui ouvrent le passage renvoient à un personnage nommé dans la phrase précédente, alors le pronom anaphorique a un antécédent immédiat, ce qui permet d’attribuer à ce personnage et d’identifier le DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si une particule comme « donc » ouvre une phrase de constat, alors elle fait entendre la prise de conscience du personnage."
+  },
+  {
+   "id": "R4",
+   "text": "Si une dislocation avec pronom tonique est répétée en parallèle, alors elle fait entendre l’autocritique du personnage et la superposition des voix"
+  },
+  {
+   "id": "R5",
+   "text": "Si un personnage se reproche une erreur de jugement et son plaisir malsain, avec un lexique évaluatif, alors le passage peut produire une tonalité pathétique."
+  }
+ ],
+ "reasoning": [
+  "« resté en arrière, Etienne était bien obligé de les suivre, irrité… » le narrateur décrit la situation et l’état du personnage, en le nommant. Cette partie relève du récit.",
+  "« c’était donc vrai » la particule « donc » fait entendre la prise de conscience, sans verbe introducteur. C’est le début du DIL.",
+  "« Etienne » : le nom propre est dans la phrase précédente. Les pronoms qui suivent renvient immédiatement à lui. Le lecteur lui attribue les pensées sans chercher plus haut.",
+  "« avait juré, n’était encore, avait pas crue, s’était privé, venait de, avait poussé » : les temps et les personnes sont transposés.",
+  "« et lui qui… et lui qui… » la répétition en parallèle fait entendre l’autocritique du personnage, qui accumule ses erreurs.",
+  "« la bêtise, salement » le lexique évaluatif exprime le jugement sévère du personnage sur lui-même.",
+  "« l’autre », « les » : les désignations sont celles du personnage, qui n’a pas besoin de nommer ses rivaux.",
+  "L’enchaînement de la certitude, des reproches et du dépit donne au passage sa tonalité pathétique."
+ ],
+ "expert_answer": "DIL de « c’était donc vrai » à « à les voir ». On entend la prise de conscience et l’autocritique d’Etienne, jaloux de ce qu’il a laissé arriver, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

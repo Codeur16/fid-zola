@@ -1,0 +1,79 @@
+{
+ "id": "A-0053",
+ "legacy_number": "251",
+ "legacy_header": "CoT- exemple 251 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X9df9e6e4",
+ "text": "Et il se redressait, comme pour mieux entendre la chanson délicieuse de l’eau ; il aspirait l’air fortement, croyant boire la pluie fraîche envolée des fontaines. Mais, peu à peu, sa face reprit une expression d’angoisse. Alors, il se courba, il fila plus vite le long des murs de la cellule, avec de sourdes menaces.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 79,
+   "text": "Et il se redressait, comme pour mieux entendre la chanson délicieuse de l’eau ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 80,
+   "char_end": 162,
+   "text": "il aspirait l’air fortement, croyant boire la pluie fraîche envolée des fontaines.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 163,
+   "char_end": 221,
+   "text": "Mais, peu à peu, sa face reprit une expression d’angoisse.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 222,
+   "char_end": 317,
+   "text": "Alors, il se courba, il fila plus vite le long des murs de la cellule, avec de sourdes menaces.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "description extérieure des gestes du délirant",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit (imparfait de description, passé simple d’action), sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une comparaison (« comme pour ») ou un participe (« croyant ») interprète le comportement du personnage de l’extérieur, alors l’interprétation est celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le lexique ne contient ni interjection, ni exclamation, ni terme familier, alors il n’y a pas de superposition des voix."
+  }
+ ],
+ "reasoning": [
+  "« comme pour mieux entendre » : la comparaison interprète le geste de Coupeau de l’extérieur ; le délire lui-même était au discours direct dans la réplique précédente.",
+  "« croyant boire la pluie fraîche » : le participe nomme l’illusion du personnage sans la formuler avec ses mots.",
+  "« sa face reprit une expression d’angoisse » : le passé simple et la description du visage relèvent du récit.",
+  "« il fila plus vite le long des murs » : les actions sont vues de l’extérieur, et les « sourdes menaces » sont résumées, non rapportées.",
+  "Aucune question, exclamation ou tournure populaire ne fait entendre la voix de Coupeau dans ce paragraphe."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, qui décrit de l’extérieur les gestes et le visage de Coupeau en plein délire.",
+ "conversion_notes": []
+}

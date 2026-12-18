@@ -1,0 +1,86 @@
+{
+ "id": "B-0079",
+ "legacy_number": "319",
+ "legacy_header": "CoT- exemple 319 (La Bête humaine, p.423)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "423",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X9b94be74",
+ "text": "Le conducteur-chef donna le signal, la Lison répondit, d’un sifflement plaintif, et Jacques, cette fois, démarra pour ne plus s’arrêter qu’à Rouen. Il était six heures, la nuit achevait de tomber du ciel noir sur la campagne blanche ; mais un reflet pâle, d’une mélancolie affreuse, demeurait au ras de la terre, éclairant la désolation de ce pays ravagé. Et, là, dans cette lueur louche, la maison de la Croix-de-Maufras se dressait de biais, plus délabrée et toute noire au milieu de la neige, avec son écriteau : « À vendre », cloué sur sa façade close.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 147,
+   "text": "Le conducteur-chef donna le signal, la Lison répondit, d’un sifflement plaintif, et Jacques, cette fois, démarra pour ne plus s’arrêter qu’à Rouen.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 148,
+   "char_end": 234,
+   "text": "Il était six heures, la nuit achevait de tomber du ciel noir sur la campagne blanche ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 235,
+   "char_end": 355,
+   "text": "mais un reflet pâle, d’une mélancolie affreuse, demeurait au ras de la terre, éclairant la désolation de ce pays ravagé.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 356,
+   "char_end": 515,
+   "text": "Et, là, dans cette lueur louche, la maison de la Croix-de-Maufras se dressait de biais, plus délabrée et toute noire au milieu de la neige, avec son écriteau :",
+   "label": "NARRATION"
+  },
+  {
+   "n": 4,
+   "char_start": 516,
+   "char_end": 556,
+   "text": "« À vendre », cloué sur sa façade close.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "description lugubre, avec une tonalité tragique et prémonitoire",
+  "personnification de la machine (« répondit, d’un sifflement plaintif »)"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni modalité expressive, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si des guillemets encadrent une inscription citée et non la parole d’un personnage, alors ils ne signalent ni un discours direct ni un DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si des adjectifs évaluatifs (« affreuse », « louche ») sont intégrés à une description à l’imparfait, sans exclamation, alors ils relèvent du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« donna », « répondit », « démarra » : le passé simple raconte le départ du train de l’extérieur.",
+  "« d’une mélancolie affreuse » : l’évaluation colore le paysage, mais elle reste dans une phrase descriptive, sans marque de voix du personnage.",
+  "« là » : le déictique situe la maison dans le paysage traversé ; il est associé à une description et non à une pensée.",
+  "« À vendre » : les guillemets citent l’écriteau ; ils n’introduisent aucune parole.",
+  "Aucune interrogation, exclamation ni interjection n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit descriptif, pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}

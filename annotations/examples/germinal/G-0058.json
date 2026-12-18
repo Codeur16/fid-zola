@@ -1,0 +1,98 @@
+{
+ "id": "G-0058",
+ "legacy_number": "276",
+ "legacy_header": "CoT- exemple 276 (Germinal, p.107)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "107",
+ "source_reference": "",
+ "paragraph_id": "Germinal_Xfbfb7848",
+ "text": "Dans la cheminée, Catherine et Étienne s’attardèrent, tandis que les haveurs glissaient jusqu’en bas. C’était une rencontre, la petite Lydie, arrêtée au milieu d’une voie pour les laisser passer, et qui leur racontait une disparition de la Mouquette, prise d’un tel saignement de nez, que depuis une heure elle était allée se tremper la figure quelque part, on ne savait pas où. Puis, quand ils la quittèrent, l’enfant poussa de nouveau sa berline, éreintée, boueuse, raidissant ses bras et ses jambes d’insecte, pareille à une maigre fourmi noire en lutte contre un fardeau trop lourd. Eux, dévalaient sur le dos, aplatissaient leurs épaules, de peur de s’arracher la peau du front ; et ils filaient si raide, le long de la roche polie par tous les derrières des chantiers, qu’ils devaient, de temps à autre, se retenir aux bois, pour que leurs fesses ne prissent pas feu, disaient-ils en plaisantant.",
+ "verdict": "DIL_AMBIGUOUS",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "pour que leurs fesses",
+  "end": "ne prissent pas feu"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 101,
+   "text": "Dans la cheminée, Catherine et Étienne s’attardèrent, tandis que les haveurs glissaient jusqu’en bas.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 102,
+   "char_end": 378,
+   "text": "C’était une rencontre, la petite Lydie, arrêtée au milieu d’une voie pour les laisser passer, et qui leur racontait une disparition de la Mouquette, prise d’un tel saignement de nez, que depuis une heure elle était allée se tremper la figure quelque part, on ne savait pas où.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 379,
+   "char_end": 586,
+   "text": "Puis, quand ils la quittèrent, l’enfant poussa de nouveau sa berline, éreintée, boueuse, raidissant ses bras et ses jambes d’insecte, pareille à une maigre fourmi noire en lutte contre un fardeau trop lourd.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 587,
+   "char_end": 684,
+   "text": "Eux, dévalaient sur le dos, aplatissaient leurs épaules, de peur de s’arracher la peau du front ;",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 685,
+   "char_end": 902,
+   "text": "et ils filaient si raide, le long de la roche polie par tous les derrières des chantiers, qu’ils devaient, de temps à autre, se retenir aux bois, pour que leurs fesses ne prissent pas feu, disaient-ils en plaisantant.",
+   "label": "DIL_AMBIGUOUS"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 4,
+   "type": "Incise",
+   "form": "disaient-ils en plaisantant",
+   "char_start": 874
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (?)"
+ ],
+ "effects": [
+  "tonalité comique",
+  "superposition des voix, signalée par l’incise",
+  "ambiguïté entre l’îlot de parole attribué et la syntaxe du narrateur"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une incise de verbe de parole suit un segment sans guillemets ni tirets, alors ce segment est attribué au personnage et peut relever du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un mot familier est pris dans une subordonnée du narrateur au subjonctif imparfait, alors la voix du personnage et celle du narrateur se mêlent sans que l’on puisse trancher nettement."
+  },
+  {
+   "id": "R3",
+   "text": "Si une plaisanterie grivoise porte sur un geste pénible du travail, alors le passage peut produire une tonalité comique."
+  }
+ ],
+ "reasoning": [
+  "« s’attardèrent », « dévalaient » : le passé simple et l’imparfait décrivent la descente de l’extérieur ; c’est du récit.",
+  "« racontait » : le verbe annonce le récit de Lydie, résumé par le narrateur ; « on ne savait pas où » fait seulement affleurer sa voix.",
+  "« fesses » : le mot familier n’est pas celui du narrateur, qui vient d’écrire « tous les derrières des chantiers ».",
+  "« disaient-ils en plaisantant » : l’incise attribue la formule « que leurs fesses ne prissent pas feu » aux deux jeunes gens ; c’est leur plaisanterie que l’on entend.",
+  "« prissent » : le subjonctif imparfait reste celui de la phrase du narrateur, si bien que la parole est intégrée à sa syntaxe et non transposée en phrase autonome."
+ ],
+ "expert_answer": "DIL ambigu de « pour que leurs fesses » à « ne prissent pas feu ». L’incise attribue la plaisanterie familière aux personnages, mais elle reste prise dans une subordonnée du narrateur, entre îlot de parole et DIL.",
+ "conversion_notes": []
+}

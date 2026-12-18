@@ -1,0 +1,114 @@
+{
+ "id": "G-0059",
+ "legacy_number": "277",
+ "legacy_header": "CoT- exemple 277 (Germinal, p.600)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "600",
+ "source_reference": "",
+ "paragraph_id": "Germinal_Xbbca00bb",
+ "text": "Quand il eut compris, Chaval arrêta net Catherine. L’idée qu’il rencontrerait là-haut ceux de Montsou, s’il sortait, lui engourdissait les jambes. Elle était donc venue, cette bande qu’il croyait aux mains des gendarmes ! Un instant, il songea à rebrousser chemin et à remonter par Gaston-Marie ; mais la manœuvre ne s’y faisait plus. Il jurait, hésitant, cachant sa peur, répétant que c’était bête de courir comme ça. On n’allait pas les laisser au fond, peut-être !",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Elle était donc venue",
+  "end": "aux mains des gendarmes"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 50,
+   "text": "Quand il eut compris, Chaval arrêta net Catherine.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 51,
+   "char_end": 146,
+   "text": "L’idée qu’il rencontrerait là-haut ceux de Montsou, s’il sortait, lui engourdissait les jambes.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 147,
+   "char_end": 221,
+   "text": "Elle était donc venue, cette bande qu’il croyait aux mains des gendarmes !",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 222,
+   "char_end": 296,
+   "text": "Un instant, il songea à rebrousser chemin et à remonter par Gaston-Marie ;",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 297,
+   "char_end": 334,
+   "text": "mais la manœuvre ne s’y faisait plus.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 335,
+   "char_end": 418,
+   "text": "Il jurait, hésitant, cachant sa peur, répétant que c’était bête de courir comme ça.",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 419,
+   "char_end": 467,
+   "text": "On n’allait pas les laisser au fond, peut-être !",
+   "label": null
+  }
+ ],
+ "speaker": "Chaval",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 2,
+   "type": "Exclamation",
+   "form": "cette bande qu’il croyait aux mains des gendarmes !",
+   "char_start": 170
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Chaval)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "tonalité ironique : la peur de Chaval perce sous sa bravade",
+  "oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si la description d’un état intérieur est suivie, sans verbe introducteur, ni guillemets, ni tirets, d’une exclamation aux temps et aux personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une particule comme « donc » ouvre une phrase de constat, alors elle fait entendre la prise de conscience du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe de parole est suivi de « que », alors les propos sont au discours indirect ; une phrase exclamative indépendante qui suit peut revenir au DIL."
+  }
+ ],
+ "reasoning": [
+  "« lui engourdissait les jambes » : le narrateur décrit l’effet physique de la peur ; cette partie relève du récit.",
+  "« Elle était donc venue » : sans verbe introducteur, la particule « donc » et le plus-que-parfait transposent la constatation de Chaval (« Elle est donc venue ! ») ; c’est le début du DIL.",
+  "« cette bande » : la dislocation et le démonstratif méprisant sont ceux de Chaval, et l’exclamation clôt l’îlot.",
+  "« il songea », « répétant que » : le passé simple et la subordination ramènent au récit et au discours indirect.",
+  "« On n’allait pas les laisser au fond, peut-être ! » : un second îlot de DIL, exclamatif et ironique, fait entendre la mauvaise foi de Chaval ; il est séparé du premier par plusieurs phrases de récit."
+ ],
+ "expert_answer": "DIL de « Elle était donc venue » à « aux mains des gendarmes ». On entend la stupeur effrayée de Chaval à travers la voix du narrateur, avant un second îlot de DIL en fin de paragraphe.",
+ "conversion_notes": [
+  "forme « au fond, peut-être ! » (Exclamation) introuvable dans le passage ni dans les propositions précédentes"
+ ]
+}

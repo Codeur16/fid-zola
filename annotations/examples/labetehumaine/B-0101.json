@@ -1,0 +1,78 @@
+{
+ "id": "B-0101",
+ "legacy_number": "373",
+ "legacy_header": "CoT- exemple 373 (La Bête humaine, p.566)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "566",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X487e0fb9",
+ "text": "En effet, elle aurait le temps en dix minutes. Si, dix minutes avant l’express, aucun train n’était signalé, elle pouvait se mettre à la besogne. Dès lors, la chose étant réglée, certaine, son anxiété tomba, elle fut très calme.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "En effet, elle aurait",
+  "end": "à la besogne"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 46,
+   "text": "En effet, elle aurait le temps en dix minutes.",
+   "label": "DIL"
+  },
+  {
+   "n": 1,
+   "char_start": 47,
+   "char_end": 145,
+   "text": "Si, dix minutes avant l’express, aucun train n’était signalé, elle pouvait se mettre à la besogne.",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 146,
+   "char_end": 228,
+   "text": "Dès lors, la chose étant réglée, certaine, son anxiété tomba, elle fut très calme.",
+   "label": null
+  }
+ ],
+ "speaker": "Flore",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Flore)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "euphémisme",
+  "tonalité tragique : un crime préparé avec calme"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si après une réplique une phrase sans verbe introducteur confirme ce qui vient d’être dit au conditionnel et à la 3e personne, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le conditionnel exprime un futur dans le passé et qu’une hypothèse en « si » organise un calcul, alors le passage reproduit le raisonnement du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si une phrase au passé simple résume ensuite l’effet de ce raisonnement, alors le narrateur reprend la parole et le DIL s’arrête."
+  }
+ ],
+ "reasoning": [
+  "« En effet » : le connecteur reprend la réponse entendue dans le contexte et la valide selon le calcul du personnage ; c’est le début du DIL.",
+  "« elle aurait le temps en dix minutes » : le conditionnel transpose le futur de la pensée, qui serait au discours direct « j’aurai le temps ».",
+  "« Si, dix minutes avant l’express, aucun train n’était signalé » : l’hypothèse reproduit le raisonnement pratique de Flore, sans verbe introducteur.",
+  "« se mettre à la besogne » : l’euphémisme désigne l’attentat tel que le personnage se le représente.",
+  "« Dès lors, la chose étant réglée » : le narrateur reprend la parole et résume l’effet du raisonnement ; le DIL s’arrête à « à la besogne ».",
+  "L’absence de question et d’exclamation rend la voix discrète, mais le connecteur et le calcul au conditionnel appartiennent au personnage."
+ ],
+ "expert_answer": "DIL de « En effet, elle aurait » à « à la besogne ». On entend le calcul froid de Flore, qui s’assure d’avoir le temps de préparer l’accident, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

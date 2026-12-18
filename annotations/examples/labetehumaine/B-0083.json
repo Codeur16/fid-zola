@@ -1,0 +1,79 @@
+{
+ "id": "B-0083",
+ "legacy_number": "332",
+ "legacy_header": "CoT- exemple 332 (La Bête humaine, p.35)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "35",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X4bed0bba",
+ "text": "Peu à peu, sans une parole, il l’avait enveloppée d’une caresse plus étroite, excité par la tiédeur de ce corps jeune, qu’il tenait ainsi à pleins bras. Elle le grisait de son odeur, elle achevait d’affoler son désir, en cambrant les reins pour se dégager. D’une secousse, il l’enleva de la fenêtre, dont il referma les vitres du coude. Sa bouche avait rencontré la sienne, il lui écrasait les lèvres, il l’emportait vers le lit.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 152,
+   "text": "Peu à peu, sans une parole, il l’avait enveloppée d’une caresse plus étroite, excité par la tiédeur de ce corps jeune, qu’il tenait ainsi à pleins bras.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 153,
+   "char_end": 256,
+   "text": "Elle le grisait de son odeur, elle achevait d’affoler son désir, en cambrant les reins pour se dégager.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 257,
+   "char_end": 336,
+   "text": "D’une secousse, il l’enleva de la fenêtre, dont il referma les vitres du coude.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 337,
+   "char_end": 429,
+   "text": "Sa bouche avait rencontré la sienne, il lui écrasait les lèvres, il l’emportait vers le lit.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "montée du désir et de la violence",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le désir d’un personnage est analysé par des participes et des gestes décrits de l’extérieur, alors c’est le narrateur qui l’interprète."
+  },
+  {
+   "id": "R3",
+   "text": "Si le lexique ne contient ni interjection, ni exclamation, ni terme familier, alors il n’y a pas de superposition des voix."
+  }
+ ],
+ "reasoning": [
+  "« sans une parole » : la scène exclut toute parole rapportée.",
+  "« excité par la tiédeur de ce corps jeune » : le désir de Roubaud est analysé par le narrateur, sans être formulé.",
+  "« Elle le grisait de son odeur » : l’imparfait décrit l’effet de Séverine sur lui, de l’extérieur.",
+  "« D’une secousse, il l’enleva » : le passé simple fait avancer l’action.",
+  "Aucune question ni exclamation ne fait entendre Roubaud ou Séverine."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}

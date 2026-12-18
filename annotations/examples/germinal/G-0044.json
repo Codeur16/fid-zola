@@ -1,0 +1,171 @@
+{
+ "id": "G-0044",
+ "legacy_number": "241",
+ "legacy_header": "CoT- exemple 241 (Germinal, p.704)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "704",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X5c1337e4",
+ "text": "Pourtant, ce n’était pas Rasseneur, c’était Étienne qui enfonçait à coups de hache le magasin de Maigrat. Et il appelait toujours les camarades : est-ce que les marchandises, làdedans, n’appartenaient pas aux charbonniers ? est-ce qu’ils n’avaient pas le droit de reprendre leur bien à ce voleur qui les exploitait depuis si longtemps, qui les affamait sur un mot de la Compagnie ? Peu à peu, tous lâchaient l’hôtel du directeur, accouraient au pillage de la boutique voisine. Le cri : du pain ! du pain ! du pain ! grondait de nouveau. On en trouverait, du pain, derrière cette porte. Une rage de faim les soulevait, comme si, brusquement, ils ne pouvaient attendre davantage, sans expirer sur cette route. De telles poussées se ruaient dans la porte, qu’Étienne craignait de blesser quelqu’un, à chaque volée de la hache.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "est-ce que les marchandises",
+  "end": "un mot de la Compagnie"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 105,
+   "text": "Pourtant, ce n’était pas Rasseneur, c’était Étienne qui enfonçait à coups de hache le magasin de Maigrat.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 106,
+   "char_end": 145,
+   "text": "Et il appelait toujours les camarades :",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 146,
+   "char_end": 223,
+   "text": "est-ce que les marchandises, làdedans, n’appartenaient pas aux charbonniers ?",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 224,
+   "char_end": 381,
+   "text": "est-ce qu’ils n’avaient pas le droit de reprendre leur bien à ce voleur qui les exploitait depuis si longtemps, qui les affamait sur un mot de la Compagnie ?",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 382,
+   "char_end": 476,
+   "text": "Peu à peu, tous lâchaient l’hôtel du directeur, accouraient au pillage de la boutique voisine.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 477,
+   "char_end": 485,
+   "text": "Le cri :",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 486,
+   "char_end": 495,
+   "text": "du pain !",
+   "label": null
+  },
+  {
+   "n": 7,
+   "char_start": 496,
+   "char_end": 505,
+   "text": "du pain !",
+   "label": null
+  },
+  {
+   "n": 8,
+   "char_start": 506,
+   "char_end": 515,
+   "text": "du pain !",
+   "label": null
+  },
+  {
+   "n": 9,
+   "char_start": 516,
+   "char_end": 536,
+   "text": "grondait de nouveau.",
+   "label": null
+  },
+  {
+   "n": 10,
+   "char_start": 537,
+   "char_end": 585,
+   "text": "On en trouverait, du pain, derrière cette porte.",
+   "label": null
+  },
+  {
+   "n": 11,
+   "char_start": 586,
+   "char_end": 707,
+   "text": "Une rage de faim les soulevait, comme si, brusquement, ils ne pouvaient attendre davantage, sans expirer sur cette route.",
+   "label": null
+  },
+  {
+   "n": 12,
+   "char_start": 708,
+   "char_end": 823,
+   "text": "De telles poussées se ruaient dans la porte, qu’Étienne craignait de blesser quelqu’un, à chaque volée de la hache.",
+   "label": null
+  }
+ ],
+ "speaker": "Étienne",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 2,
+   "type": "Question",
+   "form": "est-ce que les marchandises",
+   "char_start": 146
+  },
+  {
+   "unit": 3,
+   "type": "Question",
+   "form": "est-ce qu’ils n’avaient pas le droit",
+   "char_start": 224
+  }
+ ],
+ "mark_types_shown": [
+  "Exclamation"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Exclamation",
+   "cue": "Exclamation : « du pain ! du pain ! du pain ! »"
+  }
+ ],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Étienne)"
+ ],
+ "effects": [
+  "tonalité polémique et révoltée",
+  "questions rhétoriques",
+  "oralité",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole est suivi des deux-points, puis de questions aux temps et aux personnes transposés, sans guillemets ni tirets, alors il s’agit du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si des questions n’attendent pas de réponse et appellent à l’action, alors elles sont rhétoriques."
+  },
+  {
+   "id": "R3",
+   "text": "Si une phrase au conditionnel, avec dislocation orale, suit le cri d’une foule, alors elle peut faire entendre la voix collective."
+  }
+ ],
+ "reasoning": [
+  "« il appelait toujours les camarades » : le verbe annonce un acte de parole, et les deux-points ouvrent son contenu.",
+  "« est-ce que les marchandises » : la tournure interrogative orale, sans guillemets, est celle d’Étienne ; c’est le début du DIL.",
+  "« n’appartenaient », « n’avaient » : les temps sont transposés ; au discours direct, on aurait « est-ce que les marchandises n’appartiennent pas aux charbonniers ? ».",
+  "« ce voleur » : le démonstratif et l’injure font entendre la haine d’Étienne pour Maigrat.",
+  "« Peu à peu, tous lâchaient l’hôtel du directeur » : le récit reprend ; le DIL principal s’arrête à « la Compagnie ».",
+  "« On en trouverait, du pain, derrière cette porte » : un second îlot de DIL fait entendre la foule affamée, après le cri cité."
+ ],
+ "expert_answer": "DIL de « est-ce que les marchandises » à « un mot de la Compagnie ». On entend l’appel au pillage qu’Étienne lance aux camarades, à travers la voix du narrateur.",
+ "conversion_notes": [
+  "forme « du pain ! du pain ! du pain ! » (Exclamation) introuvable dans le passage ni dans les propositions précédentes"
+ ]
+}

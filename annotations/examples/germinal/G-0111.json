@@ -1,0 +1,79 @@
+{
+ "id": "G-0111",
+ "legacy_number": "423",
+ "legacy_header": "CoT- exemple 423 (Germinal, p.864)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "864",
+ "source_reference": "",
+ "paragraph_id": "Germinal_Xabc71838",
+ "text": "Longtemps, la tête basse, Souvarine marcha sur l’herbe fine, si absorbé, qu’il suivait l’extrême bord de l’eau, avec la tranquille certitude d’un homme endormi, rêvant le long des gouttières. Puis, il tressaillit sans cause, comme s’il s’était heurté contre une ombre. Ses yeux se levèrent, sa face apparut, très pâle ; et il dit doucement à son compagnon :",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 191,
+   "text": "Longtemps, la tête basse, Souvarine marcha sur l’herbe fine, si absorbé, qu’il suivait l’extrême bord de l’eau, avec la tranquille certitude d’un homme endormi, rêvant le long des gouttières.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 192,
+   "char_end": 268,
+   "text": "Puis, il tressaillit sans cause, comme s’il s’était heurté contre une ombre.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 269,
+   "char_end": 319,
+   "text": "Ses yeux se levèrent, sa face apparut, très pâle ;",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 320,
+   "char_end": 357,
+   "text": "et il dit doucement à son compagnon :",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "comparaisons qui donnent au personnage une allure de somnambule",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un état intérieur est décrit par des comparaisons (« d’un homme endormi », « comme s’il s’était heurté »), alors l’interprétation est celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe de parole suivi des deux-points ferme le paragraphe, alors il annonce un discours direct qui n’est pas dans le passage."
+  }
+ ],
+ "reasoning": [
+  "« marcha » : le passé simple et le nom propre décrivent Souvarine de l’extérieur.",
+  "« suivait » : la consécutive « si absorbé, qu’il suivait » est une explication du narrateur.",
+  "« tressaillit » : le geste est raconté, et la comparaison « comme s’il s’était heurté contre une ombre » reste une image du narrateur.",
+  "« il dit doucement à son compagnon » : le verbe de parole, l’adverbe de manière et les deux-points annoncent une réplique au discours direct.",
+  "Aucune interrogation, exclamation ni lexique familier n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur, qui prépare une réplique de Souvarine au discours direct.",
+ "conversion_notes": []
+}

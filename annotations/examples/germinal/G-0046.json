@@ -1,0 +1,97 @@
+{
+ "id": "G-0046",
+ "legacy_number": "246",
+ "legacy_header": "CoT- exemple 246 (Germinal, p.454)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "454",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X01797aea",
+ "text": "Le jeudi matin, Étienne fut pris d’inquiétude, en ne voyant pas arriver son ancien contremaître, qui avait promis par dépêche d’être là le mercredi soir. Que se passait-il donc ? Il était désolé de ne pouvoir s’entendre avec lui, avant la réunion. Dès neuf heures, il se rendit à Montsou, dans l’idée que le mécanicien y était peut-être allé tout droit, sans s’arrêter au Voreux.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Que se passait-il",
+  "end": "se passait-il donc"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 153,
+   "text": "Le jeudi matin, Étienne fut pris d’inquiétude, en ne voyant pas arriver son ancien contremaître, qui avait promis par dépêche d’être là le mercredi soir.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 154,
+   "char_end": 178,
+   "text": "Que se passait-il donc ?",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 179,
+   "char_end": 247,
+   "text": "Il était désolé de ne pouvoir s’entendre avec lui, avant la réunion.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 248,
+   "char_end": 379,
+   "text": "Dès neuf heures, il se rendit à Montsou, dans l’idée que le mécanicien y était peut-être allé tout droit, sans s’arrêter au Voreux.",
+   "label": null
+  }
+ ],
+ "speaker": "Étienne",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "AttitudeVerb",
+   "form": "fut pris d’inquiétude",
+   "char_start": 24
+  },
+  {
+   "unit": 1,
+   "type": "Question",
+   "form": "Que se passait-il donc ?",
+   "char_start": 154
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Étienne)"
+ ],
+ "effects": [
+  "inquiétude du personnage",
+  "brièveté de la question isolée",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si la description d’une inquiétude est suivie, sans verbe introducteur ni guillemets, d’une question à l’imparfait, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une particule comme « donc » accompagne la question, alors elle fait entendre l’étonnement du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si la phrase suivante nomme un sentiment avec un vocabulaire d’analyse, alors on revient au récit."
+  }
+ ],
+ "reasoning": [
+  "« Étienne fut pris d’inquiétude » : le passé simple et le nom propre décrivent l’état du personnage de l’extérieur.",
+  "« Que se passait-il donc ? » : la question n’est pas celle du narrateur, qui connaît la suite, mais celle d’Étienne ; c’est le DIL.",
+  "« donc » : la particule exprime l’étonnement inquiet.",
+  "« Il était désolé de ne pouvoir s’entendre avec lui » : le sentiment est nommé par le narrateur ; on revient au récit.",
+  "« il se rendit à Montsou » : le passé simple poursuit la narration, et « dans l’idée que » rapporte une supposition au discours indirect."
+ ],
+ "expert_answer": "DIL de « Que se passait-il » à « se passait-il donc ». On entend la question inquiète d’Étienne, qui ne voit pas arriver Pluchart, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

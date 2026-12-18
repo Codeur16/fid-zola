@@ -1,0 +1,104 @@
+{
+ "id": "A-0112",
+ "legacy_number": "435",
+ "legacy_header": "CoT- exemple 435 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_Xecb52e18",
+ "text": "Et la société se tourna vers le vieux, insistant, l’encourageant. Lui, engourdi, avec son masque immobile de peau tannée, regardait le monde, sans paraître comprendre. On lui demanda s’il connaissait les Cinq Voyelles. Il baissa le menton ; il ne se rappelait plus ; toutes les chansons du bon temps se mêlaient dans sa caboche. Comme on se décidait à le laisser tranquille, il parut se souvenir, il bégaya d’une voix caverneuse :",
+ "verdict": "DIL_AMBIGUOUS",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "il ne se rappelait plus",
+  "end": "dans sa caboche"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 65,
+   "text": "Et la société se tourna vers le vieux, insistant, l’encourageant.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 66,
+   "char_end": 167,
+   "text": "Lui, engourdi, avec son masque immobile de peau tannée, regardait le monde, sans paraître comprendre.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 168,
+   "char_end": 218,
+   "text": "On lui demanda s’il connaissait les Cinq Voyelles.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 219,
+   "char_end": 240,
+   "text": "Il baissa le menton ;",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 241,
+   "char_end": 266,
+   "text": "il ne se rappelait plus ;",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 5,
+   "char_start": 267,
+   "char_end": 328,
+   "text": "toutes les chansons du bon temps se mêlaient dans sa caboche.",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 6,
+   "char_start": 329,
+   "char_end": 430,
+   "text": "Comme on se décidait à le laisser tranquille, il parut se souvenir, il bégaya d’une voix caverneuse :",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (le père Bru)"
+ ],
+ "effects": [
+  "ambiguïté entre la voix du narrateur et la réponse du personnage",
+  "tonalité pathétique : la mémoire défaillante du vieillard"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une question au discours indirect est suivie d’un geste puis de propositions juxtaposées qui en donnent la réponse, sans verbe introducteur, alors elles peuvent transposer la réponse du personnage."
+  },
+  {
+   "id": "R2",
+   "text": "Si un lexique familier (« caboche », « du bon temps ») apparaît sans question ni exclamation, alors il peut appartenir au narrateur populaire de L’Assommoir autant qu’au personnage, et le passage reste ambigu."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe de parole suivi des deux-points annonce la chanson, alors le discours direct commence après le passage."
+  }
+ ],
+ "reasoning": [
+  "« demanda s’il » : la question est rapportée au discours indirect, avec « s’il » subordonnant.",
+  "« baissa » : le geste au passé simple est la réponse muette du vieux.",
+  "« se rappelait » : « il ne se rappelait plus » peut transposer la réponse « je ne me rappelle plus », juxtaposée sans introducteur.",
+  "« caboche » : le mot familier et « du bon temps » peuvent faire entendre le vieil ouvrier, mais le narrateur de L’Assommoir emploie aussi ce lexique.",
+  "Aucune question ni exclamation ne permet de trancher entre la réponse du personnage et l’explication du narrateur."
+ ],
+ "expert_answer": "DIL ambigu de « il ne se rappelait plus » à « dans sa caboche ». On peut entendre la réponse du père Bru, qui ne se souvient plus des chansons, mais le lexique familier peut aussi appartenir au narrateur et aucune exclamation ne permet de trancher.",
+ "conversion_notes": []
+}

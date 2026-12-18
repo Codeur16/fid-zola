@@ -1,0 +1,79 @@
+{
+ "id": "G-0069",
+ "legacy_number": "304",
+ "legacy_header": "CoT- exemple 304 (Germinal, p.106)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "106",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X443866b7",
+ "text": "Du reste, Levaque et Chaval s’étaient soulagés en gros mots. Tous, même Zacharie, boisaient rageusement. Pendant près d’une demi-heure, on n’entendit que le craquement des bois, calés à coups de masse. Ils n’ouvraient plus la bouche, ils soufflaient, s’exaspéraient contre la roche, qu’ils auraient bousculée et remontée d’un renfoncement d’épaules, s’ils l’avaient pu.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 60,
+   "text": "Du reste, Levaque et Chaval s’étaient soulagés en gros mots.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 61,
+   "char_end": 104,
+   "text": "Tous, même Zacharie, boisaient rageusement.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 105,
+   "char_end": 201,
+   "text": "Pendant près d’une demi-heure, on n’entendit que le craquement des bois, calés à coups de masse.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 202,
+   "char_end": 369,
+   "text": "Ils n’ouvraient plus la bouche, ils soufflaient, s’exaspéraient contre la roche, qu’ils auraient bousculée et remontée d’un renfoncement d’épaules, s’ils l’avaient pu.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "description de l’effort collectif et de la colère muette des mineurs",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit (passé simple, imparfait), sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un verbe de parole résume des propos (« se soulager en gros mots ») sans les rapporter, alors il s’agit de discours narrativisé et non du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si un conditionnel passé exprime une hypothèse intégrée à une relative du narrateur, sans exclamation, alors il relève de la description."
+  }
+ ],
+ "reasoning": [
+  "« s’étaient soulagés en gros mots » : les jurons sont résumés et non cités ; aucune parole n’est rapportée.",
+  "« on n’entendit que le craquement des bois » : le pronom désigne un témoin indéterminé et le passé simple relève du récit.",
+  "« Ils n’ouvraient plus la bouche » : le narrateur souligne justement le silence des haveurs.",
+  "« auraient bousculée » : l’hypothèse hyperbolique décrit leur rage de l’extérieur, dans une relative du narrateur.",
+  "Aucune interrogation, exclamation ni interjection n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur, qui décrit le travail rageur et silencieux des mineurs.",
+ "conversion_notes": []
+}

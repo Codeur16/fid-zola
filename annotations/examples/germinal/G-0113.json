@@ -1,0 +1,126 @@
+{
+ "id": "G-0113",
+ "legacy_number": "428",
+ "legacy_header": "CoT- exemple 428 (Germinal, p.878)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "878",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X525fae47",
+ "text": "Mais il demeurait près d’elle, il l’avait prise à la taille, dans une caresse de chagrin et de pitié. En chemise, serrés l’un contre l’autre, ils sentaient la chaleur de leur peau nue, au bord de cette couche, tiède du sommeil de la nuit. Elle, d’un premier mouvement, avait essayé de se dégager ; puis, elle s’était mise à pleurer tout bas, en le prenant à son tour par le cou, pour le garder contre elle, dans une étreinte désespérée. Et ils restaient sans autre désir, avec le passé de leurs amours malheureuses, qu’ils n’avaient pu satisfaire. Était-ce donc à jamais fini ? n’oseraient-ils s’aimer un jour, maintenant qu’ils étaient libres ? Il n’aurait fallu qu’un peu de bonheur, pour dissiper leur honte, ce malaise qui les empêchait d’aller ensemble, à cause de toutes sortes d’idées, où ils ne lisaient pas clairement eux-mêmes.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Était-ce donc à jamais",
+  "end": "pour dissiper leur honte"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 101,
+   "text": "Mais il demeurait près d’elle, il l’avait prise à la taille, dans une caresse de chagrin et de pitié.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 102,
+   "char_end": 238,
+   "text": "En chemise, serrés l’un contre l’autre, ils sentaient la chaleur de leur peau nue, au bord de cette couche, tiède du sommeil de la nuit.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 239,
+   "char_end": 297,
+   "text": "Elle, d’un premier mouvement, avait essayé de se dégager ;",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 298,
+   "char_end": 436,
+   "text": "puis, elle s’était mise à pleurer tout bas, en le prenant à son tour par le cou, pour le garder contre elle, dans une étreinte désespérée.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 437,
+   "char_end": 547,
+   "text": "Et ils restaient sans autre désir, avec le passé de leurs amours malheureuses, qu’ils n’avaient pu satisfaire.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 548,
+   "char_end": 577,
+   "text": "Était-ce donc à jamais fini ?",
+   "label": "DIL"
+  },
+  {
+   "n": 6,
+   "char_start": 578,
+   "char_end": 645,
+   "text": "n’oseraient-ils s’aimer un jour, maintenant qu’ils étaient libres ?",
+   "label": "DIL"
+  },
+  {
+   "n": 7,
+   "char_start": 646,
+   "char_end": 837,
+   "text": "Il n’aurait fallu qu’un peu de bonheur, pour dissiper leur honte, ce malaise qui les empêchait d’aller ensemble, à cause de toutes sortes d’idées, où ils ne lisaient pas clairement eux-mêmes.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 5,
+   "type": "Question",
+   "form": "Était-ce donc à jamais fini ?",
+   "char_start": 548
+  },
+  {
+   "unit": 6,
+   "type": "Question",
+   "form": "n’oseraient-ils s’aimer un jour",
+   "char_start": 578
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (?)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "tonalité pathétique",
+  "questions rhétoriques"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un récit d’attitudes est suivi, sans verbe introducteur ni guillemets, de questions à la 3e personne et aux temps transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le déictique « maintenant » accompagne un imparfait, alors le repère temporel des personnages se superpose à la narration."
+  },
+  {
+   "id": "R3",
+   "text": "Si une phrase finit par une analyse des personnages (« où ils ne lisaient pas clairement eux-mêmes »), alors le narrateur reprend la parole et le DIL s’arrête."
+  }
+ ],
+ "reasoning": [
+  "« avait essayé » : le plus-que-parfait et la description de l’étreinte relèvent du récit.",
+  "« Était-ce donc à jamais fini ? » : la question, renforcée par « donc », n’est introduite par aucun verbe de pensée ; c’est le début du DIL.",
+  "« n’oseraient-ils » : le conditionnel transpose un futur ; au discours direct, ils penseraient « n’oserons-nous pas nous aimer un jour ? ».",
+  "« maintenant qu’ils étaient libres » : le déictique avec l’imparfait fait entendre le moment vécu par le couple.",
+  "« Il n’aurait fallu qu’un peu de bonheur » : le conditionnel passé prolonge le regret des deux personnages.",
+  "« ce malaise qui les empêchait » : l’apposition et la relative finale analysent leurs idées de l’extérieur ; le narrateur reprend, le DIL s’arrête à « leur honte »."
+ ],
+ "expert_answer": "DIL de « Était-ce donc à jamais » à « pour dissiper leur honte ». On entend les questions et le regret d’Étienne et de Catherine, qui doutent de pouvoir s’aimer un jour, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

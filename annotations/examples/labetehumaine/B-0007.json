@@ -1,0 +1,115 @@
+{
+ "id": "B-0007",
+ "legacy_number": "029",
+ "legacy_header": "CoT- exemple 029 (La bête humaine, p.234)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "234",
+ "source_reference": "P.234",
+ "paragraph_id": "LaBeteHumaine_X16aab4fe",
+ "text": "De nouveau, il s’était mis à rire : encore une belle histoire, un lapin, pris au collet, qui lui avait saigné sur les jambes !",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "encore une",
+  "end": "sur les jambes"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 35,
+   "text": "De nouveau, il s’était mis à rire :",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 36,
+   "char_end": 126,
+   "text": "encore une belle histoire, un lapin, pris au collet, qui lui avait saigné sur les jambes !",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "M. Denizet",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Colon",
+   "form": ":",
+   "char_start": 34
+  },
+  {
+   "unit": 1,
+   "type": "FamiliarLexicon",
+   "form": "pris au collet",
+   "char_start": 73
+  },
+  {
+   "unit": 1,
+   "type": "FamiliarLexicon",
+   "form": "saigné sur les jambes",
+   "char_start": 103
+  }
+ ],
+ "mark_types_shown": [
+  "Exclamation",
+  "Pluperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Exclamation",
+   "cue": "Modalité exclamative"
+  },
+  {
+   "type": "Pluperfect",
+   "cue": "Temps verbal : plus-que-parfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (M. Denizet)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Oralité",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe d’expression est suivi des deux points, puis d’un propos sans subordination, ni guillemets ni tirets, avec des temps et des personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une modalité exclamative suit un verbe d’expression et porte une appréciation, alors elle fait entendre l’évaluation du personnage et non celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si un plus-que-parfait à la 3e personne rapporte un événement antérieur au moment du récit, alors il peut transposer le passé composé du discours direct."
+  },
+  {
+   "id": "R4",
+   "text": "Si un propos reprend ou prolonge des propos antérieurs, alors il s’inscrit dans la continuité de la parole du personnage"
+  }
+ ],
+ "reasoning": [
+  "« De nouveau, il s’était mis à rire » : le narrateur décrit la réaction du personnage. Le plus-que-parfait marque l’antériorité par rapport au récit. Ce n’est pas du DIL",
+  "« rire » n’est pas un verbe de parole, mais les deux points annoncent ce qui provoque ou accompagne le rire, c’est-à-dire le propos du personnage. Le verbe joue le rôle d’introducteur, comme « se récria » dans l’exemple 005.",
+  "« encore une belle histoire » : « encore » renvoie à des histoires déjà racontées. « belle » est une appréciation du personnage, qui trouve l’anecdote plaisante. C’est le début du DIL.",
+  "« un lapin, pris au collet » : cette expression concrète fait entendre le parler du personnage, qui raconte ses souvenirs.",
+  "« qui lui avait saigné sur les jambes » : plus-que-parfait transpose le passé composé.",
+  "Le point d’exclamation marque l’entrain du personnage, qui s’amuse de son récit."
+ ],
+ "expert_answer": "oui, DIL dans ce passage, puisqu’on entend la verve du personnage, qui raconte en riant, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

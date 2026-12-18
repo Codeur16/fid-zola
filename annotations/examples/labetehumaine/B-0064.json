@@ -1,0 +1,72 @@
+{
+ "id": "B-0064",
+ "legacy_number": "291",
+ "legacy_header": "CoT- exemple 291 (La Bête humaine, p.393)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "393",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X0a737702",
+ "text": "Des pleurs de femmes, des voix furieuses d’hommes sortaient des voitures, dont les glaces se baissaient violemment. Et il n’y avait que les deux petites Anglaises qui s’égayaient, l’air tranquille, souriantes. Comme le conducteur-chef tâchait de rassurer tout le monde, la cadette lui demanda, en français, avec un léger zézaiement britannique :",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 115,
+   "text": "Des pleurs de femmes, des voix furieuses d’hommes sortaient des voitures, dont les glaces se baissaient violemment.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 116,
+   "char_end": 209,
+   "text": "Et il n’y avait que les deux petites Anglaises qui s’égayaient, l’air tranquille, souriantes.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 210,
+   "char_end": 345,
+   "text": "Comme le conducteur-chef tâchait de rassurer tout le monde, la cadette lui demanda, en français, avec un léger zézaiement britannique :",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "contraste comique entre la panique des voyageurs et le calme des Anglaises",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un verbe de parole suivi des deux-points clôt le paragraphe sans que les propos y figurent, alors il annonce un discours direct et non un DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si des voix sont seulement mentionnées (« pleurs », « voix furieuses ») sans que leur contenu soit formulé, alors aucune parole n’est rapportée."
+  }
+ ],
+ "reasoning": [
+  "« sortaient » : les pleurs et les voix sont décrits comme des bruits, sans contenu rapporté.",
+  "« s’égayaient » : l’attitude des Anglaises est observée de l’extérieur.",
+  "« tâchait de rassurer » : l’acte de parole du conducteur est résumé, sans ses mots.",
+  "« demanda », « : » : le passé simple et les deux-points annoncent une réplique qui vient après le paragraphe, au discours direct.",
+  "Aucune interrogation, exclamation ou interjection n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, qui se termine par un verbe de parole annonçant un discours direct.",
+ "conversion_notes": []
+}

@@ -1,0 +1,103 @@
+{
+ "id": "G-0050",
+ "legacy_number": "252",
+ "legacy_header": "CoT- exemple 252 (Germinal, p.503)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "503",
+ "source_reference": "",
+ "paragraph_id": "Germinal_Xa9c457fa",
+ "text": "Mais sa voix s’étrangla, elle avait suivi le regard de la voisine, et elle aussi était tombée sur la bouteille. Tout de suite, elle se remit, elle raconta l’histoire : oui, c’était du vin, les bourgeois de la Piolaine lui avaient apporté cette bouteille-là pour son homme, à qui le médecin ordonnait du bordeaux. Et elle ne tarissait pas en remerciements, quels braves bourgeois ! la demoiselle surtout, pas fière, entrant chez les ouvriers, distribuant elle-même ses aumônes !",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "oui, c’était du vin",
+  "end": "distribuant elle-même ses aumônes"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 111,
+   "text": "Mais sa voix s’étrangla, elle avait suivi le regard de la voisine, et elle aussi était tombée sur la bouteille.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 112,
+   "char_end": 167,
+   "text": "Tout de suite, elle se remit, elle raconta l’histoire :",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 168,
+   "char_end": 312,
+   "text": "oui, c’était du vin, les bourgeois de la Piolaine lui avaient apporté cette bouteille-là pour son homme, à qui le médecin ordonnait du bordeaux.",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 313,
+   "char_end": 380,
+   "text": "Et elle ne tarissait pas en remerciements, quels braves bourgeois !",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 381,
+   "char_end": 477,
+   "text": "la demoiselle surtout, pas fière, entrant chez les ouvriers, distribuant elle-même ses aumônes !",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 3,
+   "type": "Exclamation",
+   "form": "quels braves bourgeois !",
+   "char_start": 356
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (la Pierronne)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "oralité",
+  "tonalité ironique : l’éloge excessif sert à couvrir la gêne de la Pierronne"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole est suivi des deux-points, puis de propos aux temps et aux personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un mot-phrase comme « oui » ouvre les propos, alors il fait entendre la réponse du personnage à une question implicite."
+  },
+  {
+   "id": "R3",
+   "text": "Si une courte phrase de récit sépare deux segments de la même parole, alors le DIL peut l’englober."
+  },
+  {
+   "id": "R4",
+   "text": "Si un éloge exclamatif et exagéré vient d’un personnage pris en faute, alors le passage peut produire une tonalité ironique."
+  }
+ ],
+ "reasoning": [
+  "« elle raconta l’histoire » : le verbe de parole et les deux-points annoncent les propos de la Pierronne ; cette partie relève du récit.",
+  "« oui, c’était du vin » : le mot-phrase répond à la question muette de la Maheude ; c’est le début du DIL.",
+  "« avaient apporté » : les temps et les personnes sont transposés ; au discours direct, on aurait « ils m’ont apporté cette bouteille-là pour mon homme ».",
+  "« cette bouteille-là », « son homme » : le démonstratif oral et la désignation du mari appartiennent au parler du coron.",
+  "« Et elle ne tarissait pas en remerciements » : la courte phrase de récit relance la parole sans l’interrompre.",
+  "« quels braves bourgeois ! » : l’exclamation sans tiret ni guillemets fait entendre l’éloge de la Pierronne, prolongé jusqu’à « ses aumônes »."
+ ],
+ "expert_answer": "DIL de « oui, c’était du vin » à « distribuant elle-même ses aumônes ». On entend les explications et les remerciements empressés de la Pierronne, qui justifie la bouteille, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

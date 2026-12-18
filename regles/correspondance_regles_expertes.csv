@@ -1,0 +1,142 @@
+regle_expert,occurrences,categorie,regle_fixe
+Raisonnent,1,non règle (ligne de raisonnement ou fragment),
+"Si après une présentation d’une situation, le passage est annoncé par les deux-points, avec des temps et des personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL.",1,détection,G03
+"Si ce passage présente des temps et des personnes transposés, sans verbe introducteur, subordination, guillemets ni tirets, alors il s’agit probablement du DIL.",1,détection,G09
+"Si ce passage présente des temps transposés, sans verbe introducteur, subordination, guillemets ni tirets, alors il s’agit probablement du DIL.",2,détection,G09
+"Si ce point de vue est rendu à la 3e personne, avec des temps du passé et sans guillemets ni tirets, alors le DIL est possible.",1,détection,G09
+"Si ces phrases conservent des mots familiers propres au personnage, alors sa voix se superpose à celle du narrateur.",1,voix,G12
+"Si ces propos conservent des tournures familières propres au personnage, alors sa voix se superpose à celle du narrateur.",1,voix,G12
+"Si ces propositions conservent des expressions orales et des connecteurs argumentatifs, alors la voix du personnage se superpose à celle du narrateur.",1,voix,G12
+"Si ces propositions conservent un lexique familier et des désignations orales, alors la voix du personnage se superpose à celle du narrateur.",1,voix,G12
+"Si dans le passage, on décrit les paroles ou les pensées d’un personnage en transposant les verbes à l’imparfait et au conditionnel, ce le narrateur rapporte le propos du personnage.",1,hors noyau : autre,
+"Si dans un texte, on décrit les paroles ou les pensées d’un personnage en transposant les verbes à l’imparfait, au plus-que-parfait et au participe présent, ce que la voix du narrateur se superpose à celle du personnage.",1,hors noyau : voix ou point de vue sans prémisse formelle,
+"Si des adjectifs appréciatifs « petit, si grosse » évaluent une situation, alors ils font entendre le jugement du personnage et non celui du narrateur.",1,voix,G15
+"Si des connecteurs articulent les étapes d’un raisonnement, alors le DIL reproduit l’argumentation du personnage.",1,voix,G13
+"Si des paroles sont opposées à des comportements contraires, alors le passage produit un effet de contraste critique.",1,hors noyau : effet de style ou tonalité,
+"Si des phrases sans verbes introducteur suivent une réaction émotive d’un personnage et en donnent la cause, alors elles peuvent représenter son point de vue.",1,détection,G09
+"Si des propositions sont juxtaposées sans connecteur, alors le passage imite le mouvement de la pensée et non d’un récit construit.",1,hors noyau : autre,
+"Si des termes de désignation reflètent la perception du personnage et non la connaissance du narrateur, alors ils signalent son point de vue.",1,hors noyau : autre,
+"Si la politesse apparente répond à la méfiance, alors le passage produit un effet d’ironie.",1,hors noyau : effet de style ou tonalité,
+"Si le connecteur « après tout » introduit un argument du personnage, alors il renforce l’hypothèse du DIL.",1,détection,G13
+"Si le connecteur « d’ailleurs » ajoute un argument de défense, alors le passage produit un effet de justification.",1,hors noyau : effet de style ou tonalité,
+"Si le jugement du personnage est excessif par rapport à la situation, alors le passage peut produire une ironie du narrateur.",1,hors noyau : effet de style ou tonalité,
+"Si le lexique est familier et dévalorisant pour le personnage lui-même, alors le passage exprime un jugement sévère sur soi.",1,hors noyau : autre,
+"Si le lexique est familier et propre au personnage, alors le DIL produit un effet d’oralité.",1,hors noyau : effet de style ou tonalité,
+"Si le locuteur oppose un groupe valorisé à un groupe dévalorisé, alors le passage exprime son jugement.",1,hors noyau : voix ou point de vue sans prémisse formelle,
+"Si le passage comporte des lexiques familiers, alors le DIL produit un effet d’oralité.",1,hors noyau : effet de style ou tonalité,
+"Si le passage contient des interjections et des présentatifs oraux, alors la voix du personnage se superpose à celle du narrateur.",1,voix,G05
+"Si le passage contient des interjections et un lexique argotique, alors la voix du personnage se superpose à celle du narrateur.",1,voix,G05
+"Si le passage contient des modalités interrogatives et des marques d’oralité adressées à un interlocuteur, alors la voix du personnage se superpose à celle du narrateur.",1,voix,G07
+"Si le passage contient le pronom « on » et des négations propres à l’oral, alors la voix du personnage se superpose à celle du narrateur.",1,voix,G14
+"Si le passage contient un modalisateur et un lexique familier propre à la réflexion du personnage, alors sa voix se superpose à celle du narrateur.",1,voix,G12
+"Si le passage contient un vocabulaire familier et une modalité exclamative, alors la voix du personnage se superpose à celle du narrateur.",1,voix,G12
+"Si le passage contient une exclamation à la fin d’une interrogation, ce que la voix du personnage se superpose à celle du narrateur.",1,hors noyau : voix ou point de vue sans prémisse formelle,
+"Si le passage contient une expression évaluative qui peut être attribuée au personnage, alors l’hypothèse du DIL est évidente.",1,détection,G12
+"Si le passage contient une locution familière et une obligation exprimée par « il fallait », alors la voix du personnage se superpose à celle du narrateur.",1,voix,G12
+"Si le passage contient une modalité interrogative et des marques d’oralité, alors la voix du personnage se superpose à celle du narrateur.",1,voix,G07
+"Si le passage donne les noms des entreprises, des activités aux arrêts avec de chiffres, il produit un effet réaliste et tragique.",1,hors noyau : effet de style ou tonalité,
+"Si le passage est chargé d’indices qui convoquent le malheur, alors on a affaire à une tonalité tragique",1,hors noyau : effet de style ou tonalité,
+"Si le passage est constitué d’une succession d’éléments accumulés, alors le DIL renferme comme effet stylistique l’accumulation",2,hors noyau : effet de style ou tonalité,
+"Si le passage provoque la pitié et les images déshumanisantes, alors le DIL produit un effet de détresse.",1,hors noyau : effet de style ou tonalité,
+"Si le passage renferme les mots et expressions drôles, alors on retient une tonalité comique",1,hors noyau : effet de style ou tonalité,
+"Si le passage évoque la misère inévitable des pauvres, ce que le DIL dans le passage conserve la polémique de l’interrogation indignée qui dénonce cette injustice.",1,hors noyau : effet de style ou tonalité,
+"Si le personnage convoque des mots familiers, alors le passage produit un effet d’oralité",1,hors noyau : effet de style ou tonalité,
+"Si le personnage répète sa demande sous des formes différentes, alors le passage produit un effet d’insistance.",1,hors noyau : effet de style ou tonalité,
+"Si le plus-que-parfait exprime l’antériorité d’un acte par rapport au moment du récit, sans que le narrateur le commente, alors il peut transposer le passé composé de la pensée du personnage.",1,hors noyau : autre,
+"Si le récit décrit un personnage désorienté et que le passage prend la forme d’une question, alors le DIL peut rendre sa confusion intérieure.",1,voix,G07
+"Si le style est populaire avec le pronom personnel généralisant, c’est le propos du personnage rapporté.",1,voix,G14
+"Si le texte a des éléments qui font naître la pitié et l’émotion face à la souffrance, la tonalité dominante est pathétique",1,hors noyau : effet de style ou tonalité,
+"Si le texte est constitué des éléments déchirants, alors le DIL renferme comme effet des descriptions émouvante",1,hors noyau : effet de style ou tonalité,
+"Si le texte est introduit par les deux points sans guillemets, sans tirets de dialogue, dans ce cas, il s’agit du discours indirect libre.",1,détection,G03
+"Si le texte est introduit par les deux-points sans guillemets, sans tirets de dialogue, dans ce cas, il s’agit du discours indirect libre.",1,détection,G03
+"Si le texte est rempli des marques qui convoquent des très forte émotions face à la souffrance, alors le DIL a un effet stylistique, le pathétique",1,hors noyau : effet de style ou tonalité,
+"Si le texte est à la 3e personne, avec des temps du passé et des modalités exclamatives ou interrogatives, sans subordination « que », « si ») à un verbe de parole ou de pensée, alors il s’agit probablement du DIL.",1,détection,G06
+"Si le texte est à la 3e personne, avec des temps du passé et des modalités interrogatives, sans subordination « que », « si ») à un verbe de parole ou de pensée, il est probable que ce soit le DIL.",2,détection,G07
+"Si le texte est à la 3e personne, les verbes au passé et contient une interjection, sans verbe qui introduit parole ou pensée, alors il s’agit probablement du DIL.",1,détection,G05
+"Si le ton est polémique et réaliste, ce que le narrateur superpose sa voix à celle du personnage.",1,hors noyau : effet de style ou tonalité,
+"Si les propos sont attribués à un groupe, alors le DIL peut exprimer une voix collective.",1,hors noyau : autre,
+"Si les temps du propos ne sont pas transposés « présent, conditionnel » alors que l’incise est au présent, alors le DIL se rapproche du discours direct et se reconnaît surtout à l’absence de marques typographiques.",1,hors noyau : autre,
+"Si l’amabilité affichée contredit la pensée réelle, alors le passage met en évidence l’hypocrisie des personnages.",1,hors noyau : effet de style ou tonalité,
+"Si l’angoisse du personnage est dégradante jusqu’au niveau de l’animal, alors elle peut produire une tonalité pathétique.",1,hors noyau : effet de style ou tonalité,
+"Si on rencontre l’emploi des deux-points à la fin d’un lexème dénotant une activité langagière + temps passé personnes transposées et ni guillemets ni tirets, alors il s’agit du discours indirect libre.",1,détection,G01
+"Si on rencontre l’emploi d’expressions qui dénotent une activité langagière + temps passé personnes transposées et ni guillemets ni tirets, alors il s’agit du discours indirect libre.",1,détection,G02
+"Si un adverbe d’énonciation « sans doute » ouvre un propos concessif, puis qu’un connecteur « mais » ouvre une conclusion, alors le passage rend un raisonnement que le personnage mène à voix haute ou intérieurement.",1,voix,G13
+"Si un avantage est suivi d’un inconvénient, alors le passage montre l’hésitation face à la décision.",1,hors noyau : autre,
+"Si un connecteur argumentatif introduit la justification d’une appréciation, alors le passage rend un raisonnement du personnage",1,voix,G13
+"Si un connecteur argumentatif ouvre une phrase qui énonce les motifs d’une décision, alors le passage rend la délibération intérieure du personnage.",1,voix,G13
+"Si un connecteur causal introduit la justification d’un refus, alors le passage rend le raisonnement du personnage.",1,voix,G13
+"Si un connecteur d’opposition ouvre une phrase qui conteste ce qui précède, alors le passage rend l’objection que le personnage se fait à lui-même.",1,voix,G13
+"Si un discours indirect est suivi de phrases indépendantes qui poursuivent les propos du même locuteur, avec des temps transposés et sans guillemets ni tirets, alors il y a probablement passage au DIL.",1,détection,G09
+"Si un déictique spatial ou une appréciation subjective accompagne un passage au passé et à la 3e personne, alors il s’y exprime le point de vue du personnage.",1,voix,G15
+"Si un démonstratif de proximité « ces choses » renvoie à des réalités que le personnage connaît et que le narrateur n’a pas présentées, alors il signale le point de vue du personnage.",1,voix,G15
+"Si un jugement porté sur autrui est suivi d’une conduite à adopter, alors le passage exprime le raisonnement du personnage.",1,hors noyau : autre,
+"Si un lexique péjoratif familier qualifie un autre personnage, alors le jugement est celui du personnage qui perle",1,voix,G12
+"Si un lexique évaluatif et familier traduit le jugement d’un personnage, alors sa voix se superpose à celle du narrateur.",1,voix,G12
+"Si un même groupe est répété de façon insistante, alors le DIL rend l’obsession ou le choc intérieur du personnage.",1,hors noyau : autre,
+"Si un passage au conditionnel est refermé par un connecteur de liaison « et » par exemple, suivi d’un verbe au passé simple, alors le retour au récit marque la fin du DIL.",1,hors noyau : autre,
+"Si un passage au passé et à la 3e personne, sans subordination, suit l’annonce d’une réflexion ou d’un jugement du personnage et le développe, alors il s’agit probablement du DIL.",1,détection,G02
+"Si un passage est suivi d’une formule comme « toujours songeur », qui montre que le personnage vient de penser, alors ce qui précède peut-être lu comme sa pensée rapportée.",1,hors noyau : autre,
+"Si un passage exprime une résolution ou un conseil que le personnage se donne à lui-même, alors le DIL rend sa pensée intérieure.",1,hors noyau : autre,
+"Si un passage à la 3e personne et au passé conserve des hésitations comme si quelqu’un parlait à lui-même, alors la voix du personnage se superpose à celle du narrateur.",1,hors noyau : voix ou point de vue sans prémisse formelle,
+"Si un passage à la 3e personne et au passé conserve des interjections, des jurons et des exclamations, alors la voix du personnage se superpose à celle du narrateur.",1,voix,G05
+"Si un passage à la 3e personne et au passé conserve un vocabulaire familier propre aux personnages, alors leurs voix se superposent à celle du narrateur.",1,voix,G12
+"Si un passage à la 3e personne et à l’imparfait, sans verbe introducteur, ni guillemets ni tirets, suit des deux points et exprime une réflexion, alors il s’agit probablement du DIL.",1,détection,G03
+"Si un passage à la 3e personne, sans verbe introducteur direct, ni guillemets, ni tirets, exprime un raisonnement au conditionnel, alors il s’agit probablement du DIL.",1,détection,G08
+"Si un plus-que-parfait à la 3e personne rapporte un événement antérieur au moment du récit, alors il peut transposer le passé composé du discours direct.",1,hors noyau : autre,
+"Si un pronom indéfini désigne les autres tels que le personnage les imagine, alors il signale son point de vue.",1,voix,G14
+"Si un pronom « on » désigne le groupe social du personnage, alors le DIL peut exprimer une voix collective en même temps que la sienne.",1,voix,G14
+"Si un propos contient un vocabulaire familier et une formule proverbiale, alors il fait entendre le langage du personnage plutôt que celui du narrateur.",1,voix,G12
+"Si un propos reprend ou prolonge des propos antérieurs, alors il s’inscrit dans la continuité de la parole du personnage",1,hors noyau : autre,
+"Si un surnom familier désigne une autre personne, alors la voix du personnage se superpose à celle du narrateur",1,voix,G12
+"Si un texte est écrit à la troisième personnage, sans marques de guillemets, de tirets, et qu’il n’y a pas les verbes de porale ou de pensée, alors il s’agit probablement du DIL.",1,détection,G09
+"Si un verbe annonçant une prise de position orale est suivi de propositions non subordonnées qui la développent, avec des temps et des personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL.",1,détection,G02
+"Si un verbe de parole en incise apparaît dans un propos sans guillemets ni tirets, alors le propos qui l’encadre peut-être du DIL et l’incise l’introduit.",1,détection,G11
+"Si un verbe de parole est suivi de phrases qui développent les propos annoncés, avec des temps et des personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL.",1,détection,G02
+"Si un verbe de parole est suivi des deux points, puis de propos sans guillemets ni tirets, alors le passage annonce la parole d’un personnage.",1,détection,G01
+"Si un verbe de parole est suivi des deux points, puis de propos sans subordination, ni guillemets ni tirets, avec des temps et des personnes transposés, alors il s’agit probablement du DIL.",1,détection,G01
+"Si un verbe de parole est suivi des deux-points, puis de propos sans subordination, guillemets ni tirets, avec des temps et des personnes transposés, alors il s’agit probablement du DIL.",1,détection,G01
+"Si un verbe de parole est suivi des deux-points, puis de propos sans subordination, ni guillemets ni tirets, avec des temps et des personnes transposés, alors il s’agit probablement du DIL.",1,détection,G01
+"Si un verbe de parole résume une accusation et si des propositions non subordonnées la développent, avec des temps et des personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL.",1,détection,G02
+"Si un verbe de parole résume une injure et si des propositions non subordonnées la prolonge, avec des temps et des personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL.",1,détection,G02
+"Si un verbe de parole, ici « gronda », résume une réprimande et si une phrase exclamative sans subordination la prolonge, avec des temps du passé et des personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL.",1,détection,G02
+"Si un verbe de pensée ou de résolution est suivi de proposition non subordonnées qui développent la réflexion du personnage, avec des temps et des personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL.",1,détection,G02
+"Si un verbe d’attitude ou de refus, avec un infinitif ou un participe, précède un propos qui en donne le contenu, alors ce propos peut rendre la pensée du personnage.",1,détection,G04
+"Si un verbe d’expression est suivi des deux points, puis d’un propos sans subordination, ni guillemets ni tirets, avec des temps et des personnes transposés, alors il s’agit probablement du DIL.",1,détection,G01
+"Si un verbe impliquant une prise de parole est suivi de proposition non subordonnées qui la développent, avec des temps et des personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL.",1,détection,G02
+"Si un verbe modal à l’imparfait exprime une estimation « devait être » et non une certitude du narrateur, alors le passage exprime le jugement du personnage.",1,hors noyau : voix ou point de vue sans prémisse formelle,
+"Si un verbe ou un état affectif est suivi des deux points, puis d’un propos sans guillemets ni tirets, à la 3e personne et à l’imparfait, alors le passage peut exprimer la pensée du personnage",1,hors noyau : autre,
+"Si un vocabulaire familier « causer » et des idées présentées comme des évidences apparaissent dans un passage au passé, alors ils font entendre la voix du personnage",1,voix,G12
+"Si un vocabulaire familier, un démonstratif de proximité ou des appréciation subjectives apparaissent dans un passage au passé, alors ils font entendre la voix du personnage.",1,voix,G12
+"Si une activité langagière résume le sujet des propos d’un personnage, et si des propositions non subordonnées les développent, avec des temps et des personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL.",1,détection,G02
+"Si une concession oppose deux forces pour excuser un personnage, alors le passage exprime son raisonnement.",1,hors noyau : voix ou point de vue sans prémisse formelle,
+"Si une constatation est formulée de façon ironique, avec exagération, alors le passage produit un effet d’ironie.",1,hors noyau : effet de style ou tonalité,
+"Si une description à l’imparfait est suivie d’un passage à la tonalité brusquement pratique et familière, alors ce changement de registre signale le passage à la voix du personnage.",1,hors noyau : voix ou point de vue sans prémisse formelle,
+"Si une expression familière ou une appréciation subjective apparaît dans un passage au passé, alors elle fait entendre la voix du personnage.",1,voix,G12
+"Si une expression positive désigne une situation manifestement défavorable, alors elle produit une ironie.",1,hors noyau : effet de style ou tonalité,
+"Si une expression traduit la manière de parler du personnage, alors le DIL produit un effet d’oralité.",1,hors noyau : effet de style ou tonalité,
+"Si une formule affirme un savoir sans révéler le contenu, alors elle produit un effet de sous-entendu.",1,hors noyau : effet de style ou tonalité,
+"Si une incise de parole « dit Boit-sans-soif » nomme un personnage d’une phrase transposée, alors la voix du personnage se superpose à celle du narrateur.",1,hors noyau : voix ou point de vue sans prémisse formelle,
+"Si une incise de perception ou de pensée renvoie au personnage, alors le point de vue exprimé est le sien.",1,hors noyau : voix ou point de vue sans prémisse formelle,
+"Si une interjection apparaît sans verbe introducteur, ni guillemets ni tirets, dans un récit à la 3e personne et au passé, alors elle ouvre probablement un DIL",1,détection,G05
+"Si une interjection orale ouvre une phrase au passé et à la 3e personne, sans guillemets ni tirets, alors il s’agit probablement du DIL.",1,détection,G05
+"Si une interjection propre au discours direct « mon Dieu ! » subsistent dans un passage à la 3e personne, alors ils signalent la voix du personnage qui affleure dans celle du narrateur.",1,voix,G05
+"Si une menace exagérée porte sur une situation de la vie quotidienne, alors elle peut produire une tonalité comique.",1,hors noyau : effet de style ou tonalité,
+"Si une modalité exclamative suit un verbe d’expression et porte une appréciation, alors elle fait entendre l’évaluation du personnage et non celle du narrateur.",1,voix,G06
+"Si une négation ou une interjection propre à l’oral ouvre un passage à la 3e personne et à l’imparfait, sans verbe introducteur direct, ni guillemets ni tirets, alors il s’agit probablement du DIL.",1,détection,G05
+"Si une phrase exclamative, sans verbe introducteur, ni guillemets ni tirets, apparaît à la 3e personne dans un récit au passé, alors il s’agit probablement du DIL.",1,détection,G06
+"Si une phrase interrogative directe, sans verbe introducteur, ni guillemets ni tirets, apparaît à la 3e personne et au conditionnel dans un récit au passé, alors il s’agit probablement du DIL.",1,détection,G07
+"Si une phrase interrogative ou exclamative, sans verbe introducteur, ni guillemets, ni tirets, apparaît à la 3e personne et à l’imparfait dans un récit au passé, alors il s’agit probablement du DIL.",1,détection,G06
+"Si « bien sûr » introduit une concession que « seulement » vient limiter, alors le passage reproduit le raisonnement argumentatif du personnage.",1,voix,G13
+"Si « sans doute » introduit une concession que « seulement » vient limiter, alors le passage reproduit le mouvement argumentatif du personnage.",1,hors noyau : effet de style ou tonalité,
+"Si, après des actions qui marquent une prise de conscience, des phrases exclamatives sans verbe introducteur se succèdent, avec la 3e personne et des temps du passé, sans guillemets ni tirets, alors il s’agit probablement du DIL.",1,détection,G06
+"Si, après la description d’un comportement qui laisse deviner un jugement caché, le connecteur « enfin » introduit ce jugement selon le point de vue des personnages, alors il peut signaler le DIL",1,détection,G13
+"Si, après un passage au présent, des phrases exclamatives passent à l’imparfait sans verbe introducteur, avec la 3e personne, alors il s’agit probablement du DIL.",1,détection,G06
+"Si, dans un passage où l’on perçoit les paroles ou les pensées d’un personnage, les temps et les personnes sont transposés, alors la voix du narrateur se superpose à celle du personnage.",1,hors noyau : voix ou point de vue sans prémisse formelle,
+"Si, dans un récit au passé, le connecteur « puis » ou autre connecteur ajoute aux raisons d’agir d’un personnage un argument formulé selon son point de vue, alors il peut signaler le passage au DIL.",1,détection,G13
+"Si, dans un récit au passé, le modalisateur « bien sûr » intervient ironiquement pour exposer la naïvété d’une femme qui parle intérieurement, alors il peut signaler le passage au DIL dans le point de vue du narrateur.",1,hors noyau : autre,
+si le passage contient le style oral ce que c’est un propos rapporté indirectement de manière libre.,1,voix,G12
+"s’il y a ni interrogation, ni exclamation, ni marque d’oralité, alors le passage est ambigu entre le DIL et le récit du narrateur.",1,détection,G16
+"« Dame ! » : l’interjection fait entendre directement la voix de Goujet, c’est le début du DIL.",1,non règle (ligne de raisonnement ou fragment),
+"« Elle lui causa un bien grand …le méprisât » : le narrateur rapporte le sentiment de Goujet, sans trace d’oralité. C’est du récit et non le DIL.",1,non règle (ligne de raisonnement ou fragment),
+« s’il était plus fort… les machines étaient plus fortes » : la concession présente sa modestie.,1,non règle (ligne de raisonnement ou fragment),
+"« était, étaient » : les temps sont transposés.",1,non règle (ligne de raisonnement ou fragment),

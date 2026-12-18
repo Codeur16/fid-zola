@@ -1,0 +1,98 @@
+{
+ "id": "B-0114",
+ "legacy_number": "429",
+ "legacy_header": "CoT- exemple 429 (La Bête humaine, p.602)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "602",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xe5b9bad7",
+ "text": "À ce moment, dans ce coup d’œil jeté à la tuerie, Flore aperçut Misard et Cabuche, que des messieurs interrogeaient, la justice pour sûr. En effet, le procureur impérial et le chef du cabinet du préfet tâchaient de comprendre comment cette voiture de carrier s’était trouvée ainsi en travers de la voie. Misard soutenait qu’il n’avait pas quitté son poste, tout en ne pouvant donner aucun renseignement précis : il ne savait réellement rien, il prétendait qu’il tournait le dos, occupé à ses appareils. Quant à Cabuche, bouleversé encore, il racontait une longue histoire confuse, pourquoi il avait eu le tort de lâcher ses chevaux, désireux de voir la morte, et de quelle façon les chevaux étaient partis tout seuls, et comment la jeune fille n’avait pu les arrêter. Il s’embrouillait, recommençait, sans parvenir à se faire comprendre.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "la justice pour sûr",
+  "end": "pour sûr"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 137,
+   "text": "À ce moment, dans ce coup d’œil jeté à la tuerie, Flore aperçut Misard et Cabuche, que des messieurs interrogeaient, la justice pour sûr.",
+   "label": "DIL"
+  },
+  {
+   "n": 1,
+   "char_start": 138,
+   "char_end": 303,
+   "text": "En effet, le procureur impérial et le chef du cabinet du préfet tâchaient de comprendre comment cette voiture de carrier s’était trouvée ainsi en travers de la voie.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 304,
+   "char_end": 411,
+   "text": "Misard soutenait qu’il n’avait pas quitté son poste, tout en ne pouvant donner aucun renseignement précis :",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 412,
+   "char_end": 502,
+   "text": "il ne savait réellement rien, il prétendait qu’il tournait le dos, occupé à ses appareils.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 503,
+   "char_end": 767,
+   "text": "Quant à Cabuche, bouleversé encore, il racontait une longue histoire confuse, pourquoi il avait eu le tort de lâcher ses chevaux, désireux de voir la morte, et de quelle façon les chevaux étaient partis tout seuls, et comment la jeune fille n’avait pu les arrêter.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 768,
+   "char_end": 837,
+   "text": "Il s’embrouillait, recommençait, sans parvenir à se faire comprendre.",
+   "label": null
+  }
+ ],
+ "speaker": "Flore",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Flore)"
+ ],
+ "effects": [
+  "superposition des voix, limitée à une brève apposition",
+  "oralité",
+  "contraste entre la supposition de Flore et le savoir du narrateur"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de perception est suivi d’une apposition qui interprète ce qui est vu avec une locution orale comme « pour sûr », alors on entend la déduction du personnage en DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un connecteur comme « En effet » confirme ensuite cette déduction, alors il relève du narrateur, qui reprend la parole."
+  },
+  {
+   "id": "R3",
+   "text": "Si les propos sont introduits par « soutenait que », « prétendait que » ou « racontait… comment », alors il s’agit du discours indirect et non du DIL."
+  }
+ ],
+ "reasoning": [
+  "« aperçut » : le passé simple et le verbe de perception relèvent du récit et orientent vers le regard de Flore.",
+  "« pour sûr » : la locution populaire n’appartient pas au narrateur ; « la justice pour sûr » est la conclusion que Flore tire de ce qu’elle voit, c’est un bref DIL.",
+  "« En effet » : le narrateur confirme l’hypothèse de Flore avec un savoir qu’elle n’a pas (« le procureur impérial ») ; le DIL s’arrête.",
+  "« soutenait qu’il », « prétendait qu’il » : les déclarations de Misard sont subordonnées, au discours indirect ; « il ne savait réellement rien », après les deux-points, peut faire entendre sa défense, mais reste encadré par le discours indirect.",
+  "« racontait » : l’histoire de Cabuche est résumée par des interrogatives indirectes (« pourquoi », « comment »), sans voix propre."
+ ],
+ "expert_answer": "DIL de « la justice pour sûr » à « pour sûr ». On entend brièvement la supposition de Flore, qui identifie les messieurs, à travers la voix du narrateur ; le reste du paragraphe est du récit avec du discours indirect.",
+ "conversion_notes": []
+}

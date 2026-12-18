@@ -1,0 +1,64 @@
+{
+ "id": "A-0055",
+ "legacy_number": "258",
+ "legacy_header": "CoT- exemple 258 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_Xc8eb8d23",
+ "text": "Il se montrait galant, se poussait contre la blanchisseuse, qui reprit son panier et le garda devant elle, afin de le tenir à distance. Goujet, contrarié, comprenant que le camarade blaguait, à cause de sa bonne amitié pour Gervaise, lui cria :",
+ "verdict": "NO_FID",
+ "non_fid_type": "MIXED",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 135,
+   "text": "Il se montrait galant, se poussait contre la blanchisseuse, qui reprit son panier et le garda devant elle, afin de le tenir à distance.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 136,
+   "char_end": 244,
+   "text": "Goujet, contrarié, comprenant que le camarade blaguait, à cause de sa bonne amitié pour Gervaise, lui cria :",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "récit qui prépare une réplique au discours direct",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, avec des gestes décrits de l’extérieur, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une pensée est rapportée par un verbe suivi de « que », alors il s’agit de discours indirect et non du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe de parole suivi des deux-points annonce une réplique à venir, sans propos transposés dans le paragraphe, alors il n’y a pas de DIL."
+  }
+ ],
+ "reasoning": [
+  "« Il se montrait galant » : le narrateur décrit l’attitude de Bec-Salé envers Gervaise de l’extérieur.",
+  "« qui reprit son panier » : le passé simple et la subordonnée de but expliquent le geste de la blanchisseuse.",
+  "« comprenant que le camarade blaguait » : la compréhension de Goujet est subordonnée par « que » ; le mot familier « blaguait » reste intégré à la phrase du narrateur.",
+  "« lui cria : » : les deux-points annoncent une réplique au tiret dans le paragraphe suivant, non un DIL."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, avec une pensée au discours indirect (« comprenant que »), qui introduit une réplique de Goujet.",
+ "conversion_notes": []
+}

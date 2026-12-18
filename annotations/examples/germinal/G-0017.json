@@ -1,0 +1,98 @@
+{
+ "id": "G-0017",
+ "legacy_number": "059",
+ "legacy_header": "CoT- exemple 059 (Germinal, p. 555)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "555",
+ "source_reference": "p.555",
+ "paragraph_id": "Germinal_Xd92ca60d",
+ "text": "En phrase rapide, il remontait au premier Maheu, il montrait toute cette famille usée à la mine, mangée par la Compagnie, plus affamée après cent ans de travail ; et, devant elle, il mettait ensuite les ventres de la Régie, qui suaient l’argent, toute la bande des actionnaires entretenus comme des filles depuis un siècle, à ne rien faire, à jouir de leur corps.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 162,
+   "text": "En phrase rapide, il remontait au premier Maheu, il montrait toute cette famille usée à la mine, mangée par la Compagnie, plus affamée après cent ans de travail ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 163,
+   "char_end": 363,
+   "text": "et, devant elle, il mettait ensuite les ventres de la Régie, qui suaient l’argent, toute la bande des actionnaires entretenus comme des filles depuis un siècle, à ne rien faire, à jouir de leur corps.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "SpeechOrThoughtVerb",
+   "form": "remontait",
+   "char_start": 21
+  },
+  {
+   "unit": 0,
+   "type": "SpeechOrThoughtVerb",
+   "form": "montrait",
+   "char_start": 52
+  },
+  {
+   "unit": 1,
+   "type": "Connector",
+   "form": "et",
+   "char_start": 163
+  },
+  {
+   "unit": 1,
+   "type": "Connector",
+   "form": "devant elle",
+   "char_start": 167
+  },
+  {
+   "unit": 1,
+   "type": "SpeechOrThoughtVerb",
+   "form": "mettait",
+   "char_start": 183
+  },
+  {
+   "unit": 1,
+   "type": "Connector",
+   "form": "ensuite",
+   "char_start": 191
+  },
+  {
+   "unit": 1,
+   "type": "Connector",
+   "form": "depuis un siècle",
+   "char_start": 306
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "Une seule voix : celle du narrateur",
+  "Pas d’effet d’oralité",
+  "Règles négatives",
+  "R1 : Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas de DIL",
+  "R2 : Si des verbes de présentation résument le contenu d’un discours sans en reprendre les phrases, alors il s’agit du discours du narrateur et non le DIL.",
+  "R3 : Si une expression qualifie la manière de parler depuis l’extérieur, alors c’est le narrateur qui décrit l’acte de parole.",
+  "R4 : Si des métaphores violentes sont intégrées dans une syntaxe de récit, sans interjection, exclamation, ni tournure orale, alors elles restent à la charge du narrateur omniscient et ne font pas entendre une seconde voix.",
+  "R5 : Si le contenu est organisé en une construction symétrique et descriptive, sans rupture de ton ni modalités expressives, alors il n’y a pas de superposition des voix."
+ ],
+ "rules": [],
+ "reasoning": [
+  "« en phrase rapide » : le syntagme décrit le débit de la parole de l’extérieur. Le narrateur commente l’acte de parole au lieu de le rapporter.",
+  "« il remontait au premier … » les verbes d’action résument le mouvement du discours : rien n’est cité ni transposés.",
+  "« usée à la mine, mangée par la … » on perçoit un narrateur omniscient."
+ ],
+ "expert_answer": "pas de DIL : le passage est du récit, relaté par un narrateur omniscient.",
+ "conversion_notes": []
+}

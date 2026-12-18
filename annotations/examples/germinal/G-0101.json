@@ -1,0 +1,101 @@
+{
+ "id": "G-0101",
+ "legacy_number": "402",
+ "legacy_header": "CoT- exemple 402 (Germinal, p.437)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "437",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X49c51202",
+ "text": "Depuis quelques jours, Étienne était perplexe. Pluchart écrivait lettre sur lettre, en offrant de se rendre à Montsou, pour chauffer le zèle des grévistes. Il s’agissait d’organiser une réunion privée, que le mécanicien présiderait ; et il y avait, sous ce projet, l’idée d’exploiter la grève, de gagner à l’Internationale les mineurs, qui, jusque-là, s’étaient montrés méfiants. Étienne redoutait du tapage, mais il aurait cependant laissé venir Pluchart, si Rasseneur n’avait blâmé violemment cette intervention. Malgré sa puissance, le jeune homme devait compter avec le cabaretier, dont les services étaient plus anciens, et qui gardait des fidèles parmi ses clients. Aussi hésitait-il encore, ne sachant que répondre.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 46,
+   "text": "Depuis quelques jours, Étienne était perplexe.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 47,
+   "char_end": 155,
+   "text": "Pluchart écrivait lettre sur lettre, en offrant de se rendre à Montsou, pour chauffer le zèle des grévistes.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 156,
+   "char_end": 233,
+   "text": "Il s’agissait d’organiser une réunion privée, que le mécanicien présiderait ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 234,
+   "char_end": 379,
+   "text": "et il y avait, sous ce projet, l’idée d’exploiter la grève, de gagner à l’Internationale les mineurs, qui, jusque-là, s’étaient montrés méfiants.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 4,
+   "char_start": 380,
+   "char_end": 514,
+   "text": "Étienne redoutait du tapage, mais il aurait cependant laissé venir Pluchart, si Rasseneur n’avait blâmé violemment cette intervention.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 5,
+   "char_start": 515,
+   "char_end": 671,
+   "text": "Malgré sa puissance, le jeune homme devait compter avec le cabaretier, dont les services étaient plus anciens, et qui gardait des fidèles parmi ses clients.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 6,
+   "char_start": 672,
+   "char_end": 722,
+   "text": "Aussi hésitait-il encore, ne sachant que répondre.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "analyse de la situation politique et de l’hésitation d’Étienne",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le personnage est désigné de l’extérieur (« Étienne », « le jeune homme ») et si son état est analysé, alors c’est le narrateur qui parle."
+  },
+  {
+   "id": "R3",
+   "text": "Si les connecteurs organisent la cause et la conséquence sans interjection ni exclamation, alors ils relèvent de la voix du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« Étienne était perplexe » : le narrateur nomme le personnage et résume son état intérieur.",
+  "« écrivait » : l’imparfait d’habitude et le gérondif « en offrant » résument les lettres de Pluchart sans les citer.",
+  "« aurait cependant laissé » : le conditionnel passé est celui d’une hypothèse construite par le narrateur, non une pensée transposée.",
+  "« Malgré sa puissance » : la concession et la désignation « le jeune homme » expliquent la situation de l’extérieur.",
+  "« Aussi » : le connecteur tire la conclusion du narrateur, et « ne sachant que répondre » décrit l’hésitation sans la formuler.",
+  "Aucune interrogation, exclamation ou lexique familier n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit analytique, pris en charge par le seul narrateur, qui expose les raisons de l’hésitation d’Étienne.",
+ "conversion_notes": []
+}

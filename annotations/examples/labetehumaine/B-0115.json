@@ -1,0 +1,114 @@
+{
+ "id": "B-0115",
+ "legacy_number": "430",
+ "legacy_header": "CoT- exemple 430 (La Bête humaine, p.726)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "726",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xc340d1e9",
+ "text": "Quelques jours se passèrent. Jacques avait repris son service, évitant les camarades, retombé dans sa sauvagerie anxieuse d’autrefois. La guerre venait d’être déclarée, après d’orageuses séances à la Chambre ; et il y avait déjà eu un petit combat d’avant-poste, heureux, disait-on. Depuis une semaine, les transports de troupes écrasaient de fatigue le personnel des chemins de fer. Les services réguliers étaient détraqués, de continuels trains imprévus amenaient des retards considérables ; sans compter qu’on avait réquisitionné les meilleurs mécaniciens, pour activer la concentration des corps d’armée. Et ce fut ainsi qu’un soir, au Havre, Jacques, au lieu de son express habituel, eut à conduire un train énorme, dix-huit wagons, absolument bondés de soldats.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 28,
+   "text": "Quelques jours se passèrent.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 29,
+   "char_end": 134,
+   "text": "Jacques avait repris son service, évitant les camarades, retombé dans sa sauvagerie anxieuse d’autrefois.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 135,
+   "char_end": 209,
+   "text": "La guerre venait d’être déclarée, après d’orageuses séances à la Chambre ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 210,
+   "char_end": 282,
+   "text": "et il y avait déjà eu un petit combat d’avant-poste, heureux, disait-on.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 4,
+   "char_start": 283,
+   "char_end": 383,
+   "text": "Depuis une semaine, les transports de troupes écrasaient de fatigue le personnel des chemins de fer.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 5,
+   "char_start": 384,
+   "char_end": 493,
+   "text": "Les services réguliers étaient détraqués, de continuels trains imprévus amenaient des retards considérables ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 6,
+   "char_start": 494,
+   "char_end": 608,
+   "text": "sans compter qu’on avait réquisitionné les meilleurs mécaniciens, pour activer la concentration des corps d’armée.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 7,
+   "char_start": 609,
+   "char_end": 767,
+   "text": "Et ce fut ainsi qu’un soir, au Havre, Jacques, au lieu de son express habituel, eut à conduire un train énorme, dix-huit wagons, absolument bondés de soldats.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 3,
+   "type": "Incise",
+   "form": "disait-on",
+   "char_start": 272
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "résumé historique et technique",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit et résume des événements collectifs et techniques, sans question ni exclamation, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une incise comme « disait-on » attribue un jugement à une rumeur anonyme, sans phrase autonome du personnage, alors elle signale une source sans faire entendre une voix en DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si le personnage est nommé et décrit de l’extérieur, alors le point de vue du narrateur domine."
+  }
+ ],
+ "reasoning": [
+  "« se passèrent » : le passé simple ouvre un sommaire narratif.",
+  "« avait repris » : le plus-que-parfait et les participes décrivent l’état de Jacques de l’extérieur.",
+  "« disait-on » : l’incise rapporte l’adjectif « heureux » à l’opinion publique ; elle marque une distance, mais aucun personnage ne parle.",
+  "« écrasaient » : les imparfaits décrivent la désorganisation des chemins de fer avec un vocabulaire technique.",
+  "« eut à conduire » : le passé simple ramène au fil de l’action ; aucune seconde voix n’apparaît."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, un sommaire historique pris en charge par le narrateur ; « disait-on » rapporte une rumeur sans faire entendre de personnage.",
+ "conversion_notes": []
+}

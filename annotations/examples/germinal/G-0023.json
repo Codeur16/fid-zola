@@ -1,0 +1,72 @@
+{
+ "id": "G-0023",
+ "legacy_number": "092",
+ "legacy_header": "CoT- exemple 092 (Germinal, p. 288)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "288",
+ "source_reference": "p. 288",
+ "paragraph_id": "Germinal_X8868cea4",
+ "text": "Peu à peu, cependant, le coron se vidait, tous les hommes s’en allaient les uns derrière les autres ; tandis que les filles, guettant sur les portes, partaient du côté opposé, au bras de leurs galants.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 101,
+   "text": "Peu à peu, cependant, le coron se vidait, tous les hommes s’en allaient les uns derrière les autres ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 102,
+   "char_end": 201,
+   "text": "tandis que les filles, guettant sur les portes, partaient du côté opposé, au bras de leurs galants.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "Une seule voix : celle du narrateur",
+  "Pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre à un personnage, alors il ne s’agit pas de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les sujets sont collectifs, et si aucun personnage individuel n’est le centre de la perception, alors il n’y pas de point de vue de personnage à faire entendre."
+  },
+  {
+   "id": "R3",
+   "text": "Si un participant présent « guettant » décrit une attitude sans reprendre ce que pense le personnage, alors il s’agit d’une description et non d’un DIL de perception."
+  },
+  {
+   "id": "R4",
+   "text": "Si les connecteurs « cependant », « tandis que » organisent les mouvements en parallèle, alors ils revèlent de voix du narrateur."
+  },
+  {
+   "id": "R5",
+   "text": "Si le lexique ne contient ni interjection, ni exclamation, ni terme familier, alors il n’y a pas de superposition des voix."
+  }
+ ],
+ "reasoning": [
+  "« Peu à peu, le coron se vidait » : le repère temporel et le connecteur situent la scène. L’imparfait est un imparfait de tableau.",
+  "« Tous les hommes s’en allaient les uns derrière les autres » : le mouvement est décrit de l’extérieur, avec un sujet collectif.",
+  "« Tandis que les filles, guettant sur les portes, partaient du coté opposé » : « guettant » décrit leur attitude sans en dire les pensées.",
+  "« Au bras de leurs galants » : le terme « galants » est légèrement vieilli, mais il reste descriptif.",
+  "Aucune seconde voix n’est introduite."
+ ],
+ "expert_answer": "Pas de DIL. Le passage est du récit descriptif, pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}

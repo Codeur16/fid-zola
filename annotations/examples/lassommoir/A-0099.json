@@ -1,0 +1,93 @@
+{
+ "id": "A-0099",
+ "legacy_number": "404",
+ "legacy_header": "CoT- exemple 404 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_Xe9e3876b",
+ "text": "En remontant se coucher, les Coupeau convinrent que tout avait bien marché et que les Poisson n’étaient pas de méchantes gens. Gervaise trouvait même la boutique proprement arrangée. Elle s’attendait à souffrir, en passant ainsi la soirée dans son ancien logement, où d’autres se carraient à cette heure ; et elle restait surprise de n’avoir pas ragé une seconde. Nana, qui se déshabillait, demanda à sa mère si la robe de la demoiselle du second, qu’on avait mariée le mois dernier, était en mousseline comme la sienne.",
+ "verdict": "NO_FID",
+ "non_fid_type": "INDIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 126,
+   "text": "En remontant se coucher, les Coupeau convinrent que tout avait bien marché et que les Poisson n’étaient pas de méchantes gens.",
+   "label": "INDIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 127,
+   "char_end": 182,
+   "text": "Gervaise trouvait même la boutique proprement arrangée.",
+   "label": "INDIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 183,
+   "char_end": 305,
+   "text": "Elle s’attendait à souffrir, en passant ainsi la soirée dans son ancien logement, où d’autres se carraient à cette heure ;",
+   "label": "INDIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 306,
+   "char_end": 363,
+   "text": "et elle restait surprise de n’avoir pas ragé une seconde.",
+   "label": "INDIRECT"
+  },
+  {
+   "n": 4,
+   "char_start": 364,
+   "char_end": 520,
+   "text": "Nana, qui se déshabillait, demanda à sa mère si la robe de la demoiselle du second, qu’on avait mariée le mois dernier, était en mousseline comme la sienne.",
+   "label": "INDIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "AttitudeVerb",
+   "form": "trouvait",
+   "char_start": 136
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "deux voix bien distinctes : les propos sont rapportés par le narrateur",
+  "pas de superposition des voix",
+  "pas d’effet d’oralité marqué"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole introduit les propos par une subordonnée en « que », alors il s’agit du discours indirect et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une question est introduite par « demander » et un « si » interrogatif, alors c’est une interrogation indirecte et non une question du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si un mot familier est intégré à une phrase de récit, sans rupture de ton ni modalité expressive, alors il ne suffit pas à faire entendre un personnage."
+  }
+ ],
+ "reasoning": [
+  "« convinrent que » : le verbe et la conjonction subordonnent le bilan des Coupeau ; c’est du discours indirect.",
+  "« avait bien marché » : le plus-que-parfait s’accorde avec le passé simple du verbe introducteur.",
+  "« trouvait » : le jugement de Gervaise est rapporté par un verbe d’opinion, sans phrase autonome.",
+  "« ragé » : le mot est populaire, mais il est pris dans l’infinitif dépendant de « surprise de » et reste à la charge du narrateur.",
+  "« demanda à sa mère si » : la question de Nana est subordonnée ; au discours direct, on aurait « Est-ce que la robe… était en mousseline ? »."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours indirect inséré dans le récit (« convinrent que », « demanda … si »), pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}

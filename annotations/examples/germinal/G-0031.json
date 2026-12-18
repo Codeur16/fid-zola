@@ -1,0 +1,89 @@
+{
+ "id": "G-0031",
+ "legacy_number": "102",
+ "legacy_header": "CoT- exemple 102 (Germinal P. 99)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "99",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X3af8a030",
+ "text": "Zacharie se mit à rire. Il se fichait du travail et du reste, mais ça l’amusait d’entendre empoigner la compagnie.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Il se fichait",
+  "end": "la compagnie"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 23,
+   "text": "Zacharie se mit à rire.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 24,
+   "char_end": 114,
+   "text": "Il se fichait du travail et du reste, mais ça l’amusait d’entendre empoigner la compagnie.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "FamiliarLexicon",
+   "form": "se fichait du travail et du reste",
+   "char_start": 27
+  },
+  {
+   "unit": 1,
+   "type": "FamiliarLexicon",
+   "form": "ça",
+   "char_start": 67
+  }
+ ],
+ "mark_types_shown": [
+  "Imperfect"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbaux : imparfait"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Populaire",
+  "Superposition de voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un passage est suivi de phrases indépendantes qui poursuivent les propos du même locuteur, avec des temps transposés et sans guillemets ni tirets, alors il y a probablement passage au DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le passage garde mots familiers propres au personnage, alors sa voix se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le narrateur rapporte l’attitude du personnage dans un vocabulaire relâché, alors c’est la superposition"
+  }
+ ],
+ "reasoning": [],
+ "expert_answer": "DIL de « se faisait » à « la compagnie ». On entend le narrateur rapporte l’attitude de Zacharie qui se moque de autre, il est question de supperposition.",
+ "conversion_notes": [
+  "pas de raisonnement dans le document"
+ ]
+}

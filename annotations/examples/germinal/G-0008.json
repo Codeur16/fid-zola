@@ -1,0 +1,98 @@
+{
+ "id": "G-0008",
+ "legacy_number": "046",
+ "legacy_header": "CoT- exemple 046 (Germinal, p. 144)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "144",
+ "source_reference": "P.144",
+ "paragraph_id": "Germinal_X664ab81c",
+ "text": "Justement, monsieur Grégoire rentrait, vêtu d’un gros veston de futaine, rose lui aussi pour ses soixante ans, avec de grands traits honnêtes et bons, dans la neige de ses cheveux bouclés. Il avait vu le cocher et le jardinier : aucun dégât important, rien qu’un tuyau de cheminée abattu.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Il avait vu",
+  "end": "chéminée abattu"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 188,
+   "text": "Justement, monsieur Grégoire rentrait, vêtu d’un gros veston de futaine, rose lui aussi pour ses soixante ans, avec de grands traits honnêtes et bons, dans la neige de ses cheveux bouclés.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 189,
+   "char_end": 228,
+   "text": "Il avait vu le cocher et le jardinier :",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 229,
+   "char_end": 288,
+   "text": "aucun dégât important, rien qu’un tuyau de cheminée abattu.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "M. Grégoire",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [
+  "Colon",
+  "Pluperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Colon",
+   "cue": "deux points qui introduisent le résultat de ce qu’il a appris"
+  },
+  {
+   "type": "Pluperfect",
+   "cue": "temps verbal: plus-que-parfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash"
+ ],
+ "point_of_view_cues": [
+  "point de vue du personnage (M. Grégoire)",
+  "source énonciative: narrateur hétérodiégétique",
+  "point de vue du narrateur"
+ ],
+ "effects": [
+  "superposition des voix",
+  "expression de la sérénité du personnage"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de perception est suivi, après deux points, d’un bilan sans guillemets ni tirets, alors il peut s’agir du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une phrase nominale formule un constat évaluatif, alors elle fait entendre le jugement du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si l’expression «rien que» minimise un fait, alors elle exprime l’appréciation du personnage et non une description neutre."
+  },
+  {
+   "id": "R4",
+   "text": "Si un personnage apprend un dommage avec sérénité et le juge négligeable, alors le passage peut produire une tonalité rassurante."
+  }
+ ],
+ "reasoning": [],
+ "expert_answer": null,
+ "conversion_notes": [
+  "pas de réponse dans le document : certitude DIL (certain) par défaut",
+  "pas de raisonnement dans le document"
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "G-0036",
+ "legacy_number": "204",
+ "legacy_header": "CoT- exemple 204 (Germinal, p.919)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "919",
+ "source_reference": "",
+ "paragraph_id": "Germinal_Xf979c5e3",
+ "text": "Deneulin, nommé ingénieur divisionnaire, venait de tomber au milieu du désastre, pour son entrée en fonction ; et son premier soin fut de refouler le canal dans son lit, car ce torrent d’eau aggravait le dommage à chaque heure. De grands travaux étaient nécessaires, il mit tout de suite une centaine d’ouvriers à la construction d’une digue. Deux fois, l’impétuosité du flot emporta les premiers barrages. Maintenant, on installait des pompes, c’était une lutte acharnée, une reprise violente, pas à pas, de ces terrains disparus.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 110,
+   "text": "Deneulin, nommé ingénieur divisionnaire, venait de tomber au milieu du désastre, pour son entrée en fonction ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 111,
+   "char_end": 227,
+   "text": "et son premier soin fut de refouler le canal dans son lit, car ce torrent d’eau aggravait le dommage à chaque heure.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 228,
+   "char_end": 342,
+   "text": "De grands travaux étaient nécessaires, il mit tout de suite une centaine d’ouvriers à la construction d’une digue.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 343,
+   "char_end": 406,
+   "text": "Deux fois, l’impétuosité du flot emporta les premiers barrages.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 4,
+   "char_start": 407,
+   "char_end": 531,
+   "text": "Maintenant, on installait des pompes, c’était une lutte acharnée, une reprise violente, pas à pas, de ces terrains disparus.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "récit de travaux, avec une accumulation descriptive",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans question, exclamation ni lexique familier, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si « maintenant » marque une étape de la chronologie du récit et non le moment de conscience d’un personnage, alors il relève du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le « on » désigne des ouvriers anonymes vus de l’extérieur, alors il ne fait pas entendre une voix collective."
+  }
+ ],
+ "reasoning": [
+  "« Deneulin, nommé ingénieur divisionnaire » : le narrateur présente le personnage par sa fonction, de l’extérieur.",
+  "« car ce torrent d’eau aggravait le dommage » : le connecteur explique la décision du point de vue du narrateur.",
+  "« fut », « mit », « emporta » : le passé simple enchaîne les étapes des travaux.",
+  "« Maintenant » : le déictique avec l’imparfait marque ici la dernière étape du récit, sans exclamation ni jugement de personnage.",
+  "« c’était une lutte acharnée » : l’apposition et l’accumulation sont descriptives et restent à la charge du narrateur."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur, qui raconte la lutte contre l’inondation.",
+ "conversion_notes": []
+}

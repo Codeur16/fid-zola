@@ -1,0 +1,152 @@
+{
+ "id": "A-0030",
+ "legacy_number": "094",
+ "legacy_header": "CoT- exemple 094 ( L’Assommoir, p.161)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "161",
+ "source_reference": "p.161",
+ "paragraph_id": "LAssommoir_Xa1bc85de",
+ "text": "M.Madinier se taisait pour ménager un effet. Il alla droit à la kermesse de rubens. Là, il ne dit toujours rien, il se contenta d’indiquer la toile, d’un coup d’oeil égrillard. Les dames, quand elles eurent le nez sur la peinture, poussèrent de petits cris; puis, elles se détournèrent, très rouges.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 44,
+   "text": "M.Madinier se taisait pour ménager un effet.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 45,
+   "char_end": 83,
+   "text": "Il alla droit à la kermesse de rubens.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 84,
+   "char_end": 176,
+   "text": "Là, il ne dit toujours rien, il se contenta d’indiquer la toile, d’un coup d’oeil égrillard.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 177,
+   "char_end": 257,
+   "text": "Les dames, quand elles eurent le nez sur la peinture, poussèrent de petits cris;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 4,
+   "char_start": 258,
+   "char_end": 299,
+   "text": "puis, elles se détournèrent, très rouges.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Imperfect",
+   "form": "se taisait",
+   "char_start": 11
+  },
+  {
+   "unit": 1,
+   "type": "Imperfect",
+   "form": "alla",
+   "char_start": 48
+  },
+  {
+   "unit": 2,
+   "type": "SpeechOrThoughtVerb",
+   "form": "il ne dit toujours rien",
+   "char_start": 88
+  },
+  {
+   "unit": 2,
+   "type": "Imperfect",
+   "form": "dit",
+   "char_start": 94
+  },
+  {
+   "unit": 2,
+   "type": "Imperfect",
+   "form": "se contenta",
+   "char_start": 116
+  },
+  {
+   "unit": 3,
+   "type": "Imperfect",
+   "form": "eurent",
+   "char_start": 200
+  },
+  {
+   "unit": 3,
+   "type": "Imperfect",
+   "form": "poussèrent",
+   "char_start": 231
+  },
+  {
+   "unit": 4,
+   "type": "Connector",
+   "form": "puis",
+   "char_start": 258
+  },
+  {
+   "unit": 4,
+   "type": "Imperfect",
+   "form": "se détournèrent",
+   "char_start": 270
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "Aucune discordance temporelle : « ménager un effet », qui explique le silence du point de vue du narrateur.",
+  "Source énonciative unique : narrateur hétérodiégétique"
+ ],
+ "effects": [
+  "Une seule voix : celle narrateur",
+  "Pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit (passé simple, imparfait), sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un verbe de parole est nié (« ne dit toujours rien ») ou remplacé par un geste (« indiquer la toile »), alors aucun propos n’est rapporté, et il n’y a ni discours indirect ni DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si une subordonnée de but « pour ménager un effet » explique un comportement, alors elle relève de l’analyse du narrateur et non d’une pensée formulée par le personnage."
+  },
+  {
+   "id": "R4",
+   "text": "Si les réactions de personnages (« poussèrent de petits cris », « très rouges ») sont décrites de l’extérieur, sans accès à leurs pensées."
+  },
+  {
+   "id": "R5",
+   "text": "Si le lexique ne contient ni interjection, ni exclamation, ni terme familier propre à un locuteur, alors il n’y pas de superposition des voix."
+  }
+ ],
+ "reasoning": [
+  "« M. Madinier se taisait pour ménager un effet » : l’imparfait et la subordonnée de but expliquent le silence depuis l’extérieur.",
+  "« il alla droit à la Kermesse de Rubens » : le passé simple décrit un déplacement.",
+  "« il ne dit toujours rien, il se contenta d’indiquer la toile » : la négation et le geste excluent toute parole rapportée.",
+  "« d’un coup d’œil égrillard » : l’adjectif qualifie le regard, mais reste dans la phrase du narrateur.",
+  "« poussèrent de petits cris ; puis, elles se détournèrent, très rouges » : les réactions sont observées de l’extérieur.",
+  "Aucune seconde voix n’est introduite."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur, qui décrit des gestes et des silences sans rapporter de paroles.",
+ "conversion_notes": []
+}

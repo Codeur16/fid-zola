@@ -1,0 +1,97 @@
+{
+ "id": "G-0067",
+ "legacy_number": "295",
+ "legacy_header": "CoT- exemple 295 (Germinal, p.815)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "815",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X68f4907d",
+ "text": "Étienne recula, désolé. C’était la fin, il n’y avait plus qu’à se battre et à mourir. Et il cessa de retenir les camarades, la bande roula jusqu’à la petite troupe. Ils étaient près de quatre cents, les corons du voisinage se vidaient, arrivaient au pas de course. Tous jetaient le même cri, Maheu et Levaque disaient furieusement aux soldats :",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "C’était la fin",
+  "end": "et à mourir"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 23,
+   "text": "Étienne recula, désolé.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 24,
+   "char_end": 85,
+   "text": "C’était la fin, il n’y avait plus qu’à se battre et à mourir.",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 86,
+   "char_end": 164,
+   "text": "Et il cessa de retenir les camarades, la bande roula jusqu’à la petite troupe.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 165,
+   "char_end": 264,
+   "text": "Ils étaient près de quatre cents, les corons du voisinage se vidaient, arrivaient au pas de course.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 265,
+   "char_end": 344,
+   "text": "Tous jetaient le même cri, Maheu et Levaque disaient furieusement aux soldats :",
+   "label": null
+  }
+ ],
+ "speaker": "Étienne",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "AttitudeVerb",
+   "form": "désolé",
+   "char_start": 16
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Étienne)"
+ ],
+ "effects": [
+  "tonalité tragique",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si l’expression d’un sentiment est suivie, sans verbe introducteur, de réflexions aux temps et aux personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une formule comme « c’était la fin » exprime le bilan que fait le personnage, alors son point de vue domine."
+  },
+  {
+   "id": "R3",
+   "text": "Si un personnage ne voit plus d’autre issue que la mort, alors le passage peut produire une tonalité tragique."
+  }
+ ],
+ "reasoning": [
+  "« recula », « désolé » : le narrateur décrit le geste et l’état d’Étienne ; cette partie relève du récit.",
+  "« C’était la fin » : sans verbe introducteur, la formule de bilan fait entendre la conclusion d’Étienne (« C’est la fin ») ; c’est le début du DIL.",
+  "« il n’y avait plus » : la restriction et les infinitifs « se battre et à mourir » traduisent son renoncement.",
+  "« cessa », « roula » : le passé simple ramène au récit ; le DIL s’arrête à « mourir ».",
+  "« disaient furieusement », « : » : le verbe de parole et les deux-points annoncent un discours direct qui suit le paragraphe."
+ ],
+ "expert_answer": "DIL de « C’était la fin » à « et à mourir ». On entend le désespoir résigné d’Étienne, qui voit la bataille inévitable, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

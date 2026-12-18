@@ -1,0 +1,86 @@
+{
+ "id": "A-0114",
+ "legacy_number": "441",
+ "legacy_header": "CoT- exemple 441 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_Xbe5f7980",
+ "text": "Le tour du salon terminé, M. Madinier voulut qu’on recommençât ; ça en valait la peine. Il s’occupait beaucoup de Mme Lorilleux, à cause de sa robe de soie ; et, chaque fois qu’elle l’interrogeait, il répondait gravement, avec un grand aplomb. Comme elle s’intéressait à la maîtresse du Titien, dont elle trouvait la chevelure jaune pareille à la sienne, il la lui donna pour la Belle Ferronnière, une maîtresse d’Henri IV, sur laquelle on avait joué un drame, à l’Ambigu.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "ça en valait la peine",
+  "end": "la peine"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 64,
+   "text": "Le tour du salon terminé, M. Madinier voulut qu’on recommençât ;",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 65,
+   "char_end": 87,
+   "text": "ça en valait la peine.",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 88,
+   "char_end": 157,
+   "text": "Il s’occupait beaucoup de Mme Lorilleux, à cause de sa robe de soie ;",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 158,
+   "char_end": 243,
+   "text": "et, chaque fois qu’elle l’interrogeait, il répondait gravement, avec un grand aplomb.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 244,
+   "char_end": 472,
+   "text": "Comme elle s’intéressait à la maîtresse du Titien, dont elle trouvait la chevelure jaune pareille à la sienne, il la lui donna pour la Belle Ferronnière, une maîtresse d’Henri IV, sur laquelle on avait joué un drame, à l’Ambigu.",
+   "label": null
+  }
+ ],
+ "speaker": "M. Madinier",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (M. Madinier)"
+ ],
+ "effects": [
+  "superposition des voix, limitée à une brève justification",
+  "oralité",
+  "tonalité ironique : l’assurance du guide improvisé dans un musée qu’il ne connaît pas"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une volonté rapportée au discours indirect est suivie, après un point-virgule, d’une proposition indépendante qui la justifie avec un pronom familier, alors il y a probablement passage au DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le récit reprend avec des actions au passé simple et un savoir que le narrateur corrige, alors l’ironie est celle du narrateur et non une voix du personnage."
+  }
+ ],
+ "reasoning": [
+  "« voulut qu’on » : la volonté de M. Madinier est rapportée au discours indirect, avec le subjonctif « recommençât ».",
+  "« ça » : la proposition « ça en valait la peine » n’est plus subordonnée et fait entendre la justification orale du personnage ; c’est un bref DIL.",
+  "« s’occupait » : l’imparfait et l’analyse de ses motifs (« à cause de sa robe de soie ») relèvent du narrateur.",
+  "« donna » : le passé simple raconte l’erreur de Madinier, que le narrateur souligne avec ironie en précisant les faits (« une maîtresse d’Henri IV »)."
+ ],
+ "expert_answer": "DIL de « ça en valait la peine » à « la peine ». On entend brièvement M. Madinier justifier un second tour du salon, à travers la voix du narrateur ; la suite est du récit ironique.",
+ "conversion_notes": []
+}

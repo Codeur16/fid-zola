@@ -1,0 +1,85 @@
+{
+ "id": "G-0095",
+ "legacy_number": "379",
+ "legacy_header": "CoT- exemple 379 (Germinal, p.469)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "469",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X2cfdde3c",
+ "text": "Cela fit rire Étienne, malgré le froid que la réponse lui avait soufflé sur la chair. Du reste, il confessait volontiers qu’il y avait du bon dans ces idées, dont l’effrayante simplicité l’attirait. Seulement, ce serait donner la partie trop belle à Rasseneur, si l’on en contait de pareilles aux camarades. Il s’agissait d’être pratique.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Seulement, ce serait donner",
+  "end": "d’être pratique"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 85,
+   "text": "Cela fit rire Étienne, malgré le froid que la réponse lui avait soufflé sur la chair.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 86,
+   "char_end": 198,
+   "text": "Du reste, il confessait volontiers qu’il y avait du bon dans ces idées, dont l’effrayante simplicité l’attirait.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 199,
+   "char_end": 307,
+   "text": "Seulement, ce serait donner la partie trop belle à Rasseneur, si l’on en contait de pareilles aux camarades.",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 308,
+   "char_end": 338,
+   "text": "Il s’agissait d’être pratique.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Étienne",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Étienne)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "raisonnement tactique du personnage (concession puis objection)",
+  "tonalité pragmatique, en contraste avec l’idéalisme de Souvarine"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un discours indirect (« confessait que ») est suivi de phrases indépendantes, aux temps et aux personnes transposés, qui poursuivent la réflexion du même personnage, sans guillemets ni tirets, alors il y a probablement passage au DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un connecteur restrictif comme « seulement » vient limiter une concession, alors le passage reproduit le mouvement argumentatif du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si une locution familière et le « on » du groupe apparaissent dans un passage au conditionnel, alors la voix du personnage se superpose à celle du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« Cela fit rire Étienne » : le passé simple et le nom propre relèvent du récit.",
+  "« confessait volontiers qu’il » : la concession d’Étienne est rapportée au discours indirect, subordonnée par « que » ; ce n’est pas encore du DIL.",
+  "« Seulement » : le connecteur oppose une objection à la concession, sans verbe introducteur ; c’est le début du DIL.",
+  "« ce serait donner la partie trop belle à Rasseneur » : le conditionnel et la locution familière font entendre le calcul d’Étienne face à son rival.",
+  "« si l’on en contait de pareilles aux camarades » : le « on » et « camarades » sont ceux du militant qui pense à ses compagnons.",
+  "« Il s’agissait d’être pratique » : la maxime transposée à l’imparfait conclut le raisonnement ; au discours direct, on aurait « Il s’agit d’être pratique »."
+ ],
+ "expert_answer": "DIL de « Seulement, ce serait donner » à « d’être pratique ». On entend le raisonnement d’Étienne, qui juge ces idées dangereuses pour sa propre influence, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

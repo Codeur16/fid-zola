@@ -1,0 +1,112 @@
+{
+ "id": "B-0075",
+ "legacy_number": "313",
+ "legacy_header": "CoT- exemple 313 (La Bête humaine, p.606)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "606",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X3b533d88",
+ "text": "Lorsque Flore se réveilla, la nuit s’était faite, profonde. Étourdie, elle tâta autour d’elle, se souvint tout d’un coup, en sentant le roc nu, où elle était couchée. Et ce fut, comme au choc de la foudre, la nécessité implacable : il fallait mourir. Il semblait que la douceur lâche, cette défaillance devant la vie possible encore, s’en était allée avec la fatigue. Non, non ! la mort seule était bonne.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "il fallait mourir",
+  "end": "seule était bonne"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 59,
+   "text": "Lorsque Flore se réveilla, la nuit s’était faite, profonde.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 60,
+   "char_end": 166,
+   "text": "Étourdie, elle tâta autour d’elle, se souvint tout d’un coup, en sentant le roc nu, où elle était couchée.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 167,
+   "char_end": 231,
+   "text": "Et ce fut, comme au choc de la foudre, la nécessité implacable :",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 232,
+   "char_end": 250,
+   "text": "il fallait mourir.",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 251,
+   "char_end": 367,
+   "text": "Il semblait que la douceur lâche, cette défaillance devant la vie possible encore, s’en était allée avec la fatigue.",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 368,
+   "char_end": 378,
+   "text": "Non, non !",
+   "label": "DIL"
+  },
+  {
+   "n": 6,
+   "char_start": 379,
+   "char_end": 405,
+   "text": "la mort seule était bonne.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Flore",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 5,
+   "type": "Exclamation",
+   "form": "Non, non !",
+   "char_start": 368
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Flore)"
+ ],
+ "effects": [
+  "tonalité tragique",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un nom qui désigne une conviction intérieure est suivi, après deux-points, de son contenu sans guillemets ni tirets, aux temps et aux personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une négation exclamative est répétée dans un passage au passé, sans verbe introducteur, alors elle fait entendre le cri intérieur du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si un personnage se résout à la mort comme au seul bien possible, alors le passage peut produire une tonalité tragique."
+  }
+ ],
+ "reasoning": [
+  "« se réveilla », « se souvint » : le narrateur raconte le réveil de Flore au passé simple ; cette partie relève du récit.",
+  "« : » : après « la nécessité implacable », les deux-points font passer à la formulation de la pensée ; c’est le début du DIL.",
+  "« il fallait mourir » : la tournure impersonnelle transpose « il faut mourir », que Flore se dit à elle-même.",
+  "« Il semblait que la douceur lâche » : la phrase analyse la disparition de la faiblesse, mais « lâche » fait déjà entendre le jugement du personnage sur lui-même ; elle reste dans le mouvement du DIL.",
+  "« Non, non ! » : le mot-phrase répété et l’exclamation font entendre le refus de vivre de Flore.",
+  "« la mort seule était bonne » : l’imparfait transpose le présent de la conviction ; le DIL va jusqu’à la fin du paragraphe."
+ ],
+ "expert_answer": "DIL de « il fallait mourir » à « seule était bonne ». On entend la résolution de mourir de Flore, qui rejette toute défaillance, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

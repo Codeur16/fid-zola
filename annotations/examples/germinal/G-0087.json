@@ -1,0 +1,138 @@
+{
+ "id": "G-0087",
+ "legacy_number": "350",
+ "legacy_header": "CoT- exemple 350 (Germinal, p.964)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "964",
+ "source_reference": "",
+ "paragraph_id": "Germinal_Xbdd03736",
+ "text": "Elle pleurait longuement, ne trouvant même pas la force de se lever, ne sachant plus si elle avait faim, souffrant d’une douleur qui la tenait dans tout le corps. Lui, s’était mis debout, allait et venait, battait vainement le rappel des mineurs, enragé de ce reste de vie qu’on l’obligeait à vivre là, collé au rival qu’il exécrait. Pas même assez de place pour crever loin l’un de l’autre ! Dès qu’il avait fait dix pas, il devait revenir et se cogner contre cet homme. Et elle, la triste fille, qu’ils se disputaient jusque dans la terre ! Elle serait au dernier vivant, cet homme la lui volerait encore, si lui partait le premier. Ça n’en finissait pas, les heures suivaient les heures, la révoltante promiscuité s’aggravait, avec l’empoisonnement des haleines, l’ordure des besoins satisfaits en commun. Deux fois, il se rua sur les roches, comme pour les ouvrir à coups de poing.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Pas même assez de place",
+  "end": "satisfaits en commun"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 162,
+   "text": "Elle pleurait longuement, ne trouvant même pas la force de se lever, ne sachant plus si elle avait faim, souffrant d’une douleur qui la tenait dans tout le corps.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 163,
+   "char_end": 333,
+   "text": "Lui, s’était mis debout, allait et venait, battait vainement le rappel des mineurs, enragé de ce reste de vie qu’on l’obligeait à vivre là, collé au rival qu’il exécrait.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 334,
+   "char_end": 392,
+   "text": "Pas même assez de place pour crever loin l’un de l’autre !",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 393,
+   "char_end": 471,
+   "text": "Dès qu’il avait fait dix pas, il devait revenir et se cogner contre cet homme.",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 472,
+   "char_end": 542,
+   "text": "Et elle, la triste fille, qu’ils se disputaient jusque dans la terre !",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 543,
+   "char_end": 634,
+   "text": "Elle serait au dernier vivant, cet homme la lui volerait encore, si lui partait le premier.",
+   "label": "DIL"
+  },
+  {
+   "n": 6,
+   "char_start": 635,
+   "char_end": 808,
+   "text": "Ça n’en finissait pas, les heures suivaient les heures, la révoltante promiscuité s’aggravait, avec l’empoisonnement des haleines, l’ordure des besoins satisfaits en commun.",
+   "label": "DIL"
+  },
+  {
+   "n": 7,
+   "char_start": 809,
+   "char_end": 885,
+   "text": "Deux fois, il se rua sur les roches, comme pour les ouvrir à coups de poing.",
+   "label": null
+  }
+ ],
+ "speaker": "Étienne",
+ "introducer_unit": 1,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "AttitudeVerb",
+   "form": "enragé de ce reste de vie",
+   "char_start": 247
+  },
+  {
+   "unit": 2,
+   "type": "Exclamation",
+   "form": "Pas même assez de place pour crever loin l’un de l’autre !",
+   "char_start": 334
+  },
+  {
+   "unit": 4,
+   "type": "Exclamation",
+   "form": "qu’ils se disputaient jusque dans la terre !",
+   "char_start": 498
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Étienne)"
+ ],
+ "effects": [
+  "tonalité tragique",
+  "haine jalouse",
+  "oralité",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si la description d’un état de rage est suivie, sans verbe introducteur, de phrases exclamatives et de propos aux temps transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un conditionnel transpose une crainte (« la lui volerait encore »), alors il fait entendre l’anticipation du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si un passé simple d’action (« il se rua ») reprend le récit, alors le DIL s’arrête."
+  },
+  {
+   "id": "R4",
+   "text": "Si la rivalité amoureuse persiste jusque dans la mort, alors le passage peut produire une tonalité tragique."
+  }
+ ],
+ "reasoning": [
+  "« Lui, s’était mis debout, allait et venait » : le narrateur décrit l’agitation d’Étienne ; « enragé de ce reste de vie » annonce l’état qui va s’exprimer.",
+  "« Pas même assez de place pour crever loin l’un de l’autre ! » : la phrase sans verbe, exclamative, et « crever » font entendre directement la rage d’Étienne ; c’est le début du DIL.",
+  "« cet homme » : le démonstratif désigne Chaval tel que le perçoit Étienne, sans le nommer.",
+  "« Et elle, la triste fille » : la dislocation exclamative fait entendre la pitié et la jalousie d’Étienne pour Catherine.",
+  "« volerait » : le conditionnel transpose la crainte (« il me la volera encore, si je pars le premier »).",
+  "« Ça n’en finissait pas » : le pronom familier prolonge la voix d’Étienne dans la description de l’attente.",
+  "« Deux fois, il se rua sur les roches » : le passé simple ramène au récit ; le DIL s’arrête à « satisfaits en commun »."
+ ],
+ "expert_answer": "DIL de « Pas même assez de place » à « satisfaits en commun ». On entend la rage et la jalousie d’Étienne, enfermé avec son rival, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

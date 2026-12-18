@@ -1,0 +1,110 @@
+{
+ "id": "G-0009",
+ "legacy_number": "047",
+ "legacy_header": "CoT- exemple 047 (Germinal, p. 161)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "161",
+ "source_reference": "P.161",
+ "paragraph_id": "Germinal_X10e55a66",
+ "text": "On hésita. Etaient-ils très sales ? Non, pas trop, et ils laisseraient leurs sabots sur le perron.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Etaient-ils",
+  "end": "le perron"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 10,
+   "text": "On hésita.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 11,
+   "char_end": 35,
+   "text": "Etaient-ils très sales ?",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 36,
+   "char_end": 98,
+   "text": "Non, pas trop, et ils laisseraient leurs sabots sur le perron.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [
+  "Conditional",
+  "Imperfect",
+  "Question",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "temps verbaux : imparfait et conditionnel"
+  },
+  {
+   "type": "Conditional",
+   "cue": "temps verbaux : imparfait et conditionnel"
+  },
+  {
+   "type": "Conditional",
+   "cue": "conditionnel employé comme futur dans le passé"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  },
+  {
+   "type": "Question",
+   "cue": "modalité interrogative"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "point de vue collectif «on»",
+  "source énonciative: narrateur hétérodiégétique",
+  "point de vue du narrateur"
+ ],
+ "effects": [
+  "ironie",
+  "oralité",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une phrase de récit annonçant une hésitation est suivie d’une question et de sa réponse, sans verbe introducteur, guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le conditionnel exprime un futur dans le passé, alors il fait entendre une décision ou une prévision du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si une question est suivie d’une réponse dans la même phrase, alors le passage figure un dialogue."
+  },
+  {
+   "id": "R4",
+   "text": "Si le jugement d’un groupe sur la propreté d’autrui est livré sans distance, alors le passage peut produire une tonalité ironique."
+  }
+ ],
+ "reasoning": [],
+ "expert_answer": null,
+ "conversion_notes": [
+  "pas de réponse dans le document : certitude DIL (certain) par défaut",
+  "pas de raisonnement dans le document"
+ ]
+}

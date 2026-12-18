@@ -1,0 +1,108 @@
+{
+ "id": "G-0074",
+ "legacy_number": "320",
+ "legacy_header": "CoT- exemple 320 (Germinal, p.602)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "602",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X67c8e242",
+ "text": "Mais il lui faisait trop peur. Si elle montait devant lui, tout le temps il la brutaliserait. Aussi résistait-elle, pendant que le flot éperdu des camarades les repoussait de côté. Les filtrations du puits tombaient à grosses gouttes, et le plancher de l’accrochage, ébranlé par le piétinement, tremblait au-dessus du bougnoul du puisard vaseux, profond de dix mètres. Justement, c’était à Jean-Bart, deux ans plus tôt, qu’un terrible accident, la rupture d’un câble, avait culbuté la cage au fond du bougnoul dans lequel deux hommes s’étaient noyés. Et tous y songeaient, on allait tous y rester, si l’on s’entassait sur les planches.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Si elle montait devant",
+  "end": "il la brutaliserait"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 30,
+   "text": "Mais il lui faisait trop peur.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 31,
+   "char_end": 93,
+   "text": "Si elle montait devant lui, tout le temps il la brutaliserait.",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 94,
+   "char_end": 180,
+   "text": "Aussi résistait-elle, pendant que le flot éperdu des camarades les repoussait de côté.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 181,
+   "char_end": 368,
+   "text": "Les filtrations du puits tombaient à grosses gouttes, et le plancher de l’accrochage, ébranlé par le piétinement, tremblait au-dessus du bougnoul du puisard vaseux, profond de dix mètres.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 369,
+   "char_end": 550,
+   "text": "Justement, c’était à Jean-Bart, deux ans plus tôt, qu’un terrible accident, la rupture d’un câble, avait culbuté la cage au fond du bougnoul dans lequel deux hommes s’étaient noyés.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 551,
+   "char_end": 635,
+   "text": "Et tous y songeaient, on allait tous y rester, si l’on s’entassait sur les planches.",
+   "label": null
+  }
+ ],
+ "speaker": "Catherine",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [
+  "AttitudeVerb"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "AttitudeVerb",
+   "cue": "AttitudeVerb : « tous y songeaient »"
+  }
+ ],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Catherine)"
+ ],
+ "effects": [
+  "tonalité pathétique : la peur de la jeune fille devant son amant brutal",
+  "superposition des voix",
+  "tonalité tragique de la panique collective"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une phrase hypothétique, sans verbe introducteur ni guillemets, transpose au conditionnel la crainte d’un personnage qui vient d’être interpellé, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le conditionnel exprime un futur dans le passé, alors il fait entendre l’anticipation du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe de pensée attribué à un groupe est suivi d’une phrase au « on » avec un lexique familier, alors le DIL peut exprimer une voix collective."
+  }
+ ],
+ "reasoning": [
+  "« Mais il lui faisait trop peur » : le narrateur explique la réaction de Catherine à l’ordre de Chaval ; l’intensif « trop » prépare sa pensée.",
+  "« Si elle montait devant lui » : l’hypothèse, sans verbe introducteur, formule le raisonnement de la jeune fille ; c’est le début du DIL.",
+  "« tout le temps », « brutaliserait » : la place orale de la locution et le conditionnel transposent « s’il monte derrière moi, tout le temps il me brutalisera ».",
+  "« Aussi résistait-elle » : le connecteur et l’inversion ramènent au récit des actions ; le DIL principal s’arrête à « il la brutaliserait ».",
+  "« Justement, c’était à Jean-Bart » : le narrateur rappelle l’accident passé au plus-que-parfait, comme un souvenir partagé.",
+  "« on allait tous y rester » : après « tous y songeaient », un second îlot de DIL fait entendre la peur collective des mineurs, avec une expression familière ; il est signalé mais non délimité."
+ ],
+ "expert_answer": "DIL de « Si elle montait devant » à « il la brutaliserait ». On entend la peur de Catherine devant Chaval à travers la voix du narrateur ; un second îlot, « on allait tous y rester », fait entendre la panique collective des mineurs.",
+ "conversion_notes": [
+  "forme « tous y songeaient » (AttitudeVerb) introuvable dans le passage ni dans les propositions précédentes"
+ ]
+}

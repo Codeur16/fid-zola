@@ -1,0 +1,99 @@
+{
+ "id": "G-0108",
+ "legacy_number": "420",
+ "legacy_header": "CoT- exemple 420 (Germinal, p.684)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "684",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X7272f474",
+ "text": "C’était bien lui cependant qui venait de crier : halte ! Seulement, il n’avait d’abord eu que l’idée de protéger les Chantiers de la Compagnie, où l’on parlait d’aller tout saccager. Et, maintenant que des pierres éraflaient déjà la façade de l’hôtel, il cherchait, sans la trouver, sur quelle proie légitime il devait lancer la bande, afin d’éviter de plus grands malheurs. Comme il demeurait seul ainsi, impuissant au milieu de la route, quelqu’un l’appela, un homme debout sur le seuil de l’estaminet Tison, dont la cabaretière s’était hâtée de mettre les volets, en ne laissant libre que la porte.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "C’était bien lui cependant",
+  "end": "de plus grands malheurs"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 48,
+   "text": "C’était bien lui cependant qui venait de crier :",
+   "label": "DIL"
+  },
+  {
+   "n": 1,
+   "char_start": 49,
+   "char_end": 56,
+   "text": "halte !",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 57,
+   "char_end": 182,
+   "text": "Seulement, il n’avait d’abord eu que l’idée de protéger les Chantiers de la Compagnie, où l’on parlait d’aller tout saccager.",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 183,
+   "char_end": 374,
+   "text": "Et, maintenant que des pierres éraflaient déjà la façade de l’hôtel, il cherchait, sans la trouver, sur quelle proie légitime il devait lancer la bande, afin d’éviter de plus grands malheurs.",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 375,
+   "char_end": 601,
+   "text": "Comme il demeurait seul ainsi, impuissant au milieu de la route, quelqu’un l’appela, un homme debout sur le seuil de l’estaminet Tison, dont la cabaretière s’était hâtée de mettre les volets, en ne laissant libre que la porte.",
+   "label": null
+  }
+ ],
+ "speaker": "Étienne",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Exclamation",
+   "form": "halte !",
+   "char_start": 49
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Étienne)"
+ ],
+ "effects": [
+  "examen de conscience et autojustification du personnage",
+  "tonalité dramatique",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si des questions au DIL dans le contexte sont prolongées par des phrases à la 3e personne et à l’imparfait ouvertes par des connecteurs argumentatifs (« cependant », « Seulement »), alors le DIL se poursuit."
+  },
+  {
+   "id": "R2",
+   "text": "Si le déictique « maintenant » accompagne un temps du passé, alors le repère temporel du personnage se superpose à la narration."
+  },
+  {
+   "id": "R3",
+   "text": "Si un personnage est désigné de l’extérieur par une action au passé simple (« quelqu’un l’appela »), alors le récit reprend et le DIL s’arrête."
+  }
+ ],
+ "reasoning": [
+  "« C’était bien lui cependant » : la mise en relief, « bien » et « cependant » font entendre Étienne qui reconnaît sa responsabilité, dans la suite des questions qu’il se posait ; c’est le début du DIL.",
+  "« halte ! » : le cri rappelé est cité sans guillemets, comme le personnage le revit.",
+  "« Seulement » : le connecteur restrictif introduit l’excuse d’Étienne, qui limite sa faute à une intention de protection.",
+  "« maintenant » : le déictique, associé à l’imparfait « éraflaient », place la pensée au moment vécu par le personnage.",
+  "« il cherchait » : l’interrogation indirecte « sur quelle proie légitime » reste proche de sa délibération, et « légitime » est un mot de sa justification.",
+  "« l’appela » : le passé simple et l’arrivée d’un autre personnage marquent la reprise du récit ; le DIL s’arrête à « de plus grands malheurs »."
+ ],
+ "expert_answer": "DIL de « C’était bien lui cependant » à « de plus grands malheurs ». On entend l’examen de conscience d’Étienne, qui se justifie d’avoir mené la bande, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

@@ -1,0 +1,277 @@
+{
+ "version": "1",
+ "note": "Règles fixes dérivées des règles de l'expert ; non apprises sur des données ; voir correspondance_regles_expertes.csv",
+ "regles": [
+  {
+   "id": "G01",
+   "famille": "cadre",
+   "libelle_en": "speech/thought verb + colon, no quotes",
+   "enonce_fr": "Si un verbe de parole ou de pensée est suivi de deux-points, puis d'un propos à la 3e personne, sans subordination ni guillemets ni tirets, alors il s'agit du DIL.",
+   "exige": [
+    "SpeechOrThoughtVerb",
+    "Colon",
+    "ThirdPerson"
+   ],
+   "exclut": [
+    "QuoteOrDash",
+    "SubordinatingSpeechVerb"
+   ],
+   "conclut": "FreeIndirectDiscourse",
+   "certitude": null,
+   "regles_expert_rattachees": 6,
+   "occurrences_dans_le_document": 6
+  },
+  {
+   "id": "G02",
+   "famille": "cadre",
+   "libelle_en": "speech verb summarising, followed by unsubordinated sentences",
+   "enonce_fr": "Si un verbe de parole ou une activité langagière résume des propos que développent des phrases non subordonnées à la 3e personne, sans guillemets ni tirets, alors il s'agit du DIL.",
+   "exige": [
+    "SpeechOrThoughtVerb",
+    "ThirdPerson"
+   ],
+   "exclut": [
+    "QuoteOrDash",
+    "SubordinatingSpeechVerb"
+   ],
+   "conclut": "FreeIndirectDiscourse",
+   "certitude": null,
+   "regles_expert_rattachees": 10,
+   "occurrences_dans_le_document": 10
+  },
+  {
+   "id": "G03",
+   "famille": "cadre",
+   "libelle_en": "colon without quotes or dashes",
+   "enonce_fr": "Si des deux-points ouvrent un propos à la 3e personne, sans guillemets ni tirets ni subordination, alors il s'agit du DIL.",
+   "exige": [
+    "Colon",
+    "ThirdPerson"
+   ],
+   "exclut": [
+    "QuoteOrDash",
+    "SubordinatingSpeechVerb"
+   ],
+   "conclut": "FreeIndirectDiscourse",
+   "certitude": null,
+   "regles_expert_rattachees": 4,
+   "occurrences_dans_le_document": 4
+  },
+  {
+   "id": "G04",
+   "famille": "cadre",
+   "libelle_en": "attitude or affective verb introducing a thought",
+   "enonce_fr": "Si un verbe d'attitude, de refus ou d'état affectif précède un propos à la 3e personne, sans guillemets ni tirets ni subordination, alors le passage peut être du DIL.",
+   "exige": [
+    "AttitudeVerb",
+    "ThirdPerson"
+   ],
+   "exclut": [
+    "QuoteOrDash",
+    "SubordinatingSpeechVerb"
+   ],
+   "conclut": "FreeIndirectDiscourse",
+   "certitude": "Ambiguous",
+   "regles_expert_rattachees": 1,
+   "occurrences_dans_le_document": 1
+  },
+  {
+   "id": "G05",
+   "famille": "sans introducteur",
+   "libelle_en": "interjection, no introducer",
+   "enonce_fr": "Si une interjection apparaît à la 3e personne, sans verbe de parole ou de pensée, guillemets ni tirets, alors il s'agit probablement du DIL.",
+   "exige": [
+    "Interjection",
+    "ThirdPerson"
+   ],
+   "exclut": [
+    "SpeechOrThoughtVerb",
+    "QuoteOrDash"
+   ],
+   "conclut": "FreeIndirectDiscourse",
+   "certitude": null,
+   "regles_expert_rattachees": 8,
+   "occurrences_dans_le_document": 8
+  },
+  {
+   "id": "G06",
+   "famille": "sans introducteur",
+   "libelle_en": "exclamation, no introducer",
+   "enonce_fr": "Si une phrase exclamative apparaît à la 3e personne, sans verbe de parole ou de pensée, guillemets ni tirets, alors il s'agit probablement du DIL.",
+   "exige": [
+    "Exclamation",
+    "ThirdPerson"
+   ],
+   "exclut": [
+    "SpeechOrThoughtVerb",
+    "QuoteOrDash"
+   ],
+   "conclut": "FreeIndirectDiscourse",
+   "certitude": null,
+   "regles_expert_rattachees": 6,
+   "occurrences_dans_le_document": 6
+  },
+  {
+   "id": "G07",
+   "famille": "sans introducteur",
+   "libelle_en": "question, no introducer",
+   "enonce_fr": "Si une phrase interrogative directe apparaît à la 3e personne, sans verbe de parole ou de pensée, guillemets ni tirets, alors il s'agit probablement du DIL.",
+   "exige": [
+    "Question",
+    "ThirdPerson"
+   ],
+   "exclut": [
+    "SpeechOrThoughtVerb",
+    "QuoteOrDash"
+   ],
+   "conclut": "FreeIndirectDiscourse",
+   "certitude": null,
+   "regles_expert_rattachees": 5,
+   "occurrences_dans_le_document": 6
+  },
+  {
+   "id": "G08",
+   "famille": "sans introducteur",
+   "libelle_en": "conditional reasoning, no introducer",
+   "enonce_fr": "Si un raisonnement au conditionnel apparaît à la 3e personne, sans verbe de parole ou de pensée, guillemets ni tirets, alors il s'agit probablement du DIL.",
+   "exige": [
+    "Conditional",
+    "ThirdPerson"
+   ],
+   "exclut": [
+    "SpeechOrThoughtVerb",
+    "QuoteOrDash"
+   ],
+   "conclut": "FreeIndirectDiscourse",
+   "certitude": null,
+   "regles_expert_rattachees": 1,
+   "occurrences_dans_le_document": 1
+  },
+  {
+   "id": "G09",
+   "famille": "sans introducteur",
+   "libelle_en": "transposed tenses and persons, nothing else",
+   "enonce_fr": "Si un passage à la 3e personne à l'imparfait n'a ni verbe introducteur, ni subordination, ni guillemets ni tirets, alors il s'agit probablement du DIL.",
+   "exige": [
+    "Imperfect",
+    "ThirdPerson"
+   ],
+   "exclut": [
+    "SpeechOrThoughtVerb",
+    "SubordinatingSpeechVerb",
+    "QuoteOrDash"
+   ],
+   "conclut": "FreeIndirectDiscourse",
+   "certitude": null,
+   "regles_expert_rattachees": 6,
+   "occurrences_dans_le_document": 7
+  },
+  {
+   "id": "G11",
+   "famille": "sans introducteur",
+   "libelle_en": "speech verb in an incise, no quotes",
+   "enonce_fr": "Si un verbe de parole en incise encadre un propos sans guillemets ni tirets, alors le propos peut être du DIL et l'incise l'introduit.",
+   "exige": [
+    "Incise"
+   ],
+   "exclut": [
+    "QuoteOrDash"
+   ],
+   "conclut": "FreeIndirectDiscourse",
+   "certitude": "Ambiguous",
+   "regles_expert_rattachees": 1,
+   "occurrences_dans_le_document": 1
+  },
+  {
+   "id": "G12",
+   "famille": "voix du personnage",
+   "libelle_en": "familiar or oral lexicon of the character",
+   "enonce_fr": "Si un passage à la 3e personne et au passé garde un vocabulaire familier ou oral propre au personnage, sans guillemets ni tirets, alors la voix du personnage se superpose à celle du narrateur : DIL possible.",
+   "exige": [
+    "FamiliarLexicon",
+    "ThirdPerson"
+   ],
+   "exclut": [
+    "QuoteOrDash"
+   ],
+   "conclut": "FreeIndirectDiscourse",
+   "certitude": "Ambiguous",
+   "regles_expert_rattachees": 17,
+   "occurrences_dans_le_document": 17
+  },
+  {
+   "id": "G13",
+   "famille": "voix du personnage",
+   "libelle_en": "argumentative connector of the character's reasoning",
+   "enonce_fr": "Si un connecteur argumentatif articule le raisonnement d'un passage à la 3e personne, sans guillemets ni tirets, alors le passage rend l'argumentation du personnage : DIL possible.",
+   "exige": [
+    "Connector",
+    "ThirdPerson"
+   ],
+   "exclut": [
+    "QuoteOrDash"
+   ],
+   "conclut": "FreeIndirectDiscourse",
+   "certitude": "Ambiguous",
+   "regles_expert_rattachees": 10,
+   "occurrences_dans_le_document": 10
+  },
+  {
+   "id": "G14",
+   "famille": "voix du personnage",
+   "libelle_en": "pronoun “on” speaking for the character or group",
+   "enonce_fr": "Si le pronom « on » parle au nom du personnage ou de son groupe dans un passage à la 3e personne, sans guillemets ni tirets, alors la voix du personnage se superpose à celle du narrateur : DIL possible.",
+   "exige": [
+    "PronounOn",
+    "ThirdPerson"
+   ],
+   "exclut": [
+    "QuoteOrDash"
+   ],
+   "conclut": "FreeIndirectDiscourse",
+   "certitude": "Ambiguous",
+   "regles_expert_rattachees": 4,
+   "occurrences_dans_le_document": 4
+  },
+  {
+   "id": "G15",
+   "famille": "voix du personnage",
+   "libelle_en": "deictic seen from the character",
+   "enonce_fr": "Si un déictique ou un démonstratif situe la scène depuis le personnage dans un passage à la 3e personne, sans guillemets ni tirets, alors le point de vue est celui du personnage : DIL possible.",
+   "exige": [
+    "Deictic",
+    "ThirdPerson"
+   ],
+   "exclut": [
+    "QuoteOrDash"
+   ],
+   "conclut": "FreeIndirectDiscourse",
+   "certitude": "Ambiguous",
+   "regles_expert_rattachees": 3,
+   "occurrences_dans_le_document": 3
+  },
+  {
+   "id": "G16",
+   "famille": "ambiguïté",
+   "libelle_en": "no oral, interrogative or exclamative mark",
+   "enonce_fr": "Si un passage à la 3e personne à l'imparfait n'a ni interrogation, ni exclamation, ni marque d'oralité, ni verbe introducteur, ni guillemets ni tirets, alors il est ambigu entre le DIL et le récit.",
+   "exige": [
+    "Imperfect",
+    "ThirdPerson"
+   ],
+   "exclut": [
+    "Question",
+    "Exclamation",
+    "FamiliarLexicon",
+    "Interjection",
+    "WordSentence",
+    "SpeechOrThoughtVerb",
+    "QuoteOrDash"
+   ],
+   "conclut": "FreeIndirectDiscourse",
+   "certitude": "Ambiguous",
+   "regles_expert_rattachees": 1,
+   "occurrences_dans_le_document": 1
+  }
+ ]
+}

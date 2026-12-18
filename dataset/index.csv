@@ -1,0 +1,359 @@
+id,source,split,work,page,n_units,contains_fid,n_fid_units,certainty,type_reponse_expert,rules_cited,cot_kg_words,expert_reasoning
+Germinal_X023a26e2,expert,dev,Germinal,692,3,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+Germinal_X1231447f,expert,dev,Germinal,351,7,True,3,certain,DIL,MT03,72,oui
+Germinal_X1cecc055,expert,dev,Germinal,893,2,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+Germinal_X28821bf2,expert,dev,Germinal,400,8,True,2,certain,DIL,BT0700 MT01 MT03 MT08 MT11 MT12,193,oui
+Germinal_X2cfdde3c,expert,dev,Germinal,469,4,True,2,certain,DIL,,44,oui
+Germinal_X6575e31b,expert,dev,Germinal,15,6,True,5,certain,DIL,G07 G08 G09 G12 MT02 MT10,166,oui
+Germinal_X674508c7,expert,dev,Germinal,317,5,True,2,certain,DIL,BT0700 MT01 MT03 MT08 MT11 MT12,202,oui
+Germinal_X78f8c279,expert,dev,Germinal,273,2,False,0,,PAS_DE_DIL:DIRECT,MT03,73,oui
+Germinal_Xb16b31e3,expert,dev,Germinal,11-12,3,True,2,certain,DIL,MT05 MT10,105,oui
+Germinal_Xc711a510,expert,dev,Germinal,77,3,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+Germinal_Xf911f3d0,expert,dev,Germinal,696,3,False,0,,PAS_DE_DIL:DIRECT,MT15 MT16,87,oui
+LAssommoir_X44df468e,expert,dev,LAssommoir,,5,False,0,,PAS_DE_DIL:MIXTE,,47,oui
+LAssommoir_X4df91e65,expert,dev,LAssommoir,,8,True,5,certain,DIL,G11 MT15 MT17,97,oui
+LAssommoir_X58e7439e,expert,dev,LAssommoir,,6,True,4,certain,DIL,,56,oui
+LAssommoir_X7da1dd30,expert,dev,LAssommoir,,9,False,0,,PAS_DE_DIL:DIRECT,MT15,59,oui
+LAssommoir_X7ff44739,expert,dev,LAssommoir,,3,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LAssommoir_Xad2f8605,expert,dev,LAssommoir,,3,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+LAssommoir_Xb82d29d4,expert,dev,LAssommoir,,2,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+LAssommoir_Xc676d306,expert,dev,LAssommoir,,6,False,0,,PAS_DE_DIL:DIRECT,MT15 MT16 MT17,110,oui
+LAssommoir_Xc711be20,expert,dev,LAssommoir,,1,False,0,,PAS_DE_DIL:DIRECT,MT03,60,oui
+LAssommoir_Xcd5f998b,expert,dev,LAssommoir,229,1,False,0,,PAS_DE_DIL:INDIRECT,,62,oui
+LAssommoir_Xd683e6f7,expert,dev,LAssommoir,229,2,False,0,,PAS_DE_DIL:DIRECT,BT0302 MT02 MT04 MT09 MT15,174,oui
+LAssommoir_Xdcf50568,expert,dev,LAssommoir,297,3,True,2,certain,DIL,G02 G14 MT07 MT14,153,oui
+LAssommoir_Xe2db05b2,expert,dev,LAssommoir,402,3,True,2,certain,DIL,BT0378 MT02 MT14,162,oui
+LaBeteHumaine_X0541f4a7,expert,dev,LaBeteHumaine,9,4,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_X14ab269e,expert,dev,LaBeteHumaine,289,3,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+LaBeteHumaine_X172addee,expert,dev,LaBeteHumaine,640,2,False,0,,PAS_DE_DIL:DIRECT,MT03,79,oui
+LaBeteHumaine_X1947d91e,expert,dev,LaBeteHumaine,289,5,False,0,,PAS_DE_DIL:MIXTE,,47,oui
+LaBeteHumaine_X4f31e6bd,expert,dev,LaBeteHumaine,664,5,True,4,certain,DIL,G04 MT01,102,oui
+LaBeteHumaine_X7454bd6d,expert,dev,LaBeteHumaine,275,3,False,0,,PAS_DE_DIL:DIRECT,MT15,58,oui
+LaBeteHumaine_X8234a218,expert,dev,LaBeteHumaine,555,12,True,9,certain,DIL,MT01 MT03 MT08 MT11 MT12 MT13,205,oui
+LaBeteHumaine_X82a221b0,expert,dev,LaBeteHumaine,725,8,True,8,certain,DIL,MT03 MT12,106,oui
+LaBeteHumaine_X8491fb17,expert,dev,LaBeteHumaine,580,8,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_Xd1a9afeb,expert,dev,LaBeteHumaine,469,2,True,1,ambiguous,DIL_AMBIGUOUS,,45,oui
+LaBeteHumaine_Xe100571d,expert,dev,LaBeteHumaine,665-666,2,True,1,certain,DIL,G07 G09,76,oui
+LaBeteHumaine_Xfa1ba64e,expert,dev,LaBeteHumaine,21,1,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+Germinal_X0dce8cc4,expert,test,Germinal,177,2,False,0,,PAS_DE_DIL:DIRECT,MT15 MT16,84,oui
+Germinal_X2caad04c,expert,test,Germinal,315,2,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+Germinal_X2e1c6fd0,expert,test,Germinal,324-325,2,True,1,certain,DIL,BT0302 G04 G08 G09 G12 G13 G14 MT01 MT02 MT04 MT14,273,non
+Germinal_X3bee6511,expert,test,Germinal,544,3,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+Germinal_X3f4d42a6,expert,test,Germinal,287,1,False,0,,PAS_DE_DIL:MIXTE,,47,oui
+Germinal_X47b469be,expert,test,Germinal,329,7,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+Germinal_X531af45f,expert,test,Germinal,787,1,False,0,,PAS_DE_DIL:DIRECT,BT0700,64,oui
+Germinal_X54c8d32a,expert,test,Germinal,680,8,True,7,certain,DIL,MT01 MT03 MT08 MT11 MT12 MT13,221,oui
+Germinal_X664ab81c,expert,test,Germinal,144,3,True,2,certain,DIL,,57,non
+Germinal_X67c8e242,expert,test,Germinal,602,6,True,1,certain,DIL,,57,oui
+Germinal_X6827250a,expert,test,Germinal,112,4,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+Germinal_X7b19cc05,expert,test,Germinal,867,3,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+Germinal_X86b96676,expert,test,Germinal,52,10,True,2,certain,DIL,MT01 MT03 MT08,124,oui
+Germinal_X903608c5,expert,test,Germinal,389,3,True,1,certain,DIL,MT01,69,oui
+Germinal_Xa112722b,expert,test,Germinal,522,10,True,3,certain,DIL,,44,oui
+Germinal_Xa9686ceb,expert,test,Germinal,90,4,True,2,certain,DIL,G07,59,oui
+Germinal_Xabc71838,expert,test,Germinal,864,4,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+Germinal_Xc4fd1881,expert,test,Germinal,491,3,True,1,certain,DIL,MT05 MT07 MT14,146,oui
+Germinal_Xcee16703,expert,test,Germinal,315,2,True,1,certain,DIL,G03 G09 G12 MT02 MT05,147,non
+Germinal_Xdbebb5b3,expert,test,Germinal,883,1,False,0,,PAS_DE_DIL:INDIRECT,,69,oui
+Germinal_Xfbfb7848,expert,test,Germinal,107,5,True,1,ambiguous,DIL_AMBIGUOUS,G11 MT15,76,oui
+Germinal_Xfe44ddd6,expert,test,Germinal,163,4,False,0,,PAS_DE_DIL:DIRECT,MT15 MT17,85,oui
+LAssommoir_X061cc8b0,expert,test,LAssommoir,,6,False,0,,PAS_DE_DIL:DIRECT,BT0700,64,oui
+LAssommoir_X22fdae90,expert,test,LAssommoir,,9,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LAssommoir_X32b1a79f,expert,test,LAssommoir,,6,False,0,,PAS_DE_DIL:DIRECT,MT03 MT15 MT17 MT18,130,oui
+LAssommoir_X3c08ff66,expert,test,LAssommoir,161,8,False,0,,PAS_DE_DIL:DIRECT,MT02 MT09 MT15 MT16,167,oui
+LAssommoir_X3f6a44b9,expert,test,LAssommoir,,2,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+LAssommoir_X5170a77f,expert,test,LAssommoir,,1,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LAssommoir_X54593a22,expert,test,LAssommoir,,7,True,2,ambiguous,DIL_AMBIGUOUS,,46,oui
+LAssommoir_X5a417366,expert,test,LAssommoir,,5,False,0,,PAS_DE_DIL:MIXTE,,47,oui
+LAssommoir_X5c641f84,expert,test,LAssommoir,,7,True,5,certain,DIL,MT01 MT03 MT08 MT11 MT12 MT13,214,oui
+LAssommoir_X62548020,expert,test,LAssommoir,,7,False,0,,PAS_DE_DIL:DIRECT,,60,oui
+LAssommoir_X62617714,expert,test,LAssommoir,359,2,True,1,certain,DIL,MT14,84,oui
+LAssommoir_X7182ba11,expert,test,LAssommoir,366,2,True,1,certain,DIL,G02 MT07,110,oui
+LAssommoir_X73f6423b,expert,test,LAssommoir,,11,True,3,certain,DIL,G11,74,oui
+LAssommoir_X78137ed1,expert,test,LAssommoir,,4,False,0,,PAS_DE_DIL:DIRECT,MT01,67,oui
+LAssommoir_X87772e77,expert,test,LAssommoir,,8,False,0,,PAS_DE_DIL:MIXTE,,47,oui
+LAssommoir_X9d3ec86b,expert,test,LAssommoir,,7,False,0,,PAS_DE_DIL:MIXTE,,47,oui
+LAssommoir_Xa1bc85de,expert,test,LAssommoir,161,5,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LAssommoir_Xb3868fa5,expert,test,LAssommoir,,2,False,0,,PAS_DE_DIL:DIRECT,MT15,58,oui
+LAssommoir_Xbbedff7a,expert,test,LAssommoir,,9,True,7,certain,DIL,,56,oui
+LAssommoir_Xc3ef3b46,expert,test,LAssommoir,22,3,False,0,,PAS_DE_DIL:DIRECT,MT02 MT09 MT15,149,oui
+LAssommoir_Xc8eb8d23,expert,test,LAssommoir,,2,False,0,,PAS_DE_DIL:MIXTE,,47,oui
+LAssommoir_Xd6ac3284,expert,test,LAssommoir,,2,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+LAssommoir_Xdaf19099,expert,test,LAssommoir,216,3,True,2,certain,DIL,BT0302 G01 G02 G03 G12 G13 MT02 MT04 MT05 MT06 MT07,285,oui
+LAssommoir_Xf87c9fb3,expert,test,LAssommoir,22,3,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LAssommoir_Xfcb379e2,expert,test,LAssommoir,286,4,True,3,certain,DIL,BT0302 G02 G12 G13 G14 MT02 MT04 MT06 MT07 MT14,288,oui
+LaBeteHumaine_X1c0d67f3,expert,test,LaBeteHumaine,404,2,False,0,,PAS_DE_DIL:MIXTE,,47,oui
+LaBeteHumaine_X23400421,expert,test,LaBeteHumaine,115,4,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+LaBeteHumaine_X2e965ed6,expert,test,LaBeteHumaine,541,2,True,1,certain,DIL,G01 G02 G03 G13 G14 MT04 MT05 MT07 MT14,220,oui
+LaBeteHumaine_X33a57291,expert,test,LaBeteHumaine,266,9,True,6,certain,DIL,MT03,70,oui
+LaBeteHumaine_X3890a7b8,expert,test,LaBeteHumaine,629,8,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+LaBeteHumaine_X5fd05ee5,expert,test,LaBeteHumaine,553,3,True,2,certain,DIL,G03 MT05,90,oui
+LaBeteHumaine_X68cf6a64,expert,test,LaBeteHumaine,731,3,False,0,,PAS_DE_DIL:INDIRECT,MT01,68,oui
+LaBeteHumaine_X6e0c93c9,expert,test,LaBeteHumaine,629,2,True,2,certain,DIL,,63,oui
+LaBeteHumaine_X6f100d10,expert,test,LaBeteHumaine,735,7,True,1,ambiguous,DIL_AMBIGUOUS,MT01,72,oui
+LaBeteHumaine_X75c9441f,expert,test,LaBeteHumaine,684,2,False,0,,PAS_DE_DIL:MIXTE,,47,oui
+LaBeteHumaine_X75ec3e44,expert,test,LaBeteHumaine,17,7,False,0,,PAS_DE_DIL:DIRECT,MT02,71,oui
+LaBeteHumaine_X7e614715,expert,test,LaBeteHumaine,28-29,9,True,7,certain,DIL,G14 MT07 MT14,158,oui
+LaBeteHumaine_X8cb4ba12,expert,test,LaBeteHumaine,17,4,False,0,,PAS_DE_DIL:DIRECT,,57,oui
+LaBeteHumaine_X9e73cc3c,expert,test,LaBeteHumaine,371,10,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_Xa11da810,expert,test,LaBeteHumaine,237,6,True,2,certain,DIL,,45,oui
+LaBeteHumaine_Xab6d0590,expert,test,LaBeteHumaine,669,1,True,1,certain,DIL,G09 G11 G12 MT02 MT15,148,oui
+LaBeteHumaine_Xb84106ff,expert,test,LaBeteHumaine,333,6,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_Xc3f3c6e3,expert,test,LaBeteHumaine,113,6,False,0,,PAS_DE_DIL:DIRECT,MT02,102,oui
+LaBeteHumaine_Xc88a7699,expert,test,LaBeteHumaine,697,2,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+LaBeteHumaine_Xc8965203,expert,test,LaBeteHumaine,149,10,True,1,certain,DIL,,46,oui
+LaBeteHumaine_Xda46a14d,expert,test,LaBeteHumaine,264,4,True,2,certain,DIL,MT03,69,oui
+LaBeteHumaine_Xe5b9bad7,expert,test,LaBeteHumaine,602,6,True,1,certain,DIL,,45,oui
+LaBeteHumaine_Xf0e85ea7,expert,test,LaBeteHumaine,414,6,False,0,,PAS_DE_DIL:DIRECT,MT03 MT12,100,oui
+LaBeteHumaine_Xf28ccfb8,expert,test,LaBeteHumaine,440,1,False,0,,PAS_DE_DIL:DIRECT,MT01,69,oui
+LaBeteHumaine_Xfe94f7cf,expert,test,LaBeteHumaine,220,3,True,1,ambiguous,DIL_AMBIGUOUS,MT01,74,oui
+Germinal_X007bd924,expert,train,Germinal,23,2,False,0,,PAS_DE_DIL:DIRECT,MT02 MT10,93,oui
+Germinal_X01797aea,expert,train,Germinal,454,4,True,1,certain,DIL,MT01 MT03 MT08,125,oui
+Germinal_X0251faa0,expert,train,Germinal,191,2,True,1,certain,DIL,G03 G12 MT02 MT05,134,non
+Germinal_X0800d2bf,expert,train,Germinal,707,4,False,0,,PAS_DE_DIL:MIXTE,,47,oui
+Germinal_X08db26e5,expert,train,Germinal,407,5,False,0,,PAS_DE_DIL:MIXTE,,47,oui
+Germinal_X0a64e4c0,expert,train,Germinal,781,3,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+Germinal_X0f78a5c6,expert,train,Germinal,439,5,True,4,certain,DIL,BT0700,68,oui
+Germinal_X10409920,expert,train,Germinal,410,6,False,0,,PAS_DE_DIL:MIXTE,,47,oui
+Germinal_X10e55a66,expert,train,Germinal,161,3,True,2,certain,DIL,G07 G08 G09,81,non
+Germinal_X1202c731,expert,train,Germinal,470,4,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+Germinal_X123da764,expert,train,Germinal,950,7,True,1,certain,DIL,MT03,64,oui
+Germinal_X1877818a,expert,train,Germinal,778,6,False,0,,PAS_DE_DIL:DIRECT,MT15 MT16,82,oui
+Germinal_X19f0df18,expert,train,Germinal,741,2,False,0,,PAS_DE_DIL:DIRECT,MT03,62,oui
+Germinal_X1cdca0e7,expert,train,Germinal,199,6,True,2,certain,DIL,,42,oui
+Germinal_X1f15664b,expert,train,Germinal,323,6,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+Germinal_X21c9a28a,expert,train,Germinal,20,6,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+Germinal_X21f070e7,expert,train,Germinal,453,9,True,3,certain,DIL,BT0700,73,oui
+Germinal_X25dca5c7,expert,train,Germinal,887,3,True,1,certain,DIL,MT01 MT03 MT08,124,oui
+Germinal_X2859ae47,expert,train,Germinal,94,7,True,2,certain,DIL,G11,54,oui
+Germinal_X2e1f6982,expert,train,Germinal,732,3,True,2,ambiguous,DIL_AMBIGUOUS,,45,oui
+Germinal_X36028c96,expert,train,Germinal,288,2,False,0,,PAS_DE_DIL:MIXTE,,47,oui
+Germinal_X3af8a030,expert,train,Germinal,99,2,True,1,certain,DIL,MT02,95,non
+Germinal_X3bc31919,expert,train,Germinal,14,4,True,3,certain,DIL,G02 G12 MT02 MT06 MT07,175,oui
+Germinal_X3de8df45,expert,train,Germinal,293,2,False,0,,PAS_DE_DIL:DIRECT,MT15 MT16,88,oui
+Germinal_X443866b7,expert,train,Germinal,106,4,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+Germinal_X48f47bea,expert,train,Germinal,303,7,True,1,ambiguous,DIL_AMBIGUOUS,,42,oui
+Germinal_X49c51202,expert,train,Germinal,437,7,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+Germinal_X4c3486bb,expert,train,Germinal,92,4,True,2,certain,DIL,G12 G13 MT02 MT06 MT07,185,oui
+Germinal_X4e0786a6,expert,train,Germinal,42-43,3,True,1,certain,DIL,G06 G07 G09 MT10,105,oui
+Germinal_X4f0eb74a,expert,train,Germinal,56,5,False,0,,PAS_DE_DIL:MIXTE,,47,oui
+Germinal_X525fae47,expert,train,Germinal,878,8,True,3,certain,DIL,MT03,74,oui
+Germinal_X5622c721,expert,train,Germinal,600,2,False,0,,PAS_DE_DIL:DIRECT,BT0700,78,oui
+Germinal_X56f24ea3,expert,train,Germinal,254,5,True,4,certain,DIL,,68,oui
+Germinal_X5a0d9fa6,expert,train,Germinal,825,4,True,1,certain,DIL,,42,oui
+Germinal_X5c1337e4,expert,train,Germinal,704,13,True,2,certain,DIL,MT03,84,oui
+Germinal_X67506a01,expert,train,Germinal,79,4,True,4,certain,DIL,G12 MT02,102,oui
+Germinal_X68f4907d,expert,train,Germinal,815,5,True,1,certain,DIL,MT01,71,oui
+Germinal_X6d809fa1,expert,train,Germinal,487,8,True,3,certain,DIL,,42,oui
+Germinal_X7007d01f,expert,train,Germinal,376,12,True,8,certain,DIL,MT05,83,oui
+Germinal_X7272f474,expert,train,Germinal,684,5,True,4,certain,DIL,BT0700,68,oui
+Germinal_X72c327f2,expert,train,Germinal,19,1,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+Germinal_X75ab06c0,expert,train,Germinal,89,6,True,2,ambiguous,DIL_AMBIGUOUS,G11 MT15,80,oui
+Germinal_X76528af9,expert,train,Germinal,35,7,True,2,certain,DIL,BT0700 MT03 MT12,117,oui
+Germinal_X7a447ed7,expert,train,Germinal,572,8,True,1,certain,DIL,,45,oui
+Germinal_X7a53654e,expert,train,Germinal,305,7,True,2,certain,DIL,MT03,69,oui
+Germinal_X7f8f0145,expert,train,Germinal,138,8,True,1,ambiguous,DIL_AMBIGUOUS,,44,oui
+Germinal_X81f68768,expert,train,Germinal,292,4,True,2,certain,DIL,,42,oui
+Germinal_X84121539,expert,train,Germinal,732,6,False,0,,PAS_DE_DIL:MIXTE,,47,oui
+Germinal_X842702c3,expert,train,Germinal,206,5,True,3,certain,DIL,BT0302 BT0378 G05 G06 G07 G12 G13 G15 MT01 MT02 MT04 MT09 MT13,308,non
+Germinal_X8868cea4,expert,train,Germinal,288,2,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+Germinal_X8a10bf57,expert,train,Germinal,295,3,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+Germinal_X8afa9ba7,expert,train,Germinal,797,2,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+Germinal_X8d4cce99,expert,train,Germinal,508,4,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+Germinal_X8d9713a5,expert,train,Germinal,868,12,True,2,certain,DIL,MT01 MT03 MT08,123,oui
+Germinal_X8e67cd3b,expert,train,Germinal,774,2,False,0,,PAS_DE_DIL:DIRECT,BT0700,64,oui
+Germinal_X8ff15012,expert,train,Germinal,845,7,True,6,certain,DIL,BT0700,85,oui
+Germinal_X9555492d,expert,train,Germinal,682,3,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+Germinal_X9b1c5bb9,expert,train,Germinal,80,2,True,1,certain,DIL,MT10,77,oui
+Germinal_X9cdacdc0,expert,train,Germinal,945,7,True,2,certain,DIL,BT0700 MT01 MT11,138,oui
+Germinal_Xa0196d90,expert,train,Germinal,162,5,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+Germinal_Xa10d57eb,expert,train,Germinal,348,8,True,2,ambiguous,DIL_AMBIGUOUS,MT01,71,oui
+Germinal_Xa9c457fa,expert,train,Germinal,503,5,True,3,certain,DIL,BT0700,68,oui
+Germinal_Xab7c4518,expert,train,Germinal,650,2,True,1,certain,DIL,MT14,81,oui
+Germinal_Xb53f24c1,expert,train,Germinal,227,3,True,2,certain,DIL,G12 G14 MT14,121,non
+Germinal_Xb86fc49c,expert,train,Germinal,938,5,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+Germinal_Xba8ca35c,expert,train,Germinal,79,4,True,3,ambiguous,DIL_AMBIGUOUS,,45,oui
+Germinal_Xbbca00bb,expert,train,Germinal,600,7,True,1,certain,DIL,BT0700,76,oui
+Germinal_Xbd6a023c,expert,train,Germinal,334,4,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+Germinal_Xbdd03736,expert,train,Germinal,964,8,True,5,certain,DIL,BT0700 MT01 MT11,151,oui
+Germinal_Xc13526e2,expert,train,Germinal,227,2,True,1,certain,DIL,G03 G04 MT01 MT05,126,non
+Germinal_Xcc505832,expert,train,Germinal,193,4,True,1,certain,DIL,,42,oui
+Germinal_Xce57bc2b,expert,train,Germinal,743,3,False,0,,PAS_DE_DIL:DIRECT,MT15 MT16,83,oui
+Germinal_Xcf0f8465,expert,train,Germinal,80,3,True,2,certain,DIL,MT10,77,oui
+Germinal_Xd4c1cc5e,expert,train,Germinal,23,3,True,1,ambiguous,DIL_AMBIGUOUS,,42,oui
+Germinal_Xd82d3c69,expert,train,Germinal,94,3,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+Germinal_Xd92ca60d,expert,train,Germinal,555,2,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+Germinal_Xdbf97fd6,expert,train,Germinal,926,3,True,1,certain,DIL,,42,oui
+Germinal_Xe3242ad1,expert,train,Germinal,56,4,True,3,certain,DIL,G12 MT02,94,oui
+Germinal_Xe9f1a5de,expert,train,Germinal,208,4,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+Germinal_Xeecf5163,expert,train,Germinal,777,2,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+Germinal_Xf579daf1,expert,train,Germinal,194,3,True,2,certain,DIL,G04 G09 G12 G15 MT02 MT09,182,non
+Germinal_Xf979c5e3,expert,train,Germinal,919,5,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+Germinal_Xfe5d7fa8,expert,train,Germinal,589,5,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+Germinal_Xff40d142,expert,train,Germinal,116,2,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LAssommoir_X0461dbcd,expert,train,LAssommoir,,11,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LAssommoir_X047aa4e7,expert,train,LAssommoir,,7,True,1,ambiguous,DIL_AMBIGUOUS,BT0700,67,oui
+LAssommoir_X0aee55e2,expert,train,LAssommoir,872,10,True,6,certain,DIL,MT10,90,oui
+LAssommoir_X124e151f,expert,train,LAssommoir,228,4,True,3,certain,DIL,BT0302 G02 G12 G13 MT02 MT04 MT06 MT07,239,oui
+LAssommoir_X12caadc2,expert,train,LAssommoir,342,5,True,4,certain,DIL,BT0378 MT02 MT05 MT06 MT07,227,oui
+LAssommoir_X1619d6d7,expert,train,LAssommoir,,4,False,0,,PAS_DE_DIL:MIXTE,,47,oui
+LAssommoir_X17bee779,expert,train,LAssommoir,,3,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+LAssommoir_X1aa1775b,expert,train,LAssommoir,,12,True,4,certain,DIL,,53,oui
+LAssommoir_X1f26a13f,expert,train,LAssommoir,,15,True,12,certain,DIL,MT03 MT12,114,oui
+LAssommoir_X242952b8,expert,train,LAssommoir,,4,False,0,,PAS_DE_DIL:DIRECT,,64,oui
+LAssommoir_X26172b3f,expert,train,LAssommoir,,9,False,0,,PAS_DE_DIL:MIXTE,,47,oui
+LAssommoir_X2680031d,expert,train,LAssommoir,,7,True,2,certain,DIL,MT03,84,oui
+LAssommoir_X26ccc33d,expert,train,LAssommoir,,2,False,0,,PAS_DE_DIL:DIRECT,MT03,63,oui
+LAssommoir_X26f2881d,expert,train,LAssommoir,242,4,True,3,certain,DIL,BT0302 G02 G12 G13 MT02 MT04 MT06 MT07,256,oui
+LAssommoir_X280e83a8,expert,train,LAssommoir,,11,False,0,,PAS_DE_DIL:DIRECT,,51,oui
+LAssommoir_X2981d614,expert,train,LAssommoir,,6,False,0,,PAS_DE_DIL:DIRECT,,61,oui
+LAssommoir_X2a17277d,expert,train,LAssommoir,,2,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LAssommoir_X2ed8ad03,expert,train,LAssommoir,,6,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LAssommoir_X2f210585,expert,train,LAssommoir,205,3,True,1,certain,DIL,BT0302 MT02 MT04,146,oui
+LAssommoir_X2fe0d66e,expert,train,LAssommoir,,10,False,0,,PAS_DE_DIL:DIRECT,MT15,63,oui
+LAssommoir_X3031ff51,expert,train,LAssommoir,,8,True,7,certain,DIL,,69,oui
+LAssommoir_X3049863b,expert,train,LAssommoir,14,2,False,0,,PAS_DE_DIL:MIXTE,,47,oui
+LAssommoir_X309d645e,expert,train,LAssommoir,,2,False,0,,PAS_DE_DIL:DIRECT,MT15,58,oui
+LAssommoir_X322056fe,expert,train,LAssommoir,,5,False,0,,PAS_DE_DIL:DIRECT,MT15 MT17,83,oui
+LAssommoir_X3500d3b0,expert,train,LAssommoir,315,1,False,0,,PAS_DE_DIL:INDIRECT,,62,oui
+LAssommoir_X3d2a1447,expert,train,LAssommoir,,11,True,4,certain,DIL,MT01,79,oui
+LAssommoir_X41f93e6c,expert,train,LAssommoir,,3,False,0,,PAS_DE_DIL:DIRECT,MT03,60,oui
+LAssommoir_X42faf61c,expert,train,LAssommoir,24,3,False,0,,PAS_DE_DIL:DIRECT,MT02 MT10 MT15,122,oui
+LAssommoir_X42fe8231,expert,train,LAssommoir,185,3,True,2,certain,DIL,MT02,93,oui
+LAssommoir_X45707a7d,expert,train,LAssommoir,,5,False,0,,PAS_DE_DIL:DIRECT,MT15 MT16,85,oui
+LAssommoir_X47aef2e2,expert,train,LAssommoir,,9,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LAssommoir_X4c70bba4,expert,train,LAssommoir,148,3,True,2,certain,DIL,G01 G02 G03 G12 MT02 MT05 MT06 MT07,225,oui
+LAssommoir_X4fe37721,expert,train,LAssommoir,,3,False,0,,PAS_DE_DIL:DIRECT,MT15,59,oui
+LAssommoir_X51598ddc,expert,train,LAssommoir,,6,True,2,certain,DIL,,45,oui
+LAssommoir_X54dfb111,expert,train,LAssommoir,,14,False,0,,PAS_DE_DIL:DIRECT,MT03 MT15 MT18,104,oui
+LAssommoir_X55a54859,expert,train,LAssommoir,,4,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+LAssommoir_X55bf9ef2,expert,train,LAssommoir,,9,True,4,certain,DIL,,57,oui
+LAssommoir_X57b082ca,expert,train,LAssommoir,,16,True,3,ambiguous,DIL_AMBIGUOUS,G11,54,oui
+LAssommoir_X58cffb58,expert,train,LAssommoir,,3,False,0,,PAS_DE_DIL:MIXTE,,47,oui
+LAssommoir_X5a47f69a,expert,train,LAssommoir,357,3,True,2,certain,DIL,BT0378 G12 MT02,124,non
+LAssommoir_X609dbbf1,expert,train,LAssommoir,,5,True,3,certain,DIL,MT01 MT11 MT13,137,oui
+LAssommoir_X64d9517d,expert,train,LAssommoir,401,3,True,2,certain,DIL,G05 G06 G09 G12 G15 MT09 MT10,178,oui
+LAssommoir_X670c9ec0,expert,train,LAssommoir,,2,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+LAssommoir_X67c45a40,expert,train,LAssommoir,225,2,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LAssommoir_X6cec3ccf,expert,train,LAssommoir,171,4,True,3,certain,DIL,G04 G09 G11 G12 MT01 MT02,205,oui
+LAssommoir_X72036309,expert,train,LAssommoir,,5,True,2,certain,DIL,MT01,76,oui
+LAssommoir_X79668518,expert,train,LAssommoir,,5,True,4,certain,DIL,BT0700,83,oui
+LAssommoir_X819e572c,expert,train,LAssommoir,,11,True,5,certain,DIL,MT03,77,oui
+LAssommoir_X8857dc06,expert,train,LAssommoir,,4,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LAssommoir_X8abf4cab,expert,train,LAssommoir,408,2,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LAssommoir_X8b603465,expert,train,LAssommoir,,4,False,0,,PAS_DE_DIL:DIRECT,,51,oui
+LAssommoir_X8bdafe19,expert,train,LAssommoir,,8,True,1,certain,DIL,,42,oui
+LAssommoir_X8c834fde,expert,train,LAssommoir,227,4,False,0,,PAS_DE_DIL:DIRECT,MT02 MT09 MT15 MT17,155,oui
+LAssommoir_X8fcbe07b,expert,train,LAssommoir,,3,True,1,ambiguous,DIL_AMBIGUOUS,,45,oui
+LAssommoir_X962a773e,expert,train,LAssommoir,,1,False,0,,PAS_DE_DIL:DIRECT,MT15,60,oui
+LAssommoir_X968b0f0d,expert,train,LAssommoir,386,4,True,3,certain,DIL,BT0378 G05 G06 G09 G12 MT02,183,oui
+LAssommoir_X98691c0d,expert,train,LAssommoir,,8,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+LAssommoir_X9df9e6e4,expert,train,LAssommoir,,4,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LAssommoir_X9e942c57,expert,train,LAssommoir,,11,True,1,certain,DIL,MT01,74,oui
+LAssommoir_X9fc71a63,expert,train,LAssommoir,,5,True,3,certain,DIL,BT0700,78,oui
+LAssommoir_Xa39e60c3,expert,train,LAssommoir,,4,False,0,,PAS_DE_DIL:MIXTE,,47,oui
+LAssommoir_Xa7066887,expert,train,LAssommoir,,4,False,0,,PAS_DE_DIL:DIRECT,BT0700,66,oui
+LAssommoir_Xa89e7526,expert,train,LAssommoir,,1,False,0,,PAS_DE_DIL:DIRECT,MT03,66,oui
+LAssommoir_Xaf19d626,expert,train,LAssommoir,,6,False,0,,PAS_DE_DIL:MIXTE,,47,oui
+LAssommoir_Xb53686b7,expert,train,LAssommoir,191,4,True,2,certain,DIL,G08 G09 G16 MT10,113,oui
+LAssommoir_Xb6636c66,expert,train,LAssommoir,,3,False,0,,PAS_DE_DIL:DIRECT,,52,oui
+LAssommoir_Xbc82675c,expert,train,LAssommoir,,5,False,0,,PAS_DE_DIL:DIRECT,MT15 MT16 MT17,113,oui
+LAssommoir_Xbe3074aa,expert,train,LAssommoir,179,6,True,5,certain,DIL,BT0378 G02 G12 MT02 MT06 MT07,237,oui
+LAssommoir_Xbe5f7980,expert,train,LAssommoir,,5,True,1,certain,DIL,,46,oui
+LAssommoir_Xc45c3cef,expert,train,LAssommoir,,12,True,1,certain,DIL,BT0700,71,oui
+LAssommoir_Xccb030dc,expert,train,LAssommoir,9,3,True,2,ambiguous,DIL_AMBIGUOUS,G16 MT01,100,oui
+LAssommoir_Xd4efd16b,expert,train,LAssommoir,,9,True,4,certain,DIL,MT03 MT12,96,oui
+LAssommoir_Xd599f7c0,expert,train,LAssommoir,,1,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+LAssommoir_Xdff42b35,expert,train,LAssommoir,,6,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+LAssommoir_Xe1a308ab,expert,train,LAssommoir,,2,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+LAssommoir_Xe8d3eb7b,expert,train,LAssommoir,212,3,True,2,certain,DIL,BT0302 G12 G13 MT02 MT04 MT06 MT07,239,oui
+LAssommoir_Xe9e3876b,expert,train,LAssommoir,,5,False,0,,PAS_DE_DIL:INDIRECT,MT01,66,oui
+LAssommoir_Xecb52e18,expert,train,LAssommoir,,7,True,2,ambiguous,DIL_AMBIGUOUS,,42,oui
+LAssommoir_Xf0a8333c,expert,train,LAssommoir,,6,False,0,,PAS_DE_DIL:DIRECT,MT15 MT16 MT17,109,oui
+LAssommoir_Xf52101c8,expert,train,LAssommoir,303,3,True,1,certain,DIL,G02 G12 MT02 MT06 MT07,176,oui
+LAssommoir_Xf90f47e6,expert,train,LAssommoir,209,3,True,2,certain,DIL,G09 G13 G16 MT04,120,oui
+LAssommoir_Xfa84c495,expert,train,LAssommoir,12,2,False,0,,PAS_DE_DIL:DIRECT,MT02 MT15,95,oui
+LaBeteHumaine_X04380310,expert,train,LaBeteHumaine,262,3,True,1,certain,DIL,G13 G16 MT04 MT05,127,oui
+LaBeteHumaine_X057831d0,expert,train,LaBeteHumaine,378,9,True,3,certain,DIL,,72,oui
+LaBeteHumaine_X09c23ca8,expert,train,LaBeteHumaine,447,2,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_X0a737702,expert,train,LaBeteHumaine,393,3,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+LaBeteHumaine_X1421ba02,expert,train,LaBeteHumaine,205,3,False,0,,PAS_DE_DIL:MIXTE,,47,oui
+LaBeteHumaine_X1529bce7,expert,train,LaBeteHumaine,172,8,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_X16aab4fe,expert,train,LaBeteHumaine,234,2,True,1,certain,DIL,G03 G12 MT02 MT05,150,oui
+LaBeteHumaine_X1d85bceb,expert,train,LaBeteHumaine,338,5,True,2,ambiguous,DIL_AMBIGUOUS,G11 MT15,79,oui
+LaBeteHumaine_X2100f638,expert,train,LaBeteHumaine,269,4,True,2,certain,DIL,MT01 MT03 MT08,125,oui
+LaBeteHumaine_X2e99211f,expert,train,LaBeteHumaine,653,3,True,2,certain,DIL,,68,oui
+LaBeteHumaine_X3759301b,expert,train,LaBeteHumaine,224,10,True,3,certain,DIL,MT03,77,oui
+LaBeteHumaine_X38f424da,expert,train,LaBeteHumaine,620,1,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_X3b533d88,expert,train,LaBeteHumaine,606,7,True,4,certain,DIL,BT0700,70,oui
+LaBeteHumaine_X3ea0574b,expert,train,LaBeteHumaine,583,3,True,2,certain,DIL,BT0700 MT01 MT11,141,oui
+LaBeteHumaine_X4090f7b1,expert,train,LaBeteHumaine,734,11,True,1,certain,DIL,,42,oui
+LaBeteHumaine_X4473f4fd,expert,train,LaBeteHumaine,385,2,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_X466469e6,expert,train,LaBeteHumaine,620,5,True,3,certain,DIL,BT0700,69,oui
+LaBeteHumaine_X4678194f,expert,train,LaBeteHumaine,114,4,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_X487e0fb9,expert,train,LaBeteHumaine,566,3,True,2,certain,DIL,,45,oui
+LaBeteHumaine_X4bed0bba,expert,train,LaBeteHumaine,35,4,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_X4c80ed63,expert,train,LaBeteHumaine,110-111,4,True,2,certain,DIL,G05 G09,86,oui
+LaBeteHumaine_X4f82c1cf,expert,train,LaBeteHumaine,280,8,True,8,certain,DIL,BT0700 MT03 MT12,137,oui
+LaBeteHumaine_X59cd6b74,expert,train,LaBeteHumaine,278,5,True,1,certain,DIL,MT03,67,oui
+LaBeteHumaine_X6120e55c,expert,train,LaBeteHumaine,614,2,True,1,certain,DIL,MT05,69,oui
+LaBeteHumaine_X61b09692,expert,train,LaBeteHumaine,384,5,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_X62b76712,expert,train,LaBeteHumaine,192,2,False,0,,PAS_DE_DIL:MIXTE,,47,oui
+LaBeteHumaine_X64b719f2,expert,train,LaBeteHumaine,137,1,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+LaBeteHumaine_X665aeb7a,expert,train,LaBeteHumaine,140,1,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+LaBeteHumaine_X685c7d04,expert,train,LaBeteHumaine,723,2,True,1,ambiguous,DIL_AMBIGUOUS,,45,oui
+LaBeteHumaine_X6d139997,expert,train,LaBeteHumaine,405,2,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+LaBeteHumaine_X6ecdad80,expert,train,LaBeteHumaine,406,4,True,1,certain,DIL,G13 G15 MT04 MT09,126,oui
+LaBeteHumaine_X73a94eae,expert,train,LaBeteHumaine,386,4,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_X7a504b5d,expert,train,LaBeteHumaine,154,5,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_X7d9b2643,expert,train,LaBeteHumaine,568,2,True,1,certain,DIL,G09 G16,79,oui
+LaBeteHumaine_X7f6296cc,expert,train,LaBeteHumaine,16,3,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_X84f51d0f,expert,train,LaBeteHumaine,559,3,True,2,certain,DIL,BT0700 G06 G09,107,oui
+LaBeteHumaine_X86cd4426,expert,train,LaBeteHumaine,500,6,True,1,certain,DIL,,45,oui
+LaBeteHumaine_X87eaa1db,expert,train,LaBeteHumaine,216,7,True,2,certain,DIL,G11 MT01 MT03 MT08,148,oui
+LaBeteHumaine_X8d1216ad,expert,train,LaBeteHumaine,162,3,False,0,,PAS_DE_DIL:DIRECT,MT03 MT15 MT17 MT18,133,oui
+LaBeteHumaine_X8d90a029,expert,train,LaBeteHumaine,551,12,True,2,certain,DIL,MT01 MT03 MT08,132,oui
+LaBeteHumaine_X8e5f3352,expert,train,LaBeteHumaine,69,3,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_X8f7fa54e,expert,train,LaBeteHumaine,586,5,True,1,certain,DIL,,45,oui
+LaBeteHumaine_X90e03e43,expert,train,LaBeteHumaine,142,7,False,0,,PAS_DE_DIL:DIRECT,MT03 MT15 MT17 MT18,132,oui
+LaBeteHumaine_X9160a83c,expert,train,LaBeteHumaine,540-541,3,True,2,certain,DIL,G07 G09,76,non
+LaBeteHumaine_X92e8e2ca,expert,train,LaBeteHumaine,70,3,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_X93527ef0,expert,train,LaBeteHumaine,65,11,False,0,,PAS_DE_DIL:MIXTE,,47,oui
+LaBeteHumaine_X948ac2da,expert,train,LaBeteHumaine,654,3,True,2,certain,DIL,G08 G09 G13 G16 MT04,128,oui
+LaBeteHumaine_X948ef1c2,expert,train,LaBeteHumaine,59,10,True,3,ambiguous,DIL_AMBIGUOUS,MT01,73,oui
+LaBeteHumaine_X992c3b7e,expert,train,LaBeteHumaine,412,1,False,0,,PAS_DE_DIL:INDIRECT,,57,oui
+LaBeteHumaine_X9b94be74,expert,train,LaBeteHumaine,423,5,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_X9e514dbd,expert,train,LaBeteHumaine,218,6,True,2,certain,DIL,MT01 MT03 MT08,137,oui
+LaBeteHumaine_X9ee38bd3,expert,train,LaBeteHumaine,557,2,True,1,certain,DIL,G03 G15 MT05 MT09,125,oui
+LaBeteHumaine_Xa32eed54,expert,train,LaBeteHumaine,663,3,True,2,certain,DIL,G08 G09 G16,87,oui
+LaBeteHumaine_Xa46adb0f,expert,train,LaBeteHumaine,110,2,True,1,certain,DIL,G15 MT09,94,oui
+LaBeteHumaine_Xa61324f2,expert,train,LaBeteHumaine,489,2,True,1,certain,DIL,G07 G08 G13 MT04,113,oui
+LaBeteHumaine_Xaa826127,expert,train,LaBeteHumaine,141,9,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_Xad06f74d,expert,train,LaBeteHumaine,239,1,False,0,,PAS_DE_DIL:MIXTE,,47,oui
+LaBeteHumaine_Xb0a87623,expert,train,LaBeteHumaine,539,2,True,1,certain,DIL,G08 G09 G16,86,oui
+LaBeteHumaine_Xb69641d3,expert,train,LaBeteHumaine,8,7,False,0,,PAS_DE_DIL:DIRECT,MT15,94,oui
+LaBeteHumaine_Xb72a4707,expert,train,LaBeteHumaine,240,2,False,0,,PAS_DE_DIL:DIRECT,MT03,66,oui
+LaBeteHumaine_Xb972b4ec,expert,train,LaBeteHumaine,382,9,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_Xb9a35857,expert,train,LaBeteHumaine,85,2,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_Xbaa391bc,expert,train,LaBeteHumaine,438,6,False,0,,PAS_DE_DIL:MIXTE,,47,oui
+LaBeteHumaine_Xc005575c,expert,train,LaBeteHumaine,185,3,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_Xc2202c0f,expert,train,LaBeteHumaine,532,1,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_Xc340d1e9,expert,train,LaBeteHumaine,726,8,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_Xc7ba0dc0,expert,train,LaBeteHumaine,131,2,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_Xc7e73098,expert,train,LaBeteHumaine,460,1,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+LaBeteHumaine_Xc9d3b535,expert,train,LaBeteHumaine,397,3,True,2,ambiguous,DIL_AMBIGUOUS,G11 MT01 MT15,106,oui
+LaBeteHumaine_Xcbcb69da,expert,train,LaBeteHumaine,624,3,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_Xcf474113,expert,train,LaBeteHumaine,672,4,True,1,certain,DIL,BT0700,74,oui
+LaBeteHumaine_Xcf4d5ba9,expert,train,LaBeteHumaine,121,9,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_Xd0e8dc9c,expert,train,LaBeteHumaine,549,4,True,3,certain,DIL,G06 G07 G14 MT14,118,oui
+LaBeteHumaine_Xd24e9ed5,expert,train,LaBeteHumaine,25,2,True,2,certain,DIL,G11 G12 MT02 MT15,163,oui
+LaBeteHumaine_Xd7550220,expert,train,LaBeteHumaine,337,4,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_Xdafaecbd,expert,train,LaBeteHumaine,596,9,True,5,certain,DIL,MT01 MT03 MT08 MT11 MT12 MT13,219,oui
+LaBeteHumaine_Xdd18a515,expert,train,LaBeteHumaine,703,5,True,2,certain,DIL,,46,oui
+LaBeteHumaine_Xe17e3557,expert,train,LaBeteHumaine,642,3,False,0,,PAS_DE_DIL:NARRATION,,49,oui
+LaBeteHumaine_Xe9e50e3b,expert,train,LaBeteHumaine,590,2,False,0,,PAS_DE_DIL:DIRECT,MT15,59,oui
+LaBeteHumaine_Xec4331c3,expert,train,LaBeteHumaine,111,2,True,1,certain,DIL,G05 G06,85,oui
+LaBeteHumaine_Xf57c2b5d,expert,train,LaBeteHumaine,167,3,False,0,,PAS_DE_DIL:DIRECT,,40,oui
+LaBeteHumaine_Xf7ca707f,expert,train,LaBeteHumaine,192,4,False,0,,PAS_DE_DIL:DIRECT,MT07,68,oui
+LaBeteHumaine_Xf85cbc47,expert,train,LaBeteHumaine,663,6,True,3,certain,DIL,G04 G15 MT01 MT09 MT13,167,oui
+LaBeteHumaine_Xfc800a78,expert,train,LaBeteHumaine,188,6,True,3,certain,DIL,MT03,93,oui

@@ -1,0 +1,101 @@
+{
+ "id": "G-0004",
+ "legacy_number": "036",
+ "legacy_header": "CoT- exemple 036 (Germinal, p. 315)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "315",
+ "source_reference": "P.315",
+ "paragraph_id": "Germinal_Xcee16703",
+ "text": "Une honte secrète, un chagrin caché le rongèrent dès lors : il ne savait rien, il n’osait causer de ces choses qui le passionnaient, l’égalité de tous les hommes, l’équité qui voulait un partage eux des biens de la terre.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "il ne savait rien",
+  "end": "de la terre"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 59,
+   "text": "Une honte secrète, un chagrin caché le rongèrent dès lors :",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 60,
+   "char_end": 221,
+   "text": "il ne savait rien, il n’osait causer de ces choses qui le passionnaient, l’égalité de tous les hommes, l’équité qui voulait un partage eux des biens de la terre.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Étienne",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Colon",
+   "form": ":",
+   "char_start": 58
+  },
+  {
+   "unit": 1,
+   "type": "FamiliarLexicon",
+   "form": "causer de",
+   "char_start": 90
+  }
+ ],
+ "mark_types_shown": [
+  "Imperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbal : imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du personnage (Etienne)",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Personnification",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe ou un état affectif est suivi des deux points, puis d’un propos sans guillemets ni tirets, à la 3e personne et à l’imparfait, alors le passage peut exprimer la pensée du personnage"
+  },
+  {
+   "id": "R2",
+   "text": "Si un démonstratif de proximité « ces choses » renvoie à des réalités que le personnage connaît et que le narrateur n’a pas présentées, alors il signale le point de vue du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si un vocabulaire familier « causer » et des idées présentées comme des évidences apparaissent dans un passage au passé, alors ils font entendre la voix du personnage"
+  },
+  {
+   "id": "R4",
+   "text": "Si des propositions sont juxtaposées sans connecteur, alors le passage imite le mouvement de la pensée et non d’un récit construit."
+  }
+ ],
+ "reasoning": [],
+ "expert_answer": null,
+ "conversion_notes": [
+  "pas de réponse dans le document : certitude DIL (certain) par défaut",
+  "pas de raisonnement dans le document"
+ ]
+}

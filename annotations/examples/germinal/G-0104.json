@@ -1,0 +1,76 @@
+{
+ "id": "G-0104",
+ "legacy_number": "413",
+ "legacy_header": "CoT- exemple 413 (Germinal, p.293)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "293",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X3de8df45",
+ "text": "– Faut aller au Volcan ! dit tout d’un coup Levaque, qui s’allumait.",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 24,
+   "text": "– Faut aller au Volcan !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 25,
+   "char_end": 68,
+   "text": "dit tout d’un coup Levaque, qui s’allumait.",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Exclamation",
+   "form": "Faut aller au Volcan !",
+   "char_start": 2
+  },
+  {
+   "unit": 1,
+   "type": "Incise",
+   "form": "dit tout d’un coup Levaque",
+   "char_start": 25
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage et voix du narrateur nettement séparées par l’incise",
+  "oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une incise de verbe de parole est séparée de la parole par la ponctuation, alors les deux voix ne se superposent pas."
+  },
+  {
+   "id": "R3",
+   "text": "Si une tournure orale (« Faut » sans « il ») figure dans une réplique à tiret, alors elle est attribuée au locuteur et ne signale pas un DIL."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique de Levaque.",
+  "« Faut aller » : l’effacement du « il » et le présent sont ceux de la parole prononcée.",
+  "« dit tout d’un coup Levaque » : l’incise au passé simple est le segment du narrateur, prolongé par la relative « qui s’allumait ».",
+  "Au DIL, la phrase serait transposée à l’imparfait, sans tiret ni incise : « il fallait aller au Volcan » ; le texte n’a pas cette transposition."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, le présent, l’exclamation et l’incise.",
+ "conversion_notes": []
+}

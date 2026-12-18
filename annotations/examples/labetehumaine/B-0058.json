@@ -1,0 +1,71 @@
+{
+ "id": "B-0058",
+ "legacy_number": "261",
+ "legacy_header": "CoT- exemple 261 (La Bête humaine, p.624)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "624",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xcbcb69da",
+ "text": "Ses yeux s’élargissaient, un tic nerveux tirait ses lèvres ; et il se tut, et ils continuèrent à se regarder, toute une grande minute. Puis, s’arrachant aux visions abominables qui s’évoquaient entre eux, il reprit à demi-voix :",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 60,
+   "text": "Ses yeux s’élargissaient, un tic nerveux tirait ses lèvres ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 61,
+   "char_end": 134,
+   "text": "et il se tut, et ils continuèrent à se regarder, toute une grande minute.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 135,
+   "char_end": 228,
+   "text": "Puis, s’arrachant aux visions abominables qui s’évoquaient entre eux, il reprit à demi-voix :",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "description extérieure des signes de l’émotion",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si l’état intérieur du personnage est décrit par ses signes physiques (yeux, tic, silence), alors c’est le narrateur qui l’observe."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe de parole suivi des deux-points annonce une réplique à venir, alors le paragraphe ne rapporte pas lui-même de propos."
+  }
+ ],
+ "reasoning": [
+  "« Ses yeux s’élargissaient, un tic nerveux tirait ses lèvres » : l’imparfait de description montre le trouble de Roubaud de l’extérieur.",
+  "« il se tut » : le passé simple marque l’arrêt de la parole ; aucun propos n’est rapporté.",
+  "« visions abominables » : l’adjectif est évaluatif, mais il est pris en charge par le narrateur, sans exclamation ni tournure orale.",
+  "« il reprit à demi-voix : » : les deux-points annoncent une réplique au tiret dans le paragraphe suivant."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, qui décrit le silence et les gestes des personnages entre deux répliques.",
+ "conversion_notes": []
+}

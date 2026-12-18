@@ -1,0 +1,126 @@
+{
+ "id": "G-0052",
+ "legacy_number": "257",
+ "legacy_header": "CoT- exemple 257 (Germinal, p.522)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "522",
+ "source_reference": "",
+ "paragraph_id": "Germinal_Xa112722b",
+ "text": "Deux fois, il avait failli culbuter. Ses pieds glissaient sur le bois humide. Au moins, s’il avait eu une chandelle comme l’enfant ; mais il se cognait à chaque minute, il n’était guidé que par la lueur vague, fuyant sous lui. C’était bien la vingtième échelle déjà, et la descente continuait. Alors, il les compta : vingt et une, vingt-deux, vingt-trois, et il s’enfonçait toujours. Une cuisson ardente lui enflait la tête, il croyait tomber dans une fournaise. Enfin, il arriva à un accrochage, et il aperçut la chandelle qui filait au fond d’une galerie. Trente échelles, cela faisait deux cent dix mètres environ.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Au moins, s’il avait eu",
+  "end": "la descente continuait"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 36,
+   "text": "Deux fois, il avait failli culbuter.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 37,
+   "char_end": 77,
+   "text": "Ses pieds glissaient sur le bois humide.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 78,
+   "char_end": 132,
+   "text": "Au moins, s’il avait eu une chandelle comme l’enfant ;",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 133,
+   "char_end": 226,
+   "text": "mais il se cognait à chaque minute, il n’était guidé que par la lueur vague, fuyant sous lui.",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 227,
+   "char_end": 293,
+   "text": "C’était bien la vingtième échelle déjà, et la descente continuait.",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 294,
+   "char_end": 316,
+   "text": "Alors, il les compta :",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 317,
+   "char_end": 383,
+   "text": "vingt et une, vingt-deux, vingt-trois, et il s’enfonçait toujours.",
+   "label": null
+  },
+  {
+   "n": 7,
+   "char_start": 384,
+   "char_end": 462,
+   "text": "Une cuisson ardente lui enflait la tête, il croyait tomber dans une fournaise.",
+   "label": null
+  },
+  {
+   "n": 8,
+   "char_start": 463,
+   "char_end": 557,
+   "text": "Enfin, il arriva à un accrochage, et il aperçut la chandelle qui filait au fond d’une galerie.",
+   "label": null
+  },
+  {
+   "n": 9,
+   "char_start": 558,
+   "char_end": 617,
+   "text": "Trente échelles, cela faisait deux cent dix mètres environ.",
+   "label": null
+  }
+ ],
+ "speaker": "Étienne",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Étienne)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "tonalité pathétique : l’angoisse de la descente dans le noir",
+  "rythme haletant de la pensée qui compte"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un récit de sensations est suivi, sans verbe introducteur, ni guillemets, ni tirets, d’un regret hypothétique en « si » laissé en suspens, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si des adverbes comme « bien » et « déjà » accompagnent un constat à l’imparfait, alors ils font entendre l’évaluation du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si le passé simple d’action revient, alors le DIL s’arrête et le récit reprend."
+  }
+ ],
+ "reasoning": [
+  "« il avait failli culbuter » : le narrateur décrit les difficultés physiques d’Étienne ; cette partie relève du récit.",
+  "« Au moins, s’il avait eu une chandelle » : l’hypothèse sans principale exprime le regret du personnage, comme une exclamation intérieure ; c’est le début du DIL.",
+  "« mais il se cognait à chaque minute » : le connecteur oppose ce souhait à la réalité vécue par Étienne.",
+  "« C’était bien la vingtième échelle déjà » : « bien » et « déjà » font entendre l’inquiétude d’Étienne, qui mesure la profondeur.",
+  "« Alors, il les compta » : le passé simple reprend le récit, même si le décompte qui suit et le calcul final (« Trente échelles, cela faisait deux cent dix mètres environ ») prolongent la conscience du personnage."
+ ],
+ "expert_answer": "DIL de « Au moins, s’il avait eu » à « la descente continuait ». On entend le regret et l’angoisse d’Étienne, qui descend sans lumière à la poursuite de Jeanlin, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

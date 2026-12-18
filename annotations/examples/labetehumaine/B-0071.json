@@ -1,0 +1,91 @@
+{
+ "id": "B-0071",
+ "legacy_number": "303",
+ "legacy_header": "CoT- exemple 303 (La Bête humaine, p.264)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "264",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xda46a14d",
+ "text": "Jusque-là, le secrétaire général avait attendu, pour lui donner connaissance de la preuve écrite qu’il possédait ; et, maintenant que sa conviction était faite, il se hâtait moins encore d’établir la vérité. À quoi bon ruiner la piste fausse de l’instruction, si la vraie piste devait conduire à des embarras plus grands ? Tout cela était à examiner d’abord.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "À quoi bon ruiner",
+  "end": "à examiner d’abord"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 114,
+   "text": "Jusque-là, le secrétaire général avait attendu, pour lui donner connaissance de la preuve écrite qu’il possédait ;",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 115,
+   "char_end": 207,
+   "text": "et, maintenant que sa conviction était faite, il se hâtait moins encore d’établir la vérité.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 208,
+   "char_end": 322,
+   "text": "À quoi bon ruiner la piste fausse de l’instruction, si la vraie piste devait conduire à des embarras plus grands ?",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 323,
+   "char_end": 358,
+   "text": "Tout cela était à examiner d’abord.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 2,
+   "type": "Question",
+   "form": "À quoi bon ruiner la piste fausse de l’instruction",
+   "char_start": 208
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (le secrétaire général)"
+ ],
+ "effects": [
+  "question rhétorique",
+  "superposition des voix",
+  "tonalité cynique : la vérité sacrifiée à la prudence politique"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un récit qui décrit la position d’un personnage est suivi, sans verbe introducteur, d’une question aux temps et aux personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une question n’attend pas de réponse d’un interlocuteur, alors elle exprime la délibération intérieure du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si un personnage préfère une fausse piste à une vérité gênante, alors le passage peut produire une tonalité cynique."
+  }
+ ],
+ "reasoning": [
+  "« avait attendu » : le narrateur expose la conduite du secrétaire général au plus-que-parfait ; cette phrase relève du récit.",
+  "« maintenant » : le déictique associé à l’imparfait annonce déjà le moment de la réflexion du personnage.",
+  "« À quoi bon ruiner la piste fausse de l’instruction » : la question, sans « il se demanda si », n’est pas celle du narrateur mais celle du fonctionnaire qui pèse le pour et le contre ; c’est le début du DIL.",
+  "« devait » : l’imparfait transpose le présent de la pensée « si la vraie piste doit conduire… ».",
+  "« Tout cela était à examiner d’abord » : la conclusion prolonge la délibération sans verbe introducteur ; le DIL s’arrête avec le paragraphe."
+ ],
+ "expert_answer": "DIL de « À quoi bon ruiner » à « à examiner d’abord ». On entend la délibération prudente du secrétaire général, qui hésite à ruiner la fausse piste, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

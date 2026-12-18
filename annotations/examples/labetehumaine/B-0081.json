@@ -1,0 +1,65 @@
+{
+ "id": "B-0081",
+ "legacy_number": "323",
+ "legacy_header": "CoT- exemple 323 (La Bête humaine, p.405)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "405",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X6d139997",
+ "text": "Phasie, à la vue de son grand garçon, comme elle le nommait, s’était péniblement mise sur son séant, et elle le regardait, elle l’écoutait parler, ranimée, heureuse. Quand il se fut approché de son lit :",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 165,
+   "text": "Phasie, à la vue de son grand garçon, comme elle le nommait, s’était péniblement mise sur son séant, et elle le regardait, elle l’écoutait parler, ranimée, heureuse.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 166,
+   "char_end": 203,
+   "text": "Quand il se fut approché de son lit :",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "tendresse de la vieille femme, décrite de l’extérieur",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une expression du personnage est signalée par une relative comme « comme elle le nommait », alors elle est citée par le narrateur, qui en indique la source, et ne forme pas un DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le passage reste aux temps du récit, avec des attitudes décrites de l’extérieur, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si une subordonnée temporelle suivie des deux-points annonce une réplique citée ensuite, alors elle introduit un discours direct."
+  }
+ ],
+ "reasoning": [
+  "« comme elle le nommait » : la relative attribue explicitement l’expression « son grand garçon » à Phasie ; le narrateur la cite à distance.",
+  "« s’était péniblement mise sur son séant » : le plus-que-parfait et l’adverbe décrivent le geste de l’extérieur.",
+  "« ranimée, heureuse » : les adjectifs résument l’état de Phasie, sans formuler sa pensée.",
+  "« Quand il se fut approché de son lit : » : la subordonnée et les deux-points annoncent la réplique, citée hors du paragraphe.",
+  "Aucune interrogation, exclamation ni interjection n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur, qui annonce par les deux-points une réplique au discours direct.",
+ "conversion_notes": []
+}

@@ -1,0 +1,79 @@
+{
+ "id": "B-0063",
+ "legacy_number": "286",
+ "legacy_header": "CoT- exemple 286 (La Bête humaine, p.731)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "731",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X68cf6a64",
+ "text": "Un instant, Jacques songea que, s’il pouvait se relever, il fermerait le régulateur, appellerait au secours, pour qu’on le débarrassât de ce fou furieux, enragé d’ivresse et de jalousie. Il s’affaiblissait, plus petit, désespérait de trouver maintenant la force de le précipiter, vaincu déjà, sentant passer dans ses cheveux la terreur de la chute. Comme il faisait un suprême effort, la main tâtonnante, l’autre comprit, se raidit sur les reins, le souleva ainsi qu’un enfant.",
+ "verdict": "NO_FID",
+ "non_fid_type": "INDIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 186,
+   "text": "Un instant, Jacques songea que, s’il pouvait se relever, il fermerait le régulateur, appellerait au secours, pour qu’on le débarrassât de ce fou furieux, enragé d’ivresse et de jalousie.",
+   "label": "INDIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 187,
+   "char_end": 348,
+   "text": "Il s’affaiblissait, plus petit, désespérait de trouver maintenant la force de le précipiter, vaincu déjà, sentant passer dans ses cheveux la terreur de la chute.",
+   "label": "INDIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 349,
+   "char_end": 477,
+   "text": "Comme il faisait un suprême effort, la main tâtonnante, l’autre comprit, se raidit sur les reins, le souleva ainsi qu’un enfant.",
+   "label": "INDIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "AttitudeVerb",
+   "form": "désespérait de trouver",
+   "char_start": 219
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "tonalité tragique du combat",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une pensée est introduite par un verbe de pensée suivi de « que », avec des conditionnels accordés au verbe introducteur, alors il s’agit du discours indirect et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un déictique comme « maintenant » est pris dans un complément infinitif d’un verbe du récit, alors il ne fait pas entendre une voix distincte de celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le passage reste aux temps du récit, sans question, exclamation ni interjection, alors il n’y a pas de superposition des voix."
+  }
+ ],
+ "reasoning": [
+  "« songea que » : le verbe de pensée et la conjonction subordonnent le projet de Jacques ; c’est du discours indirect.",
+  "« fermerait », « appellerait » : les conditionnels sont des futurs dans le passé qui dépendent de « songea ».",
+  "« ce fou furieux » : la désignation peut refléter le regard de Jacques, mais elle reste dans la subordonnée.",
+  "« désespérait de trouver maintenant » : « maintenant » est intégré au complément d’un verbe d’attitude décrit par le narrateur ; il ne forme pas une phrase autonome.",
+  "« comprit », « souleva » : le passé simple ramène au récit d’action, vu de l’extérieur."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours indirect (« songea que ») suivi de récit, pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}

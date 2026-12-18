@@ -1,0 +1,72 @@
+{
+ "id": "B-0017",
+ "legacy_number": "063",
+ "legacy_header": "CoT- exemple 063 (La bête humaine, p. 412)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "412",
+ "source_reference": "p 412",
+ "paragraph_id": "LaBeteHumaine_X992c3b7e",
+ "text": "Flore se fâchait, disait que c’était du pain pour sa mère malade.",
+ "verdict": "NO_FID",
+ "non_fid_type": "INDIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 65,
+   "text": "Flore se fâchait, disait que c’était du pain pour sa mère malade.",
+   "label": "INDIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "SubordinatingSpeechVerb",
+   "form": "disait",
+   "char_start": 18
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "Pas d’effet de superposition des voix",
+  "Deux voix bien distinctes"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole introduit les propos par une subordonnée en « que », alors il s’agit de discours indirect et non de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les temps et les personnes sont transposés dans une syntaxe de subordination, alors il n’y a pas de superposition des voix."
+  },
+  {
+   "id": "R3",
+   "text": "Si le responsable de l’énoncé est désigné par son nom et si un verbe comme « se fâchait » qualifie, alors le narrateur décrit l’acte de parole de l’extérieur."
+  },
+  {
+   "id": "R4",
+   "text": "Si le présentatif « c’était » est introduit par « que » et dépend du verbe de parole, alors il n’a pas la valeur d’une assertion autonome du personnage."
+  },
+  {
+   "id": "R5",
+   "text": "Si le passage ne contient pas de ponctuations expressives après le verbe introducteur, alors il n’y a pas de DIL."
+  }
+ ],
+ "reasoning": [
+  "« Flore se fâchait, disait » : le narrateur nomme la locutrice et décrit sa colère. Le verbe « disait » est le verbe introducteur.",
+  "« que c’était du pain pour sa mère malade » : la conjonction « que » subordonne les propos. L’imparfait s’accorde avec « disait » et « sa » désigne Flore de l’extérieur.",
+  "« c’était », le présentatif ressemble à celui des exemples de DIL, mais ici il est subordonné par « que ». il dépend du verbe de parole.",
+  "Au DD, on aurait « c’est du pain pour ma mère malade ! » la phrase serait indépendante, à la 1ere personne, avec peut-être une exclamation. Le texte ne contient aucune de ces marques.",
+  "C’est donc le narrateur qui rapporte la justification"
+ ],
+ "expert_answer": "pas de DIL. Le passage est un discours indirect, pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}

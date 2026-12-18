@@ -1,0 +1,100 @@
+{
+ "id": "A-0078",
+ "legacy_number": "337",
+ "legacy_header": "CoT- exemple 337 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X9d3ec86b",
+ "text": "Dans le quartier, la nouvelle boutique produisit une grosse émotion. On accusa les Coupeau d’aller trop vite et de faire des embarras. Ils avaient, en effet, dépensé les cinq cents francs des Goujet en installation, sans garder même de quoi vivre une quinzaine, comme ils se l’étaient promis. Le matin où Gervaise enleva ses volets pour la première fois, elle avait juste six francs dans son porte-monnaie. Mais elle n’était pas en peine, les pratiques arrivaient, ses affaires s’annonçaient très bien. Huit jours plus tard, le samedi, avant de se coucher, elle resta deux heures à calculer, sur un bout de papier ; et elle réveilla Coupeau, la mine luisante, pour lui dire qu’il y avait des mille et des cents à gagner, si l’on était raisonnable.",
+ "verdict": "NO_FID",
+ "non_fid_type": "MIXED",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 68,
+   "text": "Dans le quartier, la nouvelle boutique produisit une grosse émotion.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 69,
+   "char_end": 134,
+   "text": "On accusa les Coupeau d’aller trop vite et de faire des embarras.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 135,
+   "char_end": 292,
+   "text": "Ils avaient, en effet, dépensé les cinq cents francs des Goujet en installation, sans garder même de quoi vivre une quinzaine, comme ils se l’étaient promis.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 293,
+   "char_end": 406,
+   "text": "Le matin où Gervaise enleva ses volets pour la première fois, elle avait juste six francs dans son porte-monnaie.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 407,
+   "char_end": 502,
+   "text": "Mais elle n’était pas en peine, les pratiques arrivaient, ses affaires s’annonçaient très bien.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 503,
+   "char_end": 615,
+   "text": "Huit jours plus tard, le samedi, avant de se coucher, elle resta deux heures à calculer, sur un bout de papier ;",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 616,
+   "char_end": 747,
+   "text": "et elle réveilla Coupeau, la mine luisante, pour lui dire qu’il y avait des mille et des cents à gagner, si l’on était raisonnable.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "discours narrativisé et discours indirect",
+  "couleur populaire du lexique, sans superposition nette des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole résume des propos par un infinitif (« accusa … d’aller »), alors il s’agit d’un discours narrativisé et non de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un verbe de parole introduit les propos par « que », alors il s’agit de discours indirect."
+  },
+  {
+   "id": "R3",
+   "text": "Si un lexique familier est intégré à une phrase narrative ou subordonnée, sans exclamation ni question, alors il ne suffit pas à faire entendre une seconde voix."
+  }
+ ],
+ "reasoning": [
+  "« On accusa les Coupeau d’aller trop vite » : les reproches du quartier sont résumés par un verbe et un infinitif ; « faire des embarras » colore le résumé sans créer de DIL.",
+  "« en effet » : le connecteur du narrateur confirme et chiffre les faits.",
+  "« Mais elle n’était pas en peine » : la phrase peut refléter la confiance de Gervaise, mais sans exclamation ni marque d’oralité, elle reste du récit.",
+  "« pour lui dire qu’il y avait des mille et des cents à gagner » : « dire que » subordonne les propos ; c’est du discours indirect, malgré la locution populaire.",
+  "« si l’on était raisonnable » : la conditionnelle reste dépendante de la complétive."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, avec un discours narrativisé et un discours indirect (« pour lui dire qu’il y avait »), pris en charge par le narrateur.",
+ "conversion_notes": []
+}

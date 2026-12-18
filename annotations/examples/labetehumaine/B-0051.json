@@ -1,0 +1,98 @@
+{
+ "id": "B-0051",
+ "legacy_number": "235",
+ "legacy_header": "CoT- exemple 235 (La Bête humaine, p.237)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "237",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xa11da810",
+ "text": "Cette fois, Cabuche commença à jurer. À la fin, on l’embêtait, avec ces histoires. Puisque ce n’était pas lui, il voulait partir. Et, sous le flot de sang qui lui montait au crâne, il tapa des poings, il devint si terrible, que les gendarmes, rappelés, l’emmenèrent. Mais, en face de cette violence, de ce saut de la bête attaquée qui se jette en avant, M. Denizet triomphait. Maintenant, sa conviction était faite, et il le laissa voir.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "À la fin, on l’embêtait",
+  "end": "il voulait partir"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 37,
+   "text": "Cette fois, Cabuche commença à jurer.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 38,
+   "char_end": 82,
+   "text": "À la fin, on l’embêtait, avec ces histoires.",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 83,
+   "char_end": 129,
+   "text": "Puisque ce n’était pas lui, il voulait partir.",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 130,
+   "char_end": 266,
+   "text": "Et, sous le flot de sang qui lui montait au crâne, il tapa des poings, il devint si terrible, que les gendarmes, rappelés, l’emmenèrent.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 267,
+   "char_end": 376,
+   "text": "Mais, en face de cette violence, de ce saut de la bête attaquée qui se jette en avant, M. Denizet triomphait.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 377,
+   "char_end": 437,
+   "text": "Maintenant, sa conviction était faite, et il le laissa voir.",
+   "label": null
+  }
+ ],
+ "speaker": "Cabuche",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Cabuche)"
+ ],
+ "effects": [
+  "oralité",
+  "colère du personnage",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole résume une réaction et si des phrases non subordonnées la développent aux temps et aux personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le lexique est familier et le démonstratif méprisant, alors la voix du personnage se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le passé simple reprend le récit des gestes, alors le DIL s’arrête."
+  }
+ ],
+ "reasoning": [
+  "« Cabuche commença à jurer » : le verbe annonce un acte de parole, que la suite développe ; cette phrase relève du récit.",
+  "« À la fin, on l’embêtait » : la locution d’exaspération et le verbe familier font entendre Cabuche ; c’est le début du DIL.",
+  "« Puisque ce n’était pas lui » : le connecteur reprend l’argument du suspect ; au discours direct, on aurait « puisque ce n’est pas moi, je veux partir ».",
+  "« il tapa des poings » : le passé simple ramène au récit ; le DIL s’arrête à « il voulait partir ».",
+  "« Maintenant, sa conviction était faite » : le déictique fait affleurer la pensée de M. Denizet, mais « et il le laissa voir » la reprend aussitôt au compte du narrateur."
+ ],
+ "expert_answer": "DIL de « À la fin, on l’embêtait » à « il voulait partir ». On entend l’exaspération de Cabuche, qui proteste de son innocence, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

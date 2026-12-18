@@ -1,0 +1,107 @@
+{
+ "id": "A-0013",
+ "legacy_number": "017",
+ "legacy_header": "CoT- exemple 017 (L’Assommoir, p.297)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "297",
+ "source_reference": "P.297",
+ "paragraph_id": "LAssommoir_Xdcf50568",
+ "text": "Elle parlait de sa petite, âgée de deux ans, une enfant nommée Eulalie, qui avait déjà de la raison comme une femme. On pouvait la laisser seule ; elle ne pleurait jamais, elle ne jouait pas avec les allumettes.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "On pouvait",
+  "end": "les allumettes"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 116,
+   "text": "Elle parlait de sa petite, âgée de deux ans, une enfant nommée Eulalie, qui avait déjà de la raison comme une femme.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 117,
+   "char_end": 146,
+   "text": "On pouvait la laisser seule ;",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 147,
+   "char_end": 211,
+   "text": "elle ne pleurait jamais, elle ne jouait pas avec les allumettes.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Mme Bijard",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "SpeechOrThoughtVerb",
+   "form": "Elle parlait de sa petite",
+   "char_start": 0
+  },
+  {
+   "unit": 1,
+   "type": "PronounOn",
+   "form": "On",
+   "char_start": 117
+  }
+ ],
+ "mark_types_shown": [
+  "Imperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbal : imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Mme Bijard)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Oralité",
+  "ironie",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une activité langagière résume le sujet des propos d’un personnage, et si des propositions non subordonnées les développent, avec des temps et des personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le passage contient le pronom « on » et des négations propres à l’oral, alors la voix du personnage se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le jugement du personnage est excessif par rapport à la situation, alors le passage peut produire une ironie du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« Elle parlait de sa petite… » : « parlait » désigne une activité de parole. La phrase résume le sujet de ses propos, mais « qui avait déjà de la raison comme une femme » reste dans le récit.",
+  "« On pouvait la laisser seule » : la phrase passe du résumé aux propos eux-mêmes. C’est le début du DIL.",
+  "« pouvait, pleurait, jouait » : les temps sont transposés",
+  "« on » : ce pronom fait entendre la manière de parler du personnage",
+  "La mère trouve sans danger de laisser une enfant de deux ans seule, ce que le lecteur peut juger imprudent"
+ ],
+ "expert_answer": "DIL de « on pouvait la laisser seule » à « les allumettes ». On entend la mère vanter la sagesse de sa fille, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

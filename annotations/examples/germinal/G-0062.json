@@ -1,0 +1,86 @@
+{
+ "id": "G-0062",
+ "legacy_number": "281",
+ "legacy_header": "CoT- exemple 281 (Germinal, p.56)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "56",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X4f0eb74a",
+ "text": "Justement, Dansaert passait devant la baraque. Maheu lui conta l’histoire, demanda l’autorisation d’embaucher l’homme ; et il insistait sur le désir que témoignait la Compagnie de substituer aux herscheuses des garçons, comme à Anzin. Le maître-porion eut d’abord un sourire, car le projet d’exclure les femmes du fond répugnait d’ordinaire aux mineurs, qui s’inquiétaient du placement de leurs filles, peu touchés de la question de moralité et d’hygiène. Enfin, après avoir hésité, il permit, mais en se réservant de faire ratifier sa décision par monsieur Négrel, l’ingénieur.",
+ "verdict": "NO_FID",
+ "non_fid_type": "MIXED",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 46,
+   "text": "Justement, Dansaert passait devant la baraque.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 47,
+   "char_end": 119,
+   "text": "Maheu lui conta l’histoire, demanda l’autorisation d’embaucher l’homme ;",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 120,
+   "char_end": 234,
+   "text": "et il insistait sur le désir que témoignait la Compagnie de substituer aux herscheuses des garçons, comme à Anzin.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 235,
+   "char_end": 455,
+   "text": "Le maître-porion eut d’abord un sourire, car le projet d’exclure les femmes du fond répugnait d’ordinaire aux mineurs, qui s’inquiétaient du placement de leurs filles, peu touchés de la question de moralité et d’hygiène.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 456,
+   "char_end": 578,
+   "text": "Enfin, après avoir hésité, il permit, mais en se réservant de faire ratifier sa décision par monsieur Négrel, l’ingénieur.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "paroles résumées (discours narrativisé)",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si des verbes de parole résument le contenu d’un échange par des compléments nominaux ou un infinitif, sans reprendre les phrases prononcées, alors il s’agit d’un discours narrativisé et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un connecteur comme « car » explique un comportement de l’extérieur, sans exclamation ni interrogation, alors il relève de la voix du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  }
+ ],
+ "reasoning": [
+  "« conta », « demanda » : les verbes de parole au passé simple sont suivis d’un nom ou d’un infinitif ; ils résument l’échange sans le rapporter.",
+  "« insistait sur le désir » : l’argument de Maheu est donné sous forme nominale, sans phrase autonome ni marque de sa voix.",
+  "« car » : le connecteur introduit l’explication sociologique du narrateur, qui analyse l’opinion des mineurs avec un vocabulaire abstrait (« moralité », « hygiène »).",
+  "« permit » : le passé simple clôt la séquence ; la réserve du porion est résumée par un gérondif.",
+  "Aucune interrogation, exclamation ou interjection n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, avec des paroles résumées (discours narrativisé), pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}

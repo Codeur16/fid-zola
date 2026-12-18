@@ -1,0 +1,98 @@
+{
+ "id": "B-0065",
+ "legacy_number": "294",
+ "legacy_header": "CoT- exemple 294 (La Bête humaine, p.278)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "278",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X59cd6b74",
+ "text": "Et, de son côté, elle réfléchissait qu’il aurait fallu vraiment que ce garçon fût bête, pour ne pas les avoir devinés coupables. Ils s’étaient trop jetés à sa tête, elle continuait à se serrer trop contre lui, en ce moment même. Aussi, dans le silence coupé de paroles vides, suivait-elle les réflexions qu’il faisait. Leurs yeux s’étant rencontrés, elle venait de lire qu’il en arrivait à se demander si ce n’était pas elle qu’il avait vue, pesant de tout son poids sur les jambes de la victime, ainsi qu’une masse noire. Que faire, que dire, pour le lier d’un lien indestructible ?",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Que faire, que dire",
+  "end": "d’un lien indestructible"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 128,
+   "text": "Et, de son côté, elle réfléchissait qu’il aurait fallu vraiment que ce garçon fût bête, pour ne pas les avoir devinés coupables.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 129,
+   "char_end": 228,
+   "text": "Ils s’étaient trop jetés à sa tête, elle continuait à se serrer trop contre lui, en ce moment même.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 229,
+   "char_end": 318,
+   "text": "Aussi, dans le silence coupé de paroles vides, suivait-elle les réflexions qu’il faisait.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 319,
+   "char_end": 522,
+   "text": "Leurs yeux s’étant rencontrés, elle venait de lire qu’il en arrivait à se demander si ce n’était pas elle qu’il avait vue, pesant de tout son poids sur les jambes de la victime, ainsi qu’une masse noire.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 523,
+   "char_end": 583,
+   "text": "Que faire, que dire, pour le lier d’un lien indestructible ?",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Séverine",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 4,
+   "type": "Question",
+   "form": "Que faire, que dire",
+   "char_start": 523
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Séverine)"
+ ],
+ "effects": [
+  "tonalité tragique : l’angoisse de la complice démasquée",
+  "question rhétorique",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une pensée est introduite par « réfléchissait que » ou « se demander si », alors elle relève du discours indirect et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une question à l’infinitif, sans verbe introducteur, ni guillemets, ni tirets, suit l’analyse d’un danger, alors elle fait entendre la délibération du personnage et relève du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si un déictique comme « en ce moment même » accompagne un temps du passé, alors le repère du personnage affleure dans la narration."
+  }
+ ],
+ "reasoning": [
+  "« elle réfléchissait qu’il » : la réflexion de Séverine est subordonnée ; c’est du discours indirect.",
+  "« Ils s’étaient trop jetés à sa tête » : le reproche, avec l’adverbe « trop » répété et « en ce moment même », fait déjà affleurer la voix de Séverine ; c’est un premier îlot proche du DIL.",
+  "« se demander si » : les pensées prêtées à Jacques sont de nouveau subordonnées, au discours indirect.",
+  "« Que faire, que dire » : la question à l’infinitif, sans verbe introducteur, formule directement le désarroi de Séverine ; c’est le début du DIL.",
+  "« le lier » : la 3e personne désigne Jacques ; au discours direct, on aurait : « Que faire, que dire, pour le lier ? »."
+ ],
+ "expert_answer": "DIL de « Que faire, que dire » à « d’un lien indestructible ». On entend la question angoissée de Séverine, qui cherche à s’attacher Jacques, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

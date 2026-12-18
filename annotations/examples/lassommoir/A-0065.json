@@ -1,0 +1,121 @@
+{
+ "id": "A-0065",
+ "legacy_number": "278",
+ "legacy_header": "CoT- exemple 278 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X7da1dd30",
+ "text": "Alors, on alla droit au Moulin-d’Argent. Coupeau avait pris le bras de sa femme. Ils marchaient vite, riant, comme emportés, à deux cents pas devant les autres, sans voir les maisons, ni les passants, ni les voitures. Les bruits assourdissants du faubourg sonnaient des cloches à leurs oreilles. Quand ils arrivèrent chez le marchand de vin, Coupeau commanda tout de suite deux litres, du pain et des tranches de jambon, dans le petit cabinet vitré du rez-dechaussée, sans assiettes ni nappe, simplement pour casser une croûte. Puis, voyant Boche et Bibi-la-Grillade montrer un appétit sérieux, il fit venir un troisième litre et un morceau de brie. Maman Coupeau n’avait pas faim, était trop suffoquée pour manger. Gervaise, qui mourait de soif, buvait de grands verres d’eau à peine rougie. – Ça me regarde, dit Coupeau, en passant immédiatement au comptoir, où il paya quatre francs cinq sous.",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 40,
+   "text": "Alors, on alla droit au Moulin-d’Argent.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 41,
+   "char_end": 80,
+   "text": "Coupeau avait pris le bras de sa femme.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 81,
+   "char_end": 217,
+   "text": "Ils marchaient vite, riant, comme emportés, à deux cents pas devant les autres, sans voir les maisons, ni les passants, ni les voitures.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 218,
+   "char_end": 295,
+   "text": "Les bruits assourdissants du faubourg sonnaient des cloches à leurs oreilles.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 4,
+   "char_start": 296,
+   "char_end": 527,
+   "text": "Quand ils arrivèrent chez le marchand de vin, Coupeau commanda tout de suite deux litres, du pain et des tranches de jambon, dans le petit cabinet vitré du rez-dechaussée, sans assiettes ni nappe, simplement pour casser une croûte.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 5,
+   "char_start": 528,
+   "char_end": 649,
+   "text": "Puis, voyant Boche et Bibi-la-Grillade montrer un appétit sérieux, il fit venir un troisième litre et un morceau de brie.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 6,
+   "char_start": 650,
+   "char_end": 715,
+   "text": "Maman Coupeau n’avait pas faim, était trop suffoquée pour manger.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 7,
+   "char_start": 716,
+   "char_end": 792,
+   "text": "Gervaise, qui mourait de soif, buvait de grands verres d’eau à peine rougie.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 8,
+   "char_start": 793,
+   "char_end": 896,
+   "text": "– Ça me regarde, dit Coupeau, en passant immédiatement au comptoir, où il paya quatre francs cinq sous.",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 8,
+   "type": "Incise",
+   "form": "dit Coupeau",
+   "char_start": 810
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix dans le récit : celle du narrateur",
+  "voix du personnage et voix du narrateur nettement séparées par le tiret et l’incise",
+  "pas de superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle, ni question, ni exclamation, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une locution familière est intégrée à la phrase du narrateur, sans rupture syntaxique ni modalité expressive, alors elle ne suffit pas à faire entendre la voix d’un personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si un tiret ouvre la réplique et qu’une incise la suit, alors il s’agit de discours direct et non du DIL."
+  }
+ ],
+ "reasoning": [
+  "« alla », « commanda », « fit venir » : le passé simple enchaîne les actions de la noce, décrites de l’extérieur.",
+  "« casser une croûte » : la locution est familière, mais elle reste dans une phrase de récit qui justifie le geste de Coupeau.",
+  "« Maman Coupeau n’avait pas faim » : l’imparfait décrit l’état des personnages sans question ni exclamation qui ferait entendre leur voix.",
+  "« – » : le tiret, le présent et « me » ouvrent la réplique de Coupeau.",
+  "« dit Coupeau » : l’incise au passé simple sépare la parole du récit."
+ ],
+ "expert_answer": "pas de DIL. Le passage est mixte (récit et discours direct) : le récit au passé simple et à l’imparfait est suivi d’une réplique marquée par le tiret et l’incise.",
+ "conversion_notes": []
+}

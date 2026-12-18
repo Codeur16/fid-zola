@@ -1,0 +1,117 @@
+{
+ "id": "B-0111",
+ "legacy_number": "406",
+ "legacy_header": "CoT- exemple 406 (La Bête humaine, p.218)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "218",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X9e514dbd",
+ "text": "Dès la porte, en apercevant Jacques, leurs yeux se ternirent d’un vacillement d’inquiétude. Avait-il parlé ? le gardait-on pour le confronter avec eux ? Toute leur assurance s’en allait, de le sentir là ; et ce fut la voix un peu sourde qu’ils répondirent d’abord. Mais le juge avait simplement repris leur premier interrogatoire, ils n’eurent qu’à répéter les mêmes phrases, presque identiques, pendant qu’il les écoutait, la tête basse, sans même les regarder.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Avait-il parlé ?",
+  "end": "le confronter avec eux"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 91,
+   "text": "Dès la porte, en apercevant Jacques, leurs yeux se ternirent d’un vacillement d’inquiétude.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 92,
+   "char_end": 108,
+   "text": "Avait-il parlé ?",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 109,
+   "char_end": 152,
+   "text": "le gardait-on pour le confronter avec eux ?",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 153,
+   "char_end": 204,
+   "text": "Toute leur assurance s’en allait, de le sentir là ;",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 205,
+   "char_end": 264,
+   "text": "et ce fut la voix un peu sourde qu’ils répondirent d’abord.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 265,
+   "char_end": 462,
+   "text": "Mais le juge avait simplement repris leur premier interrogatoire, ils n’eurent qu’à répéter les mêmes phrases, presque identiques, pendant qu’il les écoutait, la tête basse, sans même les regarder.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "AttitudeVerb",
+   "form": "leurs yeux se ternirent d’un vacillement d’inquiétude",
+   "char_start": 37
+  },
+  {
+   "unit": 1,
+   "type": "Question",
+   "form": "Avait-il parlé ?",
+   "char_start": 92
+  },
+  {
+   "unit": 2,
+   "type": "Question",
+   "form": "le gardait-on pour le confronter avec eux ?",
+   "char_start": 109
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (?)"
+ ],
+ "effects": [
+  "tonalité dramatique : angoisse des coupables devant un possible témoin",
+  "questions sans destinataire qui traduisent l’inquiétude",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si la description d’une inquiétude est suivie, sans verbe introducteur, ni guillemets, ni tirets, de questions aux temps et aux personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si des questions n’attendent pas de réponse d’un interlocuteur, alors elles expriment avec insistance ce que redoutent les personnages."
+  },
+  {
+   "id": "R3",
+   "text": "Si le passé simple d’action reprend après les questions, alors le DIL s’arrête et le récit reprend."
+  }
+ ],
+ "reasoning": [
+  "« leurs yeux se ternirent d’un vacillement d’inquiétude » : le narrateur décrit de l’extérieur le trouble des Roubaud ; cette phrase relève du récit et prépare leurs pensées.",
+  "« Avait-il parlé ? » : la question n’est pas celle d’un narrateur qui sait tout, mais celle du couple qui craint une dénonciation ; c’est le début du DIL.",
+  "« le gardait-on » : le « on » désigne la justice telle que les Roubaud l’imaginent, et l’imparfait transpose « le garde-t-on ? ».",
+  "« de le sentir là » : le déictique rend encore la présence de Jacques telle qu’ils l’éprouvent, mais la phrase revient à l’analyse du narrateur.",
+  "« répondirent » : le passé simple d’action marque nettement la reprise du récit ; le DIL s’arrête à « avec eux »."
+ ],
+ "expert_answer": "DIL de « Avait-il parlé ? » à « le confronter avec eux ». On entend l’angoisse des Roubaud, qui craignent que Jacques les ait dénoncés, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

@@ -1,0 +1,64 @@
+{
+ "id": "B-0090",
+ "legacy_number": "355",
+ "legacy_header": "CoT- exemple 355 (La Bête humaine, p.385)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "385",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X4473f4fd",
+ "text": "Le conducteur sentit la nécessité de rassurer le monde. Justement, comme il s’avançait, la dame anglaise, dont l’épaisse face rouge s’encadrait des deux charmants visages de ses filles, lui demanda avec un fort accent :",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 55,
+   "text": "Le conducteur sentit la nécessité de rassurer le monde.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 56,
+   "char_end": 219,
+   "text": "Justement, comme il s’avançait, la dame anglaise, dont l’épaisse face rouge s’encadrait des deux charmants visages de ses filles, lui demanda avec un fort accent :",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "pas d’effet d’oralité",
+  "portrait légèrement ironique de la voyageuse"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un sentiment est résumé par un nom (« la nécessité de rassurer ») sans être formulé, alors il s’agit du récit et non du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe de parole suivi des deux-points clôt le paragraphe, alors il annonce un discours direct."
+  }
+ ],
+ "reasoning": [
+  "« Le conducteur sentit la nécessité de rassurer le monde » : le narrateur résume l’intention du personnage au passé simple, sans la faire entendre.",
+  "« Justement » : l’adverbe souligne la coïncidence du point de vue du narrateur.",
+  "« dont l’épaisse face rouge s’encadrait des deux charmants visages » : le portrait est fait de l’extérieur par le narrateur.",
+  "« lui demanda avec un fort accent » : le verbe de parole et les deux-points annoncent la question de la voyageuse, qui n’est pas dans le paragraphe."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur, qui annonce une réplique.",
+ "conversion_notes": []
+}

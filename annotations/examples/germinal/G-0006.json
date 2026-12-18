@@ -1,0 +1,149 @@
+{
+ "id": "G-0006",
+ "legacy_number": "038",
+ "legacy_header": "CoT- exemple 038 (Germinal P.15)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "15",
+ "source_reference": "P.25",
+ "paragraph_id": "Germinal_X6575e31b",
+ "text": "Il sentait les rafales lui glacer le dos, pendant que sa poitrine brûlait, devant le grand feu. Peut-être, tout de même, ferait-il bien de s’adresser à la fosse : le vieux pouvait ne pas savoir ; puis, il se résignait, il accepterait n’importe quelle besogne. Où aller et que devenir, à travers ce pays affamé par le chômage ? laisser derrière un mur sa carcasse de chien perdu ?",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Peut-être",
+  "end": "de chien perdu"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 95,
+   "text": "Il sentait les rafales lui glacer le dos, pendant que sa poitrine brûlait, devant le grand feu.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 96,
+   "char_end": 162,
+   "text": "Peut-être, tout de même, ferait-il bien de s’adresser à la fosse :",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 163,
+   "char_end": 195,
+   "text": "le vieux pouvait ne pas savoir ;",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 196,
+   "char_end": 259,
+   "text": "puis, il se résignait, il accepterait n’importe quelle besogne.",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 260,
+   "char_end": 326,
+   "text": "Où aller et que devenir, à travers ce pays affamé par le chômage ?",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 327,
+   "char_end": 379,
+   "text": "laisser derrière un mur sa carcasse de chien perdu ?",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "ThirdPerson",
+   "form": "il",
+   "char_start": 128
+  },
+  {
+   "unit": 2,
+   "type": "FamiliarLexicon",
+   "form": "vieux",
+   "char_start": 166
+  },
+  {
+   "unit": 3,
+   "type": "FamiliarLexicon",
+   "form": "besogne",
+   "char_start": 251
+  },
+  {
+   "unit": 5,
+   "type": "FamiliarLexicon",
+   "form": "carcasse",
+   "char_start": 354
+  }
+ ],
+ "mark_types_shown": [
+  "Conditional",
+  "Imperfect",
+  "Question"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbaux : conditionnel et imparfait"
+  },
+  {
+   "type": "Conditional",
+   "cue": "Temps verbaux : conditionnel et imparfait"
+  },
+  {
+   "type": "Question",
+   "cue": "Modalité interrogative"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Tonalité pathétique",
+  "Effet tragique"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si après une présentation d’une situation, le passage est annoncé par les deux-points, avec des temps et des personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un passage à la 3e personne et au passé conserve des hésitations comme si quelqu’un parlait à lui-même, alors la voix du personnage se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le passage provoque la pitié et les images déshumanisantes, alors le DIL produit un effet de détresse."
+  },
+  {
+   "id": "R4",
+   "text": "Si l’angoisse du personnage est dégradante jusqu’au niveau de l’animal, alors elle peut produire une tonalité pathétique."
+  }
+ ],
+ "reasoning": [
+  "« il accepterait n’’importe quelle besogne… » : « n’importe quelle » est la preuve de sa détresse. Il n’a pas le choix, mais prêt à tout.",
+  "« sa carcasse de chien » : il ne se considère plus comme un être humain mais un animal mort abandonné.",
+  "« ferait-il, pouvait, il accepterait » : les temps sont transposés. Au DD, on pourrait avoir : « fera-t-il… il accepte. peut… »",
+  "« peut-être, de même et puis » : relèvent de monologue intérieur.",
+  "« où aller et que devenir ? » : difficulté de trouver un issu dans son pays."
+ ],
+ "expert_answer": "DIL de « le vieux » au « chien perdu ». Le narrateur entre dans la tête du personnage et fait entendre ses pensées qui bousculent.",
+ "conversion_notes": []
+}

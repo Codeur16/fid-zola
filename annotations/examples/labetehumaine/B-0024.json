@@ -1,0 +1,117 @@
+{
+ "id": "B-0024",
+ "legacy_number": "079",
+ "legacy_header": "CoT- exemple 079 (La bête humaine, p.17)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "17",
+ "source_reference": "p. 17",
+ "paragraph_id": "LaBeteHumaine_X75ec3e44",
+ "text": "« Sa fille, sa fille !… Je ne veux pas que tu plaisantes avec ça, entends-tu ! Est-ce que je puis être sa fille ? est-ce que je lui ressemble ?… Et en voilà assez, parlons d’autre chose. Je ne veux pas aller à Doinville, parce que je ne veux pas, parce que je préfère rentrer avec toi au Havre. »",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 23,
+   "text": "« Sa fille, sa fille !…",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 24,
+   "char_end": 78,
+   "text": "Je ne veux pas que tu plaisantes avec ça, entends-tu !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 79,
+   "char_end": 113,
+   "text": "Est-ce que je puis être sa fille ?",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 114,
+   "char_end": 144,
+   "text": "est-ce que je lui ressemble ?…",
+   "label": "DIRECT"
+  },
+  {
+   "n": 4,
+   "char_start": 145,
+   "char_end": 186,
+   "text": "Et en voilà assez, parlons d’autre chose.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 5,
+   "char_start": 187,
+   "char_end": 294,
+   "text": "Je ne veux pas aller à Doinville, parce que je ne veux pas, parce que je préfère rentrer avec toi au Havre.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 6,
+   "char_start": 295,
+   "char_end": 296,
+   "text": "»",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 4,
+   "type": "FamiliarLexicon",
+   "form": "Et en voilà assez",
+   "char_start": 145
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [
+  "SpeechOrThoughtVerb"
+ ],
+ "point_of_view_cues": [],
+ "effects": [
+  "Voix du personnage seule",
+  "Oralité forte"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si des guillemets encadrent tout le passage, alors il s’agit de discours direct et non de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le passage est à la 1ere et à la 2e personne, avec des impératifs, alors la parole n’est pas transposée à la 3e personne."
+  },
+  {
+   "id": "R3",
+   "text": "Si le présent est le temps du discours, rattaché à la locutrice par les guillemets, alors il n’y a pas de discordance énonciative avec un récit au passé."
+  },
+  {
+   "id": "R4",
+   "text": "Si des questions rhétoriques sont à la 1ere personne, alors elles sont adressées à l’interlocuteur et ne sont pas des pensées transposées."
+  },
+  {
+   "id": "R5",
+   "text": "Si des exclamations, des répétitions et un lexique familier figurent entre guillemets, alors ils sont attribués à la locutrice par cette marque et ne signalent pas un DIL."
+  }
+ ],
+ "reasoning": [
+  "« Sa fille, sa fille !... » : la reprise des mots de l’interlocuteur et l’exclamation sont orales.",
+  "« je ne veux pas… ! » : la 1ere et 2e personne, l’impératif et le présent s’adressent à l’interlocuteur.",
+  "« Est-ce que… ?... ? » : les questions sont à la 1ere personne et au présent sont les marques du discours direct.",
+  "« Et en voilà assez, parlons d’autres chose » : la formule et l’impératif sont ceux d’un échange direct.",
+  "« Je ne veux …pas… » la répétition exprime l’entêtement du locuteur.",
+  "Au DIL, le même contenu serait à la 3e personne et à l’imparfait. Le texte n’a aucune de ces transpositions."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par les guillemets, la 1ere personne et la 2e personne, le présent, les impératifs et les questions adressées.",
+ "conversion_notes": []
+}

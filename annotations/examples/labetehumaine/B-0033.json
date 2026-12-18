@@ -1,0 +1,103 @@
+{
+ "id": "B-0033",
+ "legacy_number": "088",
+ "legacy_header": "CoT- exemple 088 (La bête humaine, p. 669)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "669",
+ "source_reference": "P.669",
+ "paragraph_id": "LaBeteHumaine_Xab6d0590",
+ "text": "Sa nouvelle machine, la machine 608, toute neuve, dont il avait le pucelage, disait-il, et qu’il commençait à bien connaître, n’était (…).",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "dont il avait",
+  "end": "bien connaître"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 138,
+   "text": "Sa nouvelle machine, la machine 608, toute neuve, dont il avait le pucelage, disait-il, et qu’il commençait à bien connaître, n’était (…).",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Jacques",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "FamiliarLexicon",
+   "form": "pucelage",
+   "char_start": 67
+  },
+  {
+   "unit": 0,
+   "type": "Incise",
+   "form": "disait-il",
+   "char_start": 77
+  }
+ ],
+ "mark_types_shown": [
+  "Imperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbal : imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Jacques)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Métaphore",
+  "Oralité",
+  "Tonalité comique"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une incise suit un segment sans guillemets ni tirets, alors les mots qui la précèdent et la suivent sont attribués au personnage, et il s’agit probablement du DIL"
+  },
+  {
+   "id": "R2",
+   "text": "Si une métaphore du registre sexuel « pucelage » est appliquée à un objet technique, alors elle fait entendre le parler du personnage et produit un effet d’oralité."
+  },
+  {
+   "id": "R3",
+   "text": "Si une machine est présentée comme un corps féminin dont on est le premier possesseur, alors la métaphore révèle un rapport affectif et possessif du personnage à l’objet."
+  },
+  {
+   "id": "R4",
+   "text": "Si la métaphore filée se prolonge dans un verbe comme « connaître », alors elle donne à la machine la forme d’une relation amoureuse"
+  },
+  {
+   "id": "R5",
+   "text": "Si un passage de DIL contient une personnification de ce genre, alors le DIL peut produire un ton comique."
+  }
+ ],
+ "reasoning": [
+  "« sa nouvelle machine, la machine 608, toute neuve » : le narrateur présente l’objet. Cette partie relève du récit.",
+  "« dont il avait le pucelage » : la relative introduit un mot qui n’est pas du narrateur. Il emprunte à la sphère sexuelle une image qui n’appartient pas à son registre. C’est le début du DIL.",
+  "« disait-il » : l’incise confirme l’attribution. Le narrateur désigne lui-même la source du propos, ce qui fait entendre la voix du personnage.",
+  "« avait, commençait » : les temps sont transposés.",
+  "« pucelage » : la métaphore présente la machine comme une vierge dont il est le premier à jouir. Elle exprime la fierté du mécanicien et le plaisir d’être le premier à la conduire.",
+  "« bien connaître » : le verbe prolonge la métaphore, car « connaître » renvoie aussi à la connaissance charnelle. L’image sexuelle structure donc tout le segment."
+ ],
+ "expert_answer": "DIL de « dont il avait le pucelage » à « bien connaître ». On entend le propos fier et grivois du personnage sur sa machine, que l’incise « disait-il » signale, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

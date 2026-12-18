@@ -1,0 +1,82 @@
+{
+ "id": "A-0025",
+ "legacy_number": "072",
+ "legacy_header": "CoT- exemple 072 (L’Assommoir, p 22)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "22",
+ "source_reference": "p.22",
+ "paragraph_id": "LAssommoir_Xf87c9fb3",
+ "text": "Gervaise n’avait que vingt-deux ans. Elle était grande, un peu mince, avec des traits fins, déjà tirés par les rudesses de sa vie. Dépeignée, en savates, grelottant sous sa camisole blanche où les meubles avaient laissé de leur poussière et de leur graisse, elle semblait vieillie de dix ans par les heures d’angoisse et de larmes qu’elle venait de passer.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 36,
+   "text": "Gervaise n’avait que vingt-deux ans.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 37,
+   "char_end": 130,
+   "text": "Elle était grande, un peu mince, avec des traits fins, déjà tirés par les rudesses de sa vie.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 131,
+   "char_end": 356,
+   "text": "Dépeignée, en savates, grelottant sous sa camisole blanche où les meubles avaient laissé de leur poussière et de leur graisse, elle semblait vieillie de dix ans par les heures d’angoisse et de larmes qu’elle venait de passer.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "Une seule voix : celle du narrateur",
+  "Portrait réaliste, avec un effet d’objectivité",
+  "Pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle, ni déictique propre au personnage, alors il ne s’agit pas de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le personnage est nommé et décrit physiquement de l’extérieur, alors il s’agit de la description du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe d’apparence modalise le portrait, alors le jugement vient du narrateur qui observe, et non d’une pensée du personnage."
+  },
+  {
+   "id": "R4",
+   "text": "Si les informations sont données de façon factuelle et continue, sans modalité expressive, alors elles relèvent de la description."
+  },
+  {
+   "id": "R5",
+   "text": "Si le lexique ne contient ni interjection, ni exclamation, ni terme familier propre au locuteur, alors il n’y a pas de superposition des voix."
+  }
+ ],
+ "reasoning": [
+  "« Gervaise n’avait que vingt-deux-ans » : le nom propre et l’âge sont donnés par le narrateur.",
+  "« elle était grande…traits fins » : le portrait est fait de l’extérieur, à l’imparfait de description.",
+  "« déjà tirés par les rudesses de sa vie » : « déjà » et « rudesses » évaluent, mais sans marque d’un locuteur. Le jugement reste celui du narrateur.",
+  "« dépeignée, en savates, grelottant » : les appositions décrivent l’état physique.",
+  "« elle semblait vieillie de dix ans » : « semblait » signale une interprétation extérieure.",
+  "« qu’elle venait de passer » : « venait de » situe l’épreuve par rapport au moment du portrait, vu par le narrateur.",
+  "Au DIL, on attendrait une exclamation ou une question de Gervaise sur son apparence. Le texte n’en contient pas."
+ ],
+ "expert_answer": "pas de DIL. Le passage est un portrait de récit, pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}

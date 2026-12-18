@@ -1,0 +1,78 @@
+{
+ "id": "B-0060",
+ "legacy_number": "267",
+ "legacy_header": "CoT- exemple 267 (La Bête humaine, p.275)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "275",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X7454bd6d",
+ "text": "De lui-même, Jacques allait entrer, inconscient du besoin de l’avoir plus à lui, loin de la foule. – Là ou ailleurs, dit-il. Entrons.",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 98,
+   "text": "De lui-même, Jacques allait entrer, inconscient du besoin de l’avoir plus à lui, loin de la foule.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 99,
+   "char_end": 124,
+   "text": "– Là ou ailleurs, dit-il.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 125,
+   "char_end": 133,
+   "text": "Entrons.",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Incise",
+   "form": "dit-il",
+   "char_start": 117
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du narrateur, puis voix du personnage, nettement séparées par le tiret",
+  "pas de superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si l’état intérieur d’un personnage est analysé par le narrateur (« inconscient du besoin »), alors il ne s’agit pas d’une pensée formulée par le personnage."
+  },
+  {
+   "id": "R2",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si l’impératif à la 1re personne du pluriel s’adresse à l’interlocutrice, alors la parole n’est pas transposée."
+  }
+ ],
+ "reasoning": [
+  "« Jacques allait entrer » : le narrateur nomme le personnage et décrit son mouvement.",
+  "« inconscient du besoin de l’avoir plus à lui » : l’adjectif « inconscient » montre que le narrateur sait ce que Jacques ignore ; ce ne peut donc pas être sa pensée.",
+  "« – » : le tiret ouvre la réplique de Jacques à Séverine.",
+  "« dit-il » : l’incise sépare la parole du récit.",
+  "« Entrons » : l’impératif s’adresse directement à Séverine, sans transposition."
+ ],
+ "expert_answer": "pas de DIL. Le passage est mixte (récit et discours direct) : le narrateur analyse un désir inconscient de Jacques, puis la réplique est marquée par le tiret et l’incise.",
+ "conversion_notes": []
+}

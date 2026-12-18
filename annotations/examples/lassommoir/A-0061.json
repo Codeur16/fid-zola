@@ -1,0 +1,131 @@
+{
+ "id": "A-0061",
+ "legacy_number": "271",
+ "legacy_header": "CoT- exemple 271 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X4df91e65",
+ "text": "Gervaise précisa des faits : la bête était la plus belle pièce qu’elle eût trouvée chez le marchand de volailles du faubourg Poissonnière ; elle pesait douze livres et demie à la balance du charbonnier ; on avait brûlé un boisseau de charbon pour la faire cuire, et elle venait de rendre trois bols de graisse. Virginie l’interrompit pour se vanter d’avoir vu la bête crue : on l’aurait mangée comme ça, disait-elle, tant la peau était fine et blanche, une peau de blonde, quoi ! Tous les hommes riaient avec une gueulardise polissonne, qui leur gonflait les lèvres. Cependant, Lorilleux et Mme Lorilleux pinçaient le nez, suffoqués de voir une oie pareille sur la table de la Banban.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "la bête était la plus belle",
+  "end": "une peau de blonde, quoi"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 28,
+   "text": "Gervaise précisa des faits :",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 29,
+   "char_end": 139,
+   "text": "la bête était la plus belle pièce qu’elle eût trouvée chez le marchand de volailles du faubourg Poissonnière ;",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 140,
+   "char_end": 203,
+   "text": "elle pesait douze livres et demie à la balance du charbonnier ;",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 204,
+   "char_end": 310,
+   "text": "on avait brûlé un boisseau de charbon pour la faire cuire, et elle venait de rendre trois bols de graisse.",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 311,
+   "char_end": 374,
+   "text": "Virginie l’interrompit pour se vanter d’avoir vu la bête crue :",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 375,
+   "char_end": 479,
+   "text": "on l’aurait mangée comme ça, disait-elle, tant la peau était fine et blanche, une peau de blonde, quoi !",
+   "label": "DIL"
+  },
+  {
+   "n": 6,
+   "char_start": 480,
+   "char_end": 566,
+   "text": "Tous les hommes riaient avec une gueulardise polissonne, qui leur gonflait les lèvres.",
+   "label": null
+  },
+  {
+   "n": 7,
+   "char_start": 567,
+   "char_end": 684,
+   "text": "Cependant, Lorilleux et Mme Lorilleux pinçaient le nez, suffoqués de voir une oie pareille sur la table de la Banban.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 5,
+   "type": "Incise",
+   "form": "disait-elle",
+   "char_start": 404
+  },
+  {
+   "unit": 5,
+   "type": "Interjection",
+   "form": "quoi !",
+   "char_start": 473
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (?)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "oralité",
+  "tonalité comique : la gloire culinaire de l’oie détaillée avec complaisance",
+  "accumulation de précisions chiffrées"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole est suivi des deux-points, puis de propos aux temps et aux personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une incise comme « disait-elle » s’insère dans un propos sans guillemets ni tirets, alors ce propos est attribué au personnage et relève du DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si une courte phrase de récit sépare les propos de deux locutrices sur le même sujet, alors le DIL peut l’englober."
+  },
+  {
+   "id": "R4",
+   "text": "Si le récit reprend avec des sujets nouveaux décrits de l’extérieur, alors le DIL s’arrête."
+  }
+ ],
+ "reasoning": [
+  "« Gervaise précisa des faits » : le verbe de parole et les deux-points annoncent le détail des propos ; cette partie relève du récit.",
+  "« la bête était la plus belle pièce » : le superlatif et les précisions de cuisinière fière de son oie font entendre Gervaise ; c’est le début du DIL.",
+  "« on avait brûlé un boisseau de charbon » : le « on » et les quantités concrètes (« douze livres et demie », « trois bols de graisse ») reproduisent la parole de la maîtresse de maison.",
+  "« Virginie l’interrompit pour se vanter » : la courte phrase de récit fait passer la parole à Virginie.",
+  "« disait-elle » : l’incise attribue à Virginie le propos au conditionnel « on l’aurait mangée comme ça ».",
+  "« une peau de blonde, quoi ! » : la comparaison grivoise et la particule orale « quoi » ferment le DIL ; « Tous les hommes riaient » reprend le récit."
+ ],
+ "expert_answer": "DIL de « la bête était la plus belle » à « une peau de blonde, quoi ». On entend Gervaise vanter son oie, puis Virginie renchérir sur la finesse de sa peau, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

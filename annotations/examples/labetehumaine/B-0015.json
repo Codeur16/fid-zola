@@ -1,0 +1,93 @@
+{
+ "id": "B-0015",
+ "legacy_number": "045",
+ "legacy_header": "CoT- exemple 045 (La bête humaine, p. 568)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "568",
+ "source_reference": "P.568",
+ "paragraph_id": "LaBeteHumaine_X7d9b2643",
+ "text": "Désormais, elle éprouvait une invincible répugnance à rentrer dans la chambre. C’était fini, elle l’avait embrassée, elle pouvait disposer de son existence et de celle des autres.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "C’était fini",
+  "end": "celle des autres"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 78,
+   "text": "Désormais, elle éprouvait une invincible répugnance à rentrer dans la chambre.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 79,
+   "char_end": 179,
+   "text": "C’était fini, elle l’avait embrassée, elle pouvait disposer de son existence et de celle des autres.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Flore",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [
+  "Imperfect",
+  "Pluperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "temps verbaux: imparfait et plus-que-parfait"
+  },
+  {
+   "type": "Pluperfect",
+   "cue": "temps verbaux: imparfait et plus-que-parfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "point de vue du personnage (Flore)",
+  "source énonciative: narrateur hétérodiégétique",
+  "point de vue du narrateur"
+ ],
+ "effects": [],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si l’expression d’un sentiment est suivi, sans verbe introducteur, de réflexions avec des temps personnes transposés, alors il s’agit probablement du DIL"
+  },
+  {
+   "id": "R2",
+   "text": "Si une formule comme « c’était fini» exprime le bilan que fait le personnage, alors son point de vue domine."
+  },
+  {
+   "id": "R3",
+   "text": "Si des propositions courtes sont juxtaposées sans lien logique exprimé, alors elles peuvent suivre le mouvement de la pensée du personnage."
+  },
+  {
+   "id": "R4",
+   "text": "Si un personnage considère qu’il est désormais libre de disposer de sa vie et de celle d’autrui, alors le passage peut produire une tonalité tragique."
+  }
+ ],
+ "reasoning": [
+  "« elle éprouvait une invincible répugnance»: le narrateur décrit le sentiment du personnage. Cette partie relève du récit.",
+  "« C’était fini» on passe au bilan que le personnage dresse pour lui-même. C’est le début du DIL",
+  "« était, avait embrassé, pouvait» les temps et la personne sont transposés",
+  "« elle l’avait embrassée» ce geste est présenté comme un adieu, après lequel plus rien ne la retient.",
+  "« son existence et celle des autres» la pensée de la mort s’étend à elle-même et à autrui, ce qui annonce la catastrophe et donne au passage sa tonalité tragique."
+ ],
+ "expert_answer": "DIL de «c’était fini» à «celle des autres». On entend la résolution du personnage, qui se juge désormais libre d’agir, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

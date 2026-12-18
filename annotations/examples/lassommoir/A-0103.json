@@ -1,0 +1,113 @@
+{
+ "id": "A-0103",
+ "legacy_number": "412",
+ "legacy_header": "CoT- exemple 412 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X8bdafe19",
+ "text": "Quand elle était dans son lit, maman Coupeau devenait mauvaise comme la gale. Il faut dire que le cabinet où elle couchait avec Nana n’avait rien de gai. Entre le lit de la petite et le sien, se trouvait juste la place de deux chaises. Le papier des murs, un vieux papier gris déteint, pendait en lambeaux. La lucarne ronde, près du plafond, laissait tomber un jour louche et pâle de cave. On se faisait joliment vieux là-dedans, surtout une personne qui ne pouvait pas respirer. La nuit encore, lorsque l’insomnie la prenait, elle écoutait dormir la petite, et c’était une distraction. Mais, dans le jour, comme on ne lui tenait pas compagnie du matin au soir, elle grognait, elle pleurait, elle répétait toute seule pendant des heures, en roulant sa tête sur l’oreiller :",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "On se faisait joliment vieux",
+  "end": "ne pouvait pas respirer"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 77,
+   "text": "Quand elle était dans son lit, maman Coupeau devenait mauvaise comme la gale.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 78,
+   "char_end": 153,
+   "text": "Il faut dire que le cabinet où elle couchait avec Nana n’avait rien de gai.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 154,
+   "char_end": 235,
+   "text": "Entre le lit de la petite et le sien, se trouvait juste la place de deux chaises.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 236,
+   "char_end": 306,
+   "text": "Le papier des murs, un vieux papier gris déteint, pendait en lambeaux.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 307,
+   "char_end": 389,
+   "text": "La lucarne ronde, près du plafond, laissait tomber un jour louche et pâle de cave.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 390,
+   "char_end": 479,
+   "text": "On se faisait joliment vieux là-dedans, surtout une personne qui ne pouvait pas respirer.",
+   "label": "DIL"
+  },
+  {
+   "n": 6,
+   "char_start": 480,
+   "char_end": 586,
+   "text": "La nuit encore, lorsque l’insomnie la prenait, elle écoutait dormir la petite, et c’était une distraction.",
+   "label": null
+  },
+  {
+   "n": 7,
+   "char_start": 587,
+   "char_end": 773,
+   "text": "Mais, dans le jour, comme on ne lui tenait pas compagnie du matin au soir, elle grognait, elle pleurait, elle répétait toute seule pendant des heures, en roulant sa tête sur l’oreiller :",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (maman Coupeau)"
+ ],
+ "effects": [
+  "oralité",
+  "plainte, avec une tonalité pathétique teintée d’humour populaire",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une description à l’imparfait est suivie, sans verbe introducteur, ni guillemets, ni tirets, d’une phrase au « on » avec un lexique familier et un déictique, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un personnage se désigne de manière détournée (« une personne qui ne pouvait pas respirer »), alors on entend sa plainte, transposée à la 3e personne."
+  },
+  {
+   "id": "R3",
+   "text": "Si le narrateur reprend avec des repères temporels et des verbes d’action décrits de l’extérieur, alors le DIL s’arrête."
+  }
+ ],
+ "reasoning": [
+  "« mauvaise comme la gale » : la comparaison populaire est déjà dans la phrase du narrateur, qui adopte le parler du milieu, mais elle ne constitue pas encore une pensée rapportée.",
+  "« laissait tomber » : la description du cabinet, à l’imparfait, reste celle du narrateur, même si elle prépare la plainte.",
+  "« On se faisait joliment vieux » : le « on », l’adverbe familier et l’imparfait transposent la plainte de la vieille femme, comme au discours direct « on se fait joliment vieux ici ».",
+  "« là-dedans » : le déictique familier désigne le cabinet depuis la place de celle qui y est enfermée ; c’est le début du DIL.",
+  "« surtout une personne qui ne pouvait pas respirer » : maman Coupeau parle d’elle-même comme d’« une personne », ce qui fait entendre son apitoiement sur son sort.",
+  "« La nuit encore » : le récit reprend avec des repères temporels et la description de ses habitudes ; « elle répétait toute seule » et les deux-points annoncent un discours direct hors du paragraphe."
+ ],
+ "expert_answer": "DIL de « On se faisait joliment vieux » à « ne pouvait pas respirer ». On entend la plainte de maman Coupeau sur son cabinet étouffant à travers la voix du narrateur.",
+ "conversion_notes": []
+}

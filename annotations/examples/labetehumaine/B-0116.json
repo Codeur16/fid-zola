@@ -1,0 +1,127 @@
+{
+ "id": "B-0116",
+ "legacy_number": "436",
+ "legacy_header": "CoT- exemple 436 (La Bête humaine, p.266)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "266",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X33a57291",
+ "text": "M. Camy-Lamotte se contenta de hocher la tête. Il était en train de calculer les résultats de l’autre procès, celui des Roubaud. À coup sûr, si le mari passait aux assises, il dirait tout, sa femme débauchée elle aussi, lorsqu’elle était jeune fille, et l’adultère ensuite, et la rage jalouse qui devait l’avoir poussé au meurtre ; sans compter qu’il ne s’agissait plus d’une domestique et d’un repris de justice, que cet employé, marié à cette jolie femme, allait mettre en cause tout un coin de la bourgeoisie et du monde des chemins de fer. Puis, savait-on jamais sur quoi l’on marchait, avec un homme comme le président ? Peut-être tomberait-on dans des abominations imprévues. Non, décidément, l’affaire des Roubaud, des vrais coupables, était plus sale encore. C’était chose résolue, il l’écartait, absolument. À en retenir une, il aurait penché pour que l’on gardât l’affaire de l’innocent Cabuche.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "À coup sûr, si le",
+  "end": "il l’écartait, absolument"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 46,
+   "text": "M. Camy-Lamotte se contenta de hocher la tête.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 47,
+   "char_end": 128,
+   "text": "Il était en train de calculer les résultats de l’autre procès, celui des Roubaud.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 129,
+   "char_end": 331,
+   "text": "À coup sûr, si le mari passait aux assises, il dirait tout, sa femme débauchée elle aussi, lorsqu’elle était jeune fille, et l’adultère ensuite, et la rage jalouse qui devait l’avoir poussé au meurtre ;",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 332,
+   "char_end": 543,
+   "text": "sans compter qu’il ne s’agissait plus d’une domestique et d’un repris de justice, que cet employé, marié à cette jolie femme, allait mettre en cause tout un coin de la bourgeoisie et du monde des chemins de fer.",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 544,
+   "char_end": 625,
+   "text": "Puis, savait-on jamais sur quoi l’on marchait, avec un homme comme le président ?",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 626,
+   "char_end": 681,
+   "text": "Peut-être tomberait-on dans des abominations imprévues.",
+   "label": "DIL"
+  },
+  {
+   "n": 6,
+   "char_start": 682,
+   "char_end": 766,
+   "text": "Non, décidément, l’affaire des Roubaud, des vrais coupables, était plus sale encore.",
+   "label": "DIL"
+  },
+  {
+   "n": 7,
+   "char_start": 767,
+   "char_end": 816,
+   "text": "C’était chose résolue, il l’écartait, absolument.",
+   "label": "DIL"
+  },
+  {
+   "n": 8,
+   "char_start": 817,
+   "char_end": 905,
+   "text": "À en retenir une, il aurait penché pour que l’on gardât l’affaire de l’innocent Cabuche.",
+   "label": null
+  }
+ ],
+ "speaker": "M. Camy-Lamotte",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 4,
+   "type": "Question",
+   "form": "savait-on jamais sur quoi l’on marchait",
+   "char_start": 550
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (M. Camy-Lamotte)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "mise en scène de la délibération intérieure",
+  "tonalité ironique : le calcul politique l’emporte sur la justice"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de pensée (« calculer ») est suivi, sans subordination ni guillemets, d’hypothèses au conditionnel, d’une question et d’un mot-phrase, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si des modalisateurs comme « À coup sûr », « Peut-être », « décidément » rythment le raisonnement, alors ils font entendre la délibération du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si un conditionnel passé (« il aurait penché ») résume la décision dans une phrase plus analytique, alors le narrateur reprend la parole et le DIL peut s’arrêter."
+  }
+ ],
+ "reasoning": [
+  "« était en train de calculer » : le narrateur annonce le calcul de M. Camy-Lamotte ; cette phrase relève du récit.",
+  "« À coup sûr » : le modalisateur ouvre une hypothèse formulée du point de vue du personnage ; c’est le début du DIL.",
+  "« dirait » : le conditionnel transpose le futur de la pensée (« il dira tout »).",
+  "« savait-on jamais sur quoi l’on marchait » : la question sans verbe introducteur et la tournure familière font entendre sa prudence.",
+  "« Non, décidément » : le mot-phrase tranche la délibération, et « plus sale encore » est son jugement.",
+  "« il l’écartait, absolument » : la décision est formulée par le personnage ; la phrase suivante, plus analytique (« l’innocent Cabuche »), revient au narrateur."
+ ],
+ "expert_answer": "DIL de « À coup sûr, si le » à « il l’écartait, absolument ». On entend le raisonnement de M. Camy-Lamotte, qui pèse les risques d’un procès des Roubaud et l’écarte, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

@@ -1,0 +1,74 @@
+{
+ "id": "G-0024",
+ "legacy_number": "093",
+ "legacy_header": "Cot-exemple 093 (Germinal, p. 288)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "288",
+ "source_reference": "p.288",
+ "paragraph_id": "Germinal_X36028c96",
+ "text": "Maheu flairait que Levacque était à l’Avantage, et il descendit chez Rasseneur, sans hâte. En effet, derrière le débit, dans le jardin étroit fermé d’une haie, Levacque faisait une partie de quilles avec des camarades.",
+ "verdict": "NO_FID",
+ "non_fid_type": "MIXED",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 90,
+   "text": "Maheu flairait que Levacque était à l’Avantage, et il descendit chez Rasseneur, sans hâte.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 91,
+   "char_end": 218,
+   "text": "En effet, derrière le débit, dans le jardin étroit fermé d’une haie, Levacque faisait une partie de quilles avec des camarades.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "Connecteur de confirmation du narrateur : « En effet », qui valide la supposition depuis un point de vue extérieur à Maheu."
+ ],
+ "effects": [
+  "Une seule voix : celle du narrateur.",
+  "Pas d’effet d’oralité."
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste au temps du récit ( imparfait, passé simple ), sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas d’un DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le verbe de perception ou d’intuition « flairait » est suivi d’une subordonnée en « que » avec une concordance des temps, alors ils s’agit d’un discours (ou d’une pensée) rapportée de façon indirecte, et non d’un DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si un connecteur comme « En effet » confirme la supposition d’un personnage, alors il relève de la voix du narrateur, qui atteste le fait, et non de celle du personnage."
+  },
+  {
+   "id": "R4",
+   "text": "Si le lieu est décrit de façon neutre et précise (« derrière le débit », « jardin étroit fermé d’une haie »), sans modalité expressive, alors il s’agit d’une description du narrateur."
+  },
+  {
+   "id": "R5",
+   "text": "Si le lexique ne contient ni interjection, ni exclamation, ni terme familier, alors il n’y a pas de superposition des voix."
+  }
+ ],
+ "reasoning": [
+  "« Maheu flairait que Levacque était à l’Avantage » : la subordonnée en « que » rapporte l’intuition de Maheu, avec un imparfait accordé au verbe principal. Le verbe « flairait » est le verbe introducteur d’un contenu de pensée rapporté indirectement.",
+  "« et il descendit chez Rasseneur, sans hâte» : le passé simple et la manière d’agir sont décrits de l’extérieur.",
+  "« En effet» : le connecteur vérifie l’intuition depuis la position du narrateur, qui dispose d’un savoir que Maheu n’a pas encore.",
+  "« derrière le débit, dans le jardin étroit fermé d’une haie, Levacque faisait une partie de quilles» : la description est neutre et à l’imparfait de tableau.",
+  "Aucune seconde voix n’est introduite."
+ ],
+ "expert_answer": "Pas de DIL. Le passage est du récit, avec une pensée rapportée au discours indirect (« flairait que… »), prise en charge par le seul narrateur.",
+ "conversion_notes": []
+}

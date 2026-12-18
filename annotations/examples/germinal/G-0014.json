@@ -1,0 +1,105 @@
+{
+ "id": "G-0014",
+ "legacy_number": "052",
+ "legacy_header": "CoT- exemple 052 (Germinal, P 227)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "227",
+ "source_reference": "P.227",
+ "paragraph_id": "Germinal_Xc13526e2",
+ "text": "Sans doute il n’y avait pas de mal à cela, mais Maheu s’entêtait : s’il ne repiquait pas ses laitues, elles seraient fanées le lendemain.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "s’il ne repiquait",
+  "end": "le lendemain"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 66,
+   "text": "Sans doute il n’y avait pas de mal à cela, mais Maheu s’entêtait :",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 67,
+   "char_end": 137,
+   "text": "s’il ne repiquait pas ses laitues, elles seraient fanées le lendemain.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Maheu",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "AttitudeVerb",
+   "form": "s’entêtait",
+   "char_start": 54
+  },
+  {
+   "unit": 0,
+   "type": "Colon",
+   "form": ":",
+   "char_start": 65
+  }
+ ],
+ "mark_types_shown": [
+  "Conditional",
+  "Imperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "temps verbaux: imparfait et conditionnel"
+  },
+  {
+   "type": "Conditional",
+   "cue": "temps verbaux: imparfait et conditionnel"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "point de vue du personnage (Maheu)",
+  "source énonciative: narrateur hétérodiégétique",
+  "point de vue du narrateur"
+ ],
+ "effects": [
+  "phrase hypothétique",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe d’attitude est suivi, après deux points, d’une justification aux temps et aux personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL"
+  },
+  {
+   "id": "R2",
+   "text": "Si le conditionnel exprime un futur dans le passé, alors il fait entendre la prévision du personnage"
+  },
+  {
+   "id": "R3",
+   "text": "Si un repère comme «le lendemain» est transposé par rapport au moment du personnage, alors le passage est rapporté à travers la voix du narrateur"
+  },
+  {
+   "id": "R4",
+   "text": "Si un passage de DIL est construit sous forme d’hypothèse, alors la phrase produit un effet hypothétique."
+  }
+ ],
+ "reasoning": [],
+ "expert_answer": null,
+ "conversion_notes": [
+  "pas de réponse dans le document : certitude DIL (certain) par défaut",
+  "pas de raisonnement dans le document"
+ ]
+}

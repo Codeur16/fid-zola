@@ -1,0 +1,102 @@
+{
+ "id": "G-0080",
+ "legacy_number": "335",
+ "legacy_header": "CoT- exemple 335 (Germinal, p.439)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "439",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X0f78a5c6",
+ "text": "À cette heure, elle était pour la grève, raisonnablement. Il aurait mieux valu forcer la Compagnie à être juste, sans quitter le travail. Mais, puisqu’on l’avait quitté, on devait ne pas le reprendre, avant d’obtenir justice. Là-dessus, elle se montrait d’une énergie intraitable. Plutôt crever que de paraître avoir eu tort, lorsqu’on avait raison !",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Il aurait mieux valu",
+  "end": "lorsqu’on avait raison"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 57,
+   "text": "À cette heure, elle était pour la grève, raisonnablement.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 58,
+   "char_end": 137,
+   "text": "Il aurait mieux valu forcer la Compagnie à être juste, sans quitter le travail.",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 138,
+   "char_end": 225,
+   "text": "Mais, puisqu’on l’avait quitté, on devait ne pas le reprendre, avant d’obtenir justice.",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 226,
+   "char_end": 280,
+   "text": "Là-dessus, elle se montrait d’une énergie intraitable.",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 281,
+   "char_end": 350,
+   "text": "Plutôt crever que de paraître avoir eu tort, lorsqu’on avait raison !",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 4,
+   "type": "Exclamation",
+   "form": "lorsqu’on avait raison !",
+   "char_start": 326
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (la Maheude)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "oralité",
+  "tonalité héroïque et pathétique : une fierté obstinée dans la misère"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si après une réplique des phrases à la 3e personne et aux temps transposés développent un raisonnement sans verbe introducteur ni guillemets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si des connecteurs argumentatifs (« Mais », « puisque ») et le pronom « on » articulent le raisonnement, alors ils font entendre l’argumentation du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si une courte phrase du narrateur sépare deux îlots de DIL, alors on peut les englober en signalant cette reprise."
+  },
+  {
+   "id": "R4",
+   "text": "Si une exclamation familière affirme une fierté intraitable, alors le passage peut produire une tonalité héroïque et pathétique."
+  }
+ ],
+ "reasoning": [
+  "« À cette heure, elle était pour la grève, raisonnablement » : le narrateur résume la position de la Maheude ; « raisonnablement » annonce l’exposé de ses raisons.",
+  "« Il aurait mieux valu » : le conditionnel passé exprime le regret du personnage, sans verbe introducteur ; c’est le début du DIL.",
+  "« puisqu’on l’avait quitté » : le connecteur et le « on » collectif font entendre le raisonnement des grévistes, repris par la Maheude.",
+  "« Là-dessus, elle se montrait d’une énergie intraitable » : le narrateur reprend brièvement la parole et qualifie son attitude.",
+  "« Plutôt crever » : la phrase sans verbe conjugué, le verbe familier et l’exclamation font entendre directement la Maheude ; c’est la fin du DIL."
+ ],
+ "expert_answer": "DIL de « Il aurait mieux valu » à « lorsqu’on avait raison ». On entend le raisonnement obstiné de la Maheude sur la grève, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

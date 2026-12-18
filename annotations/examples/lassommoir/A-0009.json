@@ -1,0 +1,123 @@
+{
+ "id": "A-0009",
+ "legacy_number": "012",
+ "legacy_header": "CoT- exemple 012 (L’Assommoir, p.216)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "216",
+ "source_reference": "P.216",
+ "paragraph_id": "LAssommoir_Xdaf19099",
+ "text": "Le soir quand Coupeau revint, elle lui conta ses tourments : sans doute elle avait confiance à Mme Boche ; seulement ça la mettait hors d’elle de voir une étrangère s’installée dans sa chambre, ouvrir les tiroirs, toucher à ses affaires.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "sans doute",
+  "end": "à ses affaires"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 60,
+   "text": "Le soir quand Coupeau revint, elle lui conta ses tourments :",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 61,
+   "char_end": 106,
+   "text": "sans doute elle avait confiance à Mme Boche ;",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 107,
+   "char_end": 237,
+   "text": "seulement ça la mettait hors d’elle de voir une étrangère s’installée dans sa chambre, ouvrir les tiroirs, toucher à ses affaires.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Gervaise",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "SpeechOrThoughtVerb",
+   "form": "conta ses tourments :",
+   "char_start": 39
+  },
+  {
+   "unit": 0,
+   "type": "Colon",
+   "form": ":",
+   "char_start": 59
+  },
+  {
+   "unit": 2,
+   "type": "Connector",
+   "form": "seulement",
+   "char_start": 107
+  },
+  {
+   "unit": 2,
+   "type": "FamiliarLexicon",
+   "form": "ça",
+   "char_start": 117
+  },
+  {
+   "unit": 2,
+   "type": "FamiliarLexicon",
+   "form": "hors d’elle",
+   "char_start": 131
+  }
+ ],
+ "mark_types_shown": [
+  "Imperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbal : imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Gervaise)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Concession",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole est suivi des deux-points, puis de propos sans subordination, guillemets ni tirets, avec des temps et des personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si ces propos conservent des tournures familières propres au personnage, alors sa voix se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si « sans doute » introduit une concession que « seulement » vient limiter, alors le passage reproduit le mouvement argumentatif du personnage."
+  }
+ ],
+ "reasoning": [
+  "« elle lui conta ses tourments : » : « conta » désigne un acte de parole, et les deux-points annoncent le contenu des tourments. C’est le début du DIL.",
+  "« avait, mettait » : les temps sont transposés.",
+  "« ça », « hors d’elle » : on entend le parler et l’irritation de Gervaise",
+  "« sans doute…seulement… » : elle reconnaît d’abord sa confiance, puis exprime sa réserve."
+ ],
+ "expert_answer": "DIL de « sans doute » à « à ses affaires ». On entend Gervaise confier à Coupeau son malaise de voir une étrangère dans sa chambre, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

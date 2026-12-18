@@ -1,0 +1,93 @@
+{
+ "id": "G-0073",
+ "legacy_number": "318",
+ "legacy_header": "CoT- exemple 318 (Germinal, p.732)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "732",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X84121539",
+ "text": "Jusque-là, Étienne avait évité le Voreux, inquiété par l’éternelle silhouette noire de la sentinelle, plantée sur le terri, au-dessus de la plaine. On ne pouvait l’éviter, elle dominait, elle était, en l’air, comme le drapeau du régiment. Vers trois heures du matin, le ciel devint sombre, il se rendit à la fosse, où des camarades lui expliquèrent le mauvais état du cuvelage : même leur idée était qu’il y avait urgence à le refaire en entier, ce qui aurait arrêté l’extraction pendant trois mois. Longtemps, il rôda, écoutant les maillets des charpentiers taper dans le puits. Cela lui réjouissait le cœur, cette plaie qu’il fallait panser.",
+ "verdict": "NO_FID",
+ "non_fid_type": "MIXED",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 147,
+   "text": "Jusque-là, Étienne avait évité le Voreux, inquiété par l’éternelle silhouette noire de la sentinelle, plantée sur le terri, au-dessus de la plaine.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 148,
+   "char_end": 238,
+   "text": "On ne pouvait l’éviter, elle dominait, elle était, en l’air, comme le drapeau du régiment.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 239,
+   "char_end": 378,
+   "text": "Vers trois heures du matin, le ciel devint sombre, il se rendit à la fosse, où des camarades lui expliquèrent le mauvais état du cuvelage :",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 379,
+   "char_end": 499,
+   "text": "même leur idée était qu’il y avait urgence à le refaire en entier, ce qui aurait arrêté l’extraction pendant trois mois.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 500,
+   "char_end": 579,
+   "text": "Longtemps, il rôda, écoutant les maillets des charpentiers taper dans le puits.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 580,
+   "char_end": 643,
+   "text": "Cela lui réjouissait le cœur, cette plaie qu’il fallait panser.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix dominante : celle du narrateur",
+  "propos des camarades résumés, sans oralité",
+  "métaphore de la fosse blessée (« cette plaie qu’il fallait panser »)"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si les propos sont introduits par une construction en « que » qui dépend d’un verbe ou d’un nom de parole ou de pensée, alors il s’agit du discours indirect et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si « jusque-là » est associé au plus-que-parfait, alors il est un repère anaphorique du récit, et non un déictique du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si un jugement est porté par une image intégrée à une phrase du narrateur, sans exclamation ni lexique familier, alors il ne suffit pas à faire entendre la voix du personnage."
+  }
+ ],
+ "reasoning": [
+  "« Jusque-là, Étienne avait évité le Voreux » : le repère anaphorique, le nom propre et le plus-que-parfait relèvent du récit.",
+  "« On ne pouvait l’éviter » : le pronom et l’image du drapeau décrivent la sentinelle depuis la plaine ; ils restent dans une phrase descriptive, sans modalité expressive.",
+  "« expliquèrent » : le verbe de parole et les deux-points annoncent le contenu des explications.",
+  "« leur idée était qu’il » : la complétive en « que » subordonne l’avis des camarades ; c’est du discours indirect, et le conditionnel « aurait arrêté » reste dans cette subordination.",
+  "« Cela lui réjouissait le cœur, cette plaie qu’il fallait panser » : la dislocation exprime la joie secrète d’Étienne, mais sans question ni exclamation ; le narrateur la décrit avec ironie."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, avec l’avis des camarades rapporté au discours indirect, pris en charge par le narrateur.",
+ "conversion_notes": []
+}

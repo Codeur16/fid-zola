@@ -1,0 +1,84 @@
+{
+ "id": "G-0041",
+ "legacy_number": "234",
+ "legacy_header": "CoT- exemple 234 (Germinal, p.79)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "79",
+ "source_reference": "",
+ "paragraph_id": "Germinal_Xba8ca35c",
+ "text": "Et elle reprit sa leçon, en fille obligeante. Chaque berline chargée arrivait au jour telle qu’elle partait de la taille, marquée d’un jeton spécial pour que le receveur pût la mettre au compte du chantier. Aussi devait-on avoir grand soin de l’emplir et de ne prendre que le charbon propre : autrement, elle était refusée à la recette.",
+ "verdict": "DIL_AMBIGUOUS",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Chaque berline chargée",
+  "end": "refusée à la recette"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 45,
+   "text": "Et elle reprit sa leçon, en fille obligeante.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 46,
+   "char_end": 206,
+   "text": "Chaque berline chargée arrivait au jour telle qu’elle partait de la taille, marquée d’un jeton spécial pour que le receveur pût la mettre au compte du chantier.",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 2,
+   "char_start": 207,
+   "char_end": 292,
+   "text": "Aussi devait-on avoir grand soin de l’emplir et de ne prendre que le charbon propre :",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 3,
+   "char_start": 293,
+   "char_end": 336,
+   "text": "autrement, elle était refusée à la recette.",
+   "label": "DIL_AMBIGUOUS"
+  }
+ ],
+ "speaker": "Catherine",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Catherine)"
+ ],
+ "effects": [
+  "explication didactique",
+  "superposition possible des voix",
+  "pas d’oralité marquée"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole résume une explication et si des phrases indépendantes la développent aux temps transposés, sans guillemets ni tirets, alors il peut s’agir du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les connecteurs « aussi » et « autrement » enchaînent des consignes avec le pronom « on », alors ils peuvent reproduire le raisonnement du locuteur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le lexique est technique, sans exclamation ni question, alors le passage est ambigu entre le DIL et l’exposé documentaire du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« Et elle reprit sa leçon, en fille obligeante » : le narrateur annonce la parole de Catherine et la qualifie ; cette phrase relève du récit.",
+  "« Chaque berline chargée arrivait au jour » : l’imparfait développe le contenu de la leçon, sans subordination ni guillemets.",
+  "« Aussi devait-on » : le connecteur et le « on » des mineurs font entendre la consigne que Catherine transmet à Étienne.",
+  "« autrement, elle était refusée à la recette » : l’imparfait transpose la mise en garde ; au discours direct, on aurait « autrement, elle est refusée ».",
+  "Toutefois, le lexique technique (« jeton », « receveur ») peut aussi être celui du narrateur documentaire ; aucune exclamation ne permet de trancher."
+ ],
+ "expert_answer": "DIL ambigu de « Chaque berline chargée » à « refusée à la recette ». On peut entendre la leçon de Catherine à Étienne, mais l’exposé technique peut aussi relever du narrateur.",
+ "conversion_notes": []
+}

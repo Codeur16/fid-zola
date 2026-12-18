@@ -1,0 +1,106 @@
+{
+ "id": "A-0057",
+ "legacy_number": "265",
+ "legacy_header": "CoT- exemple 265 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X2981d614",
+ "text": "Et il s’en alla à grandes enjambées, laissant Gervaise étourdie, écoutant sa dernière parole battre dans ses oreilles avec un bourdonnement de cloche. En entrant chez le marchand de vin, elle entendait sourdement au fond d’elle : « Tout est fini, eh bien ! tout est fini ; je n’ai plus rien à faire, moi, si tout est fini ! » Elle s’assit, elle avala une bouchée de pain et de fromage, vida un verre plein qu’elle trouva devant elle.",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 150,
+   "text": "Et il s’en alla à grandes enjambées, laissant Gervaise étourdie, écoutant sa dernière parole battre dans ses oreilles avec un bourdonnement de cloche.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 151,
+   "char_end": 229,
+   "text": "En entrant chez le marchand de vin, elle entendait sourdement au fond d’elle :",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 230,
+   "char_end": 256,
+   "text": "« Tout est fini, eh bien !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 257,
+   "char_end": 272,
+   "text": "tout est fini ;",
+   "label": "DIRECT"
+  },
+  {
+   "n": 4,
+   "char_start": 273,
+   "char_end": 323,
+   "text": "je n’ai plus rien à faire, moi, si tout est fini !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 5,
+   "char_start": 324,
+   "char_end": 433,
+   "text": "» Elle s’assit, elle avala une bouchée de pain et de fromage, vida un verre plein qu’elle trouva devant elle.",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 2,
+   "type": "Interjection",
+   "form": "eh bien !",
+   "char_start": 247
+  },
+  {
+   "unit": 4,
+   "type": "Exclamation",
+   "form": "si tout est fini !",
+   "char_start": 305
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage et voix du narrateur nettement séparées par les guillemets",
+  "monologue intérieur au discours direct",
+  "tonalité pathétique"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si des guillemets encadrent les pensées introduites par un verbe et des deux-points, alors il s’agit de discours direct et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les pensées sont à la 1re personne et au présent, alors elles ne sont pas transposées."
+  },
+  {
+   "id": "R3",
+   "text": "Si le récit au passé simple encadre la citation, alors les deux voix restent séparées."
+  }
+ ],
+ "reasoning": [
+  "« Et il s’en alla à grandes enjambées » : le passé simple et la description de Gervaise étourdie relèvent du récit.",
+  "« elle entendait sourdement au fond d’elle » : le verbe de perception intérieure et les deux-points introduisent une pensée citée.",
+  "« « » : les guillemets délimitent le monologue intérieur de Gervaise.",
+  "« je », « moi » : la 1re personne et le présent montrent que la pensée n’est pas transposée ; au DIL, on aurait « elle n’avait plus rien à faire, si tout était fini ! ».",
+  "« Elle s’assit » : le passé simple reprend le récit après la citation."
+ ],
+ "expert_answer": "pas de DIL. Le passage est mixte (récit et discours direct entre guillemets) : la pensée de Gervaise est citée à la 1re personne et au présent, sans transposition.",
+ "conversion_notes": []
+}

@@ -1,0 +1,147 @@
+{
+ "id": "A-0069",
+ "legacy_number": "293",
+ "legacy_header": "CoT- exemple 293 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_Xc45c3cef",
+ "text": "Alors, elle resta collée contre le mur. Le médecin avait tourné le dos. Il s’accroupit, sans s’inquiéter s’il ne ramassait pas la poussière du paillasson avec sa redingote ; il étudia longtemps le tremblement de Coupeau, l’attendant au passage, le suivant du regard. Ce jour-là, les jambes sautaient à leur tour, le tremblement était descendu des mains dans les pieds ; un vrai polichinelle, dont on aurait tiré les fils, rigolant des membres, le tronc raide comme du bois. Le mal gagnait petit à petit. On aurait dit une musique sous la peau ; ça partait toutes les trois ou quatre secondes, roulait un instant ; puis ça s’arrêtait et ça reprenait, juste le petit frisson qui secoue les chiens perdus, quand ils ont froid l’hiver, sous une porte. Déjà le ventre et les épaules avaient un frémissement d’eau sur le point de bouillir. Une drôle de démolition tout de même, s’en aller en se tordant, comme une fille à laquelle les chatouilles font de l’effet !",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Une drôle de démolition",
+  "end": "font de l’effet"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 39,
+   "text": "Alors, elle resta collée contre le mur.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 40,
+   "char_end": 71,
+   "text": "Le médecin avait tourné le dos.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 72,
+   "char_end": 173,
+   "text": "Il s’accroupit, sans s’inquiéter s’il ne ramassait pas la poussière du paillasson avec sa redingote ;",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 174,
+   "char_end": 266,
+   "text": "il étudia longtemps le tremblement de Coupeau, l’attendant au passage, le suivant du regard.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 267,
+   "char_end": 369,
+   "text": "Ce jour-là, les jambes sautaient à leur tour, le tremblement était descendu des mains dans les pieds ;",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 370,
+   "char_end": 473,
+   "text": "un vrai polichinelle, dont on aurait tiré les fils, rigolant des membres, le tronc raide comme du bois.",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 474,
+   "char_end": 503,
+   "text": "Le mal gagnait petit à petit.",
+   "label": null
+  },
+  {
+   "n": 7,
+   "char_start": 504,
+   "char_end": 544,
+   "text": "On aurait dit une musique sous la peau ;",
+   "label": null
+  },
+  {
+   "n": 8,
+   "char_start": 545,
+   "char_end": 613,
+   "text": "ça partait toutes les trois ou quatre secondes, roulait un instant ;",
+   "label": null
+  },
+  {
+   "n": 9,
+   "char_start": 614,
+   "char_end": 747,
+   "text": "puis ça s’arrêtait et ça reprenait, juste le petit frisson qui secoue les chiens perdus, quand ils ont froid l’hiver, sous une porte.",
+   "label": null
+  },
+  {
+   "n": 10,
+   "char_start": 748,
+   "char_end": 833,
+   "text": "Déjà le ventre et les épaules avaient un frémissement d’eau sur le point de bouillir.",
+   "label": null
+  },
+  {
+   "n": 11,
+   "char_start": 834,
+   "char_end": 958,
+   "text": "Une drôle de démolition tout de même, s’en aller en se tordant, comme une fille à laquelle les chatouilles font de l’effet !",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Gervaise",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 11,
+   "type": "Exclamation",
+   "form": "font de l’effet !",
+   "char_start": 941
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Gervaise)"
+ ],
+ "effects": [
+  "tonalité tragi-comique : l’agonie vue comme une farce",
+  "oralité",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une description au passé est suivie, sans verbe introducteur, ni guillemets, ni tirets, d’une phrase nominale exclamative au lexique familier, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une locution comme « tout de même » exprime un étonnement commenté, alors elle fait entendre la réaction du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si un lexique populaire imprègne la description sans phrase autonome ni ponctuation expressive, alors la voix du narrateur se colore du parler du milieu sans constituer à elle seule un DIL."
+  }
+ ],
+ "reasoning": [
+  "« elle resta collée contre le mur » : Gervaise est placée en spectatrice ; la description qui suit est vue par elle.",
+  "« un vrai polichinelle », « ça partait » : le lexique populaire colore la description, mais il reste pris dans les phrases descriptives du narrateur.",
+  "« Une drôle de démolition tout de même » : la phrase nominale, sans verbe introducteur, commente le spectacle avec étonnement ; c’est le début du DIL.",
+  "« s’en aller en se tordant » : l’infinitif sans sujet formule la réflexion de Gervaise sur cette manière de mourir.",
+  "« font de l’effet ! » : la comparaison grivoise et l’exclamation font entendre son parler populaire et son ironie amère."
+ ],
+ "expert_answer": "DIL de « Une drôle de démolition » à « font de l’effet ». On entend la réflexion à la fois effarée et gouailleuse de Gervaise devant le corps de Coupeau, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

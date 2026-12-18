@@ -1,0 +1,155 @@
+{
+ "id": "G-0012",
+ "legacy_number": "050",
+ "legacy_header": "CoT- exemple 050 (Germinal, p. 206)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "206",
+ "source_reference": "P.206",
+ "paragraph_id": "Germinal_X842702c3",
+ "text": "Justement, devant sa porte, la Levaque avait arrêté la Pierronne, accourue en curieuse. Toutes deux affectaient une surprise mauvaise. Eh bien ! quoi donc, ces gens voulaient y coucher, chez les Maheu ? Ce n’était pourtant pas si drôle.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Eh bien!",
+  "end": "si drôle"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 87,
+   "text": "Justement, devant sa porte, la Levaque avait arrêté la Pierronne, accourue en curieuse.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 88,
+   "char_end": 134,
+   "text": "Toutes deux affectaient une surprise mauvaise.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 135,
+   "char_end": 144,
+   "text": "Eh bien !",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 145,
+   "char_end": 202,
+   "text": "quoi donc, ces gens voulaient y coucher, chez les Maheu ?",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 203,
+   "char_end": 236,
+   "text": "Ce n’était pourtant pas si drôle.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": 1,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "AttitudeVerb",
+   "form": "affectaient une surprise mauvaise",
+   "char_start": 100
+  },
+  {
+   "unit": 2,
+   "type": "Interjection",
+   "form": "Eh bien !",
+   "char_start": 135
+  },
+  {
+   "unit": 3,
+   "type": "Deictic",
+   "form": "ces gens",
+   "char_start": 156
+  },
+  {
+   "unit": 3,
+   "type": "FamiliarLexicon",
+   "form": "y coucher, chez les Maheu",
+   "char_start": 175
+  },
+  {
+   "unit": 3,
+   "type": "FamiliarLexicon",
+   "form": "y",
+   "char_start": 175
+  },
+  {
+   "unit": 4,
+   "type": "Connector",
+   "form": "pourtant",
+   "char_start": 214
+  }
+ ],
+ "mark_types_shown": [
+  "Exclamation",
+  "Imperfect",
+  "Question",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "temps verbal: imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  },
+  {
+   "type": "Question",
+   "cue": "modalités exclamative et interrogative"
+  },
+  {
+   "type": "Exclamation",
+   "cue": "modalités exclamative et interrogative"
+  }
+ ],
+ "types_asserted_absent": [
+  "SpeechOrThoughtVerb"
+ ],
+ "point_of_view_cues": [
+  "point de vue du personnage (la Levaque et la Pierronne)",
+  "source énonciative: narrateur hétérodiégétique",
+  "point de vue du narrateur"
+ ],
+ "effects": [
+  "tonalité ironique avec une satire de la jalousie",
+  "oralité",
+  "superpositon des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une phrase décrivant l’attitude de personnage est suivie, sans verbe introducteur, ni guillemets ni tirets, d’interjections, de questions et de propos aux temps et aux personnes transposés, alors il s’agit probablement du DIL"
+  },
+  {
+   "id": "R2",
+   "text": "Si une interjection comme «Eh bien!» ouvre un passage à la 3e personne, alors la voix des personnages se superpose à celle du narrateur"
+  },
+  {
+   "id": "R3",
+   "text": "Si le lexique est familier et la syntaxe disloquée, alors le DIL produit un effet d’oralité"
+  },
+  {
+   "id": "R4",
+   "text": "Si des personnages feignent un sentiment que le narrateur a déjà qualifié de mauvais, et que leurs propos le contredisent, alors le passage peut produire une tonalité ironique."
+  }
+ ],
+ "reasoning": [],
+ "expert_answer": null,
+ "conversion_notes": [
+  "pas de réponse dans le document : certitude DIL (certain) par défaut",
+  "pas de raisonnement dans le document"
+ ]
+}

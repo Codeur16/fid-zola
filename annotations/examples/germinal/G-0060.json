@@ -1,0 +1,84 @@
+{
+ "id": "G-0060",
+ "legacy_number": "279",
+ "legacy_header": "CoT- exemple 279 (Germinal, p.389)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "389",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X903608c5",
+ "text": "À onze heures, lorsque les Grégoire arrivèrent, ils s’étonnèrent qu’Hippolyte, le valet de chambre, posé en sentinelle, les bousculât pour les introduire, après avoir jeté des regards inquiets aux deux bouts de la route. Les rideaux du salon étaient fermés, on les fit passer directement dans le cabinet de travail, où monsieur Hennebeau s’excusa de les recevoir ainsi ; mais le salon donnait sur le pavé, et il était inutile d’avoir l’air de provoquer les gens.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "mais le salon donnait",
+  "end": "provoquer les gens"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 220,
+   "text": "À onze heures, lorsque les Grégoire arrivèrent, ils s’étonnèrent qu’Hippolyte, le valet de chambre, posé en sentinelle, les bousculât pour les introduire, après avoir jeté des regards inquiets aux deux bouts de la route.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 221,
+   "char_end": 370,
+   "text": "Les rideaux du salon étaient fermés, on les fit passer directement dans le cabinet de travail, où monsieur Hennebeau s’excusa de les recevoir ainsi ;",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 371,
+   "char_end": 462,
+   "text": "mais le salon donnait sur le pavé, et il était inutile d’avoir l’air de provoquer les gens.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "AttitudeVerb",
+   "form": "s’étonnèrent",
+   "char_start": 52
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (monsieur Hennebeau)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "justification polie du personnage",
+  "tonalité légèrement ironique : la peur du directeur se cache sous la courtoisie"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole résume une excuse et si des propositions non subordonnées la développent, avec des temps et des personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un connecteur argumentatif comme « mais » introduit la justification du personnage, alors le passage reproduit son raisonnement."
+  },
+  {
+   "id": "R3",
+   "text": "Si une formule évaluative juge la conduite à tenir (« il était inutile »), alors elle fait entendre le point de vue du personnage et non un constat du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« s’étonnèrent » : l’étonnement des Grégoire est rapporté par une subordonnée au subjonctif ; cette partie relève du récit.",
+  "« s’excusa » : le verbe désigne un acte de parole dont le contenu n’est pas encore donné ; c’est encore le récit.",
+  "« mais le salon donnait sur le pavé » : après le point-virgule, la phrase développe l’excuse sans subordination ; c’est le début du DIL.",
+  "« donnait », « il était inutile » : les temps sont transposés ; au discours direct, on aurait : « mais le salon donne sur le pavé, il est inutile d’avoir l’air de provoquer les gens ».",
+  "« avoir l’air de provoquer les gens » : la formule prudente et un peu familière est celle du directeur qui craint les grévistes."
+ ],
+ "expert_answer": "DIL de « mais le salon donnait » à « provoquer les gens ». On entend l’excuse de monsieur Hennebeau, qui justifie l’accueil dans son cabinet, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

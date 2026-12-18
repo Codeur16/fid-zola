@@ -1,0 +1,68 @@
+{
+ "id": "B-0052",
+ "legacy_number": "237",
+ "legacy_header": "CoT- exemple 237 (La Bête humaine, p.167)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "167",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xf57c2b5d",
+ "text": "Ce récit, si simple qu’il fût, avait fortement impressionné l’auditoire. Tous attendaient de comprendre, la face béante. Le commissaire, cessant d’écrire, exprima la surprise générale, en demandant :",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 72,
+   "text": "Ce récit, si simple qu’il fût, avait fortement impressionné l’auditoire.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 73,
+   "char_end": 120,
+   "text": "Tous attendaient de comprendre, la face béante.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 121,
+   "char_end": 199,
+   "text": "Le commissaire, cessant d’écrire, exprima la surprise générale, en demandant :",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "transition narrative vers une réplique",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un verbe de parole suivi des deux-points ferme le paragraphe sans que des propos suivent, alors il annonce un discours direct et ne constitue pas un DIL."
+  }
+ ],
+ "reasoning": [
+  "« avait fortement impressionné l’auditoire » : le narrateur commente l’effet du récit précédent.",
+  "« Tous attendaient de comprendre, la face béante » : l’attente collective est décrite de l’extérieur.",
+  "« exprima la surprise générale » : le narrateur résume la réaction du commissaire.",
+  "« en demandant » : le gérondif et les deux-points annoncent la question, rapportée au paragraphe suivant.",
+  "Aucune question, exclamation ni lexique familier n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, qui annonce par un verbe de parole et les deux-points une réplique au discours direct.",
+ "conversion_notes": []
+}

@@ -1,0 +1,124 @@
+{
+ "id": "G-0002",
+ "legacy_number": "032",
+ "legacy_header": "CoT- exemple 032 (Germinal P.11-12)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "11-12",
+ "source_reference": "",
+ "paragraph_id": "Germinal_Xb16b31e3",
+ "text": "Rien, plus un sou, pas même une croûte : qu’allait-il faire ainsi par les chemins, sans but, ne sachant seulement où s’abriter contre la bise ? Oui, c’était bien une fosse, les rares lanternes éclairaient le carreau, une porte brusquement ouverte lui avait permis d’entrevoir les foyers des générations, dans une clarté vive.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "qu’allai",
+  "end": "clarté vive"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 40,
+   "text": "Rien, plus un sou, pas même une croûte :",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 41,
+   "char_end": 143,
+   "text": "qu’allait-il faire ainsi par les chemins, sans but, ne sachant seulement où s’abriter contre la bise ?",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 144,
+   "char_end": 325,
+   "text": "Oui, c’était bien une fosse, les rares lanternes éclairaient le carreau, une porte brusquement ouverte lui avait permis d’entrevoir les foyers des générations, dans une clarté vive.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Colon",
+   "form": ":",
+   "char_start": 39
+  },
+  {
+   "unit": 1,
+   "type": "ThirdPerson",
+   "form": "il",
+   "char_start": 51
+  },
+  {
+   "unit": 2,
+   "type": "ThirdPerson",
+   "form": "lui",
+   "char_start": 247
+  }
+ ],
+ "mark_types_shown": [
+  "Imperfect",
+  "Pluperfect",
+  "Question"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "temps verbal: participe présent, imparfait, plus-que-parfait"
+  },
+  {
+   "type": "Pluperfect",
+   "cue": "temps verbal: participe présent, imparfait, plus-que-parfait"
+  },
+  {
+   "type": "Question",
+   "cue": "modalité interrogative"
+  }
+ ],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage ( ?)",
+  "source énonciative: narrateur hétérodiégétique",
+  "point de vue du narrateur"
+ ],
+ "effects": [
+  "tonalité pathétique",
+  "description émouvante"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le texte est à la 3e personne, avec des temps du passé et des modalités interrogatives, sans subordination « que », « si ») à un verbe de parole ou de pensée, il est probable que ce soit le DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le texte est introduit par les deux-points sans guillemets, sans tirets de dialogue, dans ce cas, il s’agit du discours indirect libre."
+  },
+  {
+   "id": "R3",
+   "text": "Si dans un texte, on décrit les paroles ou les pensées d’un personnage en transposant les verbes à l’imparfait, au plus-que-parfait et au participe présent, ce que la voix du narrateur se superpose à celle du personnage."
+  },
+  {
+   "id": "R4",
+   "text": "Si le texte est constitué des éléments déchirants, alors le DIL renferme comme effet des descriptions émouvante"
+  },
+  {
+   "id": "R5",
+   "text": "Si le texte est rempli des marques qui convoquent des très forte émotions face à la souffrance, alors le DIL a un effet stylistique, le pathétique"
+  }
+ ],
+ "reasoning": [
+  "‘’le narrateur’’ ‘’qu’allait-il faire ainsi par les chemins’’, ’’ainsi’’ présente l’état dans lequel se trouve le personnage ;avec l’interrogation directe et les deux points, le narrateur commence sa descriptions de la pensée.",
+  "‘’sans’’, ‘’ne’’ ‘’seulement’’ sont des adverbes qui limites sa pensée. il ne peut penser à autre chose",
+  "“était, éclairaient, avait, sachant”: les temps sont transposés",
+  "le lexique comme ‘’ oui, rares, brusquement, vive” : sont du personnage.",
+  "“qu’allait-il faire ainsi par les chemins …”: question et formulation soutenues qui implique le narrateur, sans guillemets ni tiret, le DIL peut être modifié.",
+  "‘’oui’’ confirme et atteste le caractère direct de la question",
+  "La fin: après “ dans une clarté vive ”, faire croire au point de vue du narrateur."
+ ],
+ "expert_answer": "oui on confirme le DIL qui décrit la souffrance et l’errance d’un personnage à travers la voix du narrateur.",
+ "conversion_notes": []
+}

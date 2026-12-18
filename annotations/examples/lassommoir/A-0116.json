@@ -1,0 +1,150 @@
+{
+ "id": "A-0116",
+ "legacy_number": "443",
+ "legacy_header": "CoT- exemple 443 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X1aa1775b",
+ "text": "Il avait baissé la voix, il lui parlait dans le cou, tandis qu’elle s’ouvrait un chemin, son panier en avant, au milieu des hommes. Mais elle dit encore non, de la tête, à plusieurs reprises. Pourtant, elle se retournait, lui souriait, semblait heureuse de savoir qu’il ne buvait pas. Bien sûr, elle lui aurait dit oui, si elle ne s’était pas juré de ne point se remettre avec un homme. Enfin, ils gagnèrent la porte, ils sortirent. Derrière eux, l’Assommoir restait plein, soufflant jusqu’à la rue le bruit des voix enrouées et l’odeur liquoreuse des tournées de vitriol. On entendait Mes-Bottes traiter le père Colombe de fripouille, en l’accusant de n’avoir rempli son verre qu’à moitié. Lui, était un bon, un chouette, un d’attaque. Ah ! zut ! le singe pouvait se fouiller, il ne retournait pas à la boîte, il avait la flemme. Et il proposait aux deux camarades d’aller au PetitBonhomme-qui-tousse, une mine à poivre de la barrière Saint-Denis, où l’on buvait du chien tout pur.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Lui, était un bon",
+  "end": "il avait la flemme"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 131,
+   "text": "Il avait baissé la voix, il lui parlait dans le cou, tandis qu’elle s’ouvrait un chemin, son panier en avant, au milieu des hommes.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 132,
+   "char_end": 191,
+   "text": "Mais elle dit encore non, de la tête, à plusieurs reprises.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 192,
+   "char_end": 284,
+   "text": "Pourtant, elle se retournait, lui souriait, semblait heureuse de savoir qu’il ne buvait pas.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 285,
+   "char_end": 386,
+   "text": "Bien sûr, elle lui aurait dit oui, si elle ne s’était pas juré de ne point se remettre avec un homme.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 387,
+   "char_end": 432,
+   "text": "Enfin, ils gagnèrent la porte, ils sortirent.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 433,
+   "char_end": 572,
+   "text": "Derrière eux, l’Assommoir restait plein, soufflant jusqu’à la rue le bruit des voix enrouées et l’odeur liquoreuse des tournées de vitriol.",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 573,
+   "char_end": 690,
+   "text": "On entendait Mes-Bottes traiter le père Colombe de fripouille, en l’accusant de n’avoir rempli son verre qu’à moitié.",
+   "label": null
+  },
+  {
+   "n": 7,
+   "char_start": 691,
+   "char_end": 736,
+   "text": "Lui, était un bon, un chouette, un d’attaque.",
+   "label": "DIL"
+  },
+  {
+   "n": 8,
+   "char_start": 737,
+   "char_end": 741,
+   "text": "Ah !",
+   "label": "DIL"
+  },
+  {
+   "n": 9,
+   "char_start": 742,
+   "char_end": 747,
+   "text": "zut !",
+   "label": "DIL"
+  },
+  {
+   "n": 10,
+   "char_start": 748,
+   "char_end": 830,
+   "text": "le singe pouvait se fouiller, il ne retournait pas à la boîte, il avait la flemme.",
+   "label": "DIL"
+  },
+  {
+   "n": 11,
+   "char_start": 831,
+   "char_end": 982,
+   "text": "Et il proposait aux deux camarades d’aller au PetitBonhomme-qui-tousse, une mine à poivre de la barrière Saint-Denis, où l’on buvait du chien tout pur.",
+   "label": null
+  }
+ ],
+ "speaker": "Mes-Bottes",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [
+  "Interjection"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Interjection",
+   "cue": "Interjection : « Ah ! zut ! »"
+  }
+ ],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Mes-Bottes)"
+ ],
+ "effects": [
+  "oralité forte, argot ouvrier",
+  "superposition des voix",
+  "tonalité comique : la vantardise de l’ivrogne"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole résume une injure et si des propositions indépendantes la prolongent avec une interjection et un lexique argotique, aux temps et aux personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un pronom tonique détaché (« Lui, ») ouvre une phrase d’autoéloge, alors il transpose le « moi » du locuteur."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe de parole est suivi d’un infinitif (« proposait… d’aller »), alors le discours redevient indirect et le DIL s’arrête."
+  }
+ ],
+ "reasoning": [
+  "« Bien sûr » : la concession peut faire entendre Gervaise, mais elle reste prise dans une analyse du narrateur ; c’est un îlot ambigu, séparé du DIL principal par le récit de la sortie.",
+  "« traiter le père Colombe de fripouille » : l’injure de Mes-Bottes est résumée au discours narrativisé ; ce n’est pas encore le DIL.",
+  "« Lui » : le pronom détaché et l’éloge « un bon, un chouette, un d’attaque » transposent « Moi, je suis un bon… » ; c’est le début du DIL.",
+  "« Ah ! zut ! » : l’interjection et « le singe pouvait se fouiller » font entendre l’argot de l’ouvrier qui refuse de retourner chez son patron.",
+  "« retournait » : l’imparfait transpose le présent ; « la flemme » clôt le refus.",
+  "« Et il proposait » : le verbe de parole et l’infinitif ramènent au discours indirect ; le DIL s’arrête à « la flemme »."
+ ],
+ "expert_answer": "DIL de « Lui, était un bon » à « il avait la flemme ». On entend Mes-Bottes se vanter et refuser de retourner travailler, à travers la voix du narrateur.",
+ "conversion_notes": [
+  "forme « Ah ! zut ! » (Interjection) introuvable dans le passage ni dans les propositions précédentes"
+ ]
+}

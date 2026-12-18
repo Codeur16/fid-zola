@@ -1,0 +1,100 @@
+{
+ "id": "G-0027",
+ "legacy_number": "098",
+ "legacy_header": "CoT- exemple 098 (Germinal P.80)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "80",
+ "source_reference": "P.80",
+ "paragraph_id": "Germinal_Xcf0f8465",
+ "text": "Pourtant, il la sentait plus vieille, d’une liberté de garçon, d’une effronterie naïve, qui le gênait un peu : elle ne lui plaisait pas, il trouvait trop gamine sa tête blafarde de pierrot, serrée aux tempes par le béguin. Mais ce qui l’étonnait, c’était la force de cette enfant, une force nerveuse où il entrait beaucoup d’adresse.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "elle ne lui",
+  "end": "d’adresse"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 110,
+   "text": "Pourtant, il la sentait plus vieille, d’une liberté de garçon, d’une effronterie naïve, qui le gênait un peu :",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 111,
+   "char_end": 222,
+   "text": "elle ne lui plaisait pas, il trouvait trop gamine sa tête blafarde de pierrot, serrée aux tempes par le béguin.",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 223,
+   "char_end": 333,
+   "text": "Mais ce qui l’étonnait, c’était la force de cette enfant, une force nerveuse où il entrait beaucoup d’adresse.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Coupeau",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "ThirdPerson",
+   "form": "elle",
+   "char_start": 111
+  },
+  {
+   "unit": 1,
+   "type": "ThirdPerson",
+   "form": "sa",
+   "char_start": 161
+  }
+ ],
+ "mark_types_shown": [
+  "Imperfect"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbaux : imparfait"
+  }
+ ],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Coupeau)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Oralité",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un discours introduit après les deux points et suivi de phrases indépendantes qui poursuivent les propos du même locuteur, avec des temps transposés et sans guillemets ni tirets, alors il y a probablement passage au DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si ces phrases conservent des mots familiers propres au personnage, alors sa voix se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le locuteur décrit les personnages à la troisième personne, ce qu’il y a DIL."
+  },
+  {
+   "id": "R4",
+   "text": "S’il des expressions familières, ce que le ton est oral"
+  }
+ ],
+ "reasoning": [
+  "« il la sentait plus vieille, d’une liberté de garçon, d’une effronterie naïve, qui le gênait un peu … » : les propos à la troisième personne avec un lexique recherché, il s’agit de DI, et non de DIL.",
+  "Les deux points avec les expressions relâchées introduisent le DIL.",
+  "« trop gamine », « une force nerveuse » : ces expressions font entendre le jugement du narrateur."
+ ],
+ "expert_answer": "DIL de « elle ne lui » à « d’adresse ». On entend l’explication du narrateur qui justifie pourquoi le personne n’aime pas un autre personnage.",
+ "conversion_notes": []
+}

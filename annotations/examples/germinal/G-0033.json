@@ -1,0 +1,133 @@
+{
+ "id": "G-0033",
+ "legacy_number": "113",
+ "legacy_header": "CoT- exemple 113 (Germinal, p. 491)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "491",
+ "source_reference": "P.491",
+ "paragraph_id": "Germinal_Xc4fd1881",
+ "text": "Dansaert, qu’ils interrogèrent, évita de répondre : certainement, on déplorait le malentendu, on ferait tout au monde afin d’amener une entente ; mais il ne précisait pas.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "certainement,",
+  "end": "une entente"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 51,
+   "text": "Dansaert, qu’ils interrogèrent, évita de répondre :",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 52,
+   "char_end": 145,
+   "text": "certainement, on déplorait le malentendu, on ferait tout au monde afin d’amener une entente ;",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 146,
+   "char_end": 171,
+   "text": "mais il ne précisait pas.",
+   "label": null
+  }
+ ],
+ "speaker": "Dansaert",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "SpeechOrThoughtVerb",
+   "form": "évita de répondre",
+   "char_start": 32
+  },
+  {
+   "unit": 0,
+   "type": "Colon",
+   "form": ":",
+   "char_start": 50
+  },
+  {
+   "unit": 1,
+   "type": "PronounOn",
+   "form": "on",
+   "char_start": 66
+  }
+ ],
+ "mark_types_shown": [
+  "Conditional",
+  "Connector",
+  "Imperfect"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbaux : imparfait et conditionnel"
+  },
+  {
+   "type": "Conditional",
+   "cue": "Temps verbaux : imparfait et conditionnel"
+  },
+  {
+   "type": "Conditional",
+   "cue": "Conditionnel employé comme futur dans le passé"
+  },
+  {
+   "type": "Connector",
+   "cue": "Connecteur d’opposition « mais », qui revient au récit et reprend la voix du narrateur"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Dansaert)",
+  "Source énonciative : narrateur hétérodiégétique"
+ ],
+ "effects": [
+  "Tonalité ironique, avec une langue de bois",
+  "Oralité",
+  "Superposition de voix",
+  "Distance critique du narrateur envers un discours creux"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole est suivi, après deux points, de propos aux temps et aux personnes transposées, sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le conditionnel exprime un futur dans le passé, alors il fait entendre la promesse du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si un « on » indéfini est répété en parallèle pour désigner une institution, alors il fait entendre la voix officielle du personnage et non celle du narrateur."
+  },
+  {
+   "id": "R4",
+   "text": "Si un adverbe d’assertion comme « certainement » ouvre les propos, alors il marque la voix du personnage qui répond à une question."
+  },
+  {
+   "id": "R5",
+   "text": "Si des formules conventionnelles et vagues sont suivies d’un commentaire du narrateur, alors le passage peut produire une tonalité ironique."
+  }
+ ],
+ "reasoning": [
+  "« Dansaert, qu’ils interrogèrent, évita de répondre » : le narrateur résume l’acte de parole et annonce une esquive. Cette partie relève du récit",
+  "« Certainement » : après les deux points, l’adverbe répond à la question des mineurs. C’est le début du DIL.",
+  "« déplorait, ferait » : les temps sont transposés.",
+  "« on » : le pronom désigne la Compagnie, au nom de laquelle Dansaert parle. Il dilue sa responsabilité.",
+  "« tout au monde », « une entente » : les formules sont générales et conventionnelles, sans engagement précis.",
+  "« mais il ne précisait pas » : le narrateur reprend la parole et souligne le vide du discours. cette proposition est en dehors du DIL et fait entendre la distance ironique."
+ ],
+ "expert_answer": "DIL de « certainement » à « une entente ». On entend la réponse évasive de Dansaert, à travers la voix du narrateur.",
+ "conversion_notes": [
+  "forme « mais » (Connector) introuvable dans le passage ni dans les propositions précédentes"
+ ]
+}

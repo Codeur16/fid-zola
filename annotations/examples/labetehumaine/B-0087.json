@@ -1,0 +1,137 @@
+{
+ "id": "B-0087",
+ "legacy_number": "348",
+ "legacy_header": "CoT- exemple 348 (La Bête humaine, p.725)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "725",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X82a221b0",
+ "text": "Eh quoi ! un meurtre n’avait pas suffi, il n’était pas rassasié du sang de Séverine, ainsi qu’il le croyait, le matin encore ? Voilà qu’il recommençait. Une autre, et puis une autre, et puis toujours une autre ! Dès qu’il se serait repu, après quelques semaines de torpeur, sa faim effroyable se réveillerait, il lui faudrait sans cesse de la chair de femme pour la satisfaire. Même, à présent, il n’avait pas besoin de la voir, cette chair de séduction : rien qu’à la sentir tiède dans ses bras, il cédait au rut du crime, en mâle farouche qui éventre les femelles. C’était fini de vivre, il n’y avait plus devant lui que cette nuit profonde, d’un désespoir sans borne, où il fuyait.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Eh quoi ! un meurtre",
+  "end": "où il fuyait"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 9,
+   "text": "Eh quoi !",
+   "label": "DIL"
+  },
+  {
+   "n": 1,
+   "char_start": 10,
+   "char_end": 126,
+   "text": "un meurtre n’avait pas suffi, il n’était pas rassasié du sang de Séverine, ainsi qu’il le croyait, le matin encore ?",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 127,
+   "char_end": 152,
+   "text": "Voilà qu’il recommençait.",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 153,
+   "char_end": 211,
+   "text": "Une autre, et puis une autre, et puis toujours une autre !",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 212,
+   "char_end": 377,
+   "text": "Dès qu’il se serait repu, après quelques semaines de torpeur, sa faim effroyable se réveillerait, il lui faudrait sans cesse de la chair de femme pour la satisfaire.",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 378,
+   "char_end": 455,
+   "text": "Même, à présent, il n’avait pas besoin de la voir, cette chair de séduction :",
+   "label": "DIL"
+  },
+  {
+   "n": 6,
+   "char_start": 456,
+   "char_end": 566,
+   "text": "rien qu’à la sentir tiède dans ses bras, il cédait au rut du crime, en mâle farouche qui éventre les femelles.",
+   "label": "DIL"
+  },
+  {
+   "n": 7,
+   "char_start": 567,
+   "char_end": 684,
+   "text": "C’était fini de vivre, il n’y avait plus devant lui que cette nuit profonde, d’un désespoir sans borne, où il fuyait.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Jacques",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Interjection",
+   "form": "Eh quoi !",
+   "char_start": 0
+  },
+  {
+   "unit": 1,
+   "type": "Question",
+   "form": "ainsi qu’il le croyait, le matin encore ?",
+   "char_start": 85
+  },
+  {
+   "unit": 3,
+   "type": "Exclamation",
+   "form": "et puis toujours une autre !",
+   "char_start": 183
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Jacques)"
+ ],
+ "effects": [
+  "tonalité tragique",
+  "pensée obsessionnelle rendue par la répétition",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un récit de fuite est suivi, sans verbe introducteur, d’une interjection, d’une question et d’exclamations aux temps transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si la répétition (« une autre, et puis une autre ») et des propositions juxtaposées suivent le mouvement de la pensée, alors elles rendent l’obsession du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si un déictique comme « à présent » accompagne un imparfait, alors le repère du personnage se superpose à la narration."
+  },
+  {
+   "id": "R4",
+   "text": "Si un personnage prend conscience qu’il ne cessera jamais de tuer, alors le passage peut produire une tonalité tragique."
+  }
+ ],
+ "reasoning": [
+  "« Eh quoi ! » : l’interjection fait entendre la révolte de Jacques contre lui-même ; c’est le début du DIL.",
+  "« n’avait pas suffi » : le plus-que-parfait transpose le passé composé de sa pensée (« un meurtre n’a pas suffi »).",
+  "« Voilà qu’il recommençait » : le présentatif oral transpose « voilà que je recommence ».",
+  "« Une autre, et puis une autre » : la répétition exclamative rend le ressassement de la pensée.",
+  "« se réveillerait » : le conditionnel transpose le futur de l’anticipation (« ma faim se réveillera »).",
+  "« à présent » : le déictique associé à l’imparfait ancre le passage dans le présent du personnage.",
+  "« C’était fini de vivre » : le bilan désespéré clôt le DIL, qui rejoint la fuite racontée au paragraphe précédent."
+ ],
+ "expert_answer": "DIL de « Eh quoi ! un meurtre » à « où il fuyait ». On entend le désespoir de Jacques, qui découvre que son besoin de tuer renaîtra sans fin, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

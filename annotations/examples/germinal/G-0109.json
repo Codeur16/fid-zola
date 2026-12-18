@@ -1,0 +1,144 @@
+{
+ "id": "G-0109",
+ "legacy_number": "421",
+ "legacy_header": "CoT- exemple 421 (Germinal, p.680)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "680",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X54c8d32a",
+ "text": "Une colère le soulevait contre ces gens qui ne comprenaient pas. Il leur en aurait fait cadeau volontiers, de ses gros appointements, pour avoir, comme eux, le cuir dur, l’accouplement facile et sans regret. Que ne pouvait-il les asseoir à sa table, les empâter de son faisan, tandis qu’il s’en irait forniquer derrière les haies, culbuter des filles, en se moquant de ceux qui les avaient culbutées avant lui ! Il aurait tout donné, son éducation, son bien-être, son luxe, sa puissance de directeur, s’il avait pu être, une journée, le dernier des misérables qui lui obéissaient, libre de sa chair, assez goujat pour gifler sa femme et prendre du plaisir sur les voisines. Et il souhaitait aussi de crever la faim, d’avoir le ventre vide, l’estomac tordu de crampes ébranlant le cerveau d’un vertige : peut-être cela aurait-il tué l’éternelle douleur. Ah ! vivre en brute, ne rien posséder à soi, battre les blés avec la herscheuse la plus laide, la plus sale, et être capable de s’en contenter !",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Il leur en aurait fait cadeau",
+  "end": "s’en contenter"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 64,
+   "text": "Une colère le soulevait contre ces gens qui ne comprenaient pas.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 65,
+   "char_end": 207,
+   "text": "Il leur en aurait fait cadeau volontiers, de ses gros appointements, pour avoir, comme eux, le cuir dur, l’accouplement facile et sans regret.",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 208,
+   "char_end": 411,
+   "text": "Que ne pouvait-il les asseoir à sa table, les empâter de son faisan, tandis qu’il s’en irait forniquer derrière les haies, culbuter des filles, en se moquant de ceux qui les avaient culbutées avant lui !",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 412,
+   "char_end": 673,
+   "text": "Il aurait tout donné, son éducation, son bien-être, son luxe, sa puissance de directeur, s’il avait pu être, une journée, le dernier des misérables qui lui obéissaient, libre de sa chair, assez goujat pour gifler sa femme et prendre du plaisir sur les voisines.",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 674,
+   "char_end": 802,
+   "text": "Et il souhaitait aussi de crever la faim, d’avoir le ventre vide, l’estomac tordu de crampes ébranlant le cerveau d’un vertige :",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 803,
+   "char_end": 852,
+   "text": "peut-être cela aurait-il tué l’éternelle douleur.",
+   "label": "DIL"
+  },
+  {
+   "n": 6,
+   "char_start": 853,
+   "char_end": 857,
+   "text": "Ah !",
+   "label": "DIL"
+  },
+  {
+   "n": 7,
+   "char_start": 858,
+   "char_end": 997,
+   "text": "vivre en brute, ne rien posséder à soi, battre les blés avec la herscheuse la plus laide, la plus sale, et être capable de s’en contenter !",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "AttitudeVerb",
+   "form": "Une colère le soulevait",
+   "char_start": 0
+  },
+  {
+   "unit": 2,
+   "type": "Question",
+   "form": "Que ne pouvait-il les asseoir à sa table",
+   "char_start": 208
+  },
+  {
+   "unit": 2,
+   "type": "Exclamation",
+   "form": "en se moquant de ceux qui les avaient culbutées avant lui !",
+   "char_start": 352
+  },
+  {
+   "unit": 6,
+   "type": "Interjection",
+   "form": "Ah !",
+   "char_start": 853
+  },
+  {
+   "unit": 7,
+   "type": "Exclamation",
+   "form": "être capable de s’en contenter !",
+   "char_start": 965
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (monsieur Hennebeau)"
+ ],
+ "effects": [
+  "tonalité pathétique et ironique : le directeur envie la misère de ceux qui le haïssent",
+  "accumulation et gradation",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si la description d’une colère est suivie, sans verbe introducteur, ni guillemets, ni tirets, de phrases au conditionnel, d’une question et d’exclamations à la 3e personne, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une dislocation orale (« Il leur en aurait fait cadeau…, de ses gros appointements ») et un lexique cru apparaissent dans un passage au passé, alors la voix du personnage se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si un infinitif exclamatif précédé d’une interjection (« Ah ! vivre en brute ») clôt le passage, alors il fait entendre le souhait du personnage."
+  }
+ ],
+ "reasoning": [
+  "« Une colère le soulevait » : le narrateur nomme le sentiment de M. Hennebeau ; cette phrase relève du récit et annonce ses pensées.",
+  "« Il leur en aurait fait cadeau » : la dislocation et le conditionnel transposent le cri intérieur « je leur en ferais cadeau » ; c’est le début du DIL.",
+  "« Que ne pouvait-il les asseoir à sa table » : la question-exclamation au souhait irréel est celle du personnage, non une interrogation du narrateur.",
+  "« culbuter des filles », « goujat », « crever la faim » : le vocabulaire cru, inhabituel pour un directeur, dit la violence de son dépit.",
+  "« Et il souhaitait aussi » : le verbe de désir semble ramener le narrateur, mais la suite « peut-être cela aurait-il tué » reprend la conjecture du personnage, donc le passage reste englobé.",
+  "« Ah ! » : l’interjection et l’infinitif exclamatif finaux portent le souhait désespéré jusqu’à « s’en contenter »."
+ ],
+ "expert_answer": "DIL de « Il leur en aurait fait cadeau » à « s’en contenter ». On entend la jalousie désespérée de monsieur Hennebeau envers la vie brutale des mineurs, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

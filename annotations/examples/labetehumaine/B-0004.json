@@ -1,0 +1,103 @@
+{
+ "id": "B-0004",
+ "legacy_number": "025",
+ "legacy_header": "CoT- exemple 025 (La bête humaine, p.111)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "111",
+ "source_reference": "P.111",
+ "paragraph_id": "LaBeteHumaine_Xec4331c3",
+ "text": "Et son grand frisson la reprit, l’image évoquée de cette fille dévêtue, les membres abandonnés et chauds de sommeil, le secoua une fois encore d’un sanglot dont la violence le rabattit sur le sol. Il avait voulu la tuer, voulu la tuer, mon Dieu !",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Il avait voulu",
+  "end": "mon Dieu"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 196,
+   "text": "Et son grand frisson la reprit, l’image évoquée de cette fille dévêtue, les membres abandonnés et chauds de sommeil, le secoua une fois encore d’un sanglot dont la violence le rabattit sur le sol.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 197,
+   "char_end": 246,
+   "text": "Il avait voulu la tuer, voulu la tuer, mon Dieu !",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Jacques",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Interjection",
+   "form": "mon Dieu !",
+   "char_start": 236
+  }
+ ],
+ "mark_types_shown": [
+  "Exclamation",
+  "Pluperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Pluperfect",
+   "cue": "Temps verbal : plus-que-parfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  },
+  {
+   "type": "Exclamation",
+   "cue": "Modalité exclamative"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Jacques)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Tonalité pathétique",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une phrase exclamative, sans verbe introducteur, ni guillemets ni tirets, apparaît à la 3e personne dans un récit au passé, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le plus-que-parfait exprime l’antériorité d’un acte par rapport au moment du récit, sans que le narrateur le commente, alors il peut transposer le passé composé de la pensée du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si une interjection propre au discours direct « mon Dieu ! » subsistent dans un passage à la 3e personne, alors ils signalent la voix du personnage qui affleure dans celle du narrateur."
+  },
+  {
+   "id": "R4",
+   "text": "Si un même groupe est répété de façon insistante, alors le DIL rend l’obsession ou le choc intérieur du personnage."
+  }
+ ],
+ "reasoning": [
+  "« Et son grand frisson la reprit…le rabattit sur le sol » : le narrateur décrit les réactions physiques de Jacques. Les verbes au passé simple décrivent des actions vues de l’extérieur. Ce n’est pas du DIL.",
+  "« Il avait voulu la tuer » : aucun verbe comme « pensa » n’introduit la phrase. Le plus-que-parfait renvoie à l’acte de la veille, que Jacques revit. Au DD, on aurait : « J’ai voulu la tuer… ». C’est le début du DIL.",
+  "« voulu la tuer, voulu la tuer » : la répétition imite le ressassement de la pensée et le choc de la prise de conscience. Un narrateur extérieur n’aurait pas cette insistance.",
+  "« mon Dieu ! » : cette interjection est une marque du DD. Le possessif « mon » renvoie à la 1ere personne, alors que le reste du passage est à la 3e. Ce mélange de traits est typique du DIL, car la voix de Jacques affleure dans celle du narrateur.",
+  "La phrase exclamative traduit l’horreur de Jacques devant son propre désir de meurtre."
+ ],
+ "expert_answer": "DIL de « Il avait voulu…mon Dieu ! ». On entend l’horreur et la culpabilité de Jacques devant son désir de meurtre, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

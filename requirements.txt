@@ -1,0 +1,4 @@
+pyshacl==0.40.2
+rdflib==7.6.0
+owlready2==0.51
+python-docx==1.2.0

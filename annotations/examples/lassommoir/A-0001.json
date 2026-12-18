@@ -1,0 +1,184 @@
+{
+ "id": "A-0001",
+ "legacy_number": "001",
+ "legacy_header": "CoT- exemple 001 (L’assommoir, p.872)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "872",
+ "source_reference": "L.A., P.872",
+ "paragraph_id": "LAssommoir_X0aee55e2",
+ "text": "Elle se souvenait de son idéal, anciennement : travailler tranquille, manger toujours du pain, avoir un trou un peu propre pour dormir, bien élever ses enfants, ne pas être battue, mourir dans son lit. Non, vrai, c’était comique, comme tout ça se réalisait ! Elle ne travaillait plus, elle ne mangeait plus, elle dormait sur l’ordure, sa fille courait le guilledou, son mari lui flanquait des tatouilles ; il ne lui restait qu’à crever sur le pavé, et ce serait tout de suite, si elle trouvait le courage de se flanquer par la fenêtre, en rentrant chez elle. N’aurait-on pas dit qu’elle avait demandé au ciel trente mille francs de rente et des égards ? Ah ! vrai, dans cette vie, on a beau être modeste, on peut se fouiller ! pas même la pâtée et la niche, voilà le sort commun. Et ce qui redoublait son mauvais rire, c’était de se rappeler son bel espoir de se retirer à la campagne, après vingt ans de repassage.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Non, vrai",
+  "end": "se fouiller"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 46,
+   "text": "Elle se souvenait de son idéal, anciennement :",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 47,
+   "char_end": 201,
+   "text": "travailler tranquille, manger toujours du pain, avoir un trou un peu propre pour dormir, bien élever ses enfants, ne pas être battue, mourir dans son lit.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 202,
+   "char_end": 258,
+   "text": "Non, vrai, c’était comique, comme tout ça se réalisait !",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 259,
+   "char_end": 405,
+   "text": "Elle ne travaillait plus, elle ne mangeait plus, elle dormait sur l’ordure, sa fille courait le guilledou, son mari lui flanquait des tatouilles ;",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 406,
+   "char_end": 558,
+   "text": "il ne lui restait qu’à crever sur le pavé, et ce serait tout de suite, si elle trouvait le courage de se flanquer par la fenêtre, en rentrant chez elle.",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 559,
+   "char_end": 653,
+   "text": "N’aurait-on pas dit qu’elle avait demandé au ciel trente mille francs de rente et des égards ?",
+   "label": "DIL"
+  },
+  {
+   "n": 6,
+   "char_start": 654,
+   "char_end": 658,
+   "text": "Ah !",
+   "label": "DIL"
+  },
+  {
+   "n": 7,
+   "char_start": 659,
+   "char_end": 726,
+   "text": "vrai, dans cette vie, on a beau être modeste, on peut se fouiller !",
+   "label": "DIL"
+  },
+  {
+   "n": 8,
+   "char_start": 727,
+   "char_end": 779,
+   "text": "pas même la pâtée et la niche, voilà le sort commun.",
+   "label": null
+  },
+  {
+   "n": 9,
+   "char_start": 780,
+   "char_end": 915,
+   "text": "Et ce qui redoublait son mauvais rire, c’était de se rappeler son bel espoir de se retirer à la campagne, après vingt ans de repassage.",
+   "label": null
+  }
+ ],
+ "speaker": "Gervaise",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 2,
+   "type": "WordSentence",
+   "form": "Non, vrai",
+   "char_start": 202
+  },
+  {
+   "unit": 3,
+   "type": "ThirdPerson",
+   "form": "Elle",
+   "char_start": 259
+  },
+  {
+   "unit": 6,
+   "type": "Interjection",
+   "form": "Ah !",
+   "char_start": 654
+  }
+ ],
+ "mark_types_shown": [
+  "Conditional",
+  "Exclamation",
+  "Imperfect",
+  "Pluperfect",
+  "Question"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Question",
+   "cue": "modalité interrogative"
+  },
+  {
+   "type": "Exclamation",
+   "cue": "modalité exclamative"
+  },
+  {
+   "type": "Imperfect",
+   "cue": "verbes au passé (imparfait, plus-que-parfait, conditionnel)"
+  },
+  {
+   "type": "Pluperfect",
+   "cue": "verbes au passé (imparfait, plus-que-parfait, conditionnel)"
+  },
+  {
+   "type": "Conditional",
+   "cue": "verbes au passé (imparfait, plus-que-parfait, conditionnel)"
+  }
+ ],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Gervaise)",
+  "source énonciative: narrateur hétérodiégétique",
+  "point de vue du narrateur"
+ ],
+ "effects": [
+  "tonalité pathétique",
+  "hypotypose",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le texte est à la 3e personne, avec des temps du passé et des modalités exclamatives ou interrogatives, sans subordination « que », « si ») à un verbe de parole ou de pensée, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le narrateur parle de “elle” mais que les jugements et le vocabulaire sont ceux du personnage, alors le point de vue est celui du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si le passage contient l’imparfait ou le pronom “on”, “nous”, alors le narrateur présente son point de vue."
+  },
+  {
+   "id": "R4",
+   "text": "Si le passage est constitué de descriptions frappantes, alors le DIL renferme la figure d’hypotypose comme effet stylistique."
+  },
+  {
+   "id": "R5",
+   "text": "Si la description dans le passage du DIL suscite de la pitié, alors il s’agit d’un effet de tonalité pathétique"
+  }
+ ],
+ "reasoning": [
+  "“Non, vrai, c’était comique”: le verbe est à l’imparfait, et “Non, vrai” est une réaction orale. par conséquent, ce n’est pas le ton neutre d’un récit.",
+  "“Elle ne travaillait plus…”: la 3e personne et l’imparfait sont ceux du narrateur. La répétition de “ne…plus” et l’énumération font entendre le bilan que Gervaise dresse de sa vie.",
+  "“crever, flanquer, tatouilles, guilledou”: ce vocabulaire populaire appartient au milieu du personnage.",
+  "“il ne lui restait qu’à… ce serait tout de suite, si elle trouvait le courage”: le conditionnel et l’imparfait transposent une pensée qui, au discours direct, serait au présent et au futur.",
+  "“N’aurait-on pas dit…?”: question sans destinataire, qui exprime la révolte ironique du personnage.",
+  "“Ah! vrai… on peut se fouiller!... voilà le sort commun”: passage au présent et à “on”. La voix du personnage devient presque directe et prend une portée générale.",
+  "Aucun “elle pensa que” ni guillemets n'annoncent ces pensées. R1 et R2 s’appliquent."
+ ],
+ "expert_answer": "Oui, ce passage relève du DIL. on entend la pensée du personnage à travers la voix du narrateur. La fin (présent, et l’emploi de “on”) indique une vérité partagée entre le personnage et le narrateur.",
+ "conversion_notes": []
+}

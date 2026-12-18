@@ -1,0 +1,77 @@
+{
+ "id": "G-0075",
+ "legacy_number": "321",
+ "legacy_header": "CoT- exemple 321 (Germinal, p.177)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "177",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X0dce8cc4",
+ "text": "– Justement, continuait Cécile, j’ai encore deux robes de laine et des fichus... Vous allez voir, ils auront chaud, les pauvres mignons !",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 80,
+   "text": "– Justement, continuait Cécile, j’ai encore deux robes de laine et des fichus...",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 81,
+   "char_end": 137,
+   "text": "Vous allez voir, ils auront chaud, les pauvres mignons !",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Incise",
+   "form": "continuait Cécile",
+   "char_start": 13
+  },
+  {
+   "unit": 1,
+   "type": "Exclamation",
+   "form": "les pauvres mignons !",
+   "char_start": 116
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage et voix du narrateur nettement séparées par l’incise",
+  "oralité de la charité attendrie, avec une nuance d’ironie"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une incise de verbe de parole est détachée par la ponctuation, alors les deux voix ne se superposent pas."
+  },
+  {
+   "id": "R3",
+   "text": "Si le présent, le futur et la 1re et la 2e personne sont les temps et les personnes de la parole, rattachés au locuteur par le tiret, alors il n’y a pas de transposition."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique de Cécile, qui s’adresse à la Maheude.",
+  "« continuait Cécile » : l’incise à l’imparfait est le seul segment du narrateur, entre virgules.",
+  "« j’ai encore deux robes » : la 1re personne et le présent sont ceux de la parole.",
+  "« Vous allez voir, ils auront chaud » : la 2e personne et le futur s’adressent à l’interlocutrice ; au DIL, on aurait « ils auraient chaud ».",
+  "« les pauvres mignons ! » : l’exclamation attendrie appartient à Cécile, attribuée par le tiret et l’incise."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, l’incise, la 1re et la 2e personne, le présent et le futur.",
+ "conversion_notes": []
+}

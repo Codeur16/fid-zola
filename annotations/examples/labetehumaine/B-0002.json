@@ -1,0 +1,100 @@
+{
+ "id": "B-0002",
+ "legacy_number": "023",
+ "legacy_header": "CoT- exemple 023 (La bête humaine, p. 110)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "110",
+ "source_reference": "P.110",
+ "paragraph_id": "LaBeteHumaine_Xa46adb0f",
+ "text": "D’un effort, Jacques tenta de se lever. Que faisait-il là, dans l’herbe, par cette nuit tiède et brumeuse d’hiver ?",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Que faisait-il",
+  "end": "d’hiver"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 39,
+   "text": "D’un effort, Jacques tenta de se lever.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 40,
+   "char_end": 115,
+   "text": "Que faisait-il là, dans l’herbe, par cette nuit tiède et brumeuse d’hiver ?",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Jacques",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Deictic",
+   "form": "là",
+   "char_start": 55
+  }
+ ],
+ "mark_types_shown": [
+  "Imperfect",
+  "Question",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Question",
+   "cue": "Phrase interrogative directe, sans verbe de parole ni de pensée introducteur"
+  },
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbal : imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du personnage (Jacques)",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Mise en scène du trouble et de la confusion mentale du personnage",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une phrase interrogative ou exclamative, sans verbe introducteur, ni guillemets, ni tirets, apparaît à la 3e personne et à l’imparfait dans un récit au passé, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un déictique spatial ou une appréciation subjective accompagne un passage au passé et à la 3e personne, alors il s’y exprime le point de vue du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si le récit décrit un personnage désorienté et que le passage prend la forme d’une question, alors le DIL peut rendre sa confusion intérieure."
+  }
+ ],
+ "reasoning": [
+  "« Jacques tenta de se lever » : phrase narrative au passé simple, à la 3e personne. Elle est dans le discours du narrateur et marque la fin du récit pur.",
+  "« Que faisait-il là » : la phrase est une question, mais aucun verbe comme « se demanda » ne l’introduit. C’est le début du DIL.",
+  "« faisait » : l’imparfait est transposé",
+  "« il » : la 3e personne remplace le « je » du monologue intérieur du personnage",
+  "« là » : ce déictique ancre la question dans la situation du personnage, qui se découvre allongé dans l’herbe.",
+  "« tiède et brumeuse » : ces adjectifs rendent la perception sensorielle de Jacques, qui reprend conscience.",
+  "La forme interrogative traduit la désorientation de Jacques, qui ne comprend pas sa situation. Le narrateur ne pose pas la question : il la rapporte sans l’introduire."
+ ],
+ "expert_answer": "DIL de « que faisait-il…d’hiver ». On entend la question que Jacques se pose à lui-même, dans sa confusion, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

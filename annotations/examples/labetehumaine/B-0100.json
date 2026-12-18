@@ -1,0 +1,72 @@
+{
+ "id": "B-0100",
+ "legacy_number": "372",
+ "legacy_header": "CoT- exemple 372 (La Bête humaine, p.289)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "289",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X14ab269e",
+ "text": "– Monsieur, nous vous obéirons, nous serons ce qu’il vous plaira... N’importe quand, n’importe où, vous n’aurez qu’à commander : je vous appartiens.",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 67,
+   "text": "– Monsieur, nous vous obéirons, nous serons ce qu’il vous plaira...",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 68,
+   "char_end": 128,
+   "text": "N’importe quand, n’importe où, vous n’aurez qu’à commander :",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 129,
+   "char_end": 148,
+   "text": "je vous appartiens.",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage seule",
+  "accumulation de formules de soumission",
+  "tonalité pathétique"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les propos sont à la 1re et à la 2e personne, avec un vocatif et des futurs non transposés, alors la parole reste celle de la locutrice."
+  },
+  {
+   "id": "R3",
+   "text": "Si les deux-points figurent à l’intérieur d’une réplique, alors ils articulent la parole elle-même et n’introduisent pas un DIL."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique de la jeune femme, qui a hâte de sortir selon le contexte.",
+  "« Monsieur » : le vocatif s’adresse à l’interlocuteur présent.",
+  "« nous vous obéirons, nous serons » : la 1re personne du pluriel et le futur sont ceux d’une promesse prononcée.",
+  "« je vous appartiens » : la 1re et la 2e personne au présent concluent la soumission, sans aucune transposition.",
+  "Au DIL, le contenu serait à la 3e personne et au conditionnel ; le texte n’en contient aucune trace."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, le vocatif, la 1re et la 2e personne et le futur.",
+ "conversion_notes": []
+}

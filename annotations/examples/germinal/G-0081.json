@@ -1,0 +1,106 @@
+{
+ "id": "G-0081",
+ "legacy_number": "336",
+ "legacy_header": "CoT- exemple 336 (Germinal, p.778)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "778",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X1877818a",
+ "text": "D’abord, ils ne se firent pas grand mal. Les moulinets tapageurs de l’un, l’attente froide de l’autre, prolongeaient la lutte. Une chaise fut renversée, leurs gros souliers écrasaient le sable blanc, semé sur les dalles. Mais ils s’essoufflèrent à la longue, on entendit le ronflement de leur haleine, tandis que leur face rouge se gonflait comme d’un brasier intérieur, dont on voyait les flammes, par les trous clairs de leurs yeux. – Touché ! hurla Chaval, atout sur ta carcasse !",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 40,
+   "text": "D’abord, ils ne se firent pas grand mal.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 41,
+   "char_end": 126,
+   "text": "Les moulinets tapageurs de l’un, l’attente froide de l’autre, prolongeaient la lutte.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 127,
+   "char_end": 220,
+   "text": "Une chaise fut renversée, leurs gros souliers écrasaient le sable blanc, semé sur les dalles.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 221,
+   "char_end": 434,
+   "text": "Mais ils s’essoufflèrent à la longue, on entendit le ronflement de leur haleine, tandis que leur face rouge se gonflait comme d’un brasier intérieur, dont on voyait les flammes, par les trous clairs de leurs yeux.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 4,
+   "char_start": 435,
+   "char_end": 445,
+   "text": "– Touché !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 5,
+   "char_start": 446,
+   "char_end": 483,
+   "text": "hurla Chaval, atout sur ta carcasse !",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 4,
+   "type": "Exclamation",
+   "form": "Touché !",
+   "char_start": 437
+  },
+  {
+   "unit": 5,
+   "type": "Incise",
+   "form": "hurla Chaval",
+   "char_start": 446
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du narrateur et voix du personnage nettement séparées par le tiret et l’incise",
+  "tension épique du combat",
+  "oralité limitée à la réplique finale"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le récit reste aux temps du passé, sans question ni exclamation, alors il relève du narrateur."
+  },
+  {
+   "id": "R2",
+   "text": "Si un tiret ouvre une réplique avec une incise, alors il s’agit de discours direct et non de DIL."
+  },
+  {
+   "id": "R3",
+   "text": "Si un paragraphe enchaîne un récit et une réplique au tiret sans DIL, alors il est mixte."
+  }
+ ],
+ "reasoning": [
+  "« D’abord, ils ne se firent pas grand mal » : le passé simple et le connecteur organisent le combat du point de vue du narrateur.",
+  "« on entendit le ronflement de leur haleine » : le « on » désigne les témoins de la scène ; il ne fait entendre aucune voix.",
+  "« comme d’un brasier intérieur » : la comparaison est celle du narrateur.",
+  "« – » : le tiret ouvre une réplique de Chaval ; l’exclamation et « ta » relèvent du discours direct.",
+  "« hurla Chaval » : l’incise sépare nettement la voix du narrateur et celle du personnage."
+ ],
+ "expert_answer": "pas de DIL. Le passage est mixte (récit et discours direct), le récit du combat étant suivi d’une réplique de Chaval marquée par le tiret et l’incise.",
+ "conversion_notes": []
+}

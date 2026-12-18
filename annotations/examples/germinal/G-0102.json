@@ -1,0 +1,79 @@
+{
+ "id": "G-0102",
+ "legacy_number": "409",
+ "legacy_header": "CoT- exemple 409 (Germinal, p.707)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "707",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X0800d2bf",
+ "text": "Et, brusquement, ses deux mains lâchèrent à la fois, il roula comme une boule, sursauta à la gouttière, tomba en travers du mur mitoyen, si malheureusement, qu’il rebondit du côté de la route, où il s’ouvrit le crâne, à l’angle d’une borne. La cervelle avait jailli. Il était mort. Sa femme, en haut, pâle et brouillée derrière les vitres, regardait toujours.",
+ "verdict": "NO_FID",
+ "non_fid_type": "MIXED",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 240,
+   "text": "Et, brusquement, ses deux mains lâchèrent à la fois, il roula comme une boule, sursauta à la gouttière, tomba en travers du mur mitoyen, si malheureusement, qu’il rebondit du côté de la route, où il s’ouvrit le crâne, à l’angle d’une borne.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 241,
+   "char_end": 266,
+   "text": "La cervelle avait jailli.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 267,
+   "char_end": 281,
+   "text": "Il était mort.",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 282,
+   "char_end": 359,
+   "text": "Sa femme, en haut, pâle et brouillée derrière les vitres, regardait toujours.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "phrases brèves qui produisent un effet de brutalité tragique",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage enchaîne des actions au passé simple, décrites de l’extérieur, alors il relève du récit."
+  },
+  {
+   "id": "R2",
+   "text": "Si des phrases brèves constatent un fait sans question, exclamation ni lexique propre à un personnage, alors elles restent à la charge du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le personnage qui regarde est décrit de l’extérieur sans que ses pensées soient formulées, alors il n’y a pas de DIL."
+  }
+ ],
+ "reasoning": [
+  "« lâchèrent », « roula », « s’ouvrit » : la succession des passés simples raconte la chute de Maigrat de l’extérieur.",
+  "« si malheureusement » : l’adverbe est un commentaire du narrateur sur la trajectoire.",
+  "« avait jailli », « Il était mort » : les phrases courtes constatent la mort sèchement ; aucune marque n’en fait la pensée d’un témoin.",
+  "« Sa femme » : l’épouse est montrée derrière les vitres, mais son regard n’est suivi d’aucune pensée rapportée.",
+  "Aucune interrogation, exclamation ni interjection n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, pris en charge par le seul narrateur, qui raconte la chute et la mort avec une sécheresse tragique.",
+ "conversion_notes": []
+}

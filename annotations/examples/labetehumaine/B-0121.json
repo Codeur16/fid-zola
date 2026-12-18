@@ -1,0 +1,117 @@
+{
+ "id": "B-0121",
+ "legacy_number": "449",
+ "legacy_header": "CoT- exemple 449 (La Bête humaine, p.188)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "188",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_Xfc800a78",
+ "text": "Il l’entraîna, il fallut que Jacques s’approchât, saluât Séverine, gênée, souriante de son air d’enfant peureux. Il s’efforçait de causer de choses indifférentes, sous les regards du mari et de la femme qui ne le quittaient pas, comme s’ils avaient tâché de lire, au-delà même de sa pensée, dans les songeries vagues où lui-même hésitait à descendre. Pourquoi était-il si froid ? pourquoi semblait-il chercher à les éviter ? Est-ce que ses souvenirs se réveillaient, est-ce que c’était pour les confronter avec lui qu’on les avait rappelés ? Cet unique témoin qu’ils redoutaient, ils auraient voulu le conquérir, se l’attacher par des liens d’une fraternité si étroite, qu’il ne trouvât plus le courage de parler contre eux.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Pourquoi était-il si froid",
+  "end": "qu’on les avait rappelés"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 112,
+   "text": "Il l’entraîna, il fallut que Jacques s’approchât, saluât Séverine, gênée, souriante de son air d’enfant peureux.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 113,
+   "char_end": 350,
+   "text": "Il s’efforçait de causer de choses indifférentes, sous les regards du mari et de la femme qui ne le quittaient pas, comme s’ils avaient tâché de lire, au-delà même de sa pensée, dans les songeries vagues où lui-même hésitait à descendre.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 351,
+   "char_end": 379,
+   "text": "Pourquoi était-il si froid ?",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 380,
+   "char_end": 424,
+   "text": "pourquoi semblait-il chercher à les éviter ?",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 425,
+   "char_end": 541,
+   "text": "Est-ce que ses souvenirs se réveillaient, est-ce que c’était pour les confronter avec lui qu’on les avait rappelés ?",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 542,
+   "char_end": 724,
+   "text": "Cet unique témoin qu’ils redoutaient, ils auraient voulu le conquérir, se l’attacher par des liens d’une fraternité si étroite, qu’il ne trouvât plus le courage de parler contre eux.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 2,
+   "type": "Question",
+   "form": "Pourquoi était-il si froid ?",
+   "char_start": 351
+  },
+  {
+   "unit": 3,
+   "type": "Question",
+   "form": "pourquoi semblait-il chercher à les éviter ?",
+   "char_start": 380
+  },
+  {
+   "unit": 4,
+   "type": "Question",
+   "form": "est-ce que c’était pour les confronter avec lui qu’on les avait rappelés ?",
+   "char_start": 467
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (?)"
+ ],
+ "effects": [
+  "superposition des voix",
+  "questions rhétoriques et anxieuses",
+  "tonalité tragique : la peur du témoin"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si la description de regards scrutateurs est suivie, sans verbe introducteur ni guillemets, de questions à la 3e personne et aux temps transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les questions sont attribuables à un couple qui observe un autre personnage, alors le DIL fait entendre une voix collective."
+  },
+  {
+   "id": "R3",
+   "text": "Si une phrase disloquée au conditionnel passé analyse ensuite le désir des personnages, alors elle peut prolonger leur pensée, mais la voix du narrateur y redevient dominante."
+  }
+ ],
+ "reasoning": [
+  "« s’efforçait » : le narrateur décrit l’attitude de Jacques et les regards des Roubaud ; cette partie relève du récit.",
+  "« Pourquoi était-il si froid ? » : la question n’est introduite par aucun « ils se demandaient » ; elle vient du couple qui épie Jacques, c’est le début du DIL.",
+  "« pourquoi semblait-il chercher à les éviter ? » : la reprise de « pourquoi » insiste sur l’inquiétude.",
+  "« est-ce que c’était pour les confronter avec lui qu’on les avait rappelés ? » : la tournure orale « est-ce que », le « on » (la justice) et le plus-que-parfait transposent leur crainte.",
+  "« auraient voulu » : la dernière phrase, au conditionnel passé, résume leur projet de manière plus analytique ; le DIL principal s’arrête à « rappelés »."
+ ],
+ "expert_answer": "DIL de « Pourquoi était-il si froid » à « qu’on les avait rappelés ». On entend l’inquiétude de Roubaud et de Séverine, qui se demandent si Jacques se souvient et va parler, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

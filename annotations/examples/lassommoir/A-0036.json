@@ -1,0 +1,85 @@
+{
+ "id": "A-0036",
+ "legacy_number": "205",
+ "legacy_header": "CoT- exemple 205 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X8b603465",
+ "text": "Et elle se baissa pour prendre son panier. – Vous me faites causer, on doit m’attendre chez la patronne... Vous en trouverez une autre, allez ! monsieur Coupeau, plus jolie que moi, et qui n’aura pas deux marmots à traîner.",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 42,
+   "text": "Et elle se baissa pour prendre son panier.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 43,
+   "char_end": 106,
+   "text": "– Vous me faites causer, on doit m’attendre chez la patronne...",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 107,
+   "char_end": 143,
+   "text": "Vous en trouverez une autre, allez !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 144,
+   "char_end": 223,
+   "text": "monsieur Coupeau, plus jolie que moi, et qui n’aura pas deux marmots à traîner.",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 2,
+   "type": "Interjection",
+   "form": "allez !",
+   "char_start": 136
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du narrateur et voix du personnage nettement séparées par le tiret",
+  "oralité forte dans la réplique, sans superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une phrase de récit au passé simple est suivie d’un tiret qui ouvre une réplique, alors le passage est mixte : récit puis discours direct."
+  },
+  {
+   "id": "R2",
+   "text": "Si les propos sont à la 1re et à la 2e personne, au présent et au futur, avec un vocatif, alors la parole n’est pas transposée."
+  },
+  {
+   "id": "R3",
+   "text": "Si une interjection et un lexique familier figurent dans une réplique à tiret, alors ils sont attribués au locuteur et ne signalent pas un DIL."
+  }
+ ],
+ "reasoning": [
+  "« Et elle se baissa pour prendre son panier » : le passé simple décrit un geste de l’extérieur ; c’est le récit.",
+  "« – » : le tiret ouvre la réplique de Gervaise.",
+  "« Vous me faites causer » : la 2e et la 1re personne et le présent sont ceux de la parole adressée à Coupeau.",
+  "« allez ! monsieur Coupeau » : l’interjection et le vocatif s’adressent à l’interlocuteur.",
+  "« marmots » : le mot familier est celui de la locutrice, attribué par le tiret ; au DIL, on aurait « elle n’avait que deux marmots », à l’imparfait."
+ ],
+ "expert_answer": "pas de DIL. Le passage est mixte (récit et discours direct) : une phrase de récit au passé simple, puis une réplique marquée par le tiret, la 1re et la 2e personne et le vocatif.",
+ "conversion_notes": []
+}

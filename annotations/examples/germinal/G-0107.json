@@ -1,0 +1,139 @@
+{
+ "id": "G-0107",
+ "legacy_number": "419",
+ "legacy_header": "CoT- exemple 419 (Germinal, p.52)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "52",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X86b96676",
+ "text": "Étienne, à la longue, fut repris du malaise qu’il avait éprouvé déjà sur le terri. Pourquoi s’entêter ? ce maître-porion le congédierait comme les autres. Une peur vague le décida brusquement : il s’en alla, il ne s’arrêta dehors que devant le bâtiment des générateurs. La porte, grande ouverte, laissait voir sept chaudières à deux foyers. Au milieu de la buée blanche, dans le sifflement des fuites, un chauffeur était occupé à charger un des foyers, dont l’ardente fournaise se faisait sentir jusque sur le seuil ; et le jeune homme, heureux d’avoir chaud, s’approchait, lorsqu’il rencontra une nouvelle bande de charbonniers, qui arrivait à la fosse. C’étaient les Maheu et les Levaque. Quand il aperçut, en tête, Catherine avec son air doux de garçon, l’idée superstitieuse lui vint de risquer une dernière demande.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Pourquoi s’entêter ?",
+  "end": "comme les autres"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 82,
+   "text": "Étienne, à la longue, fut repris du malaise qu’il avait éprouvé déjà sur le terri.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 83,
+   "char_end": 103,
+   "text": "Pourquoi s’entêter ?",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 104,
+   "char_end": 154,
+   "text": "ce maître-porion le congédierait comme les autres.",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 155,
+   "char_end": 193,
+   "text": "Une peur vague le décida brusquement :",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 194,
+   "char_end": 269,
+   "text": "il s’en alla, il ne s’arrêta dehors que devant le bâtiment des générateurs.",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 270,
+   "char_end": 340,
+   "text": "La porte, grande ouverte, laissait voir sept chaudières à deux foyers.",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 341,
+   "char_end": 517,
+   "text": "Au milieu de la buée blanche, dans le sifflement des fuites, un chauffeur était occupé à charger un des foyers, dont l’ardente fournaise se faisait sentir jusque sur le seuil ;",
+   "label": null
+  },
+  {
+   "n": 7,
+   "char_start": 518,
+   "char_end": 654,
+   "text": "et le jeune homme, heureux d’avoir chaud, s’approchait, lorsqu’il rencontra une nouvelle bande de charbonniers, qui arrivait à la fosse.",
+   "label": null
+  },
+  {
+   "n": 8,
+   "char_start": 655,
+   "char_end": 690,
+   "text": "C’étaient les Maheu et les Levaque.",
+   "label": null
+  },
+  {
+   "n": 9,
+   "char_start": 691,
+   "char_end": 820,
+   "text": "Quand il aperçut, en tête, Catherine avec son air doux de garçon, l’idée superstitieuse lui vint de risquer une dernière demande.",
+   "label": null
+  }
+ ],
+ "speaker": "Étienne",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "AttitudeVerb",
+   "form": "fut repris du malaise",
+   "char_start": 22
+  },
+  {
+   "unit": 1,
+   "type": "Question",
+   "form": "Pourquoi s’entêter ?",
+   "char_start": 83
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Étienne)"
+ ],
+ "effects": [
+  "découragement, tonalité pathétique",
+  "question rhétorique",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si la description d’un malaise est suivie, sans verbe introducteur, ni guillemets, ni tirets, d’une question et d’une phrase aux temps et aux personnes transposés, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le conditionnel exprime un futur dans le passé, alors il fait entendre la prévision du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si le passé simple d’action reprend (« le décida », « s’en alla »), alors le DIL s’arrête et le récit reprend."
+  }
+ ],
+ "reasoning": [
+  "« fut repris du malaise » : le narrateur décrit l’état d’Étienne et prépare sa pensée ; cette phrase relève du récit.",
+  "« Pourquoi s’entêter ? » : l’infinitif interrogatif, sans destinataire ni verbe introducteur, fait entendre le découragement du personnage ; c’est le début du DIL.",
+  "« ce maître-porion » : le démonstratif désigne le chef tel qu’Étienne se le représente, avec une nuance d’hostilité.",
+  "« congédierait » : le conditionnel transpose le futur de la pensée, au discours direct « il me congédiera comme les autres ».",
+  "« le décida » : le passé simple et le récit des déplacements marquent la reprise du narrateur ; le DIL s’arrête à « comme les autres »."
+ ],
+ "expert_answer": "DIL de « Pourquoi s’entêter ? » à « comme les autres ». On entend le découragement d’Étienne, qui s’attend à un nouveau refus, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

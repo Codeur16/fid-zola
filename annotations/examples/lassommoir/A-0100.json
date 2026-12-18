@@ -1,0 +1,115 @@
+{
+ "id": "A-0100",
+ "legacy_number": "405",
+ "legacy_header": "CoT- exemple 405 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X22fdae90",
+ "text": "Alors, un silence régna. On n’entendit plus, pendant un instant, que les coups sourds, étouffés sur la couverture. Aux deux côtés de la vaste table carrée, la patronne, les deux ouvrières et l’apprentie, debout, se penchaient, toutes à leur besogne, les épaules arrondies, les bras promenés dans un va-et-vient continu. Chacune, à sa droite, avait un carreau, une brique plate, brûlée par les fers trop chauds. Au milieu de la table, au bord d’une assiette creuse pleine d’eau claire, trempaient un chiffon et une petite brosse. Un bouquet de grands lis, dans un ancien bocal de cerises à l’eau-de-vie, s’épanouissait, mettait là un coin de jardin royal, avec la touffe de ses larges fleurs de neige. Mme Putois avait attaqué le panier de linge préparé par Gervaise, des serviettes, des pantalons, des camisoles, des paires de manches. Augustine faisait traîner ses bas et ses torchons, le nez en l’air, intéressée par une grosse mouche qui volait. Quant à la grande Clémence, elle en était, depuis le matin, à sa trente-cinquième chemise d’homme.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 24,
+   "text": "Alors, un silence régna.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 25,
+   "char_end": 114,
+   "text": "On n’entendit plus, pendant un instant, que les coups sourds, étouffés sur la couverture.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 115,
+   "char_end": 319,
+   "text": "Aux deux côtés de la vaste table carrée, la patronne, les deux ouvrières et l’apprentie, debout, se penchaient, toutes à leur besogne, les épaules arrondies, les bras promenés dans un va-et-vient continu.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 320,
+   "char_end": 410,
+   "text": "Chacune, à sa droite, avait un carreau, une brique plate, brûlée par les fers trop chauds.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 4,
+   "char_start": 411,
+   "char_end": 528,
+   "text": "Au milieu de la table, au bord d’une assiette creuse pleine d’eau claire, trempaient un chiffon et une petite brosse.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 5,
+   "char_start": 529,
+   "char_end": 700,
+   "text": "Un bouquet de grands lis, dans un ancien bocal de cerises à l’eau-de-vie, s’épanouissait, mettait là un coin de jardin royal, avec la touffe de ses larges fleurs de neige.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 6,
+   "char_start": 701,
+   "char_end": 835,
+   "text": "Mme Putois avait attaqué le panier de linge préparé par Gervaise, des serviettes, des pantalons, des camisoles, des paires de manches.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 7,
+   "char_start": 836,
+   "char_end": 948,
+   "text": "Augustine faisait traîner ses bas et ses torchons, le nez en l’air, intéressée par une grosse mouche qui volait.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 8,
+   "char_start": 949,
+   "char_end": 1047,
+   "text": "Quant à la grande Clémence, elle en était, depuis le matin, à sa trente-cinquième chemise d’homme.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "description en tableau de l’atelier, avec accumulation de détails concrets",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une description est faite d’imparfaits de tableau et de repères spatiaux neutres, sans modalité expressive, alors elle relève du récit."
+  },
+  {
+   "id": "R3",
+   "text": "Si les personnages sont désignés de l’extérieur et décrits par leurs gestes, alors c’est le point de vue du narrateur qui domine."
+  }
+ ],
+ "reasoning": [
+  "« régna » : le passé simple pose le cadre sonore de la scène.",
+  "« On n’entendit » : le « on » est celui d’un témoin indéterminé de la scène, sans jugement ni lexique propre à un personnage.",
+  "« se penchaient » : l’imparfait de tableau décrit les ouvrières de l’extérieur.",
+  "« mettait là » : « là » renvoie au lieu décrit par le narrateur, et l’image du « jardin royal » est une métaphore descriptive.",
+  "« Mme Putois » : chaque ouvrière est nommée et montrée dans sa tâche, comme dans une revue de personnages.",
+  "Aucune question, exclamation ni interjection n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit descriptif, pris en charge par le seul narrateur, qui peint l’atelier au travail.",
+ "conversion_notes": []
+}

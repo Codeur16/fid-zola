@@ -1,0 +1,129 @@
+{
+ "id": "A-0096",
+ "legacy_number": "394",
+ "legacy_header": "CoT- exemple 394 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X0461dbcd",
+ "text": "Mais tout rentra dans l’ordre, Gervaise et maman Coupeau arrivaient pour débrocher l’oie. À la grande table, on respirait, renversé sur les dossiers des chaises. Les hommes déboutonnaient leur gilet, les dames s’essuyaient la figure avec leur serviette. Le repas fut comme interrompu ; seuls, quelques convives, les mâchoires en branle, continuaient à avaler de grosses bouchées de pain, sans même s’en apercevoir. On laissait la nourriture se tasser, on attendait. La nuit, lentement, était tombée ; un jour sale, d’un gris de cendre, s’épaississait derrière les rideaux. Quand Augustine posa deux lampes allumées, une à chaque bout de la table, la débandade du couvert apparut sous la vive clarté, les assiettes et les fourchettes grasses, la nappe tachée de vin, couverte de miettes. On étouffait dans l’odeur forte qui montait. Cependant, les nez se tournaient vers la cuisine, à certaines bouffées chaudes.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 89,
+   "text": "Mais tout rentra dans l’ordre, Gervaise et maman Coupeau arrivaient pour débrocher l’oie.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 90,
+   "char_end": 161,
+   "text": "À la grande table, on respirait, renversé sur les dossiers des chaises.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 162,
+   "char_end": 253,
+   "text": "Les hommes déboutonnaient leur gilet, les dames s’essuyaient la figure avec leur serviette.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 3,
+   "char_start": 254,
+   "char_end": 285,
+   "text": "Le repas fut comme interrompu ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 4,
+   "char_start": 286,
+   "char_end": 414,
+   "text": "seuls, quelques convives, les mâchoires en branle, continuaient à avaler de grosses bouchées de pain, sans même s’en apercevoir.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 5,
+   "char_start": 415,
+   "char_end": 465,
+   "text": "On laissait la nourriture se tasser, on attendait.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 6,
+   "char_start": 466,
+   "char_end": 500,
+   "text": "La nuit, lentement, était tombée ;",
+   "label": "NARRATION"
+  },
+  {
+   "n": 7,
+   "char_start": 501,
+   "char_end": 572,
+   "text": "un jour sale, d’un gris de cendre, s’épaississait derrière les rideaux.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 8,
+   "char_start": 573,
+   "char_end": 786,
+   "text": "Quand Augustine posa deux lampes allumées, une à chaque bout de la table, la débandade du couvert apparut sous la vive clarté, les assiettes et les fourchettes grasses, la nappe tachée de vin, couverte de miettes.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 9,
+   "char_start": 787,
+   "char_end": 831,
+   "text": "On étouffait dans l’odeur forte qui montait.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 10,
+   "char_start": 832,
+   "char_end": 911,
+   "text": "Cependant, les nez se tournaient vers la cuisine, à certaines bouffées chaudes.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "tableau collectif de la noce repue, avec un effet de réalisme",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit (passé simple, imparfait de tableau, plus-que-parfait), sans question, exclamation ni interjection, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le pronom « on » désigne un groupe décrit de l’extérieur dans ses gestes et ses sensations, alors il relève du narrateur et ne fait pas entendre une voix collective."
+  },
+  {
+   "id": "R3",
+   "text": "Si une description accumule des détails concrets sans rupture de ton ni modalité expressive, alors elle relève du récit descriptif."
+  }
+ ],
+ "reasoning": [
+  "« Mais tout rentra dans l’ordre » : le passé simple et le connecteur organisent la scène de l’extérieur.",
+  "« on respirait, renversé sur les dossiers des chaises » : le « on » collectif est décrit par son attitude physique, non par ses paroles.",
+  "« On laissait la nourriture se tasser, on attendait » : les imparfaits de tableau décrivent l’attente, sans exclamation ni jugement des convives.",
+  "« un jour sale, d’un gris de cendre » : l’évaluation est picturale, portée par le narrateur.",
+  "« la débandade du couvert apparut » : le passé simple et l’énumération décrivent la table vue sous la lumière.",
+  "Aucune seconde voix n’est introduite."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit descriptif, pris en charge par le seul narrateur, qui peint la noce au milieu du repas.",
+ "conversion_notes": []
+}

@@ -1,0 +1,112 @@
+{
+ "id": "B-0118",
+ "legacy_number": "444",
+ "legacy_header": "CoT- exemple 444 (La Bête humaine, p.735)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "735",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X6f100d10",
+ "text": "Mais, maintenant, tous les appareils télégraphiques de la ligne tintaient, tous les cœurs battaient, à la nouvelle du train fantôme qu’on venait de voir passer à Rouen et à Sotteville. On tremblait de peur : un express qui se trouvait en avant, allait sûrement être rattrapé. Lui, ainsi qu’un sanglier dans une futaie, continuait sa course, sans tenir compte ni des feux rouges, ni des pétards. Il faillit se broyer, à Oissel, contre une machine-pilote ; il terrifia Pont-de-l’Arche, car sa vitesse ne semblait pas se ralentir. De nouveau, disparu, il roulait, il roulait, dans la nuit noire, on ne savait où, là-bas.",
+ "verdict": "DIL_AMBIGUOUS",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "un express qui se trouvait",
+  "end": "être rattrapé"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 184,
+   "text": "Mais, maintenant, tous les appareils télégraphiques de la ligne tintaient, tous les cœurs battaient, à la nouvelle du train fantôme qu’on venait de voir passer à Rouen et à Sotteville.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 185,
+   "char_end": 207,
+   "text": "On tremblait de peur :",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 208,
+   "char_end": 275,
+   "text": "un express qui se trouvait en avant, allait sûrement être rattrapé.",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 3,
+   "char_start": 276,
+   "char_end": 394,
+   "text": "Lui, ainsi qu’un sanglier dans une futaie, continuait sa course, sans tenir compte ni des feux rouges, ni des pétards.",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 395,
+   "char_end": 454,
+   "text": "Il faillit se broyer, à Oissel, contre une machine-pilote ;",
+   "label": null
+  },
+  {
+   "n": 5,
+   "char_start": 455,
+   "char_end": 527,
+   "text": "il terrifia Pont-de-l’Arche, car sa vitesse ne semblait pas se ralentir.",
+   "label": null
+  },
+  {
+   "n": 6,
+   "char_start": 528,
+   "char_end": 617,
+   "text": "De nouveau, disparu, il roulait, il roulait, dans la nuit noire, on ne savait où, là-bas.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": 1,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "AttitudeVerb",
+   "form": "On tremblait de peur",
+   "char_start": 185
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (?)"
+ ],
+ "effects": [
+  "ambiguïté entre la voix collective et celle du narrateur",
+  "tonalité tragique et épique",
+  "répétition (« il roulait, il roulait »)"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une émotion collective est suivie, après les deux-points, d’une prévision modalisée aux temps transposés, sans guillemets ni tirets, alors elle peut faire entendre la voix du groupe en DIL."
+  },
+  {
+   "id": "R2",
+   "text": "S’il n’y a ni question, ni exclamation, ni lexique familier, alors le passage reste ambigu entre le DIL et le récit du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le passé simple raconte la course de la machine, alors le récit reprend."
+  }
+ ],
+ "reasoning": [
+  "« maintenant » : le déictique avec l’imparfait dramatise la scène, mais reste un repère de la narration.",
+  "« On tremblait de peur » : l’émotion du personnel de la ligne, désigné par « on », est annoncée avant les deux-points.",
+  "« sûrement » : la prévision modalisée peut transposer la crainte des employés (« l’express va sûrement être rattrapé ! »), mais elle peut aussi être l’explication du narrateur.",
+  "« faillit » : le passé simple et la comparaison du sanglier relèvent du narrateur épique.",
+  "« on ne savait où, là-bas » : le « on » et le déictique font écho à l’ignorance collective, mais la répétition lyrique appartient au narrateur."
+ ],
+ "expert_answer": "DIL ambigu de « un express qui se trouvait » à « être rattrapé ». On peut entendre la crainte collective des employés de la ligne après les deux-points, mais l’absence d’exclamation et de lexique propre ne permet pas de la distinguer nettement du récit.",
+ "conversion_notes": []
+}

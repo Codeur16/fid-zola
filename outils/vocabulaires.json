@@ -1,0 +1,241 @@
+{
+ "labels": [
+  {
+   "id": "NARRATION",
+   "label_fr": "récit du narrateur",
+   "definition": "On n'entend que le narrateur."
+  },
+  {
+   "id": "DIRECT",
+   "label_fr": "discours direct",
+   "definition": "Paroles citées avec tiret, guillemets ou incise, à la personne et au temps du personnage."
+  },
+  {
+   "id": "INDIRECT",
+   "label_fr": "discours indirect",
+   "definition": "Paroles ou pensées dans une subordonnée dépendant d'un verbe de parole ou de pensée (que, si, ce que…)."
+  },
+  {
+   "id": "DIL",
+   "label_fr": "discours indirect libre (sûr)",
+   "definition": "Voix du personnage sans marque de citation ni subordination, à la 3e personne et aux temps du récit, avec au moins une marque de sa voix."
+  },
+  {
+   "id": "DIL_AMBIGUOUS",
+   "label_fr": "discours indirect libre (ambigu)",
+   "definition": "Introducteur et transposition présents mais AUCUNE marque de la voix du personnage (R7). Compte comme DIL pour T1, avec un degré de certitude moindre."
+  }
+ ],
+ "confidence": {
+  "1": "hésitant",
+  "2": "plutôt sûr",
+  "3": "sûr"
+ },
+ "mark_types": [
+  {
+   "id": "SpeechOrThoughtVerb",
+   "label_fr": "verbe de parole ou de pensée",
+   "polarity": "cadre",
+   "gesture": "G1",
+   "definition": "Verbe qui annonce des paroles ou des pensées, SANS « que/si » qui le suive (introducteur fort).",
+   "example": "elle se disait ; il songeait",
+   "label_en": "speech or thought verb",
+   "definition_en": "Verb announcing speech or thought, NOT followed by que/si (a strong introducer)."
+  },
+  {
+   "id": "AttitudeVerb",
+   "label_fr": "verbe d'attitude ou de geste",
+   "polarity": "cadre",
+   "gesture": "G1",
+   "definition": "Geste ou réaction qui oriente vers la conscience du personnage (introducteur faible).",
+   "example": "elle éclata en sanglots",
+   "label_en": "attitude or gesture verb",
+   "definition_en": "Gesture or reaction pointing to the character's consciousness (a weak introducer)."
+  },
+  {
+   "id": "Colon",
+   "label_fr": "deux-points",
+   "polarity": "cadre",
+   "gesture": "G1",
+   "definition": "Deux-points qui annoncent ce que pense ou dit le personnage, sans guillemets ni tiret (introducteur fort).",
+   "example": "Il pensait : … (sans guillemets)",
+   "label_en": "colon",
+   "definition_en": "Colon announcing what the character thinks or says, without quotation marks or dash (a strong introducer)."
+  },
+  {
+   "id": "ThirdPerson",
+   "label_fr": "3e personne",
+   "polarity": "cadre",
+   "gesture": "G3",
+   "definition": "Pronom ou nom de 3e personne qui désigne le personnage dont on entend la voix.",
+   "example": "il, elle, Lantier",
+   "label_en": "third person",
+   "definition_en": "Third-person pronoun or name designating the character whose voice is heard."
+  },
+  {
+   "id": "Imperfect",
+   "label_fr": "imparfait",
+   "polarity": "cadre",
+   "gesture": "G3",
+   "definition": "Imparfait de transposition (au direct : présent).",
+   "example": "il découchait",
+   "label_en": "imperfect",
+   "definition_en": "Imperfect as backshift (in direct speech: present tense)."
+  },
+  {
+   "id": "Pluperfect",
+   "label_fr": "plus-que-parfait",
+   "polarity": "cadre",
+   "gesture": "G3",
+   "definition": "Plus-que-parfait de transposition (au direct : passé composé).",
+   "example": "il n'était pas rentré",
+   "label_en": "pluperfect",
+   "definition_en": "Pluperfect as backshift (in direct speech: passé composé)."
+  },
+  {
+   "id": "Conditional",
+   "label_fr": "conditionnel",
+   "polarity": "cadre",
+   "gesture": "G3",
+   "definition": "Conditionnel de transposition (au direct : futur).",
+   "example": "ça ne durerait pas",
+   "label_en": "conditional",
+   "definition_en": "Conditional as backshift (in direct speech: future tense)."
+  },
+  {
+   "id": "Question",
+   "label_fr": "interrogation",
+   "polarity": "pour",
+   "gesture": "G2",
+   "definition": "Question non introduite par un verbe de parole (« se demanda-t-il » est une incise, pas un introducteur de subordonnée).",
+   "example": "Que faisait-il là ?",
+   "label_en": "question",
+   "definition_en": "Question not introduced by a speech verb (an inverted tag such as « se demanda-t-il » is an inquit clause, not a subordinating introducer)."
+  },
+  {
+   "id": "Exclamation",
+   "label_fr": "exclamation",
+   "polarity": "pour",
+   "gesture": "G2",
+   "definition": "Phrase exclamative ou point d'exclamation qui exprime l'émotion du personnage.",
+   "example": "C'était comique !",
+   "label_en": "exclamation",
+   "definition_en": "Exclamative sentence or exclamation mark expressing the character's emotion."
+  },
+  {
+   "id": "WordSentence",
+   "label_fr": "mot-phrase",
+   "polarity": "pour",
+   "gesture": "G2",
+   "definition": "Mot-phrase d'oral en début de proposition.",
+   "example": "Non, Oui, Vrai, Dame, Allons",
+   "label_en": "sentence-word",
+   "definition_en": "Oral-register sentence-word at the beginning of a unit."
+  },
+  {
+   "id": "Interjection",
+   "label_fr": "interjection",
+   "polarity": "pour",
+   "gesture": "G2",
+   "definition": "Interjection ou juron.",
+   "example": "Ah, Oh, mon Dieu",
+   "label_en": "interjection",
+   "definition_en": "Interjection or oath."
+  },
+  {
+   "id": "Connector",
+   "label_fr": "connecteur de raisonnement",
+   "polarity": "pour",
+   "gesture": "G2",
+   "definition": "Connecteur qui articule la pensée du personnage (et non la narration).",
+   "example": "puis, enfin, seulement, d'ailleurs, pourtant",
+   "label_en": "reasoning connector",
+   "definition_en": "Connector that articulates the character's thinking rather than the narration."
+  },
+  {
+   "id": "FamiliarLexicon",
+   "label_fr": "lexique familier ou propre au personnage",
+   "polarity": "pour",
+   "gesture": "G2",
+   "definition": "Mot ou tournure du registre du personnage, que le narrateur n'emploierait pas.",
+   "example": "crever, flanquer, la banban",
+   "label_en": "familiar or character-specific lexicon",
+   "definition_en": "Word or turn of phrase from the character's register, which the narrator would not use."
+  },
+  {
+   "id": "PronounOn",
+   "label_fr": "pronom « on »",
+   "polarity": "pour",
+   "gesture": "G2",
+   "definition": "« on » qui parle au nom du personnage ou de son groupe.",
+   "example": "on a beau être modeste",
+   "label_en": "pronoun « on »",
+   "definition_en": "« on » speaking on behalf of the character or of their group."
+  },
+  {
+   "id": "Deictic",
+   "label_fr": "déictique du personnage",
+   "polarity": "pour",
+   "gesture": "G2",
+   "definition": "Mot qui situe la scène depuis le personnage, dans un récit au passé.",
+   "example": "là, ici, maintenant, demain",
+   "label_en": "character-anchored deictic",
+   "definition_en": "Word locating the scene from the character's standpoint, in a past-tense narrative."
+  },
+  {
+   "id": "QuoteOrDash",
+   "label_fr": "guillemets ou tiret de dialogue",
+   "polarity": "contre",
+   "gesture": "G0",
+   "definition": "Guillemets ou tiret qui ouvrent une réplique : discours direct.",
+   "example": "– Tu vas venir te coucher.",
+   "label_en": "quotation marks or dialogue dash",
+   "definition_en": "Quotation marks or dash opening a turn of speech: direct discourse."
+  },
+  {
+   "id": "Incise",
+   "label_fr": "incise",
+   "polarity": "contre",
+   "gesture": "G0",
+   "definition": "Proposition du narrateur insérée pour attribuer des paroles (dit-elle, continua-t-il), avec ses compléments. Les marques qu'elle contient appartiennent au narrateur.",
+   "example": "dit-elle d'un air d'ennui, comme si…",
+   "label_en": "inquit clause",
+   "definition_en": "Narrator's clause inserted to attribute speech (dit-elle, continua-t-il), with its complements. Marks inside it belong to the narrator."
+  },
+  {
+   "id": "SubordinatingSpeechVerb",
+   "label_fr": "verbe de parole ou de pensée + que/si",
+   "polarity": "contre",
+   "gesture": "G0",
+   "definition": "Verbe de parole ou de pensée suivi d'une subordonnée (que, si, ce que, pourquoi) : discours indirect.",
+   "example": "on criait que ça ne durerait pas",
+   "label_en": "speech or thought verb + que/si",
+   "definition_en": "Speech or thought verb followed by a subordinate clause (que, si, ce que, pourquoi): indirect discourse."
+  },
+  {
+   "id": "FirstSecondPerson",
+   "label_fr": "1re ou 2e personne hors citation",
+   "polarity": "contre",
+   "gesture": "G0",
+   "definition": "je, tu, nous, vous adressés par le personnage : parole non transposée, discours direct.",
+   "example": "Tu vas venir te coucher.",
+   "label_en": "first or second person outside quotation",
+   "definition_en": "je, tu, nous, vous uttered by the character: untransposed speech, i.e. direct discourse."
+  },
+  {
+   "id": "SimplePast",
+   "label_fr": "passé simple d'action",
+   "polarity": "contre",
+   "gesture": "G5",
+   "definition": "Passé simple du récit qui décrit une action vue de l'extérieur : le narrateur parle.",
+   "example": "il s'approcha ; il tenta de se lever",
+   "label_en": "action passé simple",
+   "definition_en": "Passé simple of narration describing an action seen from outside: the narrator speaks."
+  }
+ ],
+ "polarity_fr": {
+  "pour": "plaide pour le DIL",
+  "contre": "plaide contre (direct, indirect, narration)",
+  "cadre": "cadre : introducteur ou transposition, ne tranche pas seul"
+ }
+}

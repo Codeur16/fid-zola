@@ -1,0 +1,72 @@
+{
+ "id": "B-0099",
+ "legacy_number": "370",
+ "legacy_header": "CoT- exemple 370 (La Bête humaine, p.69)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "69",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X8e5f3352",
+ "text": "Dans le jardin du garde-barrière, une fille tirait de l’eau au puits, une grande fille de dix-huit ans, blonde, forte, à la bouche épaisse, aux grands yeux verdâtres, au front bas, sous de lourds cheveux. Elle n’était point jolie, elle avait les hanches solides et les bras durs d’un garçon. Dès qu’elle aperçut le voyageur, descendant le sentier, elle lâcha le seau, elle accourut se mettre devant la porte à claire-voie, qui fermait la haie vive.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 204,
+   "text": "Dans le jardin du garde-barrière, une fille tirait de l’eau au puits, une grande fille de dix-huit ans, blonde, forte, à la bouche épaisse, aux grands yeux verdâtres, au front bas, sous de lourds cheveux.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 205,
+   "char_end": 291,
+   "text": "Elle n’était point jolie, elle avait les hanches solides et les bras durs d’un garçon.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 292,
+   "char_end": 448,
+   "text": "Dès qu’elle aperçut le voyageur, descendant le sentier, elle lâcha le seau, elle accourut se mettre devant la porte à claire-voie, qui fermait la haie vive.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "portrait réaliste, avec un effet d’objectivité",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le personnage est décrit physiquement de l’extérieur, par une suite d’appositions, alors il s’agit de la description du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si un jugement esthétique (« n’était point jolie ») est intégré au portrait sans exclamation ni lexique familier, alors il reste celui du narrateur."
+  }
+ ],
+ "reasoning": [
+  "« une fille tirait de l’eau au puits » : l’imparfait de tableau et l’article indéfini présentent le personnage comme vu pour la première fois.",
+  "« blonde, forte, à la bouche épaisse » : les appositions dressent un portrait extérieur.",
+  "« Elle n’était point jolie » : le jugement est posé par le narrateur, dans un registre soutenu (« point »).",
+  "« elle lâcha le seau, elle accourut » : les passés simples enchaînent des actions vues de l’extérieur.",
+  "Aucune question, exclamation ni lexique familier n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit descriptif, un portrait pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}

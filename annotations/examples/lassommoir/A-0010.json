@@ -1,0 +1,124 @@
+{
+ "id": "A-0010",
+ "legacy_number": "013",
+ "legacy_header": "CoT- exemple 013 (L’Assommoir, p.228)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "228",
+ "source_reference": "P.228",
+ "paragraph_id": "LAssommoir_X124e151f",
+ "text": "Alors, Coupeau la poussa à louer, en voyant sa grande envie ; pour sûr, elle ne trouverait rien de propre, à moins de cinq cents franc ; d’ailleurs, on obtiendrait peut-être une diminution. La seule chose ennuyeuse, c’était d’aller habiter la maison des Lorilleux, qu’elle ne pouvait pas souffrir.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "pour sûr",
+  "end": "pas souffrir"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 61,
+   "text": "Alors, Coupeau la poussa à louer, en voyant sa grande envie ;",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 62,
+   "char_end": 136,
+   "text": "pour sûr, elle ne trouverait rien de propre, à moins de cinq cents franc ;",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 137,
+   "char_end": 189,
+   "text": "d’ailleurs, on obtiendrait peut-être une diminution.",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 190,
+   "char_end": 297,
+   "text": "La seule chose ennuyeuse, c’était d’aller habiter la maison des Lorilleux, qu’elle ne pouvait pas souffrir.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Coupeau",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "SpeechOrThoughtVerb",
+   "form": "la poussa à louer",
+   "char_start": 15
+  },
+  {
+   "unit": 1,
+   "type": "FamiliarLexicon",
+   "form": "pour sûr",
+   "char_start": 62
+  },
+  {
+   "unit": 2,
+   "type": "Connector",
+   "form": "d’ailleurs",
+   "char_start": 137
+  }
+ ],
+ "mark_types_shown": [
+  "Conditional",
+  "Imperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbaux : conditionnel et imparfait"
+  },
+  {
+   "type": "Conditional",
+   "cue": "Temps verbaux : conditionnel et imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue (Coupeau)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Oralité",
+  "Persuasion"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe impliquant une prise de parole est suivi de proposition non subordonnées qui la développent, avec des temps et des personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si ces propositions conservent des expressions orales et des connecteurs argumentatifs, alors la voix du personnage se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si un avantage est suivi d’un inconvénient, alors le passage montre l’hésitation face à la décision."
+  }
+ ],
+ "reasoning": [
+  "« Coupeau la poussa à louer » : le narrateur résume l’intervention de Coupeau, que la suite développe.",
+  "« pour sûr » : on entend les mots de Coupeau. C’est le début du DIL",
+  "« trouverait, obtiendrait » : les temps sont transposés.",
+  "« d’ailleurs », « peut-être » : Coupeau ajoute un argument pour la convaincre",
+  "« La seule choses ennuyeuse » : cet inconvénient freine son envie de louer"
+ ],
+ "expert_answer": "DIL de « pour sûr » à « une diminution » : on entend Coupeau encourager Gervaise à louer, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

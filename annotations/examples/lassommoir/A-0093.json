@@ -1,0 +1,87 @@
+{
+ "id": "A-0093",
+ "legacy_number": "387",
+ "legacy_header": "CoT- exemple 387 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_X5a417366",
+ "text": "Il s’était levé, l’avait empoignée par la taille, lui appliquait un rude baiser sur la figure, au hasard. Puis, comme cette caresse faisait un gros bruit, il s’inquiéta le premier, regardant Claude et Étienne, marchant à pas de loup, baissant la voix. – Chut ! soyons sages, dit-il, il ne faut pas réveiller les gosses... À demain.",
+ "verdict": "NO_FID",
+ "non_fid_type": "MIXED",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 105,
+   "text": "Il s’était levé, l’avait empoignée par la taille, lui appliquait un rude baiser sur la figure, au hasard.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 106,
+   "char_end": 251,
+   "text": "Puis, comme cette caresse faisait un gros bruit, il s’inquiéta le premier, regardant Claude et Étienne, marchant à pas de loup, baissant la voix.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 252,
+   "char_end": 260,
+   "text": "– Chut !",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 261,
+   "char_end": 321,
+   "text": "soyons sages, dit-il, il ne faut pas réveiller les gosses...",
+   "label": null
+  },
+  {
+   "n": 4,
+   "char_start": 322,
+   "char_end": 331,
+   "text": "À demain.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "deux voix nettement séparées : récit des gestes, puis réplique au tiret",
+  "tonalité comique et tendre de la scène",
+  "oralité dans la seule réplique, sans superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un récit de gestes au passé simple et au plus-que-parfait est suivi d’une réplique ouverte par un tiret, alors le passage est mixte (récit et discours direct) et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une interjection, un impératif et un lexique familier figurent après le tiret, avec une incise, alors ils sont attribués au locuteur."
+  },
+  {
+   "id": "R3",
+   "text": "Si un déictique comme « demain » apparaît dans une réplique au présent, alors il appartient à la situation de parole et non à une discordance du DIL."
+  }
+ ],
+ "reasoning": [
+  "« s’était levé », « appliquait » : le narrateur décrit les gestes de Coupeau envers Gervaise ; c’est du récit.",
+  "« il s’inquiéta le premier » : le passé simple et les participes « regardant », « marchant », « baissant » décrivent son attitude de l’extérieur.",
+  "« – » : le tiret ouvre la réplique de Coupeau.",
+  "« Chut ! soyons sages » : l’interjection et l’impératif de la 1re personne du pluriel sont ceux de la parole.",
+  "« dit-il » : l’incise détache le narrateur de la parole.",
+  "« À demain » : le déictique appartient à la formule d’adieu prononcée."
+ ],
+ "expert_answer": "pas de DIL. Le passage est mixte (récit et discours direct) : récit des gestes de Coupeau, puis réplique au tiret avec incise.",
+ "conversion_notes": []
+}

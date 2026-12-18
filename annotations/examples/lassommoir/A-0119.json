@@ -1,0 +1,103 @@
+{
+ "id": "A-0119",
+ "legacy_number": null,
+ "legacy_header": "CoT- exemple (L’Assommoir, p. 185)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "185",
+ "source_reference": "P.185",
+ "paragraph_id": "LAssommoir_X42fe8231",
+ "text": "Alors, Coupeau dit que c’était très bien, qu’on allait seulement régler le repas tout de suite. Ça éviterait des disputes. Les gens bien élevés n’avaient pas besoin de payer pour les soûlards.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "ça éviterait",
+  "end": "les soûlards"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 95,
+   "text": "Alors, Coupeau dit que c’était très bien, qu’on allait seulement régler le repas tout de suite.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 96,
+   "char_end": 122,
+   "text": "Ça éviterait des disputes.",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 123,
+   "char_end": 192,
+   "text": "Les gens bien élevés n’avaient pas besoin de payer pour les soûlards.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Coupeau",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "FamiliarLexicon",
+   "form": "Ça",
+   "char_start": 96
+  },
+  {
+   "unit": 2,
+   "type": "FamiliarLexicon",
+   "form": "soûlards",
+   "char_start": 183
+  }
+ ],
+ "mark_types_shown": [
+  "Conditional",
+  "Imperfect"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbaux : conditionnel et imparfait"
+  },
+  {
+   "type": "Conditional",
+   "cue": "Temps verbaux : conditionnel et imparfait"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Coupeau)",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Oralité",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un discours indirect est suivi de phrases indépendantes qui poursuivent les propos du même locuteur, avec des temps transposés et sans guillemets ni tirets, alors il y a probablement passage au DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si ces phrases conservent des mots familiers propres au personnage, alors sa voix se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le locuteur oppose un groupe valorisé à un groupe dévalorisé, alors le passage exprime son jugement."
+  }
+ ],
+ "reasoning": [
+  "« Coupeau dit que c’était très bien, qu’on allait… » : les propos sont subordonnés à « dit » par « que ». Il s’agit de DI, et non de DIL.",
+  "« ça éviterait des disputes » : la subordination disparaît, mais Coupeau continue de justifier sa proposition. C’est le début du DIL.",
+  "« ça », « soûlards » : ces mots font entendre le langage de Coupeau."
+ ],
+ "expert_answer": "DIL de « ça éviterait » à « les soûlards ». On entend la justification de Coupeau, qui veut régler le repas à l’avance, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

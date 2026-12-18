@@ -1,0 +1,121 @@
+{
+ "id": "B-0106",
+ "legacy_number": "388",
+ "legacy_header": "CoT- exemple 388 (La Bête humaine, p.142)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "142",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X90e03e43",
+ "text": "– Comment ! c’est vous ? dit Roubaud en s’arrêtant, étonné. Ah ! oui, l’accident arrivé à la machine, j’oubliais... Et vous ne repartez que ce soir ? Un congé de vingt-quatre heures, bonne affaire, hein ?",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 11,
+   "text": "– Comment !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 12,
+   "char_end": 24,
+   "text": "c’est vous ?",
+   "label": "DIRECT"
+  },
+  {
+   "n": 2,
+   "char_start": 25,
+   "char_end": 59,
+   "text": "dit Roubaud en s’arrêtant, étonné.",
+   "label": "DIRECT"
+  },
+  {
+   "n": 3,
+   "char_start": 60,
+   "char_end": 64,
+   "text": "Ah !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 4,
+   "char_start": 65,
+   "char_end": 115,
+   "text": "oui, l’accident arrivé à la machine, j’oubliais...",
+   "label": "DIRECT"
+  },
+  {
+   "n": 5,
+   "char_start": 116,
+   "char_end": 149,
+   "text": "Et vous ne repartez que ce soir ?",
+   "label": "DIRECT"
+  },
+  {
+   "n": 6,
+   "char_start": 150,
+   "char_end": 204,
+   "text": "Un congé de vingt-quatre heures, bonne affaire, hein ?",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Interjection",
+   "form": "Comment !",
+   "char_start": 2
+  },
+  {
+   "unit": 2,
+   "type": "Incise",
+   "form": "dit Roubaud",
+   "char_start": 25
+  },
+  {
+   "unit": 5,
+   "type": "Question",
+   "form": "Et vous ne repartez que ce soir ?",
+   "char_start": 116
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage et voix du narrateur séparées par l’incise",
+  "oralité forte et ton jovial",
+  "pas de superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les propos sont à la 1re et à la 2e personne, avec des questions adressées à l’interlocuteur, alors la parole n’est pas transposée."
+  },
+  {
+   "id": "R3",
+   "text": "Si un déictique comme « ce soir » accompagne le présent dans une réplique à tiret, alors il appartient à la situation de parole."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique de Roubaud, qui rencontre Pecqueux.",
+  "« Comment ! c’est vous ? » : l’interjection et la question au présent s’adressent à l’interlocuteur.",
+  "« dit Roubaud » : l’incise, avec le gérondif « en s’arrêtant » et l’adjectif « étonné », est le seul segment du narrateur.",
+  "« j’oubliais » : l’imparfait est à la 1re personne, il appartient à la parole et non au récit.",
+  "« bonne affaire, hein ? » : la phrase nominale et la particule familière sont celles de la conversation."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, l’incise, la 1re et la 2e personne, le présent et les questions adressées.",
+ "conversion_notes": [
+  "forme « Ah ! oui » (Interjection) introuvable dans le passage ni dans les propositions précédentes"
+ ]
+}

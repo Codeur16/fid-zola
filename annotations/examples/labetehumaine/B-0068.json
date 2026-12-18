@@ -1,0 +1,98 @@
+{
+ "id": "B-0068",
+ "legacy_number": "300",
+ "legacy_header": "CoT- exemple 300 (La Bête humaine, p.620)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "620",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X466469e6",
+ "text": "Jacques les regardait, frémissant, et il fallut bien alors lui tout dire. À eux deux, ils lui contèrent le suicide de la jeune fille, comment elle s’était fait couper, sous le tunnel. On avait retardé l’enterrement de la mère jusqu’au soir, pour emmener la fille en même temps ; et elles dormaient côte à côte, dans le petit cimetière de Doinville, où elles étaient allées rejoindre la première partie, la cadette, cette douce et malheureuse Louisette, emportée elle aussi violemment, toute souillée de sang et de boue. Trois misérables, de celles qui tombent en route et qu’on écrase, disparues, comme balayées par le vent terrible de ces trains qui passaient !",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "On avait retardé l’enterrement",
+  "end": "ces trains qui passaient"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 73,
+   "text": "Jacques les regardait, frémissant, et il fallut bien alors lui tout dire.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 74,
+   "char_end": 183,
+   "text": "À eux deux, ils lui contèrent le suicide de la jeune fille, comment elle s’était fait couper, sous le tunnel.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 184,
+   "char_end": 278,
+   "text": "On avait retardé l’enterrement de la mère jusqu’au soir, pour emmener la fille en même temps ;",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 279,
+   "char_end": 519,
+   "text": "et elles dormaient côte à côte, dans le petit cimetière de Doinville, où elles étaient allées rejoindre la première partie, la cadette, cette douce et malheureuse Louisette, emportée elle aussi violemment, toute souillée de sang et de boue.",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 520,
+   "char_end": 662,
+   "text": "Trois misérables, de celles qui tombent en route et qu’on écrase, disparues, comme balayées par le vent terrible de ces trains qui passaient !",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 4,
+   "type": "Exclamation",
+   "form": "ces trains qui passaient !",
+   "char_start": 636
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (?)"
+ ],
+ "effects": [
+  "tonalité pathétique",
+  "accumulation",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un verbe de parole résume un récit et si des propositions non subordonnées le développent, avec des temps et des personnes transposés, sans guillemets ni tirets, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si une désignation affective (« cette douce et malheureuse Louisette ») qualifie un personnage, alors elle fait entendre le jugement de ceux qui racontent."
+  },
+  {
+   "id": "R3",
+   "text": "Si une phrase nominale exclamative généralise un malheur, alors le passage peut produire une tonalité pathétique."
+  }
+ ],
+ "reasoning": [
+  "« il fallut bien alors lui tout dire » : le narrateur annonce le récit qui va être fait à Jacques ; cette partie relève du récit.",
+  "« comment elle s’était fait couper » : l’interrogative indirecte dépend de « contèrent » ; c’est encore du discours indirect.",
+  "« On avait retardé l’enterrement » : la phrase devient indépendante et développe le récit des deux conteurs aux temps transposés ; c’est le début du DIL.",
+  "« cette douce et malheureuse Louisette » : le démonstratif et les adjectifs affectifs sont ceux de gens du pays qui ont connu la jeune fille.",
+  "« Trois misérables » : la phrase nominale exclamative, avec le présent général « tombent » et « on », fait entendre la déploration des conteurs, à laquelle se mêle la voix du narrateur."
+ ],
+ "expert_answer": "DIL de « On avait retardé l’enterrement » à « ces trains qui passaient ». On entend le récit et la déploration de ceux qui apprennent à Jacques la mort de Flore, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

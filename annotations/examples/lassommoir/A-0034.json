@@ -1,0 +1,148 @@
+{
+ "id": "A-0034",
+ "legacy_number": "111",
+ "legacy_header": "CoT- exemple 111 (L’Assommoir, p. 401)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "401",
+ "source_reference": "P.401",
+ "paragraph_id": "LAssommoir_X64d9517d",
+ "text": "Et Gervaise, agourmandie, s’abandonnait à cette excuse. Tant pis ! ça venait de Coupeau, s’ils n’économisaient plus un rouge liard.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Tant pis !",
+  "end": "liard"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 55,
+   "text": "Et Gervaise, agourmandie, s’abandonnait à cette excuse.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 56,
+   "char_end": 66,
+   "text": "Tant pis !",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 67,
+   "char_end": 131,
+   "text": "ça venait de Coupeau, s’ils n’économisaient plus un rouge liard.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": "Gervaise",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "Interjection",
+   "form": "Tant pis !",
+   "char_start": 56
+  },
+  {
+   "unit": 2,
+   "type": "ThirdPerson",
+   "form": "ça",
+   "char_start": 67
+  },
+  {
+   "unit": 2,
+   "type": "Deictic",
+   "form": "ça",
+   "char_start": 67
+  },
+  {
+   "unit": 2,
+   "type": "Imperfect",
+   "form": "venait",
+   "char_start": 70
+  },
+  {
+   "unit": 2,
+   "type": "ThirdPerson",
+   "form": "Coupeau",
+   "char_start": 80
+  },
+  {
+   "unit": 2,
+   "type": "ThirdPerson",
+   "form": "ils",
+   "char_start": 91
+  },
+  {
+   "unit": 2,
+   "type": "Imperfect",
+   "form": "n’économisaient plus",
+   "char_start": 95
+  }
+ ],
+ "mark_types_shown": [
+  "Exclamation",
+  "FamiliarLexicon"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Exclamation",
+   "cue": "Modalité exclamative"
+  },
+  {
+   "type": "FamiliarLexicon",
+   "cue": "Pronom démonstratif familier : «ça»"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb",
+  "SubordinatingSpeechVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (Gervaise)",
+  "Source énonciative : narrateur hétérodiégétique"
+ ],
+ "effects": [
+  "Tonalité ironique",
+  "Superposition des voix",
+  "Oralité",
+  "Mauvaise foi du personnage"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si une phrase décrivant l’attitude d’un personnage et annonçant une « excuse » est suivie, sans verbe introducteur, guillemets ni tirets, d’une interjection et de propos aux temps et aux personnes transposés, alors il s’agit probablement di DIL (ici, le contenu de l’excuse)."
+  },
+  {
+   "id": "R2",
+   "text": "Si une interjection comme « Tant pis ! » ouvre un passage à la 3e personne, alors la voix du personnage se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le pronom « ça » et une locution familière (« un rouge liard ») sont employés dans un passage à la 3e personne, alors le DIL produit un effet d’oralité."
+  },
+  {
+   "id": "R4",
+   "text": "Si un pronom (« ils ») désigne un groupe sans antécédent immédiat, alors il est une marque de DIL en l’absence de contexte immédiat : le lecteur doit rapporter le pronom au couple, nommé plus haut, et adopter le point de vue de Gervaise."
+  },
+  {
+   "id": "R5",
+   "text": "Si un personnage rejette la faute sur autrui pour justifier sa propre faiblesse, alors le passage peut produire une tonalité ironique."
+  }
+ ],
+ "reasoning": [
+  "« Et Gervaise, agourmandie, s’abandonnaient à cette excuse » : le narrateur décrit l’état de Gervaise et annonce une « excuse » sans la formuler. Cette phrase relève du récit.",
+  "« Tant pis ! » : l’interjection fait passer au contenu de l’excuse. C’est le début du DIL.",
+  "« venait, n’économisaient » : les temps et les personnes sont transposés. Au DD, on pourrait avoir : « Tant pis ! ça vient de Coupeau, si nous n’économisons plus un rouge liard. »",
+  "« ça venait de Coupeau » : le pronom familier et le nom propre font entendre Gervaise qui reporte la responsabilité sur son mari.",
+  "« s’ils » : le pronom désigne le couple, que le lecteur retrouve dans le contexte antérieur. L’inclusion de Gervaise dans ce « ils » est ce qui rend l’excuse plus subtile : elle se met dans le groupe, mai la faute reste celle de Coupeau.",
+  "« un rouge liard » : la locution populaire fait entendre son parler.",
+  "Le contraste entre la complaisance de Gervaise et le motif invoqué prête à sourire."
+ ],
+ "expert_answer": "DIL de « Tant pis ! » à « un rouge liard ». On entend l'excuse que Gervaise se donne, à travers la voix du narrateur, avec une tonalité ironique.",
+ "conversion_notes": []
+}

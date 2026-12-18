@@ -1,0 +1,110 @@
+{
+ "id": "B-0008",
+ "legacy_number": "030",
+ "legacy_header": "CoT- exemple 030 (La bête humaine, p.262)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "262",
+ "source_reference": "P.262",
+ "paragraph_id": "LaBeteHumaine_X04380310",
+ "text": "Le ministre s’étant déchargé sur lui de cette affaire délicate, il se trouvait être l’unique maître de la décision à prendre, sous sa responsabilité, il est vrai : ce qui méritait examen, car il ne doutait pas de payer pour tout le monde, s’il se montrait maladroit. Toujours songeur, M. Camy-Lamotte alla ouvrir la porte de la pièce voisine, où M. Denizet attendait.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "ce qui méritait",
+  "end": "maladroit"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 163,
+   "text": "Le ministre s’étant déchargé sur lui de cette affaire délicate, il se trouvait être l’unique maître de la décision à prendre, sous sa responsabilité, il est vrai :",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 164,
+   "char_end": 266,
+   "text": "ce qui méritait examen, car il ne doutait pas de payer pour tout le monde, s’il se montrait maladroit.",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 267,
+   "char_end": 367,
+   "text": "Toujours songeur, M. Camy-Lamotte alla ouvrir la porte de la pièce voisine, où M. Denizet attendait.",
+   "label": null
+  }
+ ],
+ "speaker": "M. Camy-Lamotte",
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Colon",
+   "form": ":",
+   "char_start": 162
+  },
+  {
+   "unit": 1,
+   "type": "Connector",
+   "form": "car",
+   "char_start": 188
+  }
+ ],
+ "mark_types_shown": [
+  "Imperfect",
+  "ThirdPerson"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbal : imparfait"
+  },
+  {
+   "type": "ThirdPerson",
+   "cue": "3e personne"
+  }
+ ],
+ "types_asserted_absent": [
+  "QuoteOrDash",
+  "SpeechOrThoughtVerb"
+ ],
+ "point_of_view_cues": [
+  "Point de vue du personnage (M. Camy-Lamotte )",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Mise en scène de la délibération intérieure du personnage",
+  "Superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un passage à la 3e personne et à l’imparfait, sans verbe introducteur, ni guillemets ni tirets, suit des deux points et exprime une réflexion, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un connecteur argumentatif introduit la justification d’une appréciation, alors le passage rend un raisonnement du personnage"
+  },
+  {
+   "id": "R3",
+   "text": "Si une expression familière ou une appréciation subjective apparaît dans un passage au passé, alors elle fait entendre la voix du personnage."
+  },
+  {
+   "id": "R4",
+   "text": "Si un passage est suivi d’une formule comme « toujours songeur », qui montre que le personnage vient de penser, alors ce qui précède peut-être lu comme sa pensée rapportée."
+  }
+ ],
+ "reasoning": [
+  "« le ministre s’étant…il est vrai » : le narrateur expose la situation. Ce n’est pas encore le DIL.",
+  "« ce qui méritait examen » : cette relative commente la responsabilité qui vient d’être évoquée. Le jugement porte la marque du personnage, qui s’interroge sur son propre risque. C’est le début du DIL.",
+  "« s’il se montrait maladroit » : l’hypothèse à l’imparfait transpose le présent de la pensée.",
+  "« toujours songeur » indique que le personnage vient de penser, ce qui confirme que le passage précédent rend sa pensée. Le passé simple « alla » ramène au récit extérieur, et le nom propre apparaît pour la première fois dans la phrase. Le narrateur reprend la parole seul.",
+  "Le passage montre un personnage qui mesure les conséquences de sa décision. Le narrateur ne commente pas : il rapporte la réflexion sans l’introduire."
+ ],
+ "expert_answer": "DIL de « ce qui méritait…maladroit ». On entend la réflexion prudente de M. Camy-Lamotte, qui craint de payer pour tous en cas de maladresse, à travers la voix du narrateur. La formule « toujours songeur » confirme qu’il vient de penser.",
+ "conversion_notes": []
+}

@@ -1,0 +1,84 @@
+{
+ "id": "B-0093",
+ "legacy_number": "360",
+ "legacy_header": "CoT- exemple 360 (La Bête humaine, p.640)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "640",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X172addee",
+ "text": "– Dis, mon chéri, pourquoi donc ai-je peur ? Sais-tu, toi, quelque chose qui me menace ?",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 44,
+   "text": "– Dis, mon chéri, pourquoi donc ai-je peur ?",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 45,
+   "char_end": 88,
+   "text": "Sais-tu, toi, quelque chose qui me menace ?",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Interjection",
+   "form": "Dis",
+   "char_start": 2
+  },
+  {
+   "unit": 0,
+   "type": "Question",
+   "form": "pourquoi donc ai-je peur ?",
+   "char_start": 18
+  },
+  {
+   "unit": 1,
+   "type": "Question",
+   "form": "Sais-tu, toi, quelque chose qui me menace ?",
+   "char_start": 45
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage seule",
+  "oralité : questions adressées et vocatif tendre",
+  "tonalité tragique : pressentiment"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les questions sont à la 1re personne et s’adressent à un interlocuteur à la 2e personne, alors elles ne sont pas des pensées transposées."
+  },
+  {
+   "id": "R3",
+   "text": "Si un paragraphe de DIL précède une réplique à tiret, alors le DIL s’arrête avec le changement de paragraphe."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre une réplique et interrompt les pensées de Jacques rapportées dans le contexte.",
+  "« Dis, mon chéri » : l’impératif et le vocatif s’adressent à l’amant ; c’est Séverine qui parle.",
+  "« pourquoi donc ai-je peur ? » : la question est à la 1re personne et au présent, sans transposition.",
+  "« Sais-tu, toi » : la 2e personne et le pronom tonique interpellent directement l’interlocuteur.",
+  "Au DIL, on lirait une question à la 3e personne et à l’imparfait ; le texte n’en contient aucune."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, le vocatif, la 1re et la 2e personne et les questions adressées.",
+ "conversion_notes": []
+}

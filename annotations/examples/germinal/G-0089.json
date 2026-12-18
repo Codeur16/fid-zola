@@ -1,0 +1,77 @@
+{
+ "id": "G-0089",
+ "legacy_number": "358",
+ "legacy_header": "CoT- exemple 358 (Germinal, p.600)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "600",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X5622c721",
+ "text": "– Ceux de Montsou coupent les câbles ! Que tout le monde sorte !",
+ "verdict": "NO_FID",
+ "non_fid_type": "DIRECT",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 38,
+   "text": "– Ceux de Montsou coupent les câbles !",
+   "label": "DIRECT"
+  },
+  {
+   "n": 1,
+   "char_start": 39,
+   "char_end": 64,
+   "text": "Que tout le monde sorte !",
+   "label": "DIRECT"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "Exclamation",
+   "form": "Ceux de Montsou coupent les câbles !",
+   "char_start": 2
+  },
+  {
+   "unit": 1,
+   "type": "Exclamation",
+   "form": "Que tout le monde sorte !",
+   "char_start": 39
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage seule",
+  "oralité forte : cri d’alerte",
+  "tonalité dramatique"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un tiret ouvre la réplique, alors il s’agit de discours direct et non de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le présent et un subjonctif à valeur d’ordre sont les temps de la parole, alors ils ne sont pas transposés."
+  },
+  {
+   "id": "R3",
+   "text": "Si des exclamations figurent dans une réplique introduite par un tiret, alors elles sont attribuées au locuteur et ne signalent pas un DIL."
+  }
+ ],
+ "reasoning": [
+  "« – » : le tiret ouvre la réplique du porion dont le contexte annonce la voix.",
+  "« Ceux de Montsou coupent les câbles ! » : le présent est celui de la situation d’énonciation ; la 3e personne désigne les grévistes comme des tiers.",
+  "« Que tout le monde sorte ! » : le subjonctif d’ordre s’adresse aux ouvriers présents.",
+  "Au DIL, le même contenu serait à l’imparfait et sans tiret ; le texte n’a aucune de ces transpositions."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct, marqué par le tiret, le présent, l’ordre et les exclamations.",
+ "conversion_notes": []
+}

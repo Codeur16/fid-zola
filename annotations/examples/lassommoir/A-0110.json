@@ -1,0 +1,127 @@
+{
+ "id": "A-0110",
+ "legacy_number": "433",
+ "legacy_header": "CoT- exemple 433 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_Xbbedff7a",
+ "text": "Coupeau, lui aussi, ne comprenait pas qu’on pût avaler de pleins verres d’eau-de-vie. Une prune par-ci par-là, ça n’était pas mauvais. Quant au vitriol, à l’absinthe et aux autres cochonneries, bonsoir ! il n’en fallait pas. Les camarades avaient beau le blaguer, il restait à la porte, lorsque ces cheulards-là entraient à la mine à poivre. Le papa Coupeau, qui était zingueur comme lui, s’était écrabouillé la tête sur le pavé de la rue Coquenard, en tombant, un jour de ribote, de la gouttière du n° 25 ; et ce souvenir, dans la famille, les rendait tous sages. Lui, lorsqu’il passait rue Coquenard et qu’il voyait la place, il aurait plutôt bu l’eau du ruisseau que d’avaler un canon gratis chez le marchand de vin. Il conclut par cette phrase :",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Une prune par-ci par-là",
+  "end": "chez le marchand de vin"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 85,
+   "text": "Coupeau, lui aussi, ne comprenait pas qu’on pût avaler de pleins verres d’eau-de-vie.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 86,
+   "char_end": 134,
+   "text": "Une prune par-ci par-là, ça n’était pas mauvais.",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 135,
+   "char_end": 203,
+   "text": "Quant au vitriol, à l’absinthe et aux autres cochonneries, bonsoir !",
+   "label": "DIL"
+  },
+  {
+   "n": 3,
+   "char_start": 204,
+   "char_end": 224,
+   "text": "il n’en fallait pas.",
+   "label": "DIL"
+  },
+  {
+   "n": 4,
+   "char_start": 225,
+   "char_end": 341,
+   "text": "Les camarades avaient beau le blaguer, il restait à la porte, lorsque ces cheulards-là entraient à la mine à poivre.",
+   "label": "DIL"
+  },
+  {
+   "n": 5,
+   "char_start": 342,
+   "char_end": 507,
+   "text": "Le papa Coupeau, qui était zingueur comme lui, s’était écrabouillé la tête sur le pavé de la rue Coquenard, en tombant, un jour de ribote, de la gouttière du n° 25 ;",
+   "label": "DIL"
+  },
+  {
+   "n": 6,
+   "char_start": 508,
+   "char_end": 564,
+   "text": "et ce souvenir, dans la famille, les rendait tous sages.",
+   "label": "DIL"
+  },
+  {
+   "n": 7,
+   "char_start": 565,
+   "char_end": 719,
+   "text": "Lui, lorsqu’il passait rue Coquenard et qu’il voyait la place, il aurait plutôt bu l’eau du ruisseau que d’avaler un canon gratis chez le marchand de vin.",
+   "label": "DIL"
+  },
+  {
+   "n": 8,
+   "char_start": 720,
+   "char_end": 749,
+   "text": "Il conclut par cette phrase :",
+   "label": null
+  }
+ ],
+ "speaker": "Coupeau",
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 2,
+   "type": "Interjection",
+   "form": "bonsoir !",
+   "char_start": 194
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Coupeau)"
+ ],
+ "effects": [
+  "oralité",
+  "superposition des voix",
+  "tonalité comique, avec une ironie tragique (Coupeau finira ivrogne)"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un discours indirect de pensée (« ne comprenait pas que ») est suivi de phrases indépendantes aux temps et aux personnes transposés, sans guillemets ni tirets, alors il y a probablement passage au DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si ces phrases conservent une interjection et un lexique populaire propre au personnage, alors sa voix se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si un verbe de parole suivi des deux-points annonce une citation, alors le DIL s’arrête avant cette phrase de récit."
+  }
+ ],
+ "reasoning": [
+  "« ne comprenait pas qu’on » : la pensée est subordonnée, au discours indirect ; ce n’est pas encore le DIL.",
+  "« par-ci par-là » : la subordination disparaît et la tournure familière, avec « ça », fait entendre Coupeau ; c’est le début du DIL.",
+  "« bonsoir ! » : l’interjection de refus et « cochonneries » sont celles du zingueur qui se vante de sa sobriété.",
+  "« cheulards-là », « ribote », « s’était écrabouillé » : l’argot du personnage persiste jusque dans le souvenir du père.",
+  "« aurait plutôt bu » : le conditionnel et l’hyperbole « l’eau du ruisseau » font entendre son serment.",
+  "« Il conclut par cette phrase » : le passé simple et les deux-points ramènent au récit et annoncent un discours direct ; le DIL s’arrête avant."
+ ],
+ "expert_answer": "DIL de « Une prune par-ci par-là » à « chez le marchand de vin ». On entend Coupeau vanter sa sobriété et rappeler la mort de son père, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

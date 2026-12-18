@@ -1,0 +1,72 @@
+{
+ "id": "G-0090",
+ "legacy_number": "366",
+ "legacy_header": "CoT- exemple 366 (Germinal, p.781)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "781",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X0a64e4c0",
+ "text": "Sans répondre, Chaval, après quelques secondes d’hébétement, se remua par terre, détira ses membres. Il se ramassait avec peine, il resta un instant sur les genoux, en boule, faisant de sa main, au fond de sa poche, une besogne qu’on ne voyait pas. Puis, quand il fut debout, il se rua de nouveau, la gorge gonflée d’un hurlement sauvage.",
+ "verdict": "NO_FID",
+ "non_fid_type": "NARRATION",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 100,
+   "text": "Sans répondre, Chaval, après quelques secondes d’hébétement, se remua par terre, détira ses membres.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 1,
+   "char_start": 101,
+   "char_end": 248,
+   "text": "Il se ramassait avec peine, il resta un instant sur les genoux, en boule, faisant de sa main, au fond de sa poche, une besogne qu’on ne voyait pas.",
+   "label": "NARRATION"
+  },
+  {
+   "n": 2,
+   "char_start": 249,
+   "char_end": 338,
+   "text": "Puis, quand il fut debout, il se rua de nouveau, la gorge gonflée d’un hurlement sauvage.",
+   "label": "NARRATION"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "une seule voix : celle du narrateur",
+  "récit d’actions, avec un effet de suspense",
+  "pas d’effet d’oralité"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si le passage reste aux temps du récit, sans discordance temporelle ni déictique propre au personnage, alors il ne s’agit pas du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les gestes sont décrits de l’extérieur au passé simple, alors c’est le point de vue du narrateur qui domine."
+  },
+  {
+   "id": "R3",
+   "text": "Si le pronom « on » désigne des témoins qui ne voient pas un geste, alors il marque une restriction de la vision et non une voix de personnage."
+  }
+ ],
+ "reasoning": [
+  "« Sans répondre » : le narrateur souligne l’absence de parole de Chaval.",
+  "« se remua par terre, détira ses membres » : les passés simples décrivent des gestes de l’extérieur.",
+  "« une besogne qu’on ne voyait pas » : le « on » limite la vision aux témoins de la scène et prépare le coup de couteau, sans faire entendre de voix.",
+  "« la gorge gonflée d’un hurlement sauvage » : le cri est décrit, non rapporté.",
+  "Aucune question, exclamation ni lexique familier n’introduit une seconde voix."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit d’actions, pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}

@@ -1,0 +1,81 @@
+{
+ "id": "G-0084",
+ "legacy_number": "345",
+ "legacy_header": "CoT- exemple 345 (Germinal, p.732)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "732",
+ "source_reference": "",
+ "paragraph_id": "Germinal_X2e1f6982",
+ "text": "Le lendemain, heureusement, Jeanlin lui apporta une bonne nouvelle. Au Voreux, le cuvelage du puits menaçait de crever, les eaux filtraient de tous les joints ; et l’on avait dû mettre une équipe de charpentiers à la réparation, en grande hâte.",
+ "verdict": "DIL_AMBIGUOUS",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "Au Voreux, le cuvelage",
+  "end": "en grande hâte"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 67,
+   "text": "Le lendemain, heureusement, Jeanlin lui apporta une bonne nouvelle.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 68,
+   "char_end": 160,
+   "text": "Au Voreux, le cuvelage du puits menaçait de crever, les eaux filtraient de tous les joints ;",
+   "label": "DIL_AMBIGUOUS"
+  },
+  {
+   "n": 2,
+   "char_start": 161,
+   "char_end": 244,
+   "text": "et l’on avait dû mettre une équipe de charpentiers à la réparation, en grande hâte.",
+   "label": "DIL_AMBIGUOUS"
+  }
+ ],
+ "speaker": "Jeanlin",
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (Jeanlin)"
+ ],
+ "effects": [
+  "ambiguïté entre l’information du narrateur et le compte rendu du personnage",
+  "ironie tragique : une menace de catastrophe présentée comme une bonne nouvelle",
+  "superposition possible des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un nom d’acte de parole (« une bonne nouvelle ») est suivi, sans verbe introducteur ni guillemets, de son contenu aux temps transposés, alors il peut s’agir du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si un adverbe évaluatif comme « heureusement » juge un fait du point de vue d’un personnage, alors ce point de vue oriente le passage."
+  },
+  {
+   "id": "R3",
+   "text": "S’il n’y a ni question, ni exclamation, ni marque d’oralité nette, alors le passage reste ambigu entre le DIL et le récit."
+  },
+  {
+   "id": "R4",
+   "text": "Si une menace de catastrophe est présentée comme une bonne nouvelle, alors le passage peut produire une ironie tragique."
+  }
+ ],
+ "reasoning": [
+  "« heureusement » : l’adverbe n’est pas neutre ; il juge la nouvelle du point de vue d’Étienne, qui espère que la grève en profitera.",
+  "« apporta une bonne nouvelle » : le nom annonce un contenu rapporté, comme un verbe de parole.",
+  "« Au Voreux, le cuvelage du puits menaçait de crever » : la phrase développe ce que dit Jeanlin, sans verbe introducteur ni guillemets ; « crever » peut être son mot.",
+  "« l’on avait dû » : le plus-que-parfait et le « on » transposent un « on a dû » du compte rendu oral.",
+  "Toutefois, le narrateur pourrait aussi donner lui-même l’information technique ; aucune question ni exclamation ne permet de trancher."
+ ],
+ "expert_answer": "DIL ambigu de « Au Voreux, le cuvelage » à « en grande hâte ». La phrase peut rapporter la nouvelle telle que Jeanlin la raconte, mais aucune marque d’oralité nette ne la distingue d’une information du narrateur.",
+ "conversion_notes": []
+}

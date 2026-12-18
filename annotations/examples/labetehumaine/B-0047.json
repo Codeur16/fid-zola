@@ -1,0 +1,96 @@
+{
+ "id": "B-0047",
+ "legacy_number": "228",
+ "legacy_header": "CoT- exemple 228 (La Bête humaine, p.583)",
+ "work": "LaBeteHumaine",
+ "work_title": "La Bête humaine",
+ "page": "583",
+ "source_reference": "",
+ "paragraph_id": "LaBeteHumaine_X3ea0574b",
+ "text": "Le chauffeur, qui, par un miracle, ne s’était pas même foulé un membre, accourait lui aussi, le cœur serré d’un remords, à l’idée que son mécanicien se trouvait là-dessous. On avait tant voyagé, tant peiné ensemble, sous la continuelle fatigue des grands vents ! Et leur machine, leur pauvre machine, la bonne amie si aimée de leur ménage à trois, qui était là sur le dos, à rendre tout le souffle de sa poitrine, par ses poumons crevés !",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "On avait tant voyagé",
+  "end": "par ses poumons crevés"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 172,
+   "text": "Le chauffeur, qui, par un miracle, ne s’était pas même foulé un membre, accourait lui aussi, le cœur serré d’un remords, à l’idée que son mécanicien se trouvait là-dessous.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 173,
+   "char_end": 262,
+   "text": "On avait tant voyagé, tant peiné ensemble, sous la continuelle fatigue des grands vents !",
+   "label": "DIL"
+  },
+  {
+   "n": 2,
+   "char_start": 263,
+   "char_end": 438,
+   "text": "Et leur machine, leur pauvre machine, la bonne amie si aimée de leur ménage à trois, qui était là sur le dos, à rendre tout le souffle de sa poitrine, par ses poumons crevés !",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": 0,
+ "marks": [
+  {
+   "unit": 0,
+   "type": "AttitudeVerb",
+   "form": "le cœur serré d’un remords",
+   "char_start": 93
+  },
+  {
+   "unit": 1,
+   "type": "Exclamation",
+   "form": "sous la continuelle fatigue des grands vents !",
+   "char_start": 216
+  },
+  {
+   "unit": 2,
+   "type": "Exclamation",
+   "form": "par ses poumons crevés !",
+   "char_start": 414
+  }
+ ],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "point de vue du personnage (le chauffeur)"
+ ],
+ "effects": [
+  "tonalité pathétique",
+  "personnification de la machine",
+  "superposition des voix"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si la description d’un état affectif est suivie, sans verbe introducteur, guillemets ni tirets, d’exclamations au plus-que-parfait et à la 3e personne, alors il s’agit probablement du DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si le pronom « on » englobe le personnage et son compagnon, alors il fait entendre la voix du personnage."
+  },
+  {
+   "id": "R3",
+   "text": "Si une machine est désignée comme une amie souffrante, avec des reprises affectives, alors le passage produit une tonalité pathétique."
+  }
+ ],
+ "reasoning": [
+  "« le cœur serré d’un remords » : le narrateur décrit l’émotion du chauffeur ; cette partie relève du récit.",
+  "« On avait tant voyagé, tant peiné ensemble » : le « on » englobe le chauffeur et Jacques, et la répétition de « tant » dans l’exclamation est celle du personnage ; c’est le début du DIL.",
+  "« leur machine, leur pauvre machine » : la reprise affective fait entendre le chagrin du chauffeur.",
+  "« la bonne amie si aimée de leur ménage à trois » : l’image familière est celle du personnage, qui voit la Lison comme une compagne.",
+  "« par ses poumons crevés ! » : la phrase nominale exclamative, sans verbe principal, rend un cri intérieur."
+ ],
+ "expert_answer": "DIL de « On avait tant voyagé » à « par ses poumons crevés ». On entend la douleur du chauffeur devant la machine renversée, à travers la voix du narrateur.",
+ "conversion_notes": []
+}

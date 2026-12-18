@@ -1,0 +1,79 @@
+{
+ "id": "A-0086",
+ "legacy_number": "364",
+ "legacy_header": "CoT- exemple 364 (L’Assommoir)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "",
+ "source_reference": "",
+ "paragraph_id": "LAssommoir_Xa39e60c3",
+ "text": "Tous les matins, quand je m’lève, J’ai l’cœur sens sus d’sous ; J’ l’envoi’ chercher cont’ la Grève Un poisson d’ quatr’ sous. Il rest’ trois quarts d’heure en route, Et puis, en rmontant, I’ m’ lich’ la moitié d’ ma goutte : Qué cochon d’enfant !",
+ "verdict": "NO_FID",
+ "non_fid_type": "MIXED",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 63,
+   "text": "Tous les matins, quand je m’lève, J’ai l’cœur sens sus d’sous ;",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 64,
+   "char_end": 126,
+   "text": "J’ l’envoi’ chercher cont’ la Grève Un poisson d’ quatr’ sous.",
+   "label": null
+  },
+  {
+   "n": 2,
+   "char_start": 127,
+   "char_end": 225,
+   "text": "Il rest’ trois quarts d’heure en route, Et puis, en rmontant, I’ m’ lich’ la moitié d’ ma goutte :",
+   "label": null
+  },
+  {
+   "n": 3,
+   "char_start": 226,
+   "char_end": 247,
+   "text": "Qué cochon d’enfant !",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [],
+ "effects": [
+  "voix du personnage seule : chanson citée",
+  "oralité forte, prononciation populaire transcrite",
+  "tonalité comique"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un texte chanté est cité à la 1re personne et au présent, après l’annonce de la voix du chanteur, alors il s’agit de discours direct et non de DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si les élisions et les apocopes (« m’lève », « rest’ ») transcrivent une prononciation, alors l’oralité est celle du locuteur cité."
+  },
+  {
+   "id": "R3",
+   "text": "Si aucun temps ni aucune personne ne sont transposés, alors il n’y a pas de superposition des voix."
+  }
+ ],
+ "reasoning": [
+  "Le contexte annonce la chanson : le zingueur « prit une voix enrouée de vieille femme », et le paragraphe reproduit ses paroles.",
+  "« je m’lève », « J’ai » : la 1re personne et le présent sont ceux de la chanson, sans transposition.",
+  "« Il rest’ trois quarts d’heure en route » : la 3e personne désigne l’enfant dont parle la chanson, non un personnage dont on transposerait la pensée.",
+  "« Qué cochon d’enfant ! » : l’exclamation populaire est le refrain chanté, cité tel quel.",
+  "Aucune phrase du narrateur ne vient se mêler à ce texte cité."
+ ],
+ "expert_answer": "pas de DIL. Le passage est du discours direct : une chanson citée à la 1re personne et au présent, avec une prononciation populaire transcrite.",
+ "conversion_notes": []
+}

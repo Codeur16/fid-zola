@@ -1,0 +1,91 @@
+{
+ "id": "G-0030",
+ "legacy_number": "101",
+ "legacy_header": "CoT- exemple 101 (Germinal P.80)",
+ "work": "Germinal",
+ "work_title": "Germinal",
+ "page": "80",
+ "source_reference": "P.90",
+ "paragraph_id": "Germinal_X9b1c5bb9",
+ "text": "Mais il refuse : c’était bien assez de lui avoir pris la moitié de son pain.",
+ "verdict": "DIL",
+ "non_fid_type": null,
+ "delimitation": {
+  "start": "c’était bien",
+  "end": "son pain"
+ },
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 16,
+   "text": "Mais il refuse :",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 17,
+   "char_end": 76,
+   "text": "c’était bien assez de lui avoir pris la moitié de son pain.",
+   "label": "DIL"
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [
+  {
+   "unit": 1,
+   "type": "ThirdPerson",
+   "form": "lui",
+   "char_start": 39
+  }
+ ],
+ "mark_types_shown": [
+  "Imperfect",
+  "SpeechOrThoughtVerb"
+ ],
+ "types_asserted_without_form": [
+  {
+   "type": "SpeechOrThoughtVerb",
+   "cue": "Il n’y a ni subordonnant, ni guillemets, ni tirets, ni verbe de parole"
+  },
+  {
+   "type": "Imperfect",
+   "cue": "Temps verbaux : imparfait"
+  }
+ ],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "Point de vue du personnage",
+  "Source énonciative : narrateur hétérodiégétique",
+  "Point de vue du narrateur"
+ ],
+ "effects": [
+  "Moral",
+  "Intime"
+ ],
+ "rules": [
+  {
+   "id": "R1",
+   "text": "Si un discours introduit après les deux points et suivi de phrases indépendantes qui poursuivent les propos du même locuteur, avec des temps transposés et sans guillemets ni tirets, alors il y a probablement passage au DIL."
+  },
+  {
+   "id": "R2",
+   "text": "Si ces phrases conservent des mots relâchés, alors sa voix se superpose à celle du narrateur."
+  },
+  {
+   "id": "R3",
+   "text": "Si le locuteur décrit les personnages à la troisième personne, ce qu’il y a DIL."
+  },
+  {
+   "id": "R4",
+   "text": "S’il n’y a de lyrisme mais le style est bref, sec, ce que le ton moral et intime est en œuvre"
+  }
+ ],
+ "reasoning": [
+  "« c’était bien assez » : les propos du personnage qui refuse d’abuser, il s’agit probablement de DIL.",
+  "Les deux points avec les expressions relâchées introduisent le DIL."
+ ],
+ "expert_answer": "DIL de « c’était » à « pain ». On entend l’explication du narrateur qui justifie pourquoi sa dignité passe avant tout.",
+ "conversion_notes": []
+}

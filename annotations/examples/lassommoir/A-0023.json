@@ -1,0 +1,61 @@
+{
+ "id": "A-0023",
+ "legacy_number": "066",
+ "legacy_header": "CoT- exemple 066 (L’Assommoir, p. 14)",
+ "work": "LAssommoir",
+ "work_title": "L'Assommoir",
+ "page": "14",
+ "source_reference": "p.14",
+ "paragraph_id": "LAssommoir_X3049863b",
+ "text": "Coupeau cligna les yeux, pour montrer qu’il n’était pas dupe de ce mensonge. Et il partit, après lui avoir offert d’aller chercher son lait, si elle ne voulait pas sortir.",
+ "verdict": "NO_FID",
+ "non_fid_type": "MIXED",
+ "delimitation": null,
+ "units": [
+  {
+   "n": 0,
+   "char_start": 0,
+   "char_end": 76,
+   "text": "Coupeau cligna les yeux, pour montrer qu’il n’était pas dupe de ce mensonge.",
+   "label": null
+  },
+  {
+   "n": 1,
+   "char_start": 77,
+   "char_end": 171,
+   "text": "Et il partit, après lui avoir offert d’aller chercher son lait, si elle ne voulait pas sortir.",
+   "label": null
+  }
+ ],
+ "speaker": null,
+ "introducer_unit": null,
+ "marks": [],
+ "mark_types_shown": [],
+ "types_asserted_without_form": [],
+ "types_asserted_absent": [],
+ "point_of_view_cues": [
+  "Source énonciative unique : narrateur hétérodiégétique"
+ ],
+ "effects": [
+  "Une seule voix : celle du narrateur",
+  "Pas d’effet d’oralité",
+  "Récit d’action enchaînées, avec une brève explication",
+  "Règles négatives",
+  "R1 : Si le passage reste aux temps du récit, sans discordance temporelle, ni déictique propre au personnage, alors il ne s’agit pas de DIL.",
+  "R2 : Si les actions sont décrites de l’extérieur et si le personnage est désigné par son nom, alors il s’agit d’un narrateur omniscient.",
+  "R3 : Si des subordonnées dépendent d’un verbe d’action du narrateur, alors elles expliquent ce geste de l’extérieur et ne formulent pas de pensée autonome du personnage.",
+  "R4 : Si une offre est résumée par un verbe et un infinitif, sans reprise des mots prononcés, alors il s’agit d’un discours narrativisé et non d’un DIL.",
+  "R5 : Si le lexique ne contient ni injection, ni exclamation, ni terme familier, alors il n’y a pas de superposition de voix."
+ ],
+ "rules": [],
+ "reasoning": [
+  "« Coupeau cligna les yeux » : le passé simple et le geste décrit de l’extérieur relèvent du récit.",
+  "« pour montrer qu’il n’était dupe de ce mensonge » : la subordonnée explique l’intention du geste. Le mot « mensonge » est évaluatif et pourrait faire entendre Coupeau, mais la phrase reste prise en charge par le narrateur, qui qualifie le geste.",
+  "« Et il partir » : le connecteur et le passé simple poursuivent la narration.",
+  "« après lui avoir offert d’aller chercher son lait » l’infinitif résume l’offre sans la citer.",
+  "« si elle ne voulait pas sortir » : la conditionnelle est à l’imparfait, accordé au récit. Elle précise l’offre sans modalités phrastiques.",
+  "Aucune seconde voix n’est introduite"
+ ],
+ "expert_answer": "pas de DIL. Le passage est du récit, avec un discours narrativisé, pris en charge par le seul narrateur.",
+ "conversion_notes": []
+}
